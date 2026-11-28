@@ -877,3 +877,18 @@
     3. Rejet en bloc de la réponse du LLM ou reprise partielle ?
     4. Seuils d'alerte des profils : aucun n'est défini.
   - Confié au `relecteur`.
+2026-11-28 · fusion · 106 · nemeton #720 fusionnée par l'orchestrateur (7e272f1, 22 h 53, heure de Paris). La CI était verte sur a500625. Le tag v2026.11.49 est attendu de `release.yml` après la CI de main ; le passage en cycle dev viendra ensuite.
+2026-11-28 · relecture · 105 · `relecteur` sur 3b67bcb56 : aucun point bloquant, 9 majeurs, 9 mineurs.
+  - Renvoyés au `dev` (bugs) :
+    - M1 : une erreur du cœur ferme la session.
+    - M2 : régénérer écrase un plan validé.
+    - M3 : repli absent quand la promesse est rejetée.
+    - M4 : contexte et validateur incohérents avec `ndp_min_decision` = 4.
+    - M5 : le LLM peut changer le `tableau` du cœur.
+    - M8 : lecture du plan pas stricte.
+    - Les mineurs.
+  - Questions de sens pour Pascal :
+    - M6 : règle du repli inventée par l'app (plus fort `p4_net_apres`).
+    - M7 : les trois listes de priorité sont fondues en une.
+    - M9 : UGF sans option hors du plan.
+    - Plus les questions du `dev` : pont Kanban, rejet en bloc, seuils des profils.
