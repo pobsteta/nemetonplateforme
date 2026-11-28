@@ -892,3 +892,12 @@
     - M7 : les trois listes de priorité sont fondues en une.
     - M9 : UGF sans option hors du plan.
     - Plus les questions du `dev` : pont Kanban, rejet en bloc, seuils des profils.
+2026-11-28 · décision · 105 · Pascal (vers 23 h, heure de Paris) :
+  - Repli : aucun choix d'option, l'utilisateur choisit.
+  - Priorités : les trois listes du cœur, séparées.
+  - UGF sans option : la candidate du cœur devient une action à valider.
+  - Pont vers le Kanban : à part pour l'instant, dans une mission suivante.
+2026-11-28 · correction · 105 · le `dev` a fait le commit 997273e61 : M1 à M5, M8 et les mineurs (a) à (h) corrigés. Tests : p4_plan 476/0/0, p4_exposition 157/0/0, llm_prompts 362/0/0, i18n_keys_used 3/0/0, mod_synthesis 33/0/0, app_ui 64/0/0, utils_i18n 6151/0/0. Les décisions de Pascal lui sont renvoyées.
+  - Restent pour plus tard, sans décision demandée :
+    - Rejet en bloc de la réponse du LLM : c'est ce que dit le brief B9.
+    - Seuils d'alerte des profils : aucun profil n'en définit ; champ facultatif `p4.seuil_p4_net_min`.
