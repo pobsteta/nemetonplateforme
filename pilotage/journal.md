@@ -910,3 +910,4 @@
     - Une valeur `autre` pour une UGF qui a des options mais n'est dans aucune liste du cœur (l'UGF 5).
     - Une UGF présente dans plusieurs listes est rangée dans une seule, dans l'ordre acquisition, puis principal, puis concentrante.
   - Le push attend le tag v2026.11.49 : la CI de l'app tire `nemeton@*release`.
+2026-11-28 · décision · 105 · Pascal valide les deux choix du `dev` : le bloc « autre » pour une UGF qui n'est dans aucune liste du cœur, et le rangement dans une seule liste, dans l'ordre acquisition, principal, concentrante.
