@@ -911,3 +911,5 @@
     - Une UGF présente dans plusieurs listes est rangée dans une seule, dans l'ordre acquisition, puis principal, puis concentrante.
   - Le push attend le tag v2026.11.49 : la CI de l'app tire `nemeton@*release`.
 2026-11-28 · décision · 105 · Pascal valide les deux choix du `dev` : le bloc « autre » pour une UGF qui n'est dans aucune liste du cœur, et le rangement dans une seule liste, dans l'ordre acquisition, principal, concentrante.
+2026-11-28 · release · 106 · **nemeton v2026.11.49 publiée** par `release.yml` (23 h 34, heure de Paris), avec les PR #719 et #720 · retour en cycle dev 2026.11.49.9000 : PR nemeton #721 (DESCRIPTION seule), ouverte en brouillon et abonnée.
+2026-11-28 · pr · 105 · PR nemetonshiny #357 ouverte en brouillon et abonnée (3b67bcb, 997273e, 33b97ae ; plancher nemeton >= 2026.11.49, désormais publié).
