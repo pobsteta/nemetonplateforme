@@ -901,3 +901,12 @@
   - Restent pour plus tard, sans décision demandée :
     - Rejet en bloc de la réponse du LLM : c'est ce que dit le brief B9.
     - Seuils d'alerte des profils : aucun profil n'en définit ; champ facultatif `p4.seuil_p4_net_min`.
+2026-11-28 · correction · 105 · le `dev` applique les décisions de Pascal (commit 33b97ae6d) :
+  - repli sans option choisie, avec `p4_plan_choisir` ;
+  - trois listes séparées, champ `liste` ;
+  - actions `coeur` pour les UGF sans option.
+  - Rejoué par l'orchestrateur : p4_plan 572/0/0, p4_exposition 157/0/0, llm_prompts 362/0/0, i18n_keys_used 3/0/0, mod_synthesis 33/0/0, app_ui 64/0/0, utils_i18n 6181/0/0, domain_ug 107/0/0, service_project 338/0/0, action_plan_prompts 45/0/0, service_action_plan 118/0/0. Aucun caractère non ASCII.
+  - Deux choix du `dev`, provisoires, à dire à Pascal :
+    - Une valeur `autre` pour une UGF qui a des options mais n'est dans aucune liste du cœur (l'UGF 5).
+    - Une UGF présente dans plusieurs listes est rangée dans une seule, dans l'ordre acquisition, puis principal, puis concentrante.
+  - Le push attend le tag v2026.11.49 : la CI de l'app tire `nemeton@*release`.
