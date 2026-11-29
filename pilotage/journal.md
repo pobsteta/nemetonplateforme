@@ -1040,3 +1040,4 @@
     - CNPF « chênes prépondérants » (Île-de-France – Centre), clé G × structure chiffrée, qui demande un modèle de G et l'accord du CNPF ;
     - CBPS et SRGS BFC : types sans seuil de définition.
 2026-11-29 · décision · typopeuplement · Pascal : « IFN maintenant, CNPF ensuite ». Type générique national : structure IFN 2014 et composition, calculées au LiDAR et avec la BD Forêt, marquées « non calibré ». La clé CNPF « chênes prépondérants » viendra après l'accord du CNPF. Renvoyé au `dev` de la 019.
+2026-11-29 · fusion · 114 · nemetonshiny #360 fusionnée par l'orchestrateur (84dd247, 19 h 37, heure de Paris), CI verte sur 8af81dd. L'onglet ICD affiche maintenant ses messages d'attente.
