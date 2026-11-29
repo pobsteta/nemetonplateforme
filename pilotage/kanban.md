@@ -28,13 +28,13 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- 119-nemetonshiny-ecran-prix-p4 (écran des prix dans les paramètres du projet, pré-rempli depuis `p4_prix_reference()`) · après la release 2026.11.53
-- 116-nemetonshiny-onglet-validation-icd · après la 115 et sa release
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108
 - [109-nemetonshiny-dossiers-par-source](missions/109-nemetonshiny-dossiers-par-source.md) · après la release nemeton 2026.11.52 ; fusion après la 111
 
 
 ## En cours
+- [116-nemetonshiny-onglet-validation-icd](missions/116-nemetonshiny-onglet-validation-icd.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
+- [119-nemetonshiny-ecran-prix-p4](missions/119-nemetonshiny-ecran-prix-p4.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
 - [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · nemetonmcp · confiée au `dev` · depuis le 2026-11-29
 
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien

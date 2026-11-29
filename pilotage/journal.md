@@ -1071,3 +1071,6 @@
 2026-11-29 · décision · 120 · Pascal : « Oui, publie 2026.11.55 ». Fiche 120 confiée au `dev`.
 2026-11-29 · pr · 120 · le `dev` a fait le commit 56da895 (DESCRIPTION = NEWS = CITATION = 2026.11.55, CHANGELOG, PLAN), contrôlé par l'orchestrateur · PR nemeton #732 ouverte en brouillon, abonnée.
 2026-11-29 · fusion · 120 · nemeton #732 fusionnée par l'orchestrateur (19a098d, 22 h 22, heure de Paris), CI verte sur 56da895. `main` avait reçu #731 (cycle dev 2026.11.54.9000, sans conflit) ; DESCRIPTION de main est 2026.11.55. Tag v2026.11.55 attendu de `release.yml` (environ 50 min).
+2026-11-29 · confié · 116, 119 · fiches écrites et confiées à deux `dev` en parallèle (worktrees /home/user/wt-116 et /home/user/wt-119, nemetonshiny main 84dd247), avec des tests contre nemeton main = 2026.11.55 (rlib-155).
+  - 116 : onglet « Plan de validation ICD ».
+  - 119 : écran des prix P4, pré-rempli FBF ou ONF.
