@@ -918,3 +918,13 @@
 2026-11-29 · demande · 107 · Pascal : colonne « Vocation » dans le tableau des UGF · fiche 107 écrite, confiée au `dev` (worktree /home/user/wt-107).
 2026-11-29 · pr · 107 · le `dev` a fait le commit 344818b7c, relu et rejoué par l'orchestrateur (mod_ug 99/0/0, i18n_keys_used 3/0/0, p4_exposition 157/0/0 ; aucun caractère non ASCII) · PR nemetonshiny #358 ouverte en brouillon, abonnée.
 2026-11-29 · fusion · 107 · nemetonshiny #358 fusionnée par l'orchestrateur (133e491, 7 h 43, heure de Paris), CI verte sur 344818b (codecov patch 82,1 %, 5 lignes du rendu Shiny non couvertes) · colonne Vocation dans le tableau des UGF.
+2026-11-29 · décision · 108 · Pascal :
+  - Un dossier `<méthode>_sen2cor` et un dossier `<méthode>_theia` pour chaque méthode du suivi sanitaire.
+  - Dossiers existants renommés à l'ouverture du projet, selon leur source.
+  - Bandes RECONFORT gardées si elles sont découpées sur l'AOI, supprimées si ce sont des tuiles entières.
+  - Si un résultat RECONFORT existe déjà : demander avant de relancer.
+  - Constats donnés à Pascal :
+    - les bandes de FAST, FORDEAD et l'ICD sont dans `sentinel2/` et `sentinel2_theia/`, gardées ;
+    - RECONFORT en THEIA découpe chaque tuile sur l'AOI puis la supprime, mais efface les scènes découpées en fin de run ;
+    - RECONFORT recalcule tout à chaque lancement.
+  - Fiche 108 (cœur) confiée au `dev`. La 109 (app) suivra une release du cœur.

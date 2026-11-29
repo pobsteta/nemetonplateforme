@@ -28,9 +28,11 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- 109-nemetonshiny-dossiers-par-source (dossiers suffixés, migration à l'ouverture, demande avant de relancer RECONFORT) · après la 108 et sa release
 
 
 ## En cours
+- [108-nemeton-dossiers-par-source](missions/108-nemeton-dossiers-par-source.md) · nemeton · confiée au `dev` · depuis le 2026-11-29
 
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
 
