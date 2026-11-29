@@ -28,6 +28,7 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108
 - 109-nemetonshiny-dossiers-par-source (dossiers suffixés, migration à l'ouverture, demande avant de relancer RECONFORT) · après la 108 et sa release
 
 

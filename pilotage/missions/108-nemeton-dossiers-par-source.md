@@ -76,3 +76,14 @@ Mission 109 (app) après une release du cœur qui contient la 108 :
 - migration à l'ouverture du projet ;
 - demande avant de relancer RECONFORT ;
 - réutilisation des bandes.
+
+## Amendement du 2026-11-29 (après l'arrêt du `dev` au point 2)
+
+Le `dev` s'est arrêté après le point 2 : commits 490862657, a9b0c4147 et 733b40186, inventaire dans `specs/073-dossiers-par-source/inventaire.md`.
+
+- **Décision de Pascal** : sans `source_s2`, le cœur garde l'ancien chemin. L'app passe toujours la source effective (mission 109). Le point 2 est donc tenu pour « avec `source_s2` ».
+- **Ajouté au périmètre**, en suivant la demande de Pascal :
+  - `fast_raster` et `fast` sont suffixés depuis le suffixe du `cache_dir` (`sentinel2_<source>` → `fast_<source>`, `fast_raster_<source>`) ;
+  - les résultats RECONFORT (`<cache>/zone_<id>/`) vont sous `reconfort_<source>/zone_<id>/`, et `reconfort_cache_manifest()` les y lit, avec l'ancien emplacement en repli.
+- **Sorti du périmètre** : les bandes RECONFORT gardées (point 4) passent à la mission 110.
+- **Restent à faire en 108** : point 3 (RECONFORT), point 5 (migration, qui couvre aussi `fast_raster`, `fast` et `cache/zone_<id>`), point 6 (`reconfort_resultat_existant()`), point 7 (NEWS) et point 8 (tests).

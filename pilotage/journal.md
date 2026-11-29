@@ -928,3 +928,10 @@
     - RECONFORT en THEIA découpe chaque tuile sur l'AOI puis la supprime, mais efface les scènes découpées en fin de run ;
     - RECONFORT recalcule tout à chaque lancement.
   - Fiche 108 (cœur) confiée au `dev`. La 109 (app) suivra une release du cœur.
+2026-11-29 · rapport · 108 · le `dev` s'arrête au point d'arrêt, après les points 1 et 2 (490862657, a9b0c4147, 733b40186) : le périmètre est plus grand que prévu.
+  - Découvert :
+    - `fast_raster` et `fast` sont partagés entre les sources (défaut de la 096).
+    - Les résultats RECONFORT sont sous `cache/zone_<id>`.
+    - Une centaine de tests appellent sans source.
+  - Point fait à Pascal à 13 h 18, heure de Paris. Décision de Pascal : sans source, le cœur garde l'ancien chemin et l'app passe toujours la source.
+  - Fiche amendée : `fast_raster`, `fast` et RECONFORT ajoutés. Les bandes RECONFORT gardées passent en mission 110.
