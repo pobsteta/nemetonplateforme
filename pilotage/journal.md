@@ -1092,3 +1092,14 @@
   - N1 : titre du rapport sans « non calibré » ;
   - N2 : phrases du gabarit H10 fausses sans ONF.
 2026-11-29 · décision · typopeuplement · Pascal : type combiné structure × composition, 9 types au plus. Renvoyé au `dev` avec N1, N2 et les mineurs.
+2026-11-29 · rapport · 121 · le `dev` a fait le commit d6ea8dda9.
+  - `p4_capital` et `p4_gain_valeur` sont ajoutés en sortie de P4.
+  - La synthèse, la ruine et `p4_prioriser()` les utilisent.
+  - Cause de l'erreur de la ruine : `which.max` sur un vecteur vide.
+  - Tests P4 tous verts. Cycle dev 2026.11.55.9000.
+  - Renvoyé pour compléter la doc de `p4_prioriser`.
+  - À ne fusionner qu'après le tag v2026.11.55, sinon `release.yml` verrait une version `.9000` et ne poserait pas le tag.
+2026-11-29 · décision · typopeuplement · Pascal (« Tu ne peux pas ajouter pb/bm/gb ? ») : « Les deux » :
+  - tout de suite, une couche PB/BM/GB indicative (houppiers et relation hauteur-diamètre publiée), marquée « indicatif, non validé » ;
+  - ensuite, une mission pour un modèle de surface terrière par classe appris sur les placettes IFN de C20 (ADR 0007), qui prépare la clé CNPF.
+  - La couche est confiée au `dev` de la 019. Le modèle (mission 020 de typopeuplement) est planifié.

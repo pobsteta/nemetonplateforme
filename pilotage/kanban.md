@@ -28,6 +28,7 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- typopeuplement 020 : modèle de surface terrière par classe de 5 cm appris sur placettes IFN de C20 (ADR 0007), prépare la clé CNPF · après la 019
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108
 - [109-nemetonshiny-dossiers-par-source](missions/109-nemetonshiny-dossiers-par-source.md) · après la release nemeton 2026.11.52 ; fusion après la 111
 
