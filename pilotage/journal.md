@@ -1016,3 +1016,9 @@
   - Tests P4 tous verts ; `codoc` et `check_pkgdown` propres.
   - Question pour Pascal : le prix du pin laricio s'applique-t-il à PINI (pin noir), oui ou non ? Exclu par défaut.
   - Hors périmètre, noté : P4 ne reconnaît pas un code ESPAR ni un nom latin dans `species`.
+2026-11-29 · demande · Couchey · Pascal : « lancer en parallèle le calcul de sylvostation et typopeuplement sur Couchey ».
+  - Constat donné à Pascal :
+    - sylvostation travaille par SER et son mode réel n'est pas validé ;
+    - typopeuplement n'a de typologie que pour H10, Couchey (Côte-d'Or) n'y est pas et la chaîne lit des rasters ONF.
+  - Décision de Pascal : « Préparer les deux pour Couchey ».
+  - Fiches écrites dans chaque projet (sylvostation 043, typopeuplement 019, typopeuplement avec la clé générique marquée « non calibrée ») et confiées à deux `dev` en parallèle, dans les worktrees /home/user/wt-sylvostation-couchey et /home/user/wt-typopeuplement-couchey.
