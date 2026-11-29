@@ -1033,3 +1033,9 @@
   - Provisoire : MNH au lieu du nuage (lasR non installable) ; pas de masque forêt (39 % de pixels de couvert < 0,1) ; origine de grille (0,0) ; tampon 0.
 2026-11-29 · décision · typopeuplement · Pascal : chercher une typologie publiée pour C20 (CRPF ou SRGS Bourgogne, à défaut nationale IFN). Recherche confiée à l'`acquereur`.
 2026-11-29 · release · 112 · **nemeton v2026.11.52 publiée** par `release.yml` (18 h 46, heure de Paris), avec les PR #724, #725 et #726. Le retour en cycle dev 2026.11.52.9000 passe par la PR #727 (missions 115, 117, 118), en CI sur 86dd8ca. PR #360 (114) : tout est vert sauf la couverture, qui tourne encore.
+2026-11-29 · recherche · typopeuplement · rapport de l'`acquereur` copié dans `docs/references/typologies-peuplements-couchey-2026-11.md`.
+  - Aucune typologie de peuplements bourguignonne chiffrée et publiée.
+  - Candidates :
+    - IFN, structure forestière (méthodologie 2023, p. 28 et 32), nationale, calculable en grande partie au LiDAR ;
+    - CNPF « chênes prépondérants » (Île-de-France – Centre), clé G × structure chiffrée, qui demande un modèle de G et l'accord du CNPF ;
+    - CBPS et SRGS BFC : types sans seuil de définition.
