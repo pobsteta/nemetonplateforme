@@ -35,6 +35,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- [120-nemeton-release-2026-11-55](missions/120-nemeton-release-2026-11-55.md) · nemeton · PR #732 en CI · depuis le 2026-11-29
 - [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · nemetonmcp · confiée au `dev` · depuis le 2026-11-29
 
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
