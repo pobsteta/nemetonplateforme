@@ -34,7 +34,7 @@ _Modèle de carte :_
 
 
 ## En cours
-- [108-nemeton-dossiers-par-source](missions/108-nemeton-dossiers-par-source.md) · nemeton · confiée au `dev` · depuis le 2026-11-29
+- [108-nemeton-dossiers-par-source](missions/108-nemeton-dossiers-par-source.md) · nemeton · PR #724 en CI · depuis le 2026-11-29
 
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
 

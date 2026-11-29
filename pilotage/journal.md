@@ -962,3 +962,10 @@
   - Suite ICD complète rejouée par l'orchestrateur : 254/0/0 ; dossiers-source 203/0/0 ; source-s2 146/0/0 ; i18n 461/0/0.
 2026-11-29 · décision · 108 · Pascal : les anciennes bandes RECONFORT sont fusionnées dans le cache commun `sentinel2_sen2cor`, sans écraser.
   - L'orchestrateur choisit de corriger avant la release, pour n'en publier qu'une (amendement n° 3, renvoyé au `dev`).
+2026-11-29 · correction · 108 · le `dev` a fait le commit f65c64a05 (amendement n° 3) : lecteurs RECONFORT après migration, `source_s2` dans les lecteurs FORDEAD et ICD, `*.tmp` et liens marqués occupés, bandes fusionnées dans `sentinel2_sen2cor`.
+  - Interrupteur éteint : 96 cas sur 103 identiques à 87bf35dda ; les 7 écarts sont la correction voulue des zones ≥ 100000.
+  - Rejoué par l'orchestrateur : icd 254/0/0, dossiers-source 269/0/0, reconfort-reader 11/0/0, i18n 461/0/0.
+2026-11-29 · constat · 108 · `main` a avancé pendant la mission : PR #722 fusionnée (fix RECONFORT « Too many open files », release 2026.11.50), qui n'a pas été ouverte par cette session.
+  - Fusion de `main` dans la 108 faite par l'orchestrateur : conflits DESCRIPTION et NEWS seulement, cycle dev 2026.11.50.9000 (1af7e3e95).
+  - Tests après fusion : nofile 13/0/0, dossiers-source 269/0/0, source-s2 146/0/0, reconfort-pipeline 254/0/0.
+  - PR nemeton #724 ouverte en brouillon, abonnée.
