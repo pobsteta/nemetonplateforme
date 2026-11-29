@@ -979,3 +979,9 @@
 2026-11-29 · fusion · 112 · nemeton #726 fusionnée par l'orchestrateur (f27b262, 18 h 05, heure de Paris), CI verte sur 671281c, `main` inchangé · tag v2026.11.52 attendu de `release.yml` après la CI de main (environ 50 min).
 2026-11-29 · confié · 111 · au `dev` (worktree /home/user/wt-111, nemetonmcp, origin/main 0159b24) ; tests contre nemeton 2026.11.52 installé depuis main = la release (rlib-152) · la 109 démarre après la fusion de la 113, qui touche les mêmes modules.
 2026-11-29 · rapport · 111 · le `dev` rend 466d311 (nemetonmcp) : la disposition se détecte par projet (marqueur, ou dossier suffixé sans l'ancien), l'option du cœur est calée par appel puis restaurée, `source_s2` est ajouté au manifeste. Rejoué par l'orchestrateur : 730/0/0 sur toute la suite R (rasters 94, contrat_nemeton 66). Confié au `relecteur`. Tag v2026.11.52 pas encore posé (CI de main en cours), PR #359 (113) en CI.
+2026-11-29 · demande · 114, 115 · Pascal : « il manque l'onglet Plan de validation ICD », et les messages « Calcul en cours », « Graphique en cours » manquent dans l'onglet ICD.
+  - Constat dans le code : le cœur ne tire de placettes de validation que pour FORDEAD, FAST et RECONFORT (`R/validation_sampling.R:131`). L'ICD n'a aucun message d'attente, alors que FORDEAD, RECONFORT et la carte FAST en ont.
+  - Fiches écrites :
+    - 114 (app, messages ICD), après la fusion de la 113 ;
+    - 115 (cœur, source ICD pour la validation), confiée tout de suite.
+  - 116 (app, onglet) est planifiée, après une release du cœur.
