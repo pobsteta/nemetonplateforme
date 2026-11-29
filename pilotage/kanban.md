@@ -30,7 +30,7 @@ _Modèle de carte :_
 ## Planifié
 - [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · après la release nemeton 2026.11.52
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108
-- 109-nemetonshiny-dossiers-par-source (dossiers suffixés, migration à l'ouverture, demande avant de relancer RECONFORT) · après la 108 et sa release
+- [109-nemetonshiny-dossiers-par-source](missions/109-nemetonshiny-dossiers-par-source.md) · après la release nemeton 2026.11.52 ; fusion après la 111
 
 
 ## En cours
