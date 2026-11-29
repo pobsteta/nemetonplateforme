@@ -31,11 +31,11 @@ _Modèle de carte :_
 
 
 ## En cours
-- [107-nemetonshiny-ugf-colonne-vocation](missions/107-nemetonshiny-ugf-colonne-vocation.md) · nemetonshiny · PR #358 en CI · depuis le 2026-11-29
 
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
 
 ## Terminé
+- [107-nemetonshiny-ugf-colonne-vocation](missions/107-nemetonshiny-ugf-colonne-vocation.md) · nemetonshiny · PR #358 fusionnée (133e491) le 2026-11-29 à 7 h 43, heure de Paris, pas de release
 - [105-nemetonshiny-p4-plan-actions](missions/105-nemetonshiny-p4-plan-actions.md) · nemetonshiny · PR #357 fusionnée (9322bc0) le 2026-11-29 à 0 h 30, heure de Paris, pas de release · essai réel sur deux profils opposés à faire par Pascal
 - [106-nemeton-release-2026-11-49](missions/106-nemeton-release-2026-11-49.md) · nemeton · PR #720 fusionnée (7e272f1), **release v2026.11.49** publiée le 2026-11-28 à 23 h 34, heure de Paris · retour en cycle dev : PR #721 fusionnée (87bf35d)
 - [103-nemetonshiny-p4-exposition](missions/103-nemetonshiny-p4-exposition.md) · nemetonshiny · PR #356 fusionnée (55f3f16) le 2026-11-28 à 22 h 05, heure de Paris, pas de release

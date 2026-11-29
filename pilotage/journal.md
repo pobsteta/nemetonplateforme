@@ -917,3 +917,4 @@
 2026-11-29 · fusion · 106 · nemeton #721 fusionnée (87bf35d, 0 h 37, heure de Paris), CI verte : le cœur repasse en cycle dev 2026.11.49.9000 · plus aucune PR ouverte par l'orchestrateur · contrôle de 0 h 45 supprimé, il n'a plus d'objet.
 2026-11-29 · demande · 107 · Pascal : colonne « Vocation » dans le tableau des UGF · fiche 107 écrite, confiée au `dev` (worktree /home/user/wt-107).
 2026-11-29 · pr · 107 · le `dev` a fait le commit 344818b7c, relu et rejoué par l'orchestrateur (mod_ug 99/0/0, i18n_keys_used 3/0/0, p4_exposition 157/0/0 ; aucun caractère non ASCII) · PR nemetonshiny #358 ouverte en brouillon, abonnée.
+2026-11-29 · fusion · 107 · nemetonshiny #358 fusionnée par l'orchestrateur (133e491, 7 h 43, heure de Paris), CI verte sur 344818b (codecov patch 82,1 %, 5 lignes du rendu Shiny non couvertes) · colonne Vocation dans le tableau des UGF.
