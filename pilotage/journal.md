@@ -1079,3 +1079,16 @@
   - Tests: R 1146/0/7, pytest 17, `check_pkgdown` clean.
   - New Couchey areas: SV-SANS 266.3, SV-AVEC 368.8, FO 31.3, sans structure 10.3, hors forêt 589.7 ha.
   - Pushed to typopeuplement PR #9. Second review handed to the `relecteur`; the map is not to be sent to Pascal before that review.
+2026-11-29 · rapport · 119 · le `dev` a fait le commit 56ed30a76 :
+  - écran des prix P4 : modale depuis l'onglet UGF, pré-remplissage FBF ou ONF, cases vides seulement ;
+  - format `metadata$p4_parametres$prix` avec `origine` ;
+  - tests verts.
+  - **Défaut du cœur trouvé** : P4 calculé à partir des prix ne sort pas le capital, donc la synthèse forêt vaut NaN et la ruine lève une erreur. C'est la mission 121 (cœur), confiée. La 119 sera fusionnée après la 121.
+2026-11-29 · rapport · 116 · le `dev` a fait le commit e8dddcf7a :
+  - onglet « Plan de validation ICD » : lecture sur la zone `_tot`, classes 3 et 4, témoin 0, pondération uniforme ;
+  - 4 clés i18n ;
+  - tests : validation ICD 49/0/0, mod_monitoring 254/0/0.
+2026-11-29 · relecture · typopeuplement 019 · seconde relecture : B1, B2 et M1 à M9 corrigés. Deux majeurs de texte restent :
+  - N1 : titre du rapport sans « non calibré » ;
+  - N2 : phrases du gabarit H10 fausses sans ONF.
+2026-11-29 · décision · typopeuplement · Pascal : type combiné structure × composition, 9 types au plus. Renvoyé au `dev` avec N1, N2 et les mineurs.

@@ -33,6 +33,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- [121-nemeton-p4-capital-expose](missions/121-nemeton-p4-capital-expose.md) · nemeton · confiée au `dev` · depuis le 2026-11-29
 - [116-nemetonshiny-onglet-validation-icd](missions/116-nemetonshiny-onglet-validation-icd.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
 - [119-nemetonshiny-ecran-prix-p4](missions/119-nemetonshiny-ecran-prix-p4.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
 - [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · nemetonmcp · confiée au `dev` · depuis le 2026-11-29
