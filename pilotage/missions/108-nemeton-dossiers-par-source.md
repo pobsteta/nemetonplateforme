@@ -87,3 +87,41 @@ Le `dev` s'est arrêté après le point 2 : commits 490862657, a9b0c4147 et 733b
   - les résultats RECONFORT (`<cache>/zone_<id>/`) vont sous `reconfort_<source>/zone_<id>/`, et `reconfort_cache_manifest()` les y lit, avec l'ancien emplacement en repli.
 - **Sorti du périmètre** : les bandes RECONFORT gardées (point 4) passent à la mission 110.
 - **Restent à faire en 108** : point 3 (RECONFORT), point 5 (migration, qui couvre aussi `fast_raster`, `fast` et `cache/zone_<id>`), point 6 (`reconfort_resultat_existant()`), point 7 (NEWS) et point 8 (tests).
+
+## Amendement n° 2 du 2026-11-29 (après relecture de c35c75051)
+
+**Décision de Pascal, sur B2 de la relecture : activation explicite.**
+- La nouvelle disposition est éteinte par défaut, via l'option `nemeton.dossiers_par_source`, `FALSE` par défaut, et une fonction d'accès documentée.
+- Quand elle est éteinte, le comportement est exactement celui de `v2026.11.49` : Sen2Cor dans le dossier tel quel, THEIA dans `<dossier>_theia`, RECONFORT et `fast*` inchangés, y compris quand `source_s2` est donné.
+- Quand elle est allumée, on obtient la disposition de la 108.
+- La release du cœur ne change donc rien pour l'app actuelle ni pour nemetonmcp. La 109 allumera l'option et lancera la migration. nemetonmcp sera corrigé en mission 111.
+- `s2_migrer_dossiers_source()` refuse d'agir quand l'option est éteinte, avec une erreur classée, sauf `force = TRUE`. NEWS : la section « Changements cassants » devient « Nouvelle disposition, à activer ».
+
+**Corrections à faire** (relecture du `relecteur`, constats reproduits) :
+- B1 : lien symbolique. Ne jamais déplacer le contenu d'une cible de lien : renommer le lien lui-même, ou refuser avec `action = "lien"`. Ajouter un test.
+- M1 : `reconfort_cache_manifest(run_id = X)` doit chercher X dans tous les dossiers de source.
+- M2 : après un repli de voie, un `final/` dont le `run_meta$source_s2` contredit la source demandée est écarté par les lecteurs.
+  - Le `final/` est déplacé, ou copié, dans le dossier de la source effective en fin de run.
+  - Sans `source_s2`, le lecteur rend la source du run retenu.
+- M3 : migration de `reconfort/`. Le contenu commun (dossier de travail `run_z…`, `sharkrf`, `s2_bands*`) est réparti selon la source lue dans chaque run, et les `s2_bands_sen2cor` vont dans `reconfort_sen2cor`. Si on ne sait pas, rien n'est déplacé et c'est signalé.
+- M4 : le cache de bandes Sen2Cor de RECONFORT, quand l'option est allumée, est le cache commun `sentinel2_sen2cor` du projet (frère de `layers/reconfort`), et non `reconfort/s2_bands_sen2cor`.
+- M5 : `.reconfort_racine()` est idempotente.
+- M6 : le repli repart du dossier sans suffixe avant d'appliquer la source de repli (`monitoring.R`, `fordead_pipeline.R`, `icd_pipeline.R`).
+- M7 : la migration saute tout dossier qui porte un `.lock` vivant ou des fichiers `.tmp_*`, avec `action = "occupe"`, et ne se marque pas faite.
+- M8 : le marqueur n'est écrit que si aucune ligne n'est `echec`, `conflit`, `occupe` ou `lien`. Sinon, l'appel suivant reprend ce qui reste.
+- M9 : la doc et NEWS disent qu'avec l'option allumée, chaque appel doit passer `source_s2`. Avec l'option allumée et `source_s2` absent, les lecteurs cherchent le dossier du défaut de la méthode, avec l'ancien en repli.
+- Mineurs :
+  - m1 : chemins Windows (barres obliques inverses finales, `src_de`).
+  - m7 : `prune_orphan_zone_caches()` doit connaître les dossiers suffixés.
+  - m8 : docs et commentaires périmés.
+  - m9 : cohérence FORDEAD / FAST.
+  - m11 : `zone_id` entier.
+- Tests à ajouter :
+  - comptage des fichiers avant et après sur un arbre mixte ;
+  - lien ;
+  - échec ;
+  - verrou vivant ;
+  - contenu commun de `reconfort/` ;
+  - M1 ;
+  - M2 avec repli simulé ;
+  - option éteinte, identique à `v2026.11.49` (non-régression des chemins).

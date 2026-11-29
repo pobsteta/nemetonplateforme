@@ -941,3 +941,11 @@
   - Migration : rien n'est supprimé ni écrasé ; fusion sans collision ; journal dans `.migration_source_s2.json`.
   - Tests : dossiers-source 56/0/0, reconfort-pipeline 229/0/0, fast-alert-mask 42/0/1, fast-alert-raster 93/0/1, fordead 139/0/0.
   - Suite ICD complète rejouée par l'orchestrateur en arrière-plan. Confié au `relecteur`.
+2026-11-29 · relecture · 108 · `relecteur` sur c35c75051 : 2 bloquants, 9 majeurs, 11 mineurs.
+  - B1 : la migration vide un cache partagé par lien symbolique.
+  - B2 : la release casserait l'app actuelle et nemetonmcp (`cache/layers/fordead` en dur).
+  - Suite ICD complète rejouée par l'orchestrateur : 242/0/0.
+2026-11-29 · décision · 108 · Pascal : activation explicite.
+  - Option `nemeton.dossiers_par_source`, éteinte par défaut ; la release ne change rien.
+  - La 109 l'allume et lance la migration ; nemetonmcp sera corrigé en mission 111.
+  - Corrections renvoyées au `dev` (amendement n° 2 de la fiche).
