@@ -1041,3 +1041,8 @@
     - CBPS et SRGS BFC : types sans seuil de définition.
 2026-11-29 · décision · typopeuplement · Pascal : « IFN maintenant, CNPF ensuite ». Type générique national : structure IFN 2014 et composition, calculées au LiDAR et avec la BD Forêt, marquées « non calibré ». La clé CNPF « chênes prépondérants » viendra après l'accord du CNPF. Renvoyé au `dev` de la 019.
 2026-11-29 · fusion · 114 · nemetonshiny #360 fusionnée par l'orchestrateur (84dd247, 19 h 37, heure de Paris), CI verte sur 8af81dd. L'onglet ICD affiche maintenant ses messages d'attente.
+2026-11-29 · constat · 115, 117, 118 · `main` du cœur a encore avancé : PR #728 (source S2 gravée dans le masque FAST, release 2026.11.53), qui n'a pas été ouverte par cette session.
+  - Fusion de `main` dans #727 par l'orchestrateur : conflits DESCRIPTION et NEWS seulement, cycle dev 2026.11.53.9000 (02ae07d75).
+  - Tests après fusion : dossiers-source 294/0/0, validation-sampling 69/0/0, prix-reference 95/0/0, source-s2 146/0/0, fast-alert-mask 42/0/1.
+  - fast-source-tag 18/1/0 : le même échec existe sur `main` dans ce conteneur (`test-fast-source-tag.R:99`, retag d'un COG), donc il ne vient pas de cette PR ; la CI tranchera.
+  - La prochaine release de cette PR sera la 2026.11.54.
