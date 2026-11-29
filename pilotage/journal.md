@@ -935,3 +935,9 @@
     - Une centaine de tests appellent sans source.
   - Point fait à Pascal à 13 h 18, heure de Paris. Décision de Pascal : sans source, le cœur garde l'ancien chemin et l'app passe toujours la source.
   - Fiche amendée : `fast_raster`, `fast` et RECONFORT ajoutés. Les bandes RECONFORT gardées passent en mission 110.
+2026-11-29 · rapport · 108 · le `dev` rend c35c75051.
+  - Ajouts : `s2_migrer_dossiers_source()` et `reconfort_resultat_existant()`.
+  - `fast_raster` et `fast` sont suffixés. RECONFORT écrit sous `reconfort_<source>/` ; ses résultats suivent la source effective et un témoin est écrit pour chaque run.
+  - Migration : rien n'est supprimé ni écrasé ; fusion sans collision ; journal dans `.migration_source_s2.json`.
+  - Tests : dossiers-source 56/0/0, reconfort-pipeline 229/0/0, fast-alert-mask 42/0/1, fast-alert-raster 93/0/1, fordead 139/0/0.
+  - Suite ICD complète rejouée par l'orchestrateur en arrière-plan. Confié au `relecteur`.
