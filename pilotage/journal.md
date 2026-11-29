@@ -1039,3 +1039,4 @@
     - IFN, structure forestière (méthodologie 2023, p. 28 et 32), nationale, calculable en grande partie au LiDAR ;
     - CNPF « chênes prépondérants » (Île-de-France – Centre), clé G × structure chiffrée, qui demande un modèle de G et l'accord du CNPF ;
     - CBPS et SRGS BFC : types sans seuil de définition.
+2026-11-29 · décision · typopeuplement · Pascal : « IFN maintenant, CNPF ensuite ». Type générique national : structure IFN 2014 et composition, calculées au LiDAR et avec la BD Forêt, marquées « non calibré ». La clé CNPF « chênes prépondérants » viendra après l'accord du CNPF. Renvoyé au `dev` de la 019.
