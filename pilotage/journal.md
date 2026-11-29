@@ -1046,3 +1046,10 @@
   - Tests après fusion : dossiers-source 294/0/0, validation-sampling 69/0/0, prix-reference 95/0/0, source-s2 146/0/0, fast-alert-mask 42/0/1.
   - fast-source-tag 18/1/0 : le même échec existe sur `main` dans ce conteneur (`test-fast-source-tag.R:99`, retag d'un COG), donc il ne vient pas de cette PR ; la CI tranchera.
   - La prochaine release de cette PR sera la 2026.11.54.
+2026-11-29 · rapport · typopeuplement 019 · carte de Couchey produite (9f6cdcc, 39a1b21), avec la clé générique IFN (`generique-ifn.json`).
+  - Trois types : FO, SV-SANS, SV-AVEC. Les deux autres modalités IFN n'ont pas de seuil publié.
+  - Nuage traité par lidR : 27 dalles COPC, environ 7 Go, environ 45 min. Masque et composition par la BD Forêt V2.
+  - Surfaces : SV-SANS 266,3 ha, SV-AVEC 368,8, FO 41,5, hors forêt 589,7.
+  - Tests : R 1082/0/7, pytest 17.
+  - Licence de la publication IFN non commerciale (© IGN 2023) ; ADR 0018 proposée.
+  - Carte et rapport envoyés à Pascal. PR typopeuplement #9 ouverte en brouillon, abonnée.
