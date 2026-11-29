@@ -28,21 +28,21 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [114-nemetonshiny-icd-messages-en-cours](missions/114-nemetonshiny-icd-messages-en-cours.md) · après la fusion de la 113
 - 116-nemetonshiny-onglet-validation-icd · après la 115 et sa release
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108
 - [109-nemetonshiny-dossiers-par-source](missions/109-nemetonshiny-dossiers-par-source.md) · après la release nemeton 2026.11.52 ; fusion après la 111
 
 
 ## En cours
+- [114-nemetonshiny-icd-messages-en-cours](missions/114-nemetonshiny-icd-messages-en-cours.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
 - [117-nemeton-disposition-projet](missions/117-nemeton-disposition-projet.md) · nemeton · PR #727 en CI (avec la 115) · depuis le 2026-11-29
 - [115-nemeton-validation-icd](missions/115-nemeton-validation-icd.md) · nemeton · PR #727 en CI · depuis le 2026-11-29
 - [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · nemetonmcp · confiée au `dev` · depuis le 2026-11-29
-- [113-nemetonshiny-source-sous-carte](missions/113-nemetonshiny-source-sous-carte.md) · nemetonshiny · PR #359 en CI · depuis le 2026-11-29
 
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
 
 ## Terminé
+- [113-nemetonshiny-source-sous-carte](missions/113-nemetonshiny-source-sous-carte.md) · nemetonshiny · PR #359 fusionnée (e83334d) le 2026-11-29 à 18 h 41, heure de Paris, pas de release
 - [112-nemeton-release-2026-11-52](missions/112-nemeton-release-2026-11-52.md) · nemeton · PR #726 fusionnée (f27b262) le 2026-11-29 à 18 h 05, heure de Paris · tag attendu de `release.yml`
 - [108-nemeton-dossiers-par-source](missions/108-nemeton-dossiers-par-source.md) · nemeton · PR #724 fusionnée (e3b17ab) le 2026-11-29 à 17 h 01, heure de Paris, interrupteur éteint, pas de release
 - [107-nemetonshiny-ugf-colonne-vocation](missions/107-nemetonshiny-ugf-colonne-vocation.md) · nemetonshiny · PR #358 fusionnée (133e491) le 2026-11-29 à 7 h 43, heure de Paris, pas de release
