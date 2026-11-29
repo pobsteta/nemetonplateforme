@@ -969,3 +969,4 @@
   - Fusion de `main` dans la 108 faite par l'orchestrateur : conflits DESCRIPTION et NEWS seulement, cycle dev 2026.11.50.9000 (1af7e3e95).
   - Tests après fusion : nofile 13/0/0, dossiers-source 269/0/0, source-s2 146/0/0, reconfort-pipeline 254/0/0.
   - PR nemeton #724 ouverte en brouillon, abonnée.
+2026-11-29 · constat · 108 · `main` a encore avancé pendant la CI de #724 : PR #723 fusionnée (fix de la date des scènes THEIA, release 2026.11.51), qui n'a pas été ouverte par cette session. Fusion refusée sur conflit (405). Fusion de `main` dans la 108 par l'orchestrateur : conflits DESCRIPTION et NEWS seulement, changements indépendants, cycle dev 2026.11.51.9000 (df40ff33a). Tests après fusion : s2-scene-date 12/0/0, fast-alert-raster 100/0/1, dossiers-source 269/0/0, source-s2 146/0/0. CI relancée.
