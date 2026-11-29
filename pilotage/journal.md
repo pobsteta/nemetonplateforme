@@ -1023,3 +1023,4 @@
   - Décision de Pascal : « Préparer les deux pour Couchey ».
   - Fiches écrites dans chaque projet (sylvostation 043, typopeuplement 019, typopeuplement avec la clé générique marquée « non calibrée ») et confiées à deux `dev` en parallèle, dans les worktrees /home/user/wt-sylvostation-couchey et /home/user/wt-typopeuplement-couchey.
 2026-11-29 · décision · 118 · Pascal : « Oui applique pour les pins ». Le prix du pin laricio s'applique à PINI (pin noir) par défaut. Renvoyé au `dev` de la 118, sur la branche de la PR #727.
+2026-11-29 · pr · 118 · le `dev` a fait le commit 86dd8caf0 : laricio vers PINI appliqué par défaut (`approchee = TRUE`), soit 45 €/m³ en forêt privée ; l'ONF n'a pas de ligne laricio. Rejoué par l'orchestrateur : prix-reference 95/0/0, rendement-net 44/0/0, i18n 461/0/0, dossiers-source 294/0/0. Poussé sur la PR #727, dont la CI repart.
