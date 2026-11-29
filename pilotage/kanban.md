@@ -28,12 +28,12 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · après la release nemeton 2026.11.52
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108
 - [109-nemetonshiny-dossiers-par-source](missions/109-nemetonshiny-dossiers-par-source.md) · après la release nemeton 2026.11.52 ; fusion après la 111
 
 
 ## En cours
+- [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · nemetonmcp · confiée au `dev` · depuis le 2026-11-29
 - [113-nemetonshiny-source-sous-carte](missions/113-nemetonshiny-source-sous-carte.md) · nemetonshiny · PR #359 en CI · depuis le 2026-11-29
 
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
