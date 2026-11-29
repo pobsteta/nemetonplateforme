@@ -28,12 +28,14 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- 119-nemetonshiny-ecran-prix-p4 (écran des prix dans les paramètres du projet, pré-rempli depuis `p4_prix_reference()`) · après la release 2026.11.53
 - 116-nemetonshiny-onglet-validation-icd · après la 115 et sa release
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108
 - [109-nemetonshiny-dossiers-par-source](missions/109-nemetonshiny-dossiers-par-source.md) · après la release nemeton 2026.11.52 ; fusion après la 111
 
 
 ## En cours
+- [118-nemeton-prix-reference](missions/118-nemeton-prix-reference.md) · nemeton (branche de la 115, PR #727) · confiée au `dev` · depuis le 2026-11-29
 - [114-nemetonshiny-icd-messages-en-cours](missions/114-nemetonshiny-icd-messages-en-cours.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
 - [117-nemeton-disposition-projet](missions/117-nemeton-disposition-projet.md) · nemeton · PR #727 en CI (avec la 115) · depuis le 2026-11-29
 - [115-nemeton-validation-icd](missions/115-nemeton-validation-icd.md) · nemeton · PR #727 en CI · depuis le 2026-11-29

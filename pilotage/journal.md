@@ -1001,3 +1001,11 @@
 2026-11-29 · pr · 115 et 117 · le `dev` a fait le commit 45e401711 (117) ; rejoué par l'orchestrateur : dossiers-source 294/0/0, source-s2 146/0/0, validation-sampling 69/0/0, i18n 461/0/0 · PR nemeton #727 ouverte en brouillon, abonnée ; à ne fusionner qu'après le tag v2026.11.52, que la CI de `main` doit encore poser.
 2026-11-29 · demande · prix P4 · Pascal : « où se trouve le bouton pour calculer P4 ? ». Réponse : pas de bouton ; P4 se calcule seul quand il y a une vocation par UGF et des prix, mais aucun écran ne permet de saisir les prix (seulement `metadata.json` à la main). Décision de Pascal : un écran de saisie des prix, pré-rempli avec des prix moyens par essence (forêt privée, ONF) trouvés sur internet. Recherche de sources confiée à l'`acquereur` ; la fiche suivra.
 2026-11-29 · fusion · 113 · nemetonshiny #359 fusionnée par l'orchestrateur (e83334d, 18 h 41, heure de Paris), CI verte sur b2da9f0 · 114 confiée au `dev`, à partir de main e83334d.
+2026-11-29 · recherche · prix P4 · l'`acquereur` rend son rapport, copié dans `docs/references/prix-bois-sur-pied-2026-11.md`.
+  - Forêt privée : France Bois Forêt, indicateur 2026 (prix 2025), 12 essences, sans licence indiquée.
+  - Forêt publique : ONF, ventes d'automne 2024, Revue forestière française, CC BY 4.0, 6 essences par classe de diamètre.
+  - Mélèze et « autres » : introuvables.
+  - Écartés : sylvie-foret.com (pas de licence), Boursabois, prix bord de route.
+2026-11-29 · décision · prix P4 · Pascal : pré-remplir avec l'ONF et la forêt privée ; il a l'accord de France Bois Forêt.
+  - Fiche 118 (cœur : table de référence et fonction, calcul par défaut inchangé) confiée sur la branche de la 115 (PR #727), pour une seule release 2026.11.53.
+  - 119 (écran de l'app) planifiée.
