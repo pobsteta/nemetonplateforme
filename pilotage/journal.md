@@ -949,3 +949,10 @@
   - Option `nemeton.dossiers_par_source`, éteinte par défaut ; la release ne change rien.
   - La 109 l'allume et lance la migration ; nemetonmcp sera corrigé en mission 111.
   - Corrections renvoyées au `dev` (amendement n° 2 de la fiche).
+2026-11-29 · correction · 108 · le `dev` a fait le commit 8e5686715 :
+  - interrupteur `s2_dossiers_par_source()` (option `nemeton.dossiers_par_source`, éteinte par défaut, identique à 87bf35dda) ;
+  - corrections B1 et M1 à M9, et les mineurs ;
+  - tests : dossiers-source 203/0/0, source-s2 146/0/0, reconfort-pipeline 254/0/0, fordead 149/0/0, fast-alert-raster 100/0/1.
+  - `test-reconfort-ingest` : 1 échec à la ligne 802 (`kill -0`), déjà présent sur 87bf35dda, lié à l'environnement.
+  - Question laissée à Pascal plus tard : les anciennes bandes `reconfort/s2_bands` migrent dans `reconfort_sen2cor/` au lieu d'être fusionnées dans `sentinel2_sen2cor`.
+  - Suite ICD complète rejouée en arrière-plan ; seconde relecture confiée au `relecteur`.
