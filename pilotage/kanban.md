@@ -45,7 +45,7 @@ _Modèle de carte :_
 
 ## Terminé
 - [113-nemetonshiny-source-sous-carte](missions/113-nemetonshiny-source-sous-carte.md) · nemetonshiny · PR #359 fusionnée (e83334d) le 2026-11-29 à 18 h 41, heure de Paris, pas de release
-- [112-nemeton-release-2026-11-52](missions/112-nemeton-release-2026-11-52.md) · nemeton · PR #726 fusionnée (f27b262) le 2026-11-29 à 18 h 05, heure de Paris · tag attendu de `release.yml`
+- [112-nemeton-release-2026-11-52](missions/112-nemeton-release-2026-11-52.md) · nemeton · PR #726 fusionnée (f27b262) le 2026-11-29 à 18 h 05, heure de Paris · **release v2026.11.52** publiée à 18 h 46, heure de Paris
 - [108-nemeton-dossiers-par-source](missions/108-nemeton-dossiers-par-source.md) · nemeton · PR #724 fusionnée (e3b17ab) le 2026-11-29 à 17 h 01, heure de Paris, interrupteur éteint, pas de release
 - [107-nemetonshiny-ugf-colonne-vocation](missions/107-nemetonshiny-ugf-colonne-vocation.md) · nemetonshiny · PR #358 fusionnée (133e491) le 2026-11-29 à 7 h 43, heure de Paris, pas de release
 - [105-nemetonshiny-p4-plan-actions](missions/105-nemetonshiny-p4-plan-actions.md) · nemetonshiny · PR #357 fusionnée (9322bc0) le 2026-11-29 à 0 h 30, heure de Paris, pas de release · essai réel sur deux profils opposés à faire par Pascal
