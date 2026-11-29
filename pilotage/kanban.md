@@ -31,6 +31,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- [107-nemetonshiny-ugf-colonne-vocation](missions/107-nemetonshiny-ugf-colonne-vocation.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
 
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
 
