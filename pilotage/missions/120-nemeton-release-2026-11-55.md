@@ -1,4 +1,4 @@
-# Mission 120 — nemeton-release-2026-11-52
+# Mission 120 — nemeton-release-2026-11-55
 
 > Ouverte le 2026-11-29 sur la décision de Pascal (« Oui, publie 2026.11.55 »). Il s'agit de publier la release du cœur qui contient les missions 115, 117 et 118 (validation ICD, disposition par projet, prix de référence P4 ; PR #727).
 > Dépôt : `nemeton`, partie d'`origin/main` b0c6973 (DESCRIPTION 2026.11.54.9000). Dernière release : `v2026.11.54` (2026-11-29).
