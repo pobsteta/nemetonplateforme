@@ -985,3 +985,16 @@
     - 114 (app, messages ICD), après la fusion de la 113 ;
     - 115 (cœur, source ICD pour la validation), confiée tout de suite.
   - 116 (app, onglet) est planifiée, après une release du cœur.
+2026-11-29 · rapport · 115 · le `dev` a fait le commit 24906ed2a : source `ICD` pour la validation, sur la couche `niveau` (0 à 4, gravité croissante, `R/icd_calcul.R:119-126`), avec les classes 3 et 4 et le témoin 0 par défaut.
+  - Pondération continue non proposée : `icd_min` est orienté à l'inverse de la gravité.
+  - Retour en cycle dev 2026.11.52.9000 dans le même commit.
+  - Rejoué par l'orchestrateur avec `spsurvey` installé : validation-sampling 69/0/0, ingest-health-validation 24/0/11.
+2026-11-29 · relecture · 111 · `relecteur` sur 466d311 : aucun bloquant, 3 majeurs, 5 mineurs. Les données lues sont justes partout.
+  - M1 : la source affichée dans `rasters.json` est celle du projet, pas celle du dossier lu ; fausse provenance.
+  - M2 : les tests ne distinguent pas deux dossiers présents côte à côte et ne vérifient pas l'option.
+  - M3 : la règle de détection diffère de l'app. Cause dans le cœur : le marqueur n'est jamais posé quand il y a des bandes RECONFORT (conflit par scène), et `fast_alert_mask` n'est pas migré.
+2026-11-29 · décision (orchestrateur, technique) · 117 · une seule règle de disposition, portée par le cœur : `s2_disposition_projet()` (marqueur seul).
+  - Un doublon de bandes identique n'empêche plus le marqueur.
+  - `fast_alert_mask` est migré.
+  - Fait sur la branche de la 115, pour une seule PR et une seule release (2026.11.53).
+  - La 111 sera reprise ensuite (M1, M2, et la règle du cœur).
