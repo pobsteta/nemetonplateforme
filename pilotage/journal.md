@@ -1103,3 +1103,5 @@
   - tout de suite, une couche PB/BM/GB indicative (houppiers et relation hauteur-diamètre publiée), marquée « indicatif, non validé » ;
   - ensuite, une mission pour un modèle de surface terrière par classe appris sur les placettes IFN de C20 (ADR 0007), qui prépare la clé CNPF.
   - La couche est confiée au `dev` de la 019. Le modèle (mission 020 de typopeuplement) est planifié.
+
+- 2026-11-29, vers 22 h 50, heure de Paris (orchestrateur) : mission 121 terminée par le dev (d6ea8dda9 puis 66c3bdadf : doc de `capital_field`). L'orchestrateur rejoue les tests P4 : 434 PASS, 0 FAIL. Poussée sur `ccr-b52c1910-gjp34w`, PR nemeton #733 ouverte en brouillon. On ne la fusionnera qu'une fois le tag v2026.11.55 posé : R-CMD-check tourne encore sur `main` (19a098d) et le tag n'est pas posé.
