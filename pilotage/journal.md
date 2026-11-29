@@ -1024,3 +1024,11 @@
   - Fiches écrites dans chaque projet (sylvostation 043, typopeuplement 019, typopeuplement avec la clé générique marquée « non calibrée ») et confiées à deux `dev` en parallèle, dans les worktrees /home/user/wt-sylvostation-couchey et /home/user/wt-typopeuplement-couchey.
 2026-11-29 · décision · 118 · Pascal : « Oui applique pour les pins ». Le prix du pin laricio s'applique à PINI (pin noir) par défaut. Renvoyé au `dev` de la 118, sur la branche de la PR #727.
 2026-11-29 · pr · 118 · le `dev` a fait le commit 86dd8caf0 : laricio vers PINI appliqué par défaut (`approchee = TRUE`), soit 45 €/m³ en forêt privée ; l'ONF n'a pas de ligne laricio. Rejoué par l'orchestrateur : prix-reference 95/0/0, rendement-net 44/0/0, i18n 461/0/0, dossiers-source 294/0/0. Poussé sur la PR #727, dont la CI repart.
+2026-11-29 · rapport · typopeuplement 019 · le `dev` s'arrête avant la carte : aucune clé générique nationale n'existe, et il n'en invente pas (c474682, branche `travail-couchey`).
+  - Fait :
+    - AOI par commune : Couchey, INSEE 21200 lu dans Admin Express ; SER C20 à 88,7 % et C51 pour le reste (INRAE GeoData) ;
+    - chaîne sans ONF : 27 dalles MNH LiDAR HD, 432 Mo, 191 s, 1 266 ha, relief RGE ALTI ;
+    - titre « non calibré ».
+  - Tests : R 1026/0/11, pytest 17.
+  - Provisoire : MNH au lieu du nuage (lasR non installable) ; pas de masque forêt (39 % de pixels de couvert < 0,1) ; origine de grille (0,0) ; tampon 0.
+2026-11-29 · décision · typopeuplement · Pascal : chercher une typologie publiée pour C20 (CRPF ou SRGS Bourgogne, à défaut nationale IFN). Recherche confiée à l'`acquereur`.
