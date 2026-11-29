@@ -1053,3 +1053,16 @@
   - Tests : R 1082/0/7, pytest 17.
   - Licence de la publication IFN non commerciale (© IGN 2023) ; ADR 0018 proposée.
   - Carte et rapport envoyés à Pascal. PR typopeuplement #9 ouverte en brouillon, abonnée.
+2026-11-29 · relecture · typopeuplement 019 · `relecteur` sur la PR #9 (c474682 à fae61cf) : 2 bloquants, 9 majeurs. Verdict : pas prête.
+  - B1 : composition absente des livrables.
+  - B2 : pixels hors forêt libellés « non précomptable », et la fiche dit « pas de masque ».
+  - M1 : un pixel sans LiDAR sort en couvert 0.
+  - M2 : FO pris de 0 à 40 % au lieu de 10 à 40 % (p. 10).
+  - M3 : les points de classe 1 (lignes) faussent `h_ref`.
+  - M4 : confiance sans marge.
+  - M5 : étiquette « Type GSM (H10) » sur une carte hors H10.
+  - M6 : SER C51 non dite.
+  - M7 : lidR non déclaré.
+  - M8 : licence IFN (non commerciale) absente des livrables.
+  - M9 : carte non reproductible depuis le dépôt.
+2026-11-29 · écart · typopeuplement 019 · la carte de Couchey a été envoyée à Pascal avant la relecture. Elle porte les défauts B1, B2, M2, M3 et M5. Dit à Pascal tout de suite : « ne t'appuie pas sur la carte envoyée ». Leçon : ne plus envoyer un livrable avant la relecture. Corrections renvoyées au `dev` en suivant la source IFN (moins de 10 % = « sans structure », p. 28).
