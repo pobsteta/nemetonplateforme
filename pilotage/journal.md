@@ -1009,3 +1009,10 @@
 2026-11-29 · décision · prix P4 · Pascal : pré-remplir avec l'ONF et la forêt privée ; il a l'accord de France Bois Forêt.
   - Fiche 118 (cœur : table de référence et fonction, calcul par défaut inchangé) confiée sur la branche de la 115 (PR #727), pour une seule release 2026.11.53.
   - 119 (écran de l'app) planifiée.
+2026-11-29 · pr · 114 · le `dev` a fait le commit 8af81dde3. Rejoué par l'orchestrateur : mod_monitoring_icd 94/0/0, mod_monitoring 254/0/0 (les échecs signalés par le `dev` ne se reproduisent pas ; même compte sur main e83334d), i18n_keys_used 3/0/0. PR nemetonshiny #360 ouverte en brouillon, abonnée.
+2026-11-29 · rapport · 118 · le `dev` a fait le commit 98d8993a5, poussé sur la PR #727, dont la CI repart.
+  - 36 lignes : forêt privée 14, ONF 22.
+  - Correspondance vers les codes P4 à 4 lettres (pivot ESPAR) : chêne vers QURO et QUPE, etc. ; épicéa de Sitka et frêne restent sans code BD Forêt.
+  - Tests P4 tous verts ; `codoc` et `check_pkgdown` propres.
+  - Question pour Pascal : le prix du pin laricio s'applique-t-il à PINI (pin noir), oui ou non ? Exclu par défaut.
+  - Hors périmètre, noté : P4 ne reconnaît pas un code ESPAR ni un nom latin dans `species`.
