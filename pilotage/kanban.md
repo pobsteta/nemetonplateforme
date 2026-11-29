@@ -35,14 +35,14 @@ _Modèle de carte :_
 
 
 ## En cours
-- [118-nemeton-prix-reference](missions/118-nemeton-prix-reference.md) · nemeton · PR #727 en CI (avec la 115 et la 117) · depuis le 2026-11-29
-- [117-nemeton-disposition-projet](missions/117-nemeton-disposition-projet.md) · nemeton · PR #727 en CI (avec la 115) · depuis le 2026-11-29
-- [115-nemeton-validation-icd](missions/115-nemeton-validation-icd.md) · nemeton · PR #727 en CI · depuis le 2026-11-29
 - [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · nemetonmcp · confiée au `dev` · depuis le 2026-11-29
 
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
 
 ## Terminé
+- [115-nemeton-validation-icd](missions/115-nemeton-validation-icd.md) · nemeton · PR #727 fusionnée (b0c6973) le 2026-11-29 à 21 h 38, heure de Paris, pas de release
+- [117-nemeton-disposition-projet](missions/117-nemeton-disposition-projet.md) · nemeton · PR #727 fusionnée (b0c6973), pas de release
+- [118-nemeton-prix-reference](missions/118-nemeton-prix-reference.md) · nemeton · PR #727 fusionnée (b0c6973), pas de release
 - [114-nemetonshiny-icd-messages-en-cours](missions/114-nemetonshiny-icd-messages-en-cours.md) · nemetonshiny · PR #360 fusionnée (84dd247) le 2026-11-29 à 19 h 37, heure de Paris, pas de release
 - [113-nemetonshiny-source-sous-carte](missions/113-nemetonshiny-source-sous-carte.md) · nemetonshiny · PR #359 fusionnée (e83334d) le 2026-11-29 à 18 h 41, heure de Paris, pas de release
 - [112-nemeton-release-2026-11-52](missions/112-nemeton-release-2026-11-52.md) · nemeton · PR #726 fusionnée (f27b262) le 2026-11-29 à 18 h 05, heure de Paris · **release v2026.11.52** publiée à 18 h 46, heure de Paris
