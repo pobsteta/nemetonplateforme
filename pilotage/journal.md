@@ -999,3 +999,4 @@
   - Fait sur la branche de la 115, pour une seule PR et une seule release (2026.11.53).
   - La 111 sera reprise ensuite (M1, M2, et la règle du cœur).
 2026-11-29 · pr · 115 et 117 · le `dev` a fait le commit 45e401711 (117) ; rejoué par l'orchestrateur : dossiers-source 294/0/0, source-s2 146/0/0, validation-sampling 69/0/0, i18n 461/0/0 · PR nemeton #727 ouverte en brouillon, abonnée ; à ne fusionner qu'après le tag v2026.11.52, que la CI de `main` doit encore poser.
+2026-11-29 · demande · prix P4 · Pascal : « où se trouve le bouton pour calculer P4 ? ». Réponse : pas de bouton ; P4 se calcule seul quand il y a une vocation par UGF et des prix, mais aucun écran ne permet de saisir les prix (seulement `metadata.json` à la main). Décision de Pascal : un écran de saisie des prix, pré-rempli avec des prix moyens par essence (forêt privée, ONF) trouvés sur internet. Recherche de sources confiée à l'`acquereur` ; la fiche suivra.
