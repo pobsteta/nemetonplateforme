@@ -956,3 +956,9 @@
   - `test-reconfort-ingest` : 1 échec à la ligne 802 (`kill -0`), déjà présent sur 87bf35dda, lié à l'environnement.
   - Question laissée à Pascal plus tard : les anciennes bandes `reconfort/s2_bands` migrent dans `reconfort_sen2cor/` au lieu d'être fusionnées dans `sentinel2_sen2cor`.
   - Suite ICD complète rejouée en arrière-plan ; seconde relecture confiée au `relecteur`.
+2026-11-29 · relecture · 108 · relecture n° 2 sur 8e5686715.
+  - Interrupteur éteint : conforme à 87bf35dda sur 103 cas, à un écart près, voulu (zones ≥ 100000) ; la release peut partir éteinte.
+  - Interrupteur allumé : 1 bloquant (lecteurs RECONFORT après migration), 2 majeurs (lecteurs FORDEAD et ICD ; détection de dossier occupé `*.tmp` et liens), des mineurs.
+  - Suite ICD complète rejouée par l'orchestrateur : 254/0/0 ; dossiers-source 203/0/0 ; source-s2 146/0/0 ; i18n 461/0/0.
+2026-11-29 · décision · 108 · Pascal : les anciennes bandes RECONFORT sont fusionnées dans le cache commun `sentinel2_sen2cor`, sans écraser.
+  - L'orchestrateur choisit de corriger avant la release, pour n'en publier qu'une (amendement n° 3, renvoyé au `dev`).

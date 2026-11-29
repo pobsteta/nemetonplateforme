@@ -125,3 +125,20 @@ Le `dev` s'est arrêté après le point 2 : commits 490862657, a9b0c4147 et 733b
   - M1 ;
   - M2 avec repli simulé ;
   - option éteinte, identique à `v2026.11.49` (non-régression des chemins).
+
+## Amendement n° 3 du 2026-11-29 (après la relecture n° 2 de 8e5686715)
+
+Relecture n° 2 : avec l'interrupteur éteint, le comportement est conforme à 87bf35dda sur 103 cas, à un écart près, voulu (zones ≥ 100000). Avec l'interrupteur allumé, il reste à corriger :
+
+- **Bloquant** : `read_reconfort_alert_mask`, `.locate_reconfort_features_bundle` / `read_reconfort_pixel_series` et `reconfort_resultat_existant` renoncent quand le `cache_dir` d'origine n'existe plus. C'est le cas après une migration uniforme, ou pour un run lancé interrupteur allumé. Ils doivent chercher dans `reconfort_<source>`. Ajouter un test où `layers/reconfort` a disparu.
+- **M9 bis** : les lecteurs FORDEAD (`read_fordead_dieback_mask`, `read_fordead_pixel_series`, `.locate_fordead_model_bundle`, `read_fordead_layer`) et ICD (`read_icd_raster`, `read_icd_pixel_series`) reçoivent un `source_s2 = NULL` en dernier argument. Interrupteur allumé, ils lisent le dossier de la source, ou celui du défaut de la méthode, avec l'ancien en repli. Interrupteur éteint, rien ne change.
+- **M7 bis** :
+  - les fichiers `*.tmp` (cache de bandes, `R/monitoring.R:1610`) rendent un dossier occupé ;
+  - un lien est inspecté par sa cible pour `.lock` et `*.tmp`, sans jamais déplacer la cible.
+- **Décision de Pascal, bandes** : la migration **fusionne** les anciennes bandes de RECONFORT (`reconfort/s2_bands*`) dans le cache commun `sentinel2_sen2cor`, sans écraser. Une scène déjà présente garde la version en place, et l'ancienne reste dans un dossier signalé, action `conflit` par scène, pour ne rien perdre.
+- **Mineurs** :
+  - `.reconfort_racine()` ne retire le suffixe que si le nom sans suffixe est `reconfort` ;
+  - en disposition `cache_dir = <projet>/cache`, les `run_z…` migrés vont dans `reconfort_<s>/reconfort/run_z…`, comme les nouveaux runs ;
+  - la doc dit que les lignes `inconnu` ne bloquent pas le marqueur et ne sont pas reprises ;
+  - NEWS dit l'écart des zones ≥ 100000, qui est une correction.
+- **À écrire dans la fiche 109, pas ici** : avec l'interrupteur allumé, l'app passe `mask_cache_dir` / `prewarm_mask_cache_dir` déjà suffixés.
