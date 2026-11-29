@@ -1074,3 +1074,8 @@
 2026-11-29 · confié · 116, 119 · fiches écrites et confiées à deux `dev` en parallèle (worktrees /home/user/wt-116 et /home/user/wt-119, nemetonshiny main 84dd247), avec des tests contre nemeton main = 2026.11.55 (rlib-155).
   - 116 : onglet « Plan de validation ICD ».
   - 119 : écran des prix P4, pré-rempli FBF ou ONF.
+2026-11-29 · correction · typopeuplement 019 · the `dev` fixes all the review findings (eb09617, b5b706e).
+  - Changes: composition in the deliverables; flags hors_foret, sans_lidar, sans_structure, pres_du_seuil; FO at 10 to 40 %; class 1 excluded; `carte_commune()` and `couchey.R`, rebuilt in full in 91 min; licence in the sheet.
+  - Tests: R 1146/0/7, pytest 17, `check_pkgdown` clean.
+  - New Couchey areas: SV-SANS 266.3, SV-AVEC 368.8, FO 31.3, sans structure 10.3, hors forêt 589.7 ha.
+  - Pushed to typopeuplement PR #9. Second review handed to the `relecteur`; the map is not to be sent to Pascal before that review.
