@@ -998,3 +998,4 @@
   - `fast_alert_mask` est migré.
   - Fait sur la branche de la 115, pour une seule PR et une seule release (2026.11.53).
   - La 111 sera reprise ensuite (M1, M2, et la règle du cœur).
+2026-11-29 · pr · 115 et 117 · le `dev` a fait le commit 45e401711 (117) ; rejoué par l'orchestrateur : dossiers-source 294/0/0, source-s2 146/0/0, validation-sampling 69/0/0, i18n 461/0/0 · PR nemeton #727 ouverte en brouillon, abonnée ; à ne fusionner qu'après le tag v2026.11.52, que la CI de `main` doit encore poser.

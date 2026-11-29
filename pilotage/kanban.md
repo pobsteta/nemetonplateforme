@@ -35,8 +35,8 @@ _Modèle de carte :_
 
 
 ## En cours
-- [117-nemeton-disposition-projet](missions/117-nemeton-disposition-projet.md) · nemeton (branche de la 115) · confiée au `dev` · depuis le 2026-11-29
-- [115-nemeton-validation-icd](missions/115-nemeton-validation-icd.md) · nemeton · confiée au `dev` · depuis le 2026-11-29
+- [117-nemeton-disposition-projet](missions/117-nemeton-disposition-projet.md) · nemeton · PR #727 en CI (avec la 115) · depuis le 2026-11-29
+- [115-nemeton-validation-icd](missions/115-nemeton-validation-icd.md) · nemeton · PR #727 en CI · depuis le 2026-11-29
 - [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · nemetonmcp · confiée au `dev` · depuis le 2026-11-29
 - [113-nemetonshiny-source-sous-carte](missions/113-nemetonshiny-source-sous-carte.md) · nemetonshiny · PR #359 en CI · depuis le 2026-11-29
 
