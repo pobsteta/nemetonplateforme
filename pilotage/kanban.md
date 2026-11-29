@@ -35,12 +35,12 @@ _Modèle de carte :_
 
 
 ## En cours
-- [120-nemeton-release-2026-11-55](missions/120-nemeton-release-2026-11-55.md) · nemeton · PR #732 en CI · depuis le 2026-11-29
 - [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · nemetonmcp · confiée au `dev` · depuis le 2026-11-29
 
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
 
 ## Terminé
+- [120-nemeton-release-2026-11-55](missions/120-nemeton-release-2026-11-55.md) · nemeton · PR #732 fusionnée (19a098d) le 2026-11-29 à 22 h 22, heure de Paris · tag attendu de `release.yml`
 - [115-nemeton-validation-icd](missions/115-nemeton-validation-icd.md) · nemeton · PR #727 fusionnée (b0c6973) le 2026-11-29 à 21 h 38, heure de Paris, pas de release
 - [117-nemeton-disposition-projet](missions/117-nemeton-disposition-projet.md) · nemeton · PR #727 fusionnée (b0c6973), pas de release
 - [118-nemeton-prix-reference](missions/118-nemeton-prix-reference.md) · nemeton · PR #727 fusionnée (b0c6973), pas de release

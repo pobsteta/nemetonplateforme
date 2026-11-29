@@ -1070,3 +1070,4 @@
 2026-11-29 · fusion · 115, 117, 118 · nemeton #727 fusionnée par l'orchestrateur (b0c6973, 21 h 38, heure de Paris), CI verte sur 1622ffb, `main` inchangé · release 2026.11.55 à proposer à Pascal.
 2026-11-29 · décision · 120 · Pascal : « Oui, publie 2026.11.55 ». Fiche 120 confiée au `dev`.
 2026-11-29 · pr · 120 · le `dev` a fait le commit 56da895 (DESCRIPTION = NEWS = CITATION = 2026.11.55, CHANGELOG, PLAN), contrôlé par l'orchestrateur · PR nemeton #732 ouverte en brouillon, abonnée.
+2026-11-29 · fusion · 120 · nemeton #732 fusionnée par l'orchestrateur (19a098d, 22 h 22, heure de Paris), CI verte sur 56da895. `main` avait reçu #731 (cycle dev 2026.11.54.9000, sans conflit) ; DESCRIPTION de main est 2026.11.55. Tag v2026.11.55 attendu de `release.yml` (environ 50 min).
