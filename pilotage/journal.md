@@ -1188,3 +1188,7 @@
   - **Pascal · typopeuplement 022 · décidé :** les landes LA4 et LA6 restent hors forêt (définition IFN). Les peupleraies sont exclues de la couche indicative de diamètre (aucune relation H-D pour *Populus*), et la fiche le dit. Relecture de la 022 : passe, M1 et mineurs renvoyés au dev.
   - **typopeuplement 023 :** les sorties sont identiques sous C.UTF-8 et sous C, 1 457 PASS dans les quatre configurations. Relecture en cours.
   - **Ordre de fusion :** la 022 d'abord, puis la 023 rebasée. Deux conflits sont attendus : `R/structure_ifn.R` l. 198 et le test `noms`.
+- 2026-11-30, vers 20 h 35, heure de Paris (orchestrateur) : typopeuplement #12 (mission 022, 75b14aa) et #13 (mission 023) fusionnés, CI verte, relectures passées.
+  - Couchey sort identique entre `C.UTF-8` et `C`.
+  - Par rapport à la 022, seuls l'ordre de `surface_par_type.csv` et le modèle de rapport changent (vérifié par l'orchestrateur).
+  - Aucune PR ouverte de l'orchestrateur.
