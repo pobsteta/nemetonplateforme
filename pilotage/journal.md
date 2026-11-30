@@ -1167,3 +1167,8 @@
   - typopeuplement 020 : PR #10, 1 384 PASS. La branche `ccr-b52c1910-gjp34w` a été repartie de `main` après le squash de la 019.
   - Étude 123 rendue (`docs/references/etude-artefacts-desktop-nemetonmcp-2026-11.md`). Exigence Linux : l'app Claude desktop existe sous Linux en beta, mais l'installation d'un artefact comme application, `host:` et les API `desktop` n'y sont pas documentés. Décision à demander à Pascal.
 - 2026-11-30, vers 12 h 50, heure de Paris · Pascal · étude 123 · décidé : « Rien côté artefacts, déployer le connecteur ». Pas d'adoption d'« Install as app » tant que Linux n'est pas documenté. Mission 125 ouverte (connecteur nemetonmcp distant sur le VPS Hostinger, ADR 0002). Elle commence par un état des lieux sans toucher au VPS ; le déploiement se fera avec Pascal.
+- 2026-11-30, vers 12 h 40, heure de Paris (orchestrateur) : fusions par squash, CI verte, relectures passées.
+  - typopeuplement #10 (mission 020, outil PSDRF, sans carte) : 273f26d.
+  - nemetonmcp #39 (mission 111, dossiers par source, règle unique du cœur) : 725db99. Pas de release (le workflow du dépôt s'en charge).
+  - Mission 021 (TAXREF) lancée dans typopeuplement : fiche 1b27eda.
+  - La mission 124 (repli vers l'autre source) peut maintenant partir.
