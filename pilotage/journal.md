@@ -1172,3 +1172,9 @@
   - nemetonmcp #39 (mission 111, dossiers par source, règle unique du cœur) : 725db99. Pas de release (le workflow du dépôt s'en charge).
   - Mission 021 (TAXREF) lancée dans typopeuplement : fiche 1b27eda.
   - La mission 124 (repli vers l'autre source) peut maintenant partir.
+- 2026-11-30, vers 13 h 40, heure de Paris (orchestrateur) :
+  - **typopeuplement 021.** La relecture passe : 175 rattachements TAXREF contrôlés un par un, 0 écart, et Couchey identique octet pour octet. M1 (le regroupement FF2G53-53 porte un `cd_ref`) et les mineurs sont renvoyés au dev.
+  - **Missions à proposer**, issues des constats M2 et M3 de la relecture :
+    - (a) la composition feuillus / conifères / mixte et le masque forêt viennent encore du libellé `TFV_G11` (`R/structure_ifn.R` l. 225-235), et la peupleraie FP est classée hors forêt ;
+    - (b) sous `LC_ALL=C`, le rapport ne se rend pas et les CSV portent des `<U+00E9>`. Ce défaut existait avant la mission.
+  - **sylvostation #6.** La CI échouait : exemple `real_dem_margin` aux coordonnées non Lambert-93, tolérance de la fixture à 1e-10 alors que l'écart entre plateformes est de 1e-7, et `pkgload` non déclaré. Corrigé par l'orchestrateur (22da255).
