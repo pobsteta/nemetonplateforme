@@ -1114,3 +1114,16 @@
   - Couche PB/BM/GB : l'acquéreur a trouvé Fortin et al. (2019), Ann. For. Sci. 76:1, relation hauteur-diamètre IFN pour 44 essences, coefficients sous LGPL-3.0. Pascal a retenu les bornes feuillus 47,5 cm et résineux 42,5 cm (sources CRPF Bourgogne/AFI 2006 et CNPF). Le dev est relancé.
   - Mission 043 (sylvostation) : le calcul de Couchey est terminé (61 dalles, 2 h 37, EXIT 0, 20 types, rien de validé), la relecture est lancée.
   - Questions ouvertes du dev à poser à Pascal après la relecture : tampon, commune sur deux SER, SAFRAN sur 20 ou 30 ans, mention de la commune dans le rapport, GRASS.
+
+- 2026-11-30, vers 7 h 40, heure de Paris (orchestrateur) :
+  - **Décisions de Pascal :**
+    1. Les cartes de Couchey vont sur Google Drive : dossier « Couchey 2026-11-30 », avec l'archive typopeuplement et les deux PNG.
+    2. L'archive sylvostation (5,2 Mo, au-dessus de la limite du connecteur) attend la version recalculée avec GRASS ; elle partira en deux morceaux.
+    3. GRASS est installé pour corriger les marches de 1 km de la carte hydrique.
+  - **Relecture de sylvostation 043 : « ne passe pas ».**
+    - Les tests d'équivalence annoncés manquent (B1). La licence d'Admin Express n'est pas lue (M1). Le rapport ne nomme ni la commune ni C51 (M2), et ne dit pas que la GRECO C n'est pas calibrée (M3). Les valeurs sont justes : le relecteur a vérifié l'équivalence.
+    - Les coutures rectilignes viennent des nœuds de 1 km de `hydric_stress_grid()` (mission 033), avec k = 1 faute de GRASS, et non de la mission 043.
+  - **Suites :**
+    - Le dev corrige 043, puis recalcule avec GRASS.
+    - Mission 119 (écran des prix P4) : la relecture dit « ne passe pas ». B1 : le plancher 2026.11.55 fait échouer P4 après l'enregistrement des prix ; il faut 2026.11.56. Le dev corrige. La lecture d'un fichier interne du cœur sera remplacée par la mission 122.
+    - Release nemeton 2026.11.56 : PR #734 en CI.
