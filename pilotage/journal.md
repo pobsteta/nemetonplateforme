@@ -1178,3 +1178,8 @@
     - (a) la composition feuillus / conifères / mixte et le masque forêt viennent encore du libellé `TFV_G11` (`R/structure_ifn.R` l. 225-235), et la peupleraie FP est classée hors forêt ;
     - (b) sous `LC_ALL=C`, le rapport ne se rend pas et les CSV portent des `<U+00E9>`. Ce défaut existait avant la mission.
   - **sylvostation #6.** La CI échouait : exemple `real_dem_margin` aux coordonnées non Lambert-93, tolérance de la fixture à 1e-10 alors que l'écart entre plateformes est de 1e-7, et `pkgload` non déclaré. Corrigé par l'orchestrateur (22da255).
+- 2026-11-30, vers 13 h 50, heure de Paris · Pascal · typopeuplement · décidé :
+  - ouvrir les missions 022 (composition et masque forêt par code) et 023 (sorties indépendantes de la locale) ;
+  - les peupleraies (FP) sont de la forêt, composition « feuillus », signalées dans la couche de confiance.
+
+  Fiches prêtes (scratchpad), commitées dans typopeuplement après la fusion de la 021.
