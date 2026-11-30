@@ -1105,3 +1105,12 @@
   - La couche est confiée au `dev` de la 019. Le modèle (mission 020 de typopeuplement) est planifié.
 
 - 2026-11-29, vers 22 h 50, heure de Paris (orchestrateur) : mission 121 terminée par le dev (d6ea8dda9 puis 66c3bdadf : doc de `capital_field`). L'orchestrateur rejoue les tests P4 : 434 PASS, 0 FAIL. Poussée sur `ccr-b52c1910-gjp34w`, PR nemeton #733 ouverte en brouillon. On ne la fusionnera qu'une fois le tag v2026.11.55 posé : R-CMD-check tourne encore sur `main` (19a098d) et le tag n'est pas posé.
+
+- 2026-11-30, 7 h 20, heure de Paris (orchestrateur) :
+  - Le tag v2026.11.55 a été posé le 2026-11-29 à 23 h 12, heure de Paris.
+  - PR nemeton #733 (mission 121, capital P4) fusionnée à 7 h 15 (288b570), CI verte, `main` inchangé depuis le tag.
+  - Mission 116 : PR nemetonshiny #361 ouverte en brouillon (470615723). Tests rejoués : 6 488 PASS.
+  - Mission 019 (typopeuplement) : la relecture n° 3 « passe », avec un moyen (M1, contrôle de cohérence annoncé mais absent) et 9 mineurs, renvoyés au dev.
+  - Couche PB/BM/GB : l'acquéreur a trouvé Fortin et al. (2019), Ann. For. Sci. 76:1, relation hauteur-diamètre IFN pour 44 essences, coefficients sous LGPL-3.0. Pascal a retenu les bornes feuillus 47,5 cm et résineux 42,5 cm (sources CRPF Bourgogne/AFI 2006 et CNPF). Le dev est relancé.
+  - Mission 043 (sylvostation) : le calcul de Couchey est terminé (61 dalles, 2 h 37, EXIT 0, 20 types, rien de validé), la relecture est lancée.
+  - Questions ouvertes du dev à poser à Pascal après la relecture : tampon, commune sur deux SER, SAFRAN sur 20 ou 30 ans, mention de la commune dans le rapport, GRASS.
