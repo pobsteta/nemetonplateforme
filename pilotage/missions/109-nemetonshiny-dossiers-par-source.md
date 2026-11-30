@@ -59,3 +59,18 @@
 ## Dépend de / rouge attendu jusqu'à
 
 Release nemeton `v2026.11.52` (mission 112). Fusion après la 111.
+
+## Amendement du 2026-11-30 (mission 124, repli sur l'autre source)
+
+Décision de Pascal (2026-11-30) : quand la source déclarée manque, le cœur sert l'autre source, **étiquetée**. Livré par nemeton #736, publié en **2026.11.57**.
+
+1. **Plancher** : `Imports: nemeton (>= 2026.11.57)` (remplace le point 8 ci-dessus).
+2. **Disposition** : se fier à `nemeton::s2_disposition_projet()` (`"par_source"` quand le marqueur existe) plutôt que de tester le marqueur à la main.
+3. **Ne plus couper le repli** : les appelants qui testent `dir.exists()` sur le dossier suffixé avant d'appeler le cœur empêchent le repli. À retirer (le cœur résout lui-même) :
+   - `R/service_validation_sampling.R:213` et `:521` ;
+   - `R/mod_monitoring_reconfort_map.R:170` ;
+   - tout autre cas trouvé par la note d'alignement.
+4. **Afficher le repli** : les lecteurs du cœur posent les attributs `source_s2` (source lue) et `source_s2_repli` (`TRUE` si ce n'est pas la source demandée). La ligne « Source » sous chaque carte et sous chaque série au pixel dit alors « Theia (repli : Sen2Cor indisponible) » ou l'inverse, en i18n FR/EN.
+   - Pour FAST, l'étiquette du fichier prime : `source_s2_repli = TRUE` peut signaler un fichier mal étiqueté. Le libellé reste factuel (« source lue : … »), sans conclure à une panne.
+5. **Lecteurs concernés** : `read_fordead_dieback_mask`, `read_fordead_layer`, `reconfort_cache_manifest`, `read_reconfort_alert_mask`, `read_fast_alert_mask` (nouvel argument final `source_s2 = NULL`), `read_fordead_pixel_series`, `read_reconfort_pixel_series`. `reconfort_resultat_existant()` ne se replie pas (point 5 inchangé).
+6. **Tests en plus** : une carte et une série servies par l'autre source affichent le libellé de repli (FR et EN) ; aucun `dir.exists` ne court-circuite le cœur.
