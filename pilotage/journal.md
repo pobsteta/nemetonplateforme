@@ -1197,3 +1197,18 @@
   - Lancés : le dev de la 124 (cœur, worktree `wt-124`) et l'acquéreur de la 125 (état des lieux, lecture seule).
   - La release nemeton de cet enchaînement est couverte par ce « jusqu'au bout ».
   - Le déploiement sur le VPS reste à Pascal, étape par étape.
+- 2026-11-30, soir · Pascal · mission 125 · décisions sur les 14 questions de l'état des lieux (`docs/references/etat-des-lieux-connecteur-hostinger-2026-11.md`) :
+  1. VPS : pas encore commandé ; un petit VPS d'abord (KVM 2 ou 4, Ubuntu LTS).
+  2. Domaine : en acheter un, dédié.
+  3. Keycloak : sur le même VPS, en production avec PostgreSQL, realm `nemeton` neuf.
+  4. Installation : systemd et Caddy.
+  5. Projets : un seul projet réel copié depuis le PC.
+  6. Accès : lecture seule d'abord, sans calcul.
+  7. Comptes : Pascal seul, en mode collectif.
+  8. Avertissement ADR 0002 : sur la page de connexion et dans la description du connecteur.
+  9. Ancien connecteur : le retirer, puis recréer « nemeton ».
+  10. Sauvegarde : stockage objet européen chiffré.
+  11. Mises à jour : versions figées, faites à la main.
+  12. Surveillance : alerte sur le téléphone.
+  13. Commandes : Pascal les exécute lui-même.
+  14. Documentation d'architecture : mettre à jour la copie de la plateforme.
