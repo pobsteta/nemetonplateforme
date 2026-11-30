@@ -1183,3 +1183,4 @@
   - les peupleraies (FP) sont de la forêt, composition « feuillus », signalées dans la couche de confiance.
 
   Fiches prêtes (scratchpad), commitées dans typopeuplement après la fusion de la 021.
+- 2026-11-30, vers 17 h 45, heure de Paris (orchestrateur) : typopeuplement #11 (mission 021, TAXREF) fusionnée en squash (896031c), après la relance par Pascal de la tâche `build`, tombée en panne sur un miroir apt. Missions 022 (composition par code, peupleraies en forêt) et 023 (sorties indépendantes de la locale) lancées : fiches 07abf84 et fb47353.
