@@ -1135,3 +1135,17 @@
   - **Effet :** aucun sur les types, puisque la clé générique IFN n'utilise pas `h_pot`. La carte livrée était incomplète par rapport à la fiche.
   - **Décision :** Pascal a demandé de renseigner `h_pot`. Le dev est relancé, avec un relief issu du MNT LiDAR HD ou du RGE ALTI.
   - **Leçon :** un drapeau à 100 % est un symptôme à expliquer, pas un message à retirer.
+
+- 2026-11-30, vers 10 h 40, heure de Paris (orchestrateur) :
+  - **Reprise.** Le conteneur a redémarré ; les relectures et les dev ont repris depuis leurs transcriptions.
+  - **nemeton.** Le tag v2026.11.56 a été posé à 8 h 46, heure de Paris. La PR #735 (retour en cycle 2026.11.56.9000) est ouverte.
+  - **nemetonshiny, mission 119.** PR #362 ouverte en brouillon. La seconde relecture passe. Tests : 7 674 PASS. La branche contient `main` (mission 116, conflits DESCRIPTION/NEWS résolus) et le test de bout en bout ne saute plus.
+  - **typopeuplement 019.** Les corrections de la relecture n° 4 sont faites, dont les 3 échecs de CI liés à `terra::metags` entre 1.7 et 1.9 (c870d3d, poussé). La relecture n° 5 est lancée.
+  - **sylvostation 043.**
+    - Relecture n° 2 : « passe ». N1 à N3 et les mineurs sont corrigés (1d65ff2).
+    - Avec GRASS, les coutures sont atténuées mais restent : 37,7 % contre 20,4 % en vertical, 32,6 % contre 21,3 % en horizontal.
+  - **Décisions de Pascal pour sylvostation :**
+    1. Interpoler de façon bilinéaire, entre les nœuds de 1 km, la composante BILJOU de chaque nœud. `node_res` est inchangé.
+    2. Calculer le relief sur un MNT élargi pour les 750 cellules de bord sans k de r.sun.
+    - Le dev met en œuvre ces deux points avec l'amendement 2 de la fiche 043, puis recalcule.
+  - **Plafond.** 3 PR sont ouvertes (typopeuplement #9, nemeton #735, nemetonshiny #362). La PR sylvostation attend une place.
