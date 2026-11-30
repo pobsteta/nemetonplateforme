@@ -1184,3 +1184,7 @@
 
   Fiches prêtes (scratchpad), commitées dans typopeuplement après la fusion de la 021.
 - 2026-11-30, vers 17 h 45, heure de Paris (orchestrateur) : typopeuplement #11 (mission 021, TAXREF) fusionnée en squash (896031c), après la relance par Pascal de la tâche `build`, tombée en panne sur un miroir apt. Missions 022 (composition par code, peupleraies en forêt) et 023 (sorties indépendantes de la locale) lancées : fiches 07abf84 et fb47353.
+- 2026-11-30, soir (orchestrateur et Pascal) :
+  - **Pascal · typopeuplement 022 · décidé :** les landes LA4 et LA6 restent hors forêt (définition IFN). Les peupleraies sont exclues de la couche indicative de diamètre (aucune relation H-D pour *Populus*), et la fiche le dit. Relecture de la 022 : passe, M1 et mineurs renvoyés au dev.
+  - **typopeuplement 023 :** les sorties sont identiques sous C.UTF-8 et sous C, 1 457 PASS dans les quatre configurations. Relecture en cours.
+  - **Ordre de fusion :** la 022 d'abord, puis la 023 rebasée. Deux conflits sont attendus : `R/structure_ifn.R` l. 198 et le test `noms`.
