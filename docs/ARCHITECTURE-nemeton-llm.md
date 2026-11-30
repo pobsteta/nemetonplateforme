@@ -1,3 +1,5 @@
+<!-- Copie de nemetonmcp/specs/ARCHITECTURE-nemeton-llm.md, mise à jour le 2026-11-30 à la demande de Pascal (mission 125, question 14). Les modifications se font d'abord dans nemetonmcp, puis se recopient ici. -->
+
 # Nemeton × LLM : Claude ou Mistral comme interface
 
 État au 24 octobre 2026 · Pascal Obstétar. Document de référence vivant :
@@ -46,16 +48,17 @@ calcul passe par `nemeton`.
 | Auth, déploiement | `mod_auth.R`, `keycloak/`, `docker-compose.yml` | Keycloak OIDC, Docker |
 | Stockage projet | `data/parcels.gpkg`, `data/indicators.parquet`, `tenements.gpkg`, `ugs.json` | Parquet en place |
 
-### nemetonmcp (ex-nemetonclaude, v0.7.2)
+### nemetonmcp (ex-nemetonclaude, v0.8.0)
 
 - `r/` : paquet R qui étend le serveur MCP de nemetonshiny (création de
   projet, `vue_atlas`, `contexte_carto`, `detail_indicateur`, plan d'actions,
   `profils_experts`, `exporter_marculus`) ; le sert en stdio ou en HTTP
   distant (Streamable HTTP, OAuth 2.1 Keycloak, métadonnées RFC 9728, outils
   en lecture ou en écriture selon le rôle, liens de téléchargement signés).
-- `vues/` : moteur commun (`nemeton-view.js`, `.css`) et quatre vues publiées
-  en artefacts Claude : Sélection, Atlas, Calcul, Plan d'actions.
-- Plugin Claude Code `nemeton` (marketplace du dépôt) et skill `nemeton-vues`.
+- `clients/claude/vues/` : moteur commun (`nemeton-view.js`, `.css`) et quatre
+  vues publiées en artefacts Claude : Sélection, Atlas, Calcul, Plan d'actions.
+- `clients/claude/` : plugin Claude Code `nemeton` (marketplace déclarée à la
+  racine du dépôt), skill `nemeton-vues`, `.mcp.json`.
 - `deploiement/` : Caddy, service systemd, client Keycloak.
 
 ### nemeton (cœur)
@@ -80,10 +83,10 @@ Trois modes : **Conversation** (outil MCP + texte), **Vue** (vue interactive),
 | Sélection commune / parcelles | Vue Sélection | `chercher_commune`, `parcelles_commune`, `creer_projet` | oui |
 | UGF | Conversation puis Atelier | `appliquer_ugf`, `croiser_onf` | oui |
 | Plan d'action | Vue Plan | `plan_actions`, `ajouter_action`, `modifier_action` | oui |
-| Suivi sanitaire | Conversation (alertes), Atelier (cartes pixel) | `alertes_sanitaires` | non |
-| Régénération | Conversation | `regen_essences` | non |
+| Suivi sanitaire | Conversation (alertes), Atelier (cartes pixel) | `alertes_sanitaires` | oui (#30, 15/11/2026) |
+| Régénération | Conversation | `regen_essences` | oui (#31, 15/11/2026) |
 | Terrain (échantillonnage, import, vidéo, desserte) | Atelier | `url_app` | lien oui |
-| Connaissances (RAG) | Conversation | `chercher_connaissances` | non |
+| Connaissances (RAG) | Conversation | `chercher_connaissances` | oui (#32, 15/11/2026) |
 
 ## Architecture
 
@@ -306,7 +309,7 @@ d'une seconde.
 | `nemeton` | caches de couches par commune (instance cœur, règle 12) |
 | `platform_nemeton` | ADR « VPS Hostinger » et ADR « serveur MCP en R » |
 
-**Renommage** (PR 0.8.0, avant tout autre travail) : `Package:` et appels
+**Renommage** (fait en 0.8.0, #18) : `Package:` et appels
 `nemetonclaude::` → `nemetonmcp` (y compris `.mcp.json`, config MCP locale,
 service) ; variables `NEMETON_CLAUDE_*` → `NEMETON_MCP_*` avec repli
 temporaire ; audience Keycloak `nemeton-claude` conservée ; **nom du serveur
@@ -317,11 +320,15 @@ marketplace renommée, plugin réinstallé.
 
 1. **Fait** : API hors interface et MCP stdio dans nemetonshiny ; nemetonclaude
    0.7.x (vues, serveur distant OAuth, plugin) ; suivi des calculs par VICTOR.
-2. **Renommage** en `nemetonmcp` (0.8.0), arborescence `r/`, `clients/claude/`,
-   `deploiement/`. Retrouver où tourne le connecteur distant (502).
+2. **Fait (24/10/2026, #18)** : renommage en `nemetonmcp` 0.8.0, arborescence
+   `r/`, `clients/claude/`, `deploiement/`. Le 502 est expliqué : le
+   connecteur claude.ai « nemeton » pointe encore vers le tunnel
+   `trycloudflare` de l'essai du 7 octobre, arrêté depuis. Il ne tourne nulle
+   part ; il reviendra avec la mise en service du VPS (étape 4).
 3. **Fiche et voie rapide** : outil `fiche_projet` tiré de l'en-tête de
-   l'Atlas, avec un bloc `display_report` ; `nemeton_fiche` et accusé vocal
-   dans VICTOR ; journal des durées.
+   l'Atlas, avec un bloc `display_report` (fait, en cache dans `fiche.json`) ; `nemeton_fiche` et accusé vocal
+   dans VICTOR ; journal des durées (fait côté nemetonmcp, #29 : `outils.jsonl`,
+   `journal_outils()`).
 4. **Mise en service du VPS** : compose de production, migration des projets,
    droits par projet, contrôle d'accès aux fichiers statiques, sauvegardes,
    ADR.
@@ -344,4 +351,4 @@ Rien de tout cela ne modifie le dépôt `nemeton`, sauf les caches par commune,
 - [ ] Partage par personne, par groupe, ou les deux ? Combien d'utilisateurs simultanés au plus ?
 - [ ] Shiny retiré à terme, ou atelier conservé (recommandé) ?
 - [ ] Le Chat reste-t-il une cible, sachant qu'aucune source ne confirme son affichage des MCP Apps ?
-- [ ] Où tourne le connecteur distant qui répond 502 (le `Caddyfile` garde l'exemple `nemeton.example.org`) ?
+- [x] Où tourne le connecteur distant qui répond 502 ? Nulle part : tunnel d'essai du 7/10 arrêté ; à retirer de claude.ai ou à repointer vers le VPS.
