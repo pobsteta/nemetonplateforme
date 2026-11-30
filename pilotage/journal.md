@@ -1157,3 +1157,4 @@
     - Le jeu des Quatre Montagnes est hors zone.
     - Question de faisabilité posée à Pascal.
   - **Brief Groma « placettes de calibration »**, demandé par Pascal : copie de référence dans `pilotage/briefs/brief-groma-placettes-calibration.md`, déposée dans groma (`briefs/groma/2026-11-30-placettes-calibration.md`, PR).
+- 2026-11-30, vers 11 h 10, heure de Paris · Pascal · typopeuplement 020 · décidé : « PSDRF d'abord, Groma ensuite ». Le modèle PB/BM/GB s'ajuste tout de suite sur le PSDRF par dérogation à l'ADR 0010, marqué « provisoire, hors protocole » (ADR 0020 proposée à écrire). Les placettes Groma au protocole de l'ADR 0010 le remplaceront ou le valideront. Le dev est lancé.
