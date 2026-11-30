@@ -1212,3 +1212,16 @@
   12. Surveillance : alerte sur le téléphone.
   13. Commandes : Pascal les exécute lui-même.
   14. Documentation d'architecture : mettre à jour la copie de la plateforme.
+- 2026-11-30, soir (orchestrateur et Pascal) :
+  - **Pascal, mission 125.** Les trois phrases ajoutées à l'avertissement de l'ADR 0002 restent : « éventuellement hors d'Europe », « ne contrôle pas », « n'ouvrez pas… confidentiel ».
+  - **Mission 125, première relecture : ne passe pas.**
+    - B1 : l'avertissement du journal n'apparaissait jamais (`warn = 0`).
+    - Moyens : jeton signé dans le journal, versions non figées, `curl | sh`, SSH 00-, `%` dans la crontab, en-têtes Caddy.
+    - Le dev a corrigé dans 452a675. La deuxième relecture est lancée.
+  - **Écart.** Pendant ce travail, un heredoc du dev s'est fermé trop tôt et quelques commandes du README ont tourné dans le conteneur de session.
+    - Toutes ont échoué, sauf un lien `/opt/keycloak`, que le dev a supprimé.
+    - Rien n'est sorti du conteneur. Le relecteur vérifie qu'il ne reste aucune trace.
+    - Leçon : les textes à coller passent par des fichiers, jamais par un heredoc imbriqué.
+  - **Pascal, mission 124 (M1).** Le repli s'applique aussi aux séries par pixel FORDEAD et RECONFORT.
+  - **Mission 124, relecture : ne passe pas.** B1 : `read_fordead_layer` change de dossier en ancienne disposition dans 6 cas sur 4 320. Le dev corrige.
+  - **À reporter dans la fiche 109 et dans la suite nemetonmcp (M2 de la relecture 124).** Les appelants ne doivent plus faire de `dir.exists` sur le dossier suffixé avant d'appeler le cœur, sinon le repli ne joue pas : `service_validation_sampling.R:213`, `:521`, `mod_monitoring_reconfort_map.R:170`, `.dossier_sante()` de nemetonmcp.
