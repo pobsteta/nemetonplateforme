@@ -1192,3 +1192,8 @@
   - Couchey sort identique entre `C.UTF-8` et `C`.
   - Par rapport à la 022, seuls l'ordre de `surface_par_type.csv` et le modèle de rapport changent (vérifié par l'orchestrateur).
   - Aucune PR ouverte de l'orchestrateur.
+- 2026-11-30, vers 20 h 45, heure de Paris · Pascal · décidé : « fais l'enchaînement proposé jusqu'au bout ».
+  - L'enchaînement : 124 cœur, puis release nemeton, puis 109 app avec le repli étiqueté, puis la suite de la 124 dans nemetonmcp ; en parallèle, l'état des lieux de la 125 ; la 122 ensuite.
+  - Lancés : le dev de la 124 (cœur, worktree `wt-124`) et l'acquéreur de la 125 (état des lieux, lecture seule).
+  - La release nemeton de cet enchaînement est couverte par ce « jusqu'au bout ».
+  - Le déploiement sur le VPS reste à Pascal, étape par étape.
