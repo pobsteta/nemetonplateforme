@@ -9,6 +9,7 @@
 
 ## Attendu
 
+0. **Contrainte de Pascal (2026-11-30) : « ça doit fonctionner sur Linux aussi ».** Linux est une exigence, pas une option. Pour chaque capacité et chaque architecture (a, b, c), le rapport dit si elle fonctionne sous Linux, avec sa source : l'app Claude desktop sous Linux, l'installation d'un artefact comme application, `host:` (MCP local), les API `desktop` (fs, processus, terminal, notifications, barre de menus). Ce qui n'est pas documenté pour Linux s'écrit « non documenté pour Linux », sans supposer. Le rapport propose une option de repli qui marche sous Linux sans l'app desktop (artefact web et connecteur distant, Claude Code sous Linux avec MCP local, nemetonshiny), et la recommandation respecte cette exigence.
 1. **État des capacités**, tiré de la documentation actuelle (`describe_capabilities`, contrat 0.2.99) et des pages produit publiques, avec la date de lecture :
    - ce que fait chaque capacité, et sur quelles plateformes (app desktop Mac/Windows, web, mobile) ;
    - les accès demandés et le moment de leur demande ;
