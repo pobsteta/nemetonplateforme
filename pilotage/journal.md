@@ -1225,3 +1225,7 @@
   - **Pascal, mission 124 (M1).** Le repli s'applique aussi aux séries par pixel FORDEAD et RECONFORT.
   - **Mission 124, relecture : ne passe pas.** B1 : `read_fordead_layer` change de dossier en ancienne disposition dans 6 cas sur 4 320. Le dev corrige.
   - **À reporter dans la fiche 109 et dans la suite nemetonmcp (M2 de la relecture 124).** Les appelants ne doivent plus faire de `dir.exists` sur le dossier suffixé avant d'appeler le cœur, sinon le repli ne joue pas : `service_validation_sampling.R:213`, `:521`, `mod_monitoring_reconfort_map.R:170`, `.dossier_sante()` de nemetonmcp.
+- 2026-11-30, vers 23 h 05, heure de Paris (orchestrateur) : nemetonmcp #40 fusionnée (mission 125, préparation du déploiement), squash a24afc2.
+  - Contrôles : CI verte, deux relectures passées, 824 tests R réussis.
+  - Le workflow de release de nemetonmcp posera la version suivante.
+  - Pour la suite, Pascal : `NEMETONMCP_VERSION` passe à cette release dans `versions.env` ; puis relecture d'`installer.sh`, version de Keycloak, VPS, domaine, pas-à-pas de `deploiement/README.md`.
