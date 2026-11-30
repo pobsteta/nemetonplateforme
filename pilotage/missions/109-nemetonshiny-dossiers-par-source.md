@@ -62,9 +62,9 @@ Release nemeton `v2026.11.52` (mission 112). Fusion après la 111.
 
 ## Amendement du 2026-11-30 (mission 124, repli sur l'autre source)
 
-Décision de Pascal (2026-11-30) : quand la source déclarée manque, le cœur sert l'autre source, **étiquetée**. Livré par nemeton #736, publié en **2026.11.57**.
+Décision de Pascal (2026-11-30) : quand la source déclarée manque, le cœur sert l'autre source, **étiquetée**. Livré par nemeton #736, publié en **2026.12.1**.
 
-1. **Plancher** : `Imports: nemeton (>= 2026.11.57)` (remplace le point 8 ci-dessus).
+1. **Plancher** : `Imports: nemeton (>= 2026.12.1)` (remplace le point 8 ci-dessus).
 2. **Disposition** : se fier à `nemeton::s2_disposition_projet()` (`"par_source"` quand le marqueur existe) plutôt que de tester le marqueur à la main.
 3. **Ne plus couper le repli** : les appelants qui testent `dir.exists()` sur le dossier suffixé avant d'appeler le cœur empêchent le repli. À retirer (le cœur résout lui-même) :
    - `R/service_validation_sampling.R:213` et `:521` ;

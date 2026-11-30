@@ -1229,3 +1229,7 @@
   - Contrôles : CI verte, deux relectures passées, 824 tests R réussis.
   - Le workflow de release de nemetonmcp posera la version suivante.
   - Pour la suite, Pascal : `NEMETONMCP_VERSION` passe à cette release dans `versions.env` ; puis relecture d'`installer.sh`, version de Keycloak, VPS, domaine, pas-à-pas de `deploiement/README.md`.
+- 2026-12-01, 0 h 35, heure de Paris (orchestrateur) : nemeton #736 fusionnée (mission 124, repli étiqueté sur l'autre source), merge 7066251ac.
+  - Contrôles : CI verte (check, tests, couverture 87,82 %, pkgdown), deux relectures passées, 413 tests rejoués.
+  - Release : la date de Paris est passée au 1er décembre, donc la version calendaire est **2026.12.1** et non 2026.11.57 comme annoncé. PR #737 ouverte ; fiche 109 corrigée (plancher 2026.12.1).
+  - Fiche 126 ouverte : suite nemetonmcp de la 124 (ordre de lecture, étiquette du repli, plus de coupure par `dir.exists`).
