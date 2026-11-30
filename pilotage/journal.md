@@ -1127,3 +1127,11 @@
     - Le dev corrige 043, puis recalcule avec GRASS.
     - Mission 119 (écran des prix P4) : la relecture dit « ne passe pas ». B1 : le plancher 2026.11.55 fait échouer P4 après l'enregistrement des prix ; il faut 2026.11.56. Le dev corrige. La lecture d'un fichier interne du cœur sera remplacée par la mission 122.
     - Release nemeton 2026.11.56 : PR #734 en CI.
+
+- 2026-11-30, vers 8 h, heure de Paris (orchestrateur) · écart · typopeuplement 019 :
+  - **Attendu :** la fiche 019, point 2, demandait une chaîne sans ONF qui prenne « le relief du RGE ALTI ». Le relief sert à apprendre `h_pot`.
+  - **Constaté :** `carte_commune()` n'a jamais passé de `milieu` à la chaîne, donc `h_pot` vaut NA partout et `hp_incertaine` 100 %.
+  - **Non relevé :** ni par le dev, ni par trois relectures, ni par l'orchestrateur. La relecture n° 3 avait vu le message « Hauteur potentielle incertaine sur 100 % ». La correction m2 a retiré ce message au lieu d'en chercher la cause, et je l'ai demandé ainsi.
+  - **Effet :** aucun sur les types, puisque la clé générique IFN n'utilise pas `h_pot`. La carte livrée était incomplète par rapport à la fiche.
+  - **Décision :** Pascal a demandé de renseigner `h_pot`. Le dev est relancé, avec un relief issu du MNT LiDAR HD ou du RGE ALTI.
+  - **Leçon :** un drapeau à 100 % est un symptôme à expliquer, pas un message à retirer.
