@@ -1149,3 +1149,11 @@
     2. Calculer le relief sur un MNT élargi pour les 750 cellules de bord sans k de r.sun.
     - Le dev met en œuvre ces deux points avec l'amendement 2 de la fiche 043, puis recalcule.
   - **Plafond.** 3 PR sont ouvertes (typopeuplement #9, nemeton #735, nemetonshiny #362). La PR sylvostation attend une place.
+
+- 2026-11-30, vers 11 h, heure de Paris (orchestrateur) :
+  - **typopeuplement 019 fusionnée.** La relecture n° 5 passe, la CI est verte, squash d0a6a4e (PR #9). Archive v2 et carte (classe de diamètre et `h_pot`) envoyées à Pascal et déposées sur le Drive.
+  - **Mission 020 ouverte** (fiche f0bda96 dans typopeuplement). Inventaire de l'acquéreur : il n'y a pas assez de placettes publiques conformes à l'ADR 0010, ni en C20 ni dans la GRECO C.
+    - Le PSDRF (Zenodo 10.5281/zenodo.11064978, CC BY 4.0) compte 880 placettes en C20, dont 122 à 2 km de Couchey. Mais les placettes sont un cercle de 10 m doublé d'un relevé au relascope, le centre est connu « à 5 m » près, et l'écart avec le vol LiDAR va de 3 à 19 ans.
+    - Le jeu des Quatre Montagnes est hors zone.
+    - Question de faisabilité posée à Pascal.
+  - **Brief Groma « placettes de calibration »**, demandé par Pascal : copie de référence dans `pilotage/briefs/brief-groma-placettes-calibration.md`, déposée dans groma (`briefs/groma/2026-11-30-placettes-calibration.md`, PR).
