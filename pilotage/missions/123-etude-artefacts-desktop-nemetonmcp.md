@@ -1,7 +1,7 @@
-# Mission 122 — etude-artefacts-desktop-nemetonmcp
+# Mission 123 — etude-artefacts-desktop-nemetonmcp
 
 > Ouverte le 2026-11-30 à la demande de Pascal : « Pour le 111 nemetonmcp, ne faut-il pas faire une petite étude des nouvelles possibilités de Claude avec Install as app en beta ? », puis « 111 d'abord, étude en parallèle ».
-> Remarque : le numéro 122 avait été réservé pour « l'API cœur des prix par essence ». Cette mission prend désormais le n° 123, et la fiche le dira.
+> Le n° 122 reste réservé à l'API cœur des prix par essence, déjà citée dans le code de nemetonshiny (`.p4_prix_correspondance()`, mission 119).
 
 ## Mission
 
