@@ -1237,3 +1237,10 @@
   - Mission 126 (nemetonmcp) : relecture « passe avec réserves » (M1 : date FORDEAD lue dans une autre source que le masque) ; corrigé en e27dcda, test qui échoue avant et passe après. Rejoué : R 1036 attentes, 0 échec, 0 saut ; npm vert. PR nemetonmcp #41.
   - Mission 109 (nemetonshiny) : relecture « ne passe pas » (B1 : `mod_validation_sampling.R:364` coupe l'aperçu du plan de validation après migration ; M1 : un dossier suffixé vide créé au rendu fausse la lecture ; M2 : migration relancée à chaque réaffectation du projet). Correctifs confiés au `dev`.
   - Questions de libellés en attente de Pascal (FAST « source déclarée », format de date de la modale, bouton Annuler, lancement enchaîné).
+- 2026-12-01, vers 7 h, heure de Paris : **décisions de Pascal** (missions 109 et 126).
+  1. Libellé FAST quand l'étiquette du fichier contredit son dossier : « Theia (source déclarée : Sen2Cor) », dans le connecteur et dans l'application.
+  2. Date de la fenêtre RECONFORT : « 1er septembre 2025 à 10 h 00, heure de Paris » (EN : « 1 September 2025 at 10:00, Paris time »).
+  3. Ajouter un bouton « Annuler » à cette fenêtre.
+  4. Lancement enchaîné : ne pas demander, relancer RECONFORT (comportement actuel).
+  5. Résultat existant dans l'autre source : le dire dans la fenêtre, sans proposer de l'afficher.
+  6. Avertissement de migration : un résumé et le chemin du journal relatif au projet.
