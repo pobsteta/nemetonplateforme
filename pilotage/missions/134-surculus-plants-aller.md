@@ -23,7 +23,7 @@
   - écriture de `methode_pointage` pour les deux valeurs de `source_azimut`, et conservation d'une valeur d'aller ;
   - un état d'aller sans contrôle, plus un état saisi dans la tournée : le dernier état est celui de la tournée, quel que soit l'ordre des lignes ;
   - un `uuid` d'aller non v7 accepté.
-- **Réponse à sommieR** : `pilotage/briefs/vers-sommier/2026-12-01-plants-aller-reponse.md`. Elle donne les trois décisions et dit que sommieR n'a rien à changer : il garde la colonne, `controles` n'est pas écrit à l'aller, et le md5 est gardé.
+- **Réponse à sommieR** : `pilotage/briefs/vers-sommier/2026-12-01-plants-aller-reponse.md`. Elle donne les trois décisions : aucun code à changer côté sommieR (il garde la colonne, `controles` n'est pas écrit à l'aller, le md5 est gardé), mais un commentaire à corriger (`R/registre6.R:176-181`, décision 4 de Pascal du 2026-12-01).
 - Une entrée au `pilotage/journal.md` de Surculus (ajout seul), qui renvoie à cette mission.
 - Commits et PR en français, selon le `CLAUDE.md` du dépôt. Pas de release.
 
