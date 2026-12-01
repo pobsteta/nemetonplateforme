@@ -33,6 +33,6 @@ Rien côté cœur. La 133 (app) attend la release nemeton qui porte la fonction.
 
 ## Amendement du 2026-12-01 (décisions de Pascal après la relecture)
 
-1. **Contrôle d'année dans le pipeline aussi.** Avec `skip_ingest = TRUE`, `reconfort_detect()` (garde de `R/reconfort_pipeline.R`) refuse quand le dernier run du dossier de travail est d'une autre année que `s2_year`, comme `reconfort_reprise_possible()`. Les deux règles viennent du même helper. C'est un changement de comportement du cœur : NEWS le dit, dans une section « Comportements plus stricts ».
+1. **Contrôle d'année dans le pipeline aussi.** Avec `skip_ingest = TRUE`, `run_reconfort_dieback()` (sa garde, dans `R/reconfort_pipeline.R`) refuse quand le dernier run du dossier de travail est d'une autre année que `s2_year`, comme `reconfort_reprise_possible()`. Les deux règles viennent du même helper. C'est un changement de comportement du cœur : NEWS le dit, dans une section « Comportements plus stricts ».
 2. **Statut « experimental »** pour `reconfort_reprise_possible()`, comme le reste de RECONFORT (spec 057), avec une `@section Lifecycle:` dans la page d'aide.
 3. **Voie Sen2Cor** : on garde l'exigence d'un run Sen2Cor de la même année.
