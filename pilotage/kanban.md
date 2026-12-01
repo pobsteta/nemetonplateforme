@@ -28,19 +28,22 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- typopeuplement 020 : modèle de surface terrière par classe de 5 cm appris sur placettes IFN de C20 (ADR 0007), prépare la clé CNPF · après la 019
-- 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108
+- 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
-- [121-nemeton-p4-capital-expose](missions/121-nemeton-p4-capital-expose.md) · nemeton · confiée au `dev` · depuis le 2026-11-29
-- [116-nemetonshiny-onglet-validation-icd](missions/116-nemetonshiny-onglet-validation-icd.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
-- [119-nemetonshiny-ecran-prix-p4](missions/119-nemetonshiny-ecran-prix-p4.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
-- [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · nemetonmcp · confiée au `dev` · depuis le 2026-11-29
+- [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
-  - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
 
 ## Terminé
+- [126-nemetonmcp-repli-source-s2](missions/126-nemetonmcp-repli-source-s2.md) · nemetonmcp · PR #41 fusionnée en squash (fd1ed51) le 2026-12-01 vers 6 h 55, heure de Paris · le workflow du dépôt posera la version
+- [124-repli-autre-source-s2](missions/124-repli-autre-source-s2.md) · nemeton · PR #736 fusionnée (7066251ac) le 2026-12-01 à 0 h 35, heure de Paris · **release v2026.12.1** (PR #737, tag posé à 2 h 16) · retour en cycle dev : PR #738 fusionnée
+- [123-etude-artefacts-desktop-nemetonmcp](missions/123-etude-artefacts-desktop-nemetonmcp.md) · étude · rapport `docs/references/etude-artefacts-desktop-nemetonmcp-2026-11.md` · décision de Pascal le 2026-11-30 : rien côté artefacts, déployer le connecteur (mission 125)
+- [121-nemeton-p4-capital-expose](missions/121-nemeton-p4-capital-expose.md) · nemeton · PR #733 fusionnée (288b570) le 2026-11-30 à 7 h 15, heure de Paris, pas de release (le tag v2026.11.56 est celui de la PR #734)
+- [119-nemetonshiny-ecran-prix-p4](missions/119-nemetonshiny-ecran-prix-p4.md) · nemetonshiny · PR #362 fusionnée (SHA et heure non relevés au journal), pas de release · relecture n° 2 « passe »
+- [116-nemetonshiny-onglet-validation-icd](missions/116-nemetonshiny-onglet-validation-icd.md) · nemetonshiny · PR #361 fusionnée (SHA et heure non relevés au journal), pas de release
+- [111-nemetonmcp-dossiers-par-source](missions/111-nemetonmcp-dossiers-par-source.md) · nemetonmcp · PR #39 fusionnée en squash (725db99) le 2026-11-30 vers 12 h 40, heure de Paris · le workflow du dépôt s'en charge, pas de release à la main
+- typopeuplement 020 : modèle PSDRF, outil gardé sans carte · typopeuplement · PR #10 fusionnée en squash (273f26d) le 2026-11-30 vers 12 h 40, heure de Paris · la couche 019 reste la référence (Pascal, 2026-11-30) · fiche dans le dépôt typopeuplement
 - [129-plateforme-script-migration-restes](missions/129-plateforme-script-migration-restes.md) · nemetonplateforme · relue « prête avec réserves », reprise 1 intégrée à la PR de pilotage #63 le 2026-12-01
 - [109-nemetonshiny-dossiers-par-source](missions/109-nemetonshiny-dossiers-par-source.md) · nemetonshiny · PR #363 fusionnée (ac20fd26c) le 2026-12-01 vers 12 h 35, heure de Paris, pas de release · reprise à zéro, 3 allers-retours
 - [127-nemeton-era5-liste-annees-vide](missions/127-nemeton-era5-liste-annees-vide.md) · nemeton · cycle 18 (2026-11-24) · relue « prête », PR nemeton #697 fusionnée (d653b75) sur la demande de Pascal · numérotée 049 dans la PR de pilotage #60, non fusionnée, reportée ici le 2026-12-01
