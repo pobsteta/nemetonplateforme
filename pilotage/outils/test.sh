@@ -115,6 +115,10 @@ mk 907; res 3.99 > "$T/cache/m907/flux.jsonl"
 rl 907; { [ $c = 0 ] && grep -q "budget de la passe 0.01" "$T/sortie"; } && ok "plafond : coût 3.99, budget 0.01 accordé" || ko "plafond : coût 3.99 (code $c)"
 mk 908; printf '{"type":"result","subtype":"success","total_cost_usd":NaN,"session_id":"sn"}\n{"type":"result","subtype":"success","total_cost_usd":Infinity,"session_id":"si"}\n' > "$T/cache/m908/flux.jsonl"
 rl 908; { [ $c = 0 ] && grep -q "aucun coût lisible" "$T/sortie" && grep -q "coût cumulé 0 " "$T/sortie" && grep -q "budget de la passe 3.00" "$T/sortie"; } && ok "plafond : NaN et Infinity ignorés comme un coût illisible" || ko "plafond : NaN/Infinity (code $c)"
+# Script de migration S2 (mission 129) : arbre factice, faux coeur, sans réseau.
+if command -v Rscript >/dev/null 2>&1; then
+  Rscript "$O/test-migrer-projets-source-s2.R" >"$T/sortie" 2>&1 && ok "migrer-projets-source-s2.R : restes comptés" || { ko "migrer-projets-source-s2.R"; sed 's/^/      /' "$T/sortie"; }
+else echo "saute migrer-projets-source-s2.R (Rscript absent)"; fi
 # Garde : aucun cas ci-dessus n'a attendu un lancement réel ; le faux claude ne doit jamais avoir été appelé.
 [ "$(command -v claude)" = "$T/bin/claude" ] && ok "garde : claude est le faux du PATH" || ko "garde : claude n'est pas le faux"
 [ ! -e "$T/CLAUDE_APPELE" ] && ok "garde : claude jamais appelé (aucun cas ne lance réellement)" || { ko "garde : claude a été appelé"; cat "$T/CLAUDE_APPELE"; }
