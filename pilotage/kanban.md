@@ -32,6 +32,10 @@ _Modèle de carte :_
 
 
 ## En cours
+- [131-nemeton-prewarm-source-effective](missions/131-nemeton-prewarm-source-effective.md) · nemeton · confiée au `dev` · depuis le cycle 19
+  - Dépend de : rien
+- [132-nemeton-reconfort-reprise-possible](missions/132-nemeton-reconfort-reprise-possible.md) · nemeton · après la 131, même PR · depuis le cycle 19
+  - Dépend de : rien ; la 133 (app) attend la release
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 

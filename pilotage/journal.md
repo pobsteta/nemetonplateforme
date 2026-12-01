@@ -1304,3 +1304,12 @@
   - « Dernier cycle » passe à 18.
   - Fusions : la PR de pilotage #63 dans la branche de la #61, puis la #61 dans `main`.
   - Reste à Pascal : la migration de ses projets (fermer l'ancienne app, installer nemetonshiny depuis `main`, lancer le script, ouvrir Couchey), puis la suite de la 125 (déploiement du connecteur sur le VPS).
+- 2026-12-01 · Pascal · briefs · question « Pas d'autres briefs en attente dans les projets ? » · fait : 14 dépôts relus. En attente :
+  - les deux briefs nemeton du jour (préchauffage FAST, reprise RECONFORT) ;
+  - le brief groma des placettes de calibration (« PSDRF d'abord », plus une question sur le sous-échantillon au compas) ;
+  - le brief sommieR → surculus sur les plants à l'aller (surculus#185 ; surculus n'a pas bougé depuis le 2026-11-10) ;
+  - vraisemblablement, le brief nemeton → ramulus sur DEPERIS v1 (ramulus#26 ; ramulus n'a pas bougé depuis le 2026-11-16) ;
+  - incertain : le brief marculus → tarif-nemeton, déposé dans `~/dev/briefs/`, hors de portée de cette session.
+
+  Tous les autres briefs de novembre sont traités, preuves au rapport du tri. Le brief ADR 0003 de nemetonshiny est traité mais n'est pas rangé dans son `briefs/traites/`.
+- 2026-12-01 · Pascal · 131, 132 · « Attaque les 2 briefs » · fait : nemeton attaché à cette session en écriture ; fiches 131 (préchauffage FAST sur la source effective) et 132 (fonction du cœur `reconfort_reprise_possible`) ouvertes, confiées au `dev` en série dans une même branche et une même PR nemeton (une seule branche de session poussable) ; la 133 (app) suivra la release qui porte la fonction. Plafond : 1 PR de l'orchestrateur ouverte hors pilotage.
