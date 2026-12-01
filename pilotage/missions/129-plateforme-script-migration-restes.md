@@ -7,7 +7,7 @@
 
 **En une phrase (quoi, et pourquoi) :** faire que `pilotage/outils/migrer-projets-source-s2.R` compte « à revoir » les dossiers que la migration laisse en place (lignes `inconnu` et `doublon` du journal du cœur). Il doit les nommer dans son bilan et sortir avec le code 1 s'il y en a. Raison : Pascal passe le script avant d'ouvrir l'app ; l'app trouve alors le projet déjà migré et ne lui signalera jamais ces dossiers, devenus invisibles.
 
-**Redite par l'agent :** _à compléter avant d'agir._
+**Redite par l'agent :** faire que le script de migration compte « à revoir » les dossiers laissés en place par le cœur (lignes `inconnu` et `doublon`), les nomme dans son bilan et sorte en code 1, parce qu'une fois le projet migré par le script l'app ne les signalera plus.
 
 ## Les sources à lire avant d'agir
 
