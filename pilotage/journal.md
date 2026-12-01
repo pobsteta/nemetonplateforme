@@ -1244,3 +1244,5 @@
   4. Lancement enchaîné : ne pas demander, relancer RECONFORT (comportement actuel).
   5. Résultat existant dans l'autre source : le dire dans la fenêtre, sans proposer de l'afficher.
   6. Avertissement de migration : un résumé et le chemin du journal relatif au projet.
+- 2026-12-01, vers 6 h 55, heure de Paris (orchestrateur) : nemetonmcp #41 fusionnée (mission 126), squash fd1ed51. CI verte (r, vues, versions, couverture du patch 97,6 %), relecture passée après correctifs. Le workflow de nemetonmcp posera la version.
+- 2026-12-01, vers 6 h 50, heure de Paris · Pascal · question : sylvostation et typopeuplement ont-ils été refaits sur l'emprise + 1 km ? Réponse : sylvostation oui (calcul du 2026-11-30 à 12 h 57, polygone commune + 1 000 m, 1 906 ha de forêt) ; typopeuplement **non** : `carte_commune()` garde `tampon_m = 0`, toutes les sorties de Couchey disent « tampon de 0 m ». Écart d'emprise entre les deux cartes, non signalé jusqu'ici. Relance proposée avec `tampon_m = 1000`.
