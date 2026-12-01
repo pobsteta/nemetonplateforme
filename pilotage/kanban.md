@@ -42,6 +42,8 @@ _Modèle de carte :_
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
 
 ## Terminé
+- [127-nemeton-era5-liste-annees-vide](missions/127-nemeton-era5-liste-annees-vide.md) · nemeton · cycle 18 (2026-11-24) · relue « prête », PR nemeton #697 fusionnée (d653b75) sur la demande de Pascal · numérotée 049 dans la PR de pilotage #60, non fusionnée, reportée ici le 2026-12-01
+- [128-nemetonshiny-era5-textes-et-test](missions/128-nemetonshiny-era5-textes-et-test.md) · nemetonshiny · cycle 18 (2026-11-24) · relue « prête », PR nemetonshiny #329 fusionnée (fb5a524) sur la demande de Pascal · numérotée 050 dans la PR de pilotage #60, reportée ici le 2026-12-01
 - [120-nemeton-release-2026-11-55](missions/120-nemeton-release-2026-11-55.md) · nemeton · PR #732 fusionnée (19a098d) le 2026-11-29 à 22 h 22, heure de Paris · tag attendu de `release.yml`
 - [115-nemeton-validation-icd](missions/115-nemeton-validation-icd.md) · nemeton · PR #727 fusionnée (b0c6973) le 2026-11-29 à 21 h 38, heure de Paris, pas de release
 - [117-nemeton-disposition-projet](missions/117-nemeton-disposition-projet.md) · nemeton · PR #727 fusionnée (b0c6973), pas de release
