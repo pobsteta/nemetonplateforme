@@ -1246,3 +1246,10 @@
   6. Avertissement de migration : un résumé et le chemin du journal relatif au projet.
 - 2026-12-01, vers 6 h 55, heure de Paris (orchestrateur) : nemetonmcp #41 fusionnée (mission 126), squash fd1ed51. CI verte (r, vues, versions, couverture du patch 97,6 %), relecture passée après correctifs. Le workflow de nemetonmcp posera la version.
 - 2026-12-01, vers 6 h 50, heure de Paris · Pascal · question : sylvostation et typopeuplement ont-ils été refaits sur l'emprise + 1 km ? Réponse : sylvostation oui (calcul du 2026-11-30 à 12 h 57, polygone commune + 1 000 m, 1 906 ha de forêt) ; typopeuplement **non** : `carte_commune()` garde `tampon_m = 0`, toutes les sorties de Couchey disent « tampon de 0 m ». Écart d'emprise entre les deux cartes, non signalé jusqu'ici. Relance proposée avec `tampon_m = 1000`.
+- 2026-12-01, vers 7 h 30, heure de Paris (orchestrateur) : nemeton #738 fusionnée (cycle dev 2026.12.1.9000). Mission 109 : relecture n° 2 « passe avec réserves » (4 mineurs, 7 922 attentes rejouées, 0 échec). Brief déposé : `pilotage/briefs/brief-nemeton-prewarm-source-effective.md` (limite du cœur notée par le relecteur).
+- 2026-12-01, vers 7 h 35, heure de Paris · **Pascal · mission 109 · décidé :**
+  1. Fenêtre RECONFORT : « Annuler » en brun, « Afficher l'existant » en blanc à bordure verte, « Relancer » en jaune.
+  2. Quand seule l'autre source a un résultat : « Aucun résultat <source> pour cette zone et cette année ; un résultat <autre> existe. », bouton « Lancer en <source> ».
+  3. Projet non migré : **revenir à l'identique** (pas de lecture de `sentinel2_theia` quand `sentinel2` manque).
+  - Dernière passe confiée au `dev`.
+- 2026-12-01, vers 7 h 20, heure de Paris · Pascal · typopeuplement · décidé : relancer Couchey avec commune + tampon de 1 km. Calcul lancé (code de main 9e627e2, cache des dalles de la commune réutilisé).
