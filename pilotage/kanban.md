@@ -32,6 +32,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- [137-ramulus-seuil-et-delai](missions/137-ramulus-seuil-et-delai.md) · ramulus · confiée au `dev` · depuis le cycle 19
 - [136-groma-placettes-calibration](missions/136-groma-placettes-calibration.md) · groma · confiée au `dev`, hors plafond sur décision de Pascal · depuis le cycle 19
 - [133-nemetonshiny-reprise-par-le-coeur](missions/133-nemetonshiny-reprise-par-le-coeur.md) · nemetonshiny · rendue (a51fcad), en relecture · depuis le cycle 19
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai

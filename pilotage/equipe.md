@@ -127,6 +127,7 @@
 | [134](missions/134-surculus-plants-aller.md) plants d'aller : décisions de Pascal | `surculus` | `dev` | sonnet | appuyer | 3 oui | 19 |
 | [135](missions/135-ramulus-deperis-retour.md) retour de nemeton sur deperis-v1 | `ramulus` | `archiviste` | sonnet | appuyer | 3 oui | 19 |
 | [136](missions/136-groma-placettes-calibration.md) placettes de calibration LiDAR | `groma` | `dev` | sonnet | appuyer | 3 oui | 19 |
+| [137](missions/137-ramulus-seuil-et-delai.md) seuil retenu, délai vide, cas communs | `ramulus` | `dev` | sonnet | appuyer | 3 oui | 19 |
 
 Chaque mission est exécutée par une session ouverte dans le dépôt du projet (ADR 0001),
 relue par le `relecteur`, puis prouvée et fusionnée par l'orchestrateur (spec § 5).
