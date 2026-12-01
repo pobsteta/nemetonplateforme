@@ -1342,3 +1342,21 @@
 
   Fiches 134 (Surculus), 135 (Ramulus) et 136 (Groma) écrites. 134 et 135 partent maintenant ; la 136 attend une place sous le plafond de 3 PR (la 133 en prend une).
 - 2026-12-01 · orchestrateur · écart · attendu : tests Kotlin et Android rejouables dans le conteneur · vu : pas de SDK Android, et `dl.google.com` (dépôt Maven de Google) refusé par le réseau ; Maven Central et le portail Gradle répondent · décision : la CI GitHub de chaque dépôt fait foi pour Kotlin et Android, comme pour les missions précédentes dans ces dépôts ; les tests Python de Groma tournent ici.
+- 2026-12-01, soir · récapitulatif de l'orchestrateur (le conteneur a redémarré trois fois ; les commits locaux ont tous survécu) :
+  - **nemeton** : tag `v2026.12.2` posé par `release.yml` (c1c607b), release publiée. PR #741, retour en cycle dev `2026.12.2.9000`, ouverte.
+  - **133** (nemetonshiny) : relecture « prête avec réserves », avec un M1 (projet sans source choisie non testé). Le `dev` de reprise a donné cbda5c9 : la source par défaut est testée (une mutation vers la valeur brute NULL est attrapée), l'appel au cœur est rangé dans le helper de service `.reconfort_reprise_possible()`, et l'assertion statique est étendue aux services ; 357 attentes, 0 échec. L'orchestrateur a rejoué a51fcad : suite rapide 149 fichiers et 8 934 attentes, seulement les 3 échecs connus du conteneur. PR nemetonshiny #364 ouverte en brouillon, le tag existant.
+  - **135** (Ramulus) : relecture « prête avec réserves ». Corrigé en 3e91ea3 : renvoi de l'ADR 0004 vers la rubrique du 2026-10-28, message attribué à nemeton, déduction marquée, permalien nemeton@c4b0d03, relevé complet des restes « provisoire ». CI verte. **Pascal : « Oui, fusionne »** : ramulus #27 fusionnée (dc1caa623).
+  - **134** (Surculus) : rendue (cada815, c83153a) ; Gradle inexécutable ici (Maven de Google et JitPack bloqués). PR surculus #186 ouverte en brouillon. Relecture « prête avec réserves », 0 B, compilation relue à la main sans casse. M1 : le test de la décision 2 n'a de pouvoir que sur un contrôle sans date. M2 : 9 tests, pas 11. M3 : conservation de l'aller vraie par construction. M4 : la doc de sommieR (`R/registre6.R:176-181`) devient fausse.
+- 2026-12-01 · Pascal · Ramulus · décisions :
+  1. Mission de suivi : oui. Aligner le code, le format et les cas communs sur les décisions du 2026-11-25, avec un brief de recopie vers nemeton.
+  2. Délai de contre-notation des cas d'exemple : vide, comme décidé.
+  3. La mesure des 5 relevés du même piquet est levée.
+
+  Fait : fiche 137 à écrire, qui part sous le plafond après la 136.
+- 2026-12-01 · Pascal · 134 · décisions :
+  1. Décision 2 : la garde suffit, pas de test sur un vrai fichier de sommieR pour l'instant.
+  2. Source de l'azimut inconnue → `methode_pointage` NULL : retenu comme décision de Pascal.
+  3. Tournée rendue avant la mission, réexportée : colonne vide, sans avertissement.
+  4. La réponse à sommieR lui demande de corriger le commentaire `R/registre6.R:176-181` (aucun code).
+
+  Fait : reprise 1 de la 134 confiée au `dev`.
