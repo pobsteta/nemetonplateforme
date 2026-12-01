@@ -28,6 +28,8 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- [133-nemetonshiny-reprise-par-le-coeur](missions/133-nemetonshiny-reprise-par-le-coeur.md) · nemetonshiny · depuis le cycle 19
+  - Dépend de : release nemeton 2026.12.2
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
