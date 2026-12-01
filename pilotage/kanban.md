@@ -33,7 +33,6 @@ _Modèle de carte :_
 
 
 ## En cours
-- [129-plateforme-script-migration-restes](missions/129-plateforme-script-migration-restes.md) · nemetonplateforme · confiée au `dev` · depuis le 2026-12-01
 - [121-nemeton-p4-capital-expose](missions/121-nemeton-p4-capital-expose.md) · nemeton · confiée au `dev` · depuis le 2026-11-29
 - [116-nemetonshiny-onglet-validation-icd](missions/116-nemetonshiny-onglet-validation-icd.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
 - [119-nemetonshiny-ecran-prix-p4](missions/119-nemetonshiny-ecran-prix-p4.md) · nemetonshiny · confiée au `dev` · depuis le 2026-11-29
@@ -42,6 +41,7 @@ _Modèle de carte :_
   - Homme : `dev`, relu par le `relecteur` · Mission : vue « Ce que les modèles voient » (écart 25) · Moyens : 3 $ · Dépend de : rien
 
 ## Terminé
+- [129-plateforme-script-migration-restes](missions/129-plateforme-script-migration-restes.md) · nemetonplateforme · relue « prête avec réserves », reprise 1 intégrée à la PR de pilotage #63 le 2026-12-01
 - [109-nemetonshiny-dossiers-par-source](missions/109-nemetonshiny-dossiers-par-source.md) · nemetonshiny · PR #363 fusionnée (ac20fd26c) le 2026-12-01 vers 12 h 35, heure de Paris, pas de release · reprise à zéro, 3 allers-retours
 - [127-nemeton-era5-liste-annees-vide](missions/127-nemeton-era5-liste-annees-vide.md) · nemeton · cycle 18 (2026-11-24) · relue « prête », PR nemeton #697 fusionnée (d653b75) sur la demande de Pascal · numérotée 049 dans la PR de pilotage #60, non fusionnée, reportée ici le 2026-12-01
 - [128-nemetonshiny-era5-textes-et-test](missions/128-nemetonshiny-era5-textes-et-test.md) · nemetonshiny · cycle 18 (2026-11-24) · relue « prête », PR nemetonshiny #329 fusionnée (fb5a524) sur la demande de Pascal · numérotée 050 dans la PR de pilotage #60, reportée ici le 2026-12-01
