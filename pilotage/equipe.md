@@ -120,6 +120,7 @@
 | [048](missions/048-plateforme-plafond-reprise.md) plafond de reprise à 4 $ | `nemetonplateforme` | `dev` | sonnet | appuyer | 3 oui | 16 |
 | [127](missions/127-nemeton-era5-liste-annees-vide.md) liste d'années ERA5 vide (« 049 » de la PR #60) | `nemeton` | `dev` | sonnet | appuyer | 3 oui | 18 |
 | [128](missions/128-nemetonshiny-era5-textes-et-test.md) textes et test ERA5 `timeseries` (« 050 » de la PR #60) | `nemetonshiny` | `dev` | sonnet | appuyer | 3 oui | 18 |
+| [129](missions/129-plateforme-script-migration-restes.md) restes de migration comptés « à revoir » | `nemetonplateforme` | `dev` | sonnet | appuyer | 3 oui | 18 |
 
 Chaque mission est exécutée par une session ouverte dans le dépôt du projet (ADR 0001),
 relue par le `relecteur`, puis prouvée et fusionnée par l'orchestrateur (spec § 5).
