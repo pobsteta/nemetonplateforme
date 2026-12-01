@@ -1233,3 +1233,7 @@
   - Contrôles : CI verte (check, tests, couverture 87,82 %, pkgdown), deux relectures passées, 413 tests rejoués.
   - Release : la date de Paris est passée au 1er décembre, donc la version calendaire est **2026.12.1** et non 2026.11.57 comme annoncé. PR #737 ouverte ; fiche 109 corrigée (plancher 2026.12.1).
   - Fiche 126 ouverte : suite nemetonmcp de la 124 (ordre de lecture, étiquette du repli, plus de coupure par `dir.exists`).
+- 2026-12-01, vers 6 h 50, heure de Paris (orchestrateur) : release nemeton **v2026.12.1** publiée (PR #737 fusionnée à 1 h 28, tag posé par la CI à 2 h 16). PR #738 de retour en cycle dev (2026.12.1.9000) ouverte.
+  - Mission 126 (nemetonmcp) : relecture « passe avec réserves » (M1 : date FORDEAD lue dans une autre source que le masque) ; corrigé en e27dcda, test qui échoue avant et passe après. Rejoué : R 1036 attentes, 0 échec, 0 saut ; npm vert. PR nemetonmcp #41.
+  - Mission 109 (nemetonshiny) : relecture « ne passe pas » (B1 : `mod_validation_sampling.R:364` coupe l'aperçu du plan de validation après migration ; M1 : un dossier suffixé vide créé au rendu fausse la lecture ; M2 : migration relancée à chaque réaffectation du projet). Correctifs confiés au `dev`.
+  - Questions de libellés en attente de Pascal (FAST « source déclarée », format de date de la modale, bouton Annuler, lancement enchaîné).
