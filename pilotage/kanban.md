@@ -28,12 +28,11 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [136-groma-placettes-calibration](missions/136-groma-placettes-calibration.md) · groma · depuis le cycle 19
-  - Dépend de : une place sous le plafond de 3 PR
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
+- [136-groma-placettes-calibration](missions/136-groma-placettes-calibration.md) · groma · confiée au `dev`, hors plafond sur décision de Pascal · depuis le cycle 19
 - [133-nemetonshiny-reprise-par-le-coeur](missions/133-nemetonshiny-reprise-par-le-coeur.md) · nemetonshiny · rendue (a51fcad), en relecture · depuis le cycle 19
 - [134-surculus-plants-aller](missions/134-surculus-plants-aller.md) · surculus · confiée au `dev` · depuis le cycle 19
 - [135-ramulus-deperis-retour](missions/135-ramulus-deperis-retour.md) · ramulus · confiée à l'`archiviste` · depuis le cycle 19
