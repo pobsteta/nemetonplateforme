@@ -6,7 +6,8 @@
 # Usage : Rscript test-migrer-projets-source-s2.R   (code 0 si tout passe)
 
 ici <- dirname(normalizePath(sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE)[1])))
-script <- file.path(ici, "migrer-projets-source-s2.R")
+# MIGRER_S2_SCRIPT : script a essayer a la place (contre-epreuves par mutant)
+script <- Sys.getenv("MIGRER_S2_SCRIPT", file.path(ici, "migrer-projets-source-s2.R"))
 T <- tempfile("migr"); dir.create(T)
 on.exit(unlink(T, recursive = TRUE), add = TRUE)
 
@@ -22,21 +23,23 @@ writeLines(c(
   '    J <- function(de, action) data.frame(dossier = "x", de = de, vers = NA_character_,',
   '                                         source = NA_character_, action = action, detail = NA_character_)',
   '    if (n == "propre") return(J(c("a", "b"), c("renomme", "fusionne")))',
-  '    if (n == "restes") return(rbind(J("vieux_1", "inconnu"), J("vieux_2", "doublon"),',
-  '                                    J("vieux_1", "doublon"), J("a", "renomme")))',
-  '    if (n == "beaucoup") return(J(sprintf("d%d", 1:6), "inconnu"))',
+  '    D <- function(...) { d <- file.path(L, ...); dir.create(d, recursive = TRUE); d }',
+  '    if (n == "restes") return(rbind(J(D("sentinel2", "vieux_1"), "inconnu"), J(D("reconfort", "vieux_2"), "doublon"),',
+  '                                    J(file.path(L, "sentinel2", "vieux_1"), "doublon"), J("a", "renomme")))',
+  '    if (n == "homonymes") return(J(c(D("x", "vieux"), D("y", "vieux")), "inconnu"))',
+  '    if (n == "beaucoup") return(J(file.path(L, sprintf("d%d", 1:6)), "inconnu"))',
   '    J(character(0), character(0))',
   '  })'), file.path(T, "faux.R"))
 
 racine <- file.path(T, "projets")
-for (n in c("propre", "restes", "beaucoup", "echec", "deja"))
+for (n in c("propre", "restes", "homonymes", "beaucoup", "echec", "deja"))
   dir.create(file.path(racine, n, "cache", "layers"), recursive = TRUE)
 dir.create(file.path(racine, "sans_cache"))
 invisible(file.create(file.path(racine, "deja", "cache", "layers", ".migre")))
 
-lance <- function(sous) {
+lance <- function(sous, noms = list.files(racine)) {
   r <- file.path(T, sous); dir.create(r)
-  for (n in list.files(racine)) file.copy(file.path(racine, n), r, recursive = TRUE)
+  for (n in noms) file.copy(file.path(racine, n), r, recursive = TRUE)
   out <- suppressWarnings(system2("Rscript", c(shQuote(script), shQuote(r)),
                                   env = paste0("MIGRER_S2_FAUX_COEUR=", file.path(T, "faux.R")),
                                   stdout = TRUE, stderr = TRUE))
@@ -67,12 +70,21 @@ verifie("projet deja migre : deja fait", grepl("deja fait", ligne(r$txt, "deja")
 verifie("echec du coeur : ECHEC", grepl("ECHEC", ligne(r$txt, "echec")))
 verifie("code de sortie 1 (restes)", r$code == 1L)
 verifie("journal csv ecrit pour le projet a restes", file.exists(file.path(r$racine, "restes", "cache", "layers", "migration_source_s2_journal.csv")))
-verifie("rien supprime : dossiers inchanges", dir.exists(file.path(r$racine, "restes", "cache", "layers")))
+L1 <- file.path(r$racine, "restes", "cache", "layers")
+verifie("restes nommes par chemin relatif a cache/layers", grepl("sentinel2/vieux_1", ligne(r$txt, "restes")) && grepl("reconfort/vieux_2", ligne(r$txt, "restes")))
+verifie("homonymes : deux restes de meme nom distingues", grepl("x/vieux", ligne(r$txt, "homonymes")) && grepl("y/vieux", ligne(r$txt, "homonymes")))
+verifie("rien supprime : les dossiers laisses en place sont toujours la",
+        dir.exists(file.path(L1, "sentinel2", "vieux_1")) && dir.exists(file.path(L1, "reconfort", "vieux_2")) &&
+        dir.exists(file.path(r$racine, "homonymes", "cache", "layers", "x", "vieux")))
 
 # Passe 2 : seulement le projet propre -> code 0.
-r2 <- { unlink(file.path(racine, c("restes", "beaucoup", "echec")), recursive = TRUE); lance("p2") }
+r2 <- lance("p2", c("propre", "deja", "sans_cache"))
 verifie("sans restes ni echec : code 0", r2$code == 0L)
 verifie("ligne finale : 0 a revoir", grepl("0 a revoir", r2$txt))
+
+# Passe 2 bis (M1) : le seul projet a des restes, sans echec -> code 1 par les restes seuls.
+r2b <- lance("p2b", "restes")
+verifie("seuls les restes : A REVOIR et code 1", grepl("A REVOIR", ligne(r2b$txt, "restes")) && !grepl("ECHEC", r2b$txt) && r2b$code == 1L)
 
 # Passe 3 : relance sur l'arbre deja migre de la passe 1 -> restes plus recomptes.
 r3 <- { out <- suppressWarnings(system2("Rscript", c(shQuote(script), shQuote(r$racine)),

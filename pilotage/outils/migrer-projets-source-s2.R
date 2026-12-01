@@ -62,7 +62,8 @@ for (p in projets) {
   n <- table(j$action)
   detail <- paste(sprintf("%s %d", names(n), as.integer(n)), collapse = ", ")
   if (length(restes)) {
-    noms <- basename(restes)
+    pref <- paste0(normalizePath(L, mustWork = FALSE), "/")
+    noms <- sub(pref, "", normalizePath(restes, mustWork = FALSE), fixed = TRUE)
     detail <- paste0(detail, "; restes : ", paste(c(head(noms, 3), if (length(noms) > 3) "..."), collapse = ", "))
   }
   bilan[nrow(bilan) + 1, ] <- c(nom, if (ok) "migre" else "A REVOIR", detail)
