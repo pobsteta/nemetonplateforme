@@ -36,6 +36,8 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [139-nemeton-inventaire-video-1-8-0](missions/139-nemeton-inventaire-video-1-8-0.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour · suites possibles : couche des perches (plus tard, Pascal), § 5 du brief Groma (nemetonshiny), 4 mineurs de relecture
+- [138-nemeton-recopie-cas-deperis](missions/138-nemeton-recopie-cas-deperis.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour
 - [137-ramulus-seuil-et-delai](missions/137-ramulus-seuil-et-delai.md) · ramulus · PR #28 fusionnée (da2bd67) le 2026-12-02 · 2 allers-retours · brief de recopie vers nemeton daté du SHA de fusion (PR #29, a54c0f4), à déposer par Pascal
 - [136-groma-placettes-calibration](missions/136-groma-placettes-calibration.md) · groma · PR #137 fusionnée en squash (f709d7d) le 2026-12-02, hors plafond sur décision de Pascal · 1 aller-retour et un correctif de CI · reste : brief vers nemeton à déposer dans l'espace d'échange
 - [133-nemetonshiny-reprise-par-le-coeur](missions/133-nemetonshiny-reprise-par-le-coeur.md) · nemetonshiny · PR #364 fusionnée (38344abb9) le 2026-12-02, release 2026.12.1 publiée (#365, tag v2026.12.1 ; suites #366 et nemeton #742 fusionnées le 2026-12-02) · 1 aller-retour et un correctif de CI
