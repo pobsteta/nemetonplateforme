@@ -36,6 +36,13 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [137-ramulus-seuil-et-delai](missions/137-ramulus-seuil-et-delai.md) · ramulus · PR #28 fusionnée (da2bd67) le 2026-12-02 · 2 allers-retours · brief de recopie vers nemeton daté du SHA de fusion (PR #29, a54c0f4), à déposer par Pascal
+- [136-groma-placettes-calibration](missions/136-groma-placettes-calibration.md) · groma · PR #137 fusionnée en squash (f709d7d) le 2026-12-02, hors plafond sur décision de Pascal · 1 aller-retour et un correctif de CI · reste : brief vers nemeton à déposer dans l'espace d'échange
+- [133-nemetonshiny-reprise-par-le-coeur](missions/133-nemetonshiny-reprise-par-le-coeur.md) · nemetonshiny · PR #364 fusionnée (38344abb9) le 2026-12-02, release 2026.12.1 publiée (#365, tag v2026.12.1 ; suites #366 et nemeton #742 fusionnées le 2026-12-02) · 1 aller-retour et un correctif de CI
+- [134-surculus-plants-aller](missions/134-surculus-plants-aller.md) · surculus · PR #186 fusionnée (db896c4bf) le 2026-12-01, réponse à sommieR (sommieR#93) · 2 allers-retours
+- [135-ramulus-deperis-retour](missions/135-ramulus-deperis-retour.md) · ramulus · PR #27 fusionnée (dc1caa623) le 2026-12-01 · 1 aller-retour
+- [132-nemeton-reconfort-reprise-possible](missions/132-nemeton-reconfort-reprise-possible.md) · nemeton · PR #739 fusionnée (b23a2b568) le 2026-12-01, release 2026.12.2 en cours (#740) · 3 allers-retours
+- [131-nemeton-prewarm-source-effective](missions/131-nemeton-prewarm-source-effective.md) · nemeton · PR #739 fusionnée (b23a2b568) le 2026-12-01 · 1 aller-retour
 - [126-nemetonmcp-repli-source-s2](missions/126-nemetonmcp-repli-source-s2.md) · nemetonmcp · PR #41 fusionnée en squash (fd1ed51) le 2026-12-01 vers 6 h 55, heure de Paris · le workflow du dépôt posera la version
 - [124-repli-autre-source-s2](missions/124-repli-autre-source-s2.md) · nemeton · PR #736 fusionnée (7066251ac) le 2026-12-01 à 0 h 35, heure de Paris · **release v2026.12.1** (PR #737, tag posé à 2 h 16) · retour en cycle dev : PR #738 fusionnée
 - [123-etude-artefacts-desktop-nemetonmcp](missions/123-etude-artefacts-desktop-nemetonmcp.md) · étude · rapport `docs/references/etude-artefacts-desktop-nemetonmcp-2026-11.md` · décision de Pascal le 2026-11-30 : rien côté artefacts, déployer le connecteur (mission 125)
