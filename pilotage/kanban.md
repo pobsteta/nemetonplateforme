@@ -28,6 +28,7 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- [142-nemeton-microclimat-modele](missions/142-nemeton-microclimat-modele.md) · nemeton · au cycle 22 (décision de Pascal) · depuis le cycle 21
 - [141-nemetonshiny-campagne-calibration](missions/141-nemetonshiny-campagne-calibration.md) · nemetonshiny · attend la 140 et une release de nemeton · depuis le cycle 21
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
