@@ -29,16 +29,16 @@ _Modèle de carte :_
 
 ## Planifié
 - [142-nemeton-microclimat-modele](missions/142-nemeton-microclimat-modele.md) · nemeton · au cycle 22 (décision de Pascal) · depuis le cycle 21
-- [141-nemetonshiny-campagne-calibration](missions/141-nemetonshiny-campagne-calibration.md) · nemetonshiny · attend la 140 et une release de nemeton · depuis le cycle 21
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
-- [140-nemeton-plan-calibration-lidar](missions/140-nemeton-plan-calibration-lidar.md) · nemeton · confiée au `dev` · depuis le cycle 21
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [141-nemetonshiny-campagne-calibration](missions/141-nemetonshiny-campagne-calibration.md) · nemetonshiny · PR #367 fusionnée (86429bd) le 2026-12-02 · 1 aller-retour (accents littéraux) · pas de release (cycle dev 2026.12.1.9001)
+- [140-nemeton-plan-calibration-lidar](missions/140-nemeton-plan-calibration-lidar.md) · nemeton · PR #744 fusionnée (7563409) le 2026-12-02, release 2026.12.3 (tag publié), cycle dev repris (#745) · 0 aller-retour · défauts 15 m et 10 par strate provisoires
 - [139-nemeton-inventaire-video-1-8-0](missions/139-nemeton-inventaire-video-1-8-0.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour · suites possibles : couche des perches (plus tard, Pascal), § 5 du brief Groma (nemetonshiny), 4 mineurs de relecture
 - [138-nemeton-recopie-cas-deperis](missions/138-nemeton-recopie-cas-deperis.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour
 - [137-ramulus-seuil-et-delai](missions/137-ramulus-seuil-et-delai.md) · ramulus · PR #28 fusionnée (da2bd67) le 2026-12-02 · 2 allers-retours · brief de recopie vers nemeton daté du SHA de fusion (PR #29, a54c0f4), à déposer par Pascal
