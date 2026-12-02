@@ -32,6 +32,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- [144-nemeton-microclimat-indicateurs-a6-b6](missions/144-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · confiée au `dev` · depuis le cycle 22
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
