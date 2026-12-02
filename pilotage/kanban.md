@@ -32,11 +32,11 @@ _Modèle de carte :_
 
 
 ## En cours
-- [143-nemeton-microclimat-metriques](missions/143-nemeton-microclimat-metriques.md) · nemeton · confiée au `dev` · depuis le cycle 22
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [143-nemeton-microclimat-metriques](missions/143-nemeton-microclimat-metriques.md) · nemeton · PR #747 fusionnée (f0b1d92) le 2026-12-02 · 2 allers-retours (VCI depuis 1,5 m ; casse en CI avec terra 1.9-60, agrégation par cellule maison) · reste : essai sur une vraie dalle LiDAR HD, `k` provisoire, nombre minimal de retours par pixel
 - [142-nemeton-microclimat-modele](missions/142-nemeton-microclimat-modele.md) · nemeton · PR #746 fusionnée (0ec629e) le 2026-12-02 · 1 aller-retour (avertissement d'extrapolation, décision de Pascal) et un doublon de NAMESPACE corrigé · pas de release ; licence Figshare à lire par Pascal avant toute release
 - [141-nemetonshiny-campagne-calibration](missions/141-nemetonshiny-campagne-calibration.md) · nemetonshiny · PR #367 fusionnée (86429bd) le 2026-12-02 · 1 aller-retour (accents littéraux) · pas de release (cycle dev 2026.12.1.9001)
 - [140-nemeton-plan-calibration-lidar](missions/140-nemeton-plan-calibration-lidar.md) · nemeton · PR #744 fusionnée (7563409) le 2026-12-02, release 2026.12.3 (tag publié), cycle dev repris (#745) · 0 aller-retour · défauts 15 m et 10 par strate provisoires
