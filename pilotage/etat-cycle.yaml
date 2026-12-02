@@ -10,8 +10,8 @@
 # lu_sur         : github (lecture seule, sans toucher aux clones) | clone local
 
 nemeton:
-  dernier_tag_vu: v2026.12.2
-  main_lu: 7bc9ab520fed6981d22ff35e9d47bd1654b97ff6
+  dernier_tag_vu: v2026.12.3
+  main_lu: 16cb93e9e3a6d29cc739609906687d862eb6d4dc
   lu_le: 2026-12-02
   lu_sur: github
 foretaccess:
@@ -21,7 +21,7 @@ foretaccess:
   lu_sur: github
 nemetonshiny:
   dernier_tag_vu: v2026.12.1
-  main_lu: 99b439224d81cca6622a00006972b4846f4dd57c
+  main_lu: 86429bdc1ebd8ca0bb8a1ceb3077f96feaa56c49
   lu_le: 2026-12-02
   lu_sur: github
 nemetonmcp:
