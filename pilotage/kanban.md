@@ -28,10 +28,12 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- [141-nemetonshiny-campagne-calibration](missions/141-nemetonshiny-campagne-calibration.md) · nemetonshiny · attend la 140 et une release de nemeton · depuis le cycle 21
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
+- [140-nemeton-plan-calibration-lidar](missions/140-nemeton-plan-calibration-lidar.md) · nemeton · confiée au `dev` · depuis le cycle 21
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
