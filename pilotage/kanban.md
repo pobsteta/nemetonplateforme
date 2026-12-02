@@ -28,12 +28,12 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [140-nemeton-reconfort-natif-masque](missions/140-nemeton-reconfort-natif-masque.md) · nemeton · depuis le cycle 21 · spec 074 étape 1 · attend la fusion de nemeton #729 et le chemin de la référence zone 63
+- [140-nemeton-reconfort-natif-masque](missions/140-nemeton-reconfort-natif-masque.md) · nemeton · depuis le cycle 21 · spec 074 étape 1 · attend la fusion de nemeton #729 ; référence IOTA² : zone 76 (Pascal, 2026-12-02)
 - [141-nemeton-reconfort-natif-bicubique](missions/141-nemeton-reconfort-natif-bicubique.md) · nemeton · depuis le cycle 21 · étape 2 · après la 140
 - [142-nemeton-reconfort-natif-gap-filling](missions/142-nemeton-reconfort-natif-gap-filling.md) · nemeton · depuis le cycle 21 · étape 3 · après la 141 · **arrêt et compte rendu à Pascal si les quatre seuils ne sont pas tenus**
 - [143-nemeton-reconfort-natif-predicteur-rust](missions/143-nemeton-reconfort-natif-predicteur-rust.md) · nemeton · depuis le cycle 21 · étape 4 · après la 142 et ses seuils
 - [144-nemeton-reconfort-natif-moteur](missions/144-nemeton-reconfort-natif-moteur.md) · nemeton · depuis le cycle 21 · étape 5 · après la 143
-- [145-nemeton-reconfort-natif-zone-76-rapport](missions/145-nemeton-reconfort-natif-zone-76-rapport.md) · nemeton · depuis le cycle 21 · étape 6 · après la 144 et un run IOTA² abouti en zone 76
+- [145-nemeton-reconfort-natif-zone-76-rapport](missions/145-nemeton-reconfort-natif-zone-76-rapport.md) · nemeton · depuis le cycle 21 · étape 6 · seconde tuile-année (zone 63) · après la 144
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
