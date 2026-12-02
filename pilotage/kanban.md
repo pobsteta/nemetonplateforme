@@ -36,7 +36,7 @@ _Modèle de carte :_
 
 
 ## Terminé
-- [137-ramulus-seuil-et-delai](missions/137-ramulus-seuil-et-delai.md) · ramulus · PR #28 fusionnée (da2bd67) le 2026-12-02 · 2 allers-retours · reste : brief de recopie vers nemeton (SHA de fusion inscrit par la PR ramulus #29), à déposer par Pascal
+- [137-ramulus-seuil-et-delai](missions/137-ramulus-seuil-et-delai.md) · ramulus · PR #28 fusionnée (da2bd67) le 2026-12-02 · 2 allers-retours · brief de recopie vers nemeton daté du SHA de fusion (PR #29, a54c0f4), à déposer par Pascal
 - [136-groma-placettes-calibration](missions/136-groma-placettes-calibration.md) · groma · PR #137 fusionnée en squash (f709d7d) le 2026-12-02, hors plafond sur décision de Pascal · 1 aller-retour et un correctif de CI · reste : brief vers nemeton à déposer dans l'espace d'échange
 - [133-nemetonshiny-reprise-par-le-coeur](missions/133-nemetonshiny-reprise-par-le-coeur.md) · nemetonshiny · PR #364 fusionnée (38344abb9) le 2026-12-02, release 2026.12.1 publiée (#365, tag v2026.12.1 ; suites #366 et nemeton #742 fusionnées le 2026-12-02) · 1 aller-retour et un correctif de CI
 - [134-surculus-plants-aller](missions/134-surculus-plants-aller.md) · surculus · PR #186 fusionnée (db896c4bf) le 2026-12-01, réponse à sommieR (sommieR#93) · 2 allers-retours
