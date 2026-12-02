@@ -16,6 +16,13 @@
 3. Verdict écrit dans `equivalence.md`, section « Étape 2 » : `terra` cubic égale-t-il `Superimpose bco` ? Si non, la mission **ne porte pas** le noyau en Rust : elle décrit l'écart (bords, noyau) et l'orchestrateur en rend compte à Pascal (ADR 0004, « Anticiper » : 1 jour de plus).
 4. Tests sans réseau : grille et raster synthétiques, contrôle de la grille de sortie (étendue, résolution, CRS) et d'une valeur bicubique calculée à la main.
 
+Acquis de la mission 140 (PR nemeton #749, fusionnée 6d3c1ae, 2026-12-03) à réutiliser, pas à refaire :
+
+- Masque par date : la fonction interne de la 140 (`R/reconfort_natif_masque.R`) ; même grille, même découpage en fenêtres de lignes, même garde de projection (reprojection en plus proche voisin si les CRS diffèrent).
+- Les `*_BINARY_MASK.tif` et sans doute d'autres sorties d'IOTA² déclarent `NoData = 0` : `terra` lit alors les 0 comme NA. Lire la valeur brute (comme le script de l'étape 1) ou le dire explicitement dans le script de mesure.
+- Relecture de la 140 : la branche « reprojection » coûte environ 4 s par fenêtre de 256 lignes et par masque sur une tuile UTM entière (≈ 9 min par date). Pour les bandes en bicubique, mesurer ce coût sur une fenêtre et l'écrire dans `equivalence.md` ; ne pas optimiser dans cette mission (la zone 76 est déjà en EPSG:2154).
+- Petite coquille laissée par la 140 : `equivalence.md:39` « ne depart les regles » → « ne departage les regles » (à corriger au passage).
+
 Règles communes (toutes les missions 140 à 145) :
 
 - **Référence IOTA² : la zone 76** (tuile T31TFN, v3, 2026, 263 masques `*_BINARY_MASK.tif`, `final/Classif_Seed_0.tif`, `final/Final_Proba_map_masked2026.tif`) : `~/.cache/nemetonplateforme/reference-reconfort/zone76-2026-run20261202T184943/` (copie figée en lecture seule, le 2026-12-02, de la sortie IOTA² du projet `20261008_212542_uywc`, `cache/layers/reconfort_theia/output_zone_76/` ; run 20261202T184943, `status: completed`). Décision de Pascal du 2026-12-02 : la zone 63 de la spec (Couchey 2025) n'est plus sur la machine ; la zone 76 passe en première référence, la zone 63 en seconde tuile-année si elle est retrouvée ou relancée. La mission 140 amende le § 6 de la spec 074 dans ce sens. Lecture seule : ne jamais écrire dans ce dossier ni dans celui du projet.
