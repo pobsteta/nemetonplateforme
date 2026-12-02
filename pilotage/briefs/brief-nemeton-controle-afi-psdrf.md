@@ -35,7 +35,22 @@ Paquets R de Max Bruciamacchie, clonés et lus le 2026-12-02 sur la demande de P
 - **DataForet** (`Bruciamacchie/DataForet`, commit 2893723 du 2022-02-23, GPL-2) : données de référence, dont la mercuriale de l'AFI.
 - **Forestree** (`Bruciamacchie/Forestree`, commit 72bc1f1 du 2022-02-23, licence non renseignée) : outils de gestionnaire (cadastre, desserte, relief, économie).
 
-Ce qu'ils apportent est en section 4.4. La liste de ses dépôts n'a pas pu être lue (accès refusé) : seuls ces trois ont été trouvés, en essayant des noms.
+Ce qu'ils apportent est en section 4.4.
+
+**Complément du même jour (vers 14 h 35, heure de Paris).** Max Bruciamacchie a un **second compte GitHub, `MaxBruciamacchie`**, que la première lecture avait manqué. Il porte le code de traitement des placettes :
+
+- **PSDRF** (`MaxBruciamacchie/PSDRF`, commit d10443b du 2014-12-09) : paquet `PermPSDRF` 1.0, « base PSDRF, traitement placettes permanentes », GPL-2, avec ses scripts d'édition (carnet de résultats, plan des arbres, fiche de remesure) et ses tables de codes.
+- **GF** (`MaxBruciamacchie/GF`, commit bda708f du 2014-12-08) : paquet `PermGF` 0.1, la version « gestion forestière » du même traitement, avec l'économie. Licence non renseignée. Un classeur d'exemple complet y figure.
+- **PPtools** (même compte, commit 226938e du 2014-12-08) : version antérieure de celui déjà lu.
+
+Ce code date de 2014. Les versions en usage aujourd'hui à l'AFI et chez Réserves naturelles de France ne sont pas publiques, à ma connaissance. Ce qu'il confirme et corrige est en section 4.5.
+
+La liste des dépôts des deux comptes n'a pas pu être lue (accès refusé) : ces dépôts ont été trouvés par une recherche web et en essayant des noms. D'autres peuvent exister.
+
+Documents joints par Pascal le 2026-12-02, lus pour la section 4.6 :
+
+- A. Leonarduzzi, « Mise en place d'un réseau de placettes permanentes » pour le cabinet Alcina, mémoire AgroParisTech, septembre 2017, 66 pages (sections 3 à 6 lues).
+- Conférence ministérielle pour la protection des forêts en Europe, Strasbourg, 18-19 décembre 1990, résolution n° 1, « Réseau européen de placettes permanentes de suivi de l'écosystème forestier » (lue en entier).
 
 ## 3. Ce qui existe déjà : ne pas recréer
 
@@ -86,7 +101,9 @@ Les deux protocoles mêlent trois modes d'échantillonnage. Chaque objet relevé
 | Angle fixe à a % | Surface terrière représentée : a² / 4 m²/ha, soit 1 m²/ha à 2 % et 2,25 m²/ha à 3 %. Nombre de tiges représenté : (a² / 4) / g, avec g la surface terrière de l'arbre en m² |
 | Cercle de rayon r | 10 000 / (π r²) : 31,83 par hectare à 10 m, 7,96 à 20 m |
 | 3 sous-placettes de 1,5 m | 10 000 / (3 × π × 1,5²) = 471,6 par hectare |
-| Transect linéaire de longueur L | Volume = π² × Σd² / (8 × L), d en cm, L en m, résultat en m³/ha (formule de l'intersection linéaire, à confirmer contre la notice, qui relève aussi l'angle de la pièce) |
+| Transect linéaire de longueur L | Volume = π² × Σ(d² / cos α) / (8 × L), d en cm, L en m, α l'angle de la pièce avec l'horizontale, résultat en m³/ha |
+
+**Ces quatre poids sont confirmés par le code de `PermPSDRF` et de `PermGF`** (section 4.5), qui les écrit ainsi : `10000 × relasco² / (π × dbh1²)` pour l'angle fixe, `10000 / (π × 10²)` et `10000 / (π × 20²)` pour les cercles, `10000 / (π × 1,5²)` par sous-placette de régénération, `π² / (8 × 60) × diam² / cos(angle)` pour les trois transects de 20 m du PSDRF. Deux précisions tirées du code : l'arbre entre dans l'angle fixe sur son **diamètre vu du centre** (`dbh1`), pas sur la moyenne des deux ; et la distance limite d'un cercle est corrigée de la pente (`CoeffPente`).
 
 Un angle de 2 % peut se « dégrader » en 3 % au calcul, en ne gardant que les arbres qui entreraient à 3 % : c'est ce qui rend les deux protocoles comparables sur les gros bois.
 
@@ -124,7 +141,7 @@ Fonctions attendues (noms indicatifs) :
 
 ### 4.4 Ce que les paquets de Max Bruciamacchie apportent
 
-**Ils ne contiennent ni le protocole de relevé, ni le traitement des placettes AFI ou PSDRF, ni la formule de la valeur potentielle** (aucune occurrence de « potentiel » dans les trois paquets). PPtools sert à installer un réseau de placettes, pas à le dépouiller. Les points 7 de la section 8 restent donc entiers. Ils apportent en revanche quatre choses utilisables.
+Cette section porte sur les trois paquets du compte `Bruciamacchie` (PPtools, DataForet, Forestree). **Ils ne contiennent ni le traitement des placettes ni la formule de la valeur potentielle** : PPtools sert à installer un réseau, pas à le dépouiller. Le traitement est dans les dépôts du second compte, traités en 4.5. Ces trois paquets apportent quatre choses utilisables.
 
 **a. La mercuriale de l'AFI** : `DataForet::PUafi`.
 
@@ -150,7 +167,63 @@ C'est la grille qui rend la valeur de consommation de 5.2 calculable et comparab
 
 DataForet porte aussi `Ecorces` (épaisseur d'écorce, IFN), `Infradensite` (IGN, d'après Dupouey 2002), `IFNarbres_morts` et les fonctions `DeadBranch()` et `DeadEss*()` (mortalité dans les données de l'IFN, référence possible pour le taux de mortalité de 5.2). Forestree n'apporte rien à ce brief, sauf `EcoInd.R` (taux interne de rentabilité).
 
-**Licence : point bloquant à trancher.** PPtools et DataForet sont déclarés `GPL-2`, nemeton `GPL-3` (ADR-015). Reprendre du code ou embarquer `PUafi` dans nemeton pose une question de compatibilité de licence, et la mercuriale appartient à l'AFI. Tant que ce n'est pas tranché (section 8, point 9) : **aucun code repris, aucune donnée embarquée** ; la mercuriale est lue chez l'utilisateur, depuis un fichier qu'il fournit ou depuis DataForet en `Suggests`.
+**Licence : point bloquant à trancher.** PPtools, DataForet et PermPSDRF sont déclarés `GPL-2`, PermGF n'a pas de licence, nemeton est en `GPL-3` (ADR-015). Reprendre du code ou embarquer `PUafi` dans nemeton pose une question de compatibilité de licence, et la mercuriale appartient à l'AFI. Tant que ce n'est pas tranché (section 8, point 9) : **aucun code repris, aucune donnée embarquée** ; la mercuriale est lue chez l'utilisateur, depuis un fichier qu'il fournit ou depuis DataForet en `Suggests`. Les formules de 4.5 sont des méthodes de calcul, décrites ici pour être réécrites et testées, pas recopiées.
+
+### 4.5 Ce que le code de traitement confirme et précise (PermPSDRF et PermGF, 2014)
+
+**a. La structure des classeurs de saisie.** C'est le format d'échange cherché en 4.3.
+
+- PSDRF, un classeur par réserve, sept feuilles : `Placettes`, `Arbres`, `Rege`, `Transect`, `BMSsup30`, `Reperes`, `Cycles`. Colonnes en anglais (`dbh1`, `dbh2`, `distance`, `azimut`, `height`, `bark_stage`, `rot_stage`, `base_diam`, `mid_diam`, `top_diam`, `length`, `seed_cover`, `class1` à `class3`, `relasco`). Un classeur de listes porte les codes : essences, écorce (4 stades), dureté (5 stades), types d'arbres morts, codes écologiques, tarifs par réserve et par essence.
+- PermGF, un classeur par forêt : `Foret`, `Cycle`, `Echantillonnage`, `Placette`, `Arbres`, `Tarif`, `AccD`, `Prix`, `EssReg`, `Qual`, `CodeEcolo`, `Rege`, `PCQM`, `Cercle`, `BMSLineaire`, `BMSCercle`, `Haut`, `Coord`, `Reperes`.
+- **La feuille `Echantillonnage` est le bon modèle pour nemeton** : une ligne par forêt, cycle et strate décrit le protocole par ses paramètres (jusqu'à trois cercles concentriques avec leurs diamètres limites et leurs rayons, le coefficient d'angle fixe et son diamètre limite, le nombre et le rayon des sous-placettes, la longueur des transects, le rayon du cercle de bois mort). Un seul lecteur traite ainsi l'AFI, le PSDRF et un protocole à rayon fixe comme celui d'Alcina (4.6) ou de Groma. La table `dispositifs` de 4.3 reprend ces paramètres.
+- La feuille `Placette` porte un `PoidsPlacette` (poids statistique de la placette dans sa strate) et un `CoeffPente`.
+
+**b. Les catégories de grosseur** du code : perches sous 17,5 cm, PB de 17,5 à 27,5, BM de 27,5 à 47,5, GB de 47,5 à 67,5, TGB au-delà, **avec des bornes modifiables par dispositif** (feuille `Cat`). La classe de diamètre est `floor(D / 5 + 0,5) × 5`.
+
+**c. Les volumes de bois mort.**
+
+- Sur pied sans hauteur mesurée : 8 × surface terrière. Avec hauteur (chandelle) : π / 40 000 × (D − (H / 2 − 1,3))² × H, soit un cylindre au diamètre médian avec une décroissance de 1 cm par mètre.
+- Au sol de 30 cm et plus, dans le cercle de 20 m : formule de Huber si seul le diamètre médian est relevé, de Smalian avec les deux bouts, de Newton avec les trois.
+- Taillis et bois mort sur pied peuvent aussi être relevés par la méthode des quatre quadrants (PCQM), avec un coefficient de correction quand un quadrant est vide. Le volume du taillis est pris à 7 × surface terrière.
+
+**d. L'erreur relative.** Par groupe de placettes : coefficient de variation pondéré par `PoidsPlacette`, puis `Er = t(0,975 ; n) × CV / √n`. C'est la règle 1 de la section 6, et la formule du mémoire Leonarduzzi (4.6).
+
+**e. La valeur potentielle : formule lue dans `gf_Calculs()`.** Pour chaque arbre, avec V le volume à l'hectare, PU le prix unitaire de sa classe et de sa qualité, et AccD l'accroissement annuel sur le diamètre de son essence et de sa classe (cm/an) :
+
+```
+Vc      = V × PU                                   valeur de consommation
+TauxV   = ln( V(D + 5) / V(D) ) / 5                gain relatif de volume par cm de diamètre
+TauxPU  = ln( PU(classe + 5) / PU(classe) ) / 5    gain relatif de prix par cm de diamètre
+Taux    = (TauxV + TauxPU) × AccD                  taux d'accroissement en valeur, par an
+Gain    = Taux × Vc                                accroissement annuel en valeur
+AcctV   = TauxV × V × AccD                         accroissement annuel en volume
+Vp      = Gain / TauxR                             valeur potentielle
+```
+
+`TauxR` est le taux d'actualisation, 0,03 par défaut dans le code. Le mémoire lu en section 2 donne 4 % pour l'AFI : **le taux est un paramètre, à faire confirmer**. Un arbre mort a un accroissement nul, donc une valeur potentielle nulle. Lecture : la valeur potentielle est le capital qui, placé au taux d'actualisation, rapporterait chaque année le gain en valeur de l'arbre. Un arbre vaut donc par ce qu'il gagne, non par ce qu'il pèse, ce qui est le propos de l'exposé.
+
+Deux conséquences :
+
+1. **La valeur potentielle se calcule dès le premier cycle**, si l'on dispose d'un accroissement sur le diamètre par essence et par classe. Sans remesure, cet accroissement peut venir de l'IFN (`IFNacctD()`, 4.4 d) ; avec remesure, des placettes elles-mêmes.
+2. Elle suppose une mercuriale qui croise essence, classe de diamètre et qualité : c'est `PUafi` (4.4 a).
+
+**f. Ce que ce code ne donne pas.** Le temps de rotation du capital, le taux de prélèvement et la mortalité entre deux cycles n'y sont pas calculés dans la version lue. Le référentiel actuel des dendro-microhabitats non plus : les codes écologiques de 2014 (`g1` à `r3`, `k`, `ts`, `tc`…) sont une nomenclature antérieure.
+
+### 4.6 Ce que disent les deux documents joints
+
+**Le mémoire Leonarduzzi (Alcina, 2017)** décrit un troisième cas, celui d'un gestionnaire qui monte son propre réseau, plus léger que celui de l'AFI.
+
+- Deux cercles concentriques à **surface fixe** : 12 m pour les bois moyens et les gros bois, 7,5 m pour les petits bois ; précomptage à 12,5 cm ; perches de 7,5 à 12,5 cm comptées en deux qualités. L'angle fixe est écarté parce que le sous-étage méditerranéen fait oublier les arbres éloignés.
+- Par arbre : distance, azimut, essence, diamètre au centimètre, qualité, état sanitaire, élagage, marque de martelage. Hauteur des trois plus gros arbres par essence et par catégorie. Régénération sur une bande de 2 m de part et d'autre d'un transect de 24 m.
+- **Nombre de placettes** : √n = t × CV / Er, avec le coefficient de variation de la surface terrière. Table du mémoire : pour une erreur de 10 %, 11 placettes à CV 15 %, 18 à 20 %, 35 à 25-30 %, 47 à 30-35 %, 96 au-delà de 45 % ; pour 15 % d'erreur, 6, 10, 18, 21 et 43.
+- **Toutes les grandeurs ne se valent pas** : sur 26 placettes de pin d'Alep, l'erreur est de 9 % sur la surface terrière, 11 % sur le volume, 15 % sur la densité, mais 44 % sur la part des tiges de qualité A et B, 47 % sur la part de gros bois et 52 % sur la densité de perches. Les indicateurs de valeur et de structure demandent donc bien plus de placettes que le stock.
+- **Temps** : 30 à 35 minutes par placette à deux, 65 à 80 minutes seul ; une placette au protocole AFI, même simplifié, y est donnée à 1 h 30 à 2 h à deux.
+- **Remesure calée sur la coupe** : entre le martelage et l'exploitation, tous les 8 à 13 ans, au lieu d'une campagne tous les 5 ans. Les arbres morts sont relevés une fois, pour séparer mortalité et prélèvement.
+- Limite reconnue par l'auteure : l'emplacement des placettes est choisi sur le terrain selon des critères, et non tiré au sort, ce qui biaise l'échantillon.
+
+Conséquences pour ce brief : le modèle doit accepter un protocole à rayon fixe et un pas de remesure irrégulier ; l'erreur relative se donne par indicateur, pas par dispositif ; un indicateur dont l'erreur dépasse un seuil est affiché comme tel.
+
+**La résolution de Strasbourg (1990)** fonde le suivi européen de la santé des forêts sur deux niveaux de placettes permanentes : un réseau **systématique** sur une grille d'inventaire, qui seul permet des bilans régionaux et des statistiques, et un réseau de **surveillance intensive**, qui seul permet de relier la réaction des écosystèmes aux facteurs du milieu (peuplement, feuillage, végétation, sol, climat, dépôts). Elle pose trois principes repris ici : des méthodes harmonisées pour des données comparables, la priorité à la continuité des séries déjà commencées, et la dimension historique des fluctuations. Ces réseaux ne sont pas des protocoles à importer dans ce brief ; ils rappellent qu'une placette de gestionnaire (AFI, Alcina) décrit un peuplement choisi, alors qu'un réseau systématique décrit un territoire.
 
 ## 5. Les indicateurs
 
@@ -173,7 +246,7 @@ Tous conditionnels : `NA` et un statut `skipped_no_placettes` sans placette, `sk
 | Nom | Famille proposée | Protocole | Cycles | Calcul |
 |---|---|---|---|---|
 | Valeur de consommation | P | AFI ; PSDRF si qualité relevée | 1 | Σ volume × prix unitaire par essence, classe de diamètre de 5 cm et qualité, en €/ha. Grille par défaut proposée : `PUafi` (4.4 a) |
-| Valeur potentielle | P | AFI | 1 | Valeur actuelle augmentée des gains futurs attendus de chaque tige. **Formule non lue** : à prendre dans le protocole AFI, jamais à reconstituer |
+| Valeur potentielle | P | AFI | 1 | Gain annuel en valeur de chaque tige, capitalisé au taux d'actualisation : formule de `gf_Calculs()` en 4.5 e. Demande un accroissement sur le diamètre par essence et par classe. Taux d'actualisation à confirmer (3 % dans le code, 4 % dans un mémoire) |
 | Accroissement en valeur | P | AFI | 2 | Écart de valeur entre deux cycles, prélèvements réintégrés, en €/ha/an |
 | Temps de rotation du capital, en volume | P | les deux | 2 | Stock / accroissement courant annuel, en années |
 | Temps de rotation du capital, en valeur | P | AFI | 2 | Valeur de consommation / accroissement annuel en valeur, en années |
@@ -226,9 +299,10 @@ Vie du sol (vers de terre, collemboles, microbiologie), variabilité génétique
 4. **Catégories de grosseur.** Garder pour toute la plateforme les bornes retenues le 2026-11-30, ou suivre celles de la base AFI (PB 17,5 à 27,5 ; BM 27,5 à 47,5 ; GB 47,5 à 67,5 ; TGB au-delà), qui ne distinguent pas feuillus et résineux.
 5. **Nombre minimal de placettes** en dessous duquel un indicateur est refusé ou seulement signalé. Proposition : pas de nombre fixe, mais une erreur visée, le nombre se déduisant du coefficient de variation local à la manière de `CvIFN()` (4.4 d).
 6. **Relevé de terrain.** Groma relève des placettes à rayon fixe de 15 m. Faut-il lui ajouter un mode « angle fixe », le bois mort, les sous-placettes de régénération et les dendro-microhabitats, ou se limiter à importer des placettes relevées ailleurs ?
-7. **Accès aux données et au protocole AFI.** Demande à l'association : protocole complet, format de saisie, formule de la valeur potentielle, code de traitement des placettes s'il est diffusable, et un dispositif d'exemple utilisable en test. Les trois paquets lus ne les contiennent pas.
+7. **Accès aux données et au protocole AFI.** Le code de 2014 donne la structure des classeurs et la formule de la valeur potentielle (4.5). Restent à demander à l'association : le protocole de relevé en vigueur, la version actuelle du traitement si elle est diffusable, le taux d'actualisation retenu, le référentiel actuel des dendro-microhabitats, et un dispositif d'exemple utilisable en test. Le classeur d'exemple du dépôt `GF` est celui d'une forêt réelle : il ne se reprend pas dans les tests sans accord.
 8. **Seuils de capital par essence.** Qui les fournit, et sur quelle source.
-9. **Licence et droit d'usage.** PPtools et DataForet sont en `GPL-2`, nemeton en `GPL-3`. Trois voies : demander à Max Bruciamacchie et à l'AFI l'accord d'embarquer la mercuriale et de s'inspirer du code ; garder DataForet en `Suggests` sans rien copier ; ou n'utiliser que des prix fournis par l'utilisateur.
+9. **Licence et droit d'usage.** PPtools, DataForet et PermPSDRF sont en `GPL-2`, PermGF est sans licence, nemeton en `GPL-3`. Trois voies : demander à Max Bruciamacchie et à l'AFI l'accord d'embarquer la mercuriale et de s'inspirer du code ; garder DataForet en `Suggests` sans rien copier ; ou n'utiliser que des prix fournis par l'utilisateur.
+10. **Protocole décrit par ses paramètres.** Retenir le modèle de la feuille `Echantillonnage` de PermGF (4.5 a), qui couvre l'AFI, le PSDRF et les placettes à rayon fixe d'un gestionnaire ou de Groma avec un seul lecteur ?
 
 ## 9. Hors périmètre
 
