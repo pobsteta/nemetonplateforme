@@ -1366,3 +1366,15 @@
 - 2026-12-01 · Pascal · 134 · « Oui, fusionne » · fait : surculus #186 sortie du brouillon et fusionnée, commit de fusion db896c4bf, sur la tête 181f0d1. CI verte (`build-test`, `import sommieR`). Deux relectures, réserves reprises : 6ed9b77 (R1 à R3, attendu du test écrit à la main), puis 181f0d1. Ce dernier corrige la source des valeurs, que le `dev` avait attribuée à tort à sommieR 0.31.1 : l'orchestrateur a vérifié qu'elles ne sont que sur `main` de sommieR (dfac77e) · réponse déposée côté sommieR par l'issue sommieR#93 (aucun code, commentaire `R/registre6.R:176-181` à corriger) · reste non prouvé : l'inscription de `methode_pointage` au registre de sommieR.
 - 2026-12-01 · orchestrateur · release nemeton · nemeton #741 fusionnée : retour en cycle dev `2026.12.2.9000`, sur 1203d68, CI entière verte. La release `2026.12.2` est close, comme Pascal l'avait demandé (« Publie la release puis lance la 133 »).
 - 2026-12-01 · orchestrateur · 137 · fiche ouverte (suivi de la 135, accord de Pascal) et confiée au `dev` : code, format et cas communs de Ramulus alignés sur « 30 m retenu, aucun délai, mesure levée », avec un brief de recopie vers nemeton. Plafond : nemetonshiny #364 et Groma (136, hors plafond) sont en cours.
+- 2026-12-02, vers 1 h, heure de Paris · Pascal · décisions :
+  1. nemetonshiny #364 : « Oui, fusionne et publie ».
+  2. Groma, clôture : on garde `cloturee_le` et on la verrouille. Une modification efface la clôture, l'envoi refuse une placette de calibration non close, et nemeton exclut les non closes.
+  3. Groma, arbres limites : seuil + 3 cm et 0,5 m du bord, retenus.
+  4. Ramulus : tout aligner. Format, schéma partagé (dans le brief de recopie), écran Paramètres, référentiel GNSS et constantes renommées.
+
+  Fait :
+  - nemetonshiny #364 fusionnée (38344abb9), CI entière verte : mission 133 close.
+  - PR de release nemetonshiny `2026.12.1` (#365) ouverte : DESCRIPTION, NEWS (résumé du changement cassant), CITATION et CHANGELOG.
+  - Reprises confiées au `dev` : 136 (verrou de clôture, bornes des strates, perches, sous-échantillon affiché, rafraîchissement, brief nemeton avec recopie du schéma 1.8.0) et 137 (tous les « provisoire »).
+  - Groma #137 et Ramulus #28 : CI verte avant reprise. Groma compile désormais Kotlin et l'APK, alors que le code Compose n'avait encore jamais été compilé.
+  - Reste à Pascal pour Groma : `coupe_recente = oui` bloque-t-il la clôture, ou avertit-il seulement ?

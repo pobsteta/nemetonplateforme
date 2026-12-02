@@ -34,11 +34,11 @@ _Modèle de carte :_
 ## En cours
 - [137-ramulus-seuil-et-delai](missions/137-ramulus-seuil-et-delai.md) · ramulus · confiée au `dev` · depuis le cycle 19
 - [136-groma-placettes-calibration](missions/136-groma-placettes-calibration.md) · groma · confiée au `dev`, hors plafond sur décision de Pascal · depuis le cycle 19
-- [133-nemetonshiny-reprise-par-le-coeur](missions/133-nemetonshiny-reprise-par-le-coeur.md) · nemetonshiny · rendue (a51fcad), en relecture · depuis le cycle 19
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [133-nemetonshiny-reprise-par-le-coeur](missions/133-nemetonshiny-reprise-par-le-coeur.md) · nemetonshiny · PR #364 fusionnée (38344abb9) le 2026-12-02, release 2026.12.1 en cours (#365) · 1 aller-retour et un correctif de CI
 - [134-surculus-plants-aller](missions/134-surculus-plants-aller.md) · surculus · PR #186 fusionnée (db896c4bf) le 2026-12-01, réponse à sommieR (sommieR#93) · 2 allers-retours
 - [135-ramulus-deperis-retour](missions/135-ramulus-deperis-retour.md) · ramulus · PR #27 fusionnée (dc1caa623) le 2026-12-01 · 1 aller-retour
 - [132-nemeton-reconfort-reprise-possible](missions/132-nemeton-reconfort-reprise-possible.md) · nemeton · PR #739 fusionnée (b23a2b568) le 2026-12-01, release 2026.12.2 en cours (#740) · 3 allers-retours
