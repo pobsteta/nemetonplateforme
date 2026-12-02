@@ -28,8 +28,7 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [140-nemeton-reconfort-natif-masque](missions/140-nemeton-reconfort-natif-masque.md) · nemeton · depuis le cycle 21 · spec 074 étape 1 · attend la fusion de nemeton #729 ; référence IOTA² : zone 76 (Pascal, 2026-12-02)
-- [141-nemeton-reconfort-natif-bicubique](missions/141-nemeton-reconfort-natif-bicubique.md) · nemeton · depuis le cycle 21 · étape 2 · après la 140
+- [141-nemeton-reconfort-natif-bicubique](missions/141-nemeton-reconfort-natif-bicubique.md) · nemeton · depuis le cycle 21 · étape 2 · lancée le 2026-12-03
 - [142-nemeton-reconfort-natif-gap-filling](missions/142-nemeton-reconfort-natif-gap-filling.md) · nemeton · depuis le cycle 21 · étape 3 · après la 141 · **arrêt et compte rendu à Pascal si les quatre seuils ne sont pas tenus**
 - [143-nemeton-reconfort-natif-predicteur-rust](missions/143-nemeton-reconfort-natif-predicteur-rust.md) · nemeton · depuis le cycle 21 · étape 4 · après la 142 et ses seuils
 - [144-nemeton-reconfort-natif-moteur](missions/144-nemeton-reconfort-natif-moteur.md) · nemeton · depuis le cycle 21 · étape 5 · après la 143
@@ -42,6 +41,7 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [140-nemeton-reconfort-natif-masque](missions/140-nemeton-reconfort-natif-masque.md) · nemeton · PR #749 fusionnée (6d3c1ae) le 2026-12-03 · 1 aller-retour · zone 76 : 100 % de pixels identiques sur 263 dates (83 départageantes) · coût 1,97 $
 - [139-nemeton-inventaire-video-1-8-0](missions/139-nemeton-inventaire-video-1-8-0.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour · suites possibles : couche des perches (plus tard, Pascal), § 5 du brief Groma (nemetonshiny), 4 mineurs de relecture
 - [138-nemeton-recopie-cas-deperis](missions/138-nemeton-recopie-cas-deperis.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour
 - [137-ramulus-seuil-et-delai](missions/137-ramulus-seuil-et-delai.md) · ramulus · PR #28 fusionnée (da2bd67) le 2026-12-02 · 2 allers-retours · brief de recopie vers nemeton daté du SHA de fusion (PR #29, a54c0f4), à déposer par Pascal
