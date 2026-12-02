@@ -32,11 +32,11 @@ _Modèle de carte :_
 
 
 ## En cours
-- [142-nemeton-microclimat-modele](missions/142-nemeton-microclimat-modele.md) · nemeton · confiée au `dev` · depuis le cycle 22
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [142-nemeton-microclimat-modele](missions/142-nemeton-microclimat-modele.md) · nemeton · PR #746 fusionnée (0ec629e) le 2026-12-02 · 1 aller-retour (avertissement d'extrapolation, décision de Pascal) et un doublon de NAMESPACE corrigé · pas de release ; licence Figshare à lire par Pascal avant toute release
 - [141-nemetonshiny-campagne-calibration](missions/141-nemetonshiny-campagne-calibration.md) · nemetonshiny · PR #367 fusionnée (86429bd) le 2026-12-02 · 1 aller-retour (accents littéraux) · pas de release (cycle dev 2026.12.1.9001)
 - [140-nemeton-plan-calibration-lidar](missions/140-nemeton-plan-calibration-lidar.md) · nemeton · PR #744 fusionnée (7563409) le 2026-12-02, release 2026.12.3 (tag publié), cycle dev repris (#745) · 0 aller-retour · défauts 15 m et 10 par strate provisoires
 - [139-nemeton-inventaire-video-1-8-0](missions/139-nemeton-inventaire-video-1-8-0.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour · suites possibles : couche des perches (plus tard, Pascal), § 5 du brief Groma (nemetonshiny), 4 mineurs de relecture
