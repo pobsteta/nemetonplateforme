@@ -25,10 +25,16 @@
 
 Hors mission : le calcul des outils dans nemeton ; les notifications ntfy (l'ICD n'en envoie pas, non demandé) ; le déplacement des bandeaux (mission 146).
 
+## Acquis de la mission 146 (nemetonshiny #368 fusionnée le 2026-12-03)
+
+- Les bandeaux du Suivi sanitaire sont dans la barre latérale, dans un conteneur unique `div.monitoring-bandeaux-sidebar` (`R/mod_monitoring.R:341-351`), sous la carte « Suivi continu ». Placer chaque liste de zones **au-dessus** de ce conteneur, dans la partie de son onglet (`conditionalPanel` sur `input.mode`, comme les contrôles de chaque mode).
+- Au passage (mineurs de la 146) : corriger les commentaires d'emplacement périmés (« juste sous Base de suivi connectée / au-dessus des sous-onglets ») de `R/mod_monitoring_reconfort_map.R:76-79` et `:323-326`, `R/mod_monitoring.R:1277` et `:3714`, `R/utils_i18n.R:5756` ; retirer la règle `table` sans effet de `inst/app/www/css/custom.css:863-866` ; rendre robuste le sélecteur `contains(@class,'main')` de `test-mod_monitoring_bandeaux_sidebar.R:19`.
+- L'E2E `test-monitoring-smoke-e2e.R:35-39` est instable (`Sys.sleep(0.5)` fixe, déjà vu le 2026-11-28) : remplacer par `app$wait_for_value(input = "main_nav")` ; ne pas le confondre avec une régression.
+
 ## L'Homme
 
 `dev` (sonnet), worktree de nemetonshiny, relu par le `relecteur`, tests rejoués par l'orchestrateur (`preuve.sh`). Budget 4 $.
 
 ## Dépend de / rouge attendu jusqu'à
 
-Mission 146 fusionnée (même fichier `R/mod_monitoring.R`, même barre latérale).
+Mission 146 fusionnée (nemetonshiny #368, le 2026-12-03) : levé.

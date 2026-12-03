@@ -28,18 +28,18 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [147-nemetonshiny-suivi-liste-zones-par-onglet](missions/147-nemetonshiny-suivi-liste-zones-par-onglet.md) · nemetonshiny · depuis le 2026-12-03 · une liste de zones par onglet du Suivi sanitaire · après la 146
 - [144-nemeton-reconfort-natif-moteur](missions/144-nemeton-reconfort-natif-moteur.md) · nemeton · lancée le 2026-12-03 · étape 5 : moteur `natif` dans `run_reconfort_dieback()`
 - [145-nemeton-reconfort-natif-zone-76-rapport](missions/145-nemeton-reconfort-natif-zone-76-rapport.md) · nemeton · depuis le cycle 21 · étape 6 · seconde tuile-année (zone 63) · après la 144
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
-- [146-nemetonshiny-suivi-bandeaux-sidebar](missions/146-nemetonshiny-suivi-bandeaux-sidebar.md) · nemetonshiny · lancée le 2026-12-03 · bandeaux du Suivi sanitaire dans la barre latérale, sauf « Base de suivi connectée »
+- [147-nemetonshiny-suivi-liste-zones-par-onglet](missions/147-nemetonshiny-suivi-liste-zones-par-onglet.md) · nemetonshiny · lancée le 2026-12-03 · une liste de zones par onglet du Suivi sanitaire
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [146-nemetonshiny-suivi-bandeaux-sidebar](missions/146-nemetonshiny-suivi-bandeaux-sidebar.md) · nemetonshiny · PR #368 fusionnée le 2026-12-03 · seul « Base de suivi connectée » reste au-dessus des sous-onglets, 4 bandeaux dans la barre latérale
 - [143-nemeton-reconfort-natif-predicteur-rust](missions/143-nemeton-reconfort-natif-predicteur-rust.md) · nemeton · PR #752 fusionnée (7a498f2) le 2026-12-03 · prédicteur Rust = repli R = OTB à 100 % (16 400 px dont 6 400 réels zone 76) ; 163 s / M px en un fil · coût 1,40 $
 - [142-nemeton-reconfort-natif-gap-filling](missions/142-nemeton-reconfort-natif-gap-filling.md) · nemeton · PR #751 fusionnée (b658c99) le 2026-12-03 · 3 allers-retours · gap-filling = OTB à 100 % ; bogue du lecteur SharkRF de main (mission 095) corrigé, cache `sharkrf_v3_` ; défaut « sans conversion » : 100 % de classes identiques à IOTA² (1000 pixels, zone 76) · coût 5,48 $ (plafond relevé à 6 $ par Pascal)
 - [141-nemeton-reconfort-natif-bicubique](missions/141-nemeton-reconfort-natif-bicubique.md) · nemeton · PR #750 fusionnée (b691289) le 2026-12-03 · 1 aller-retour · `terra` cubic + troncature = `Superimpose bco` à 99,998 % hors bord de 3 pixels ; bord (1,2 %) différent · coût 1,71 $
