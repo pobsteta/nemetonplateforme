@@ -27,6 +27,16 @@ Règles communes (toutes les missions 140 à 145) :
 
 Hors mission : les étapes suivantes du § 8 (une mission chacune, dans l'ordre), nemetonshiny (brief de la phase A à écrire après la 144), les modèles `v3_early_may`, `v3_chestnut`, `v3_pine`.
 
+## Acquis de la mission 143 (relecture du 2026-12-03, nemeton #752 fusionnée en 7a498f259)
+
+- **Prédicteur Rust = repli R = `otbcli_ImageClassifier` à 100 %** (classes et votes, 16 400 pixels dont 6 400 réels de la zone 76). Égalités de votes départagées comme OTB (`max.col(, "first")`).
+- **Passer les caractéristiques en float32 avant `reconfort_sharkrf_predire()`** (aller-retour `writeBin(size = 4)` ou lecture FLT4S) : IOTA² et OTB classent en float32 ; en double, 0,01 % des pixels diffèrent d'un vote (classes identiques).
+- **Temps : 163 s par million de pixels en un seul fil.** Une tuile entière (~120 M px) ≈ 5 h : ne prédire que les pixels du masque forêt, paralléliser par blocs ; lire le modèle (20-35 s) une seule fois.
+- **Mémoire** : dominée par les blocs d'entrée (134 doubles par pixel, ~1 Ko) ; le prédicteur coûte peu. Dimensionner les blocs de lecture en conséquence.
+- **OTB comme référence** : le script `otbcli` du conda fait `source otbenv.profile` sous `/bin/sh` et échoue en silence. Poser `PATH=$E/bin:$PATH OTB_APPLICATION_PATH=$E/lib/otb/applications` (`E=~/miniforge3/envs/nemeton-reconfort`), sinon les tests OTB sautent (« OTB n'a pas pu lire le modèle »).
+- **À combler en tête de mission** : (m1) l'ADR 0003 veut un `cargo test` pour toute fonction Rust ; `src/rust/src/sharkrf.rs` n'a pas de bloc `#[cfg(test)]` : en ajouter un petit. (m2) `equivalence.md:482` attribue « ~1,1 Go » au modèle et à la sortie : le modèle compact pèse ~0,1 Go, la sortie 12 Mo, le pic de 3,77 Go vient du script de mesure (`runif` + `matrix`) : reformuler. (m3) `equivalence.md:473-475`, `PLAN.md:116` et NEWS disent la comparaison OTB « pas mesurée » : écrire le résultat (100 %) et sa cause (`OTB_APPLICATION_PATH`) ; le test `test-reconfort-sharkrf.R:163` (« prédicteur R = otbcli ») vise la voie Rust quand elle est compilée : le renommer.
+- Tests sur le vrai v3 : `NEMETON_TEST_V3_MODELE=<chemin du modèle v3>` ; ils tournent malgré `setup-hermetique.R`.
+
 ## L'Homme
 
 `dev` (sonnet), worktree de nemeton, relu par le `relecteur`, tests rejoués par l'orchestrateur (`preuve.sh`). Budget 4 $.
