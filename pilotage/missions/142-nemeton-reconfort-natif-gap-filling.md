@@ -19,6 +19,16 @@
 6. **Si un seul seuil n'est pas tenu : la mission s'arrête là.** Elle livre le code (derrière une fonction interne, non branché sur `run_reconfort_dieback()`) et le tableau ; l'orchestrateur en rend compte à Pascal et **aucune mission 143 ne part** sans sa décision (ADR 0004, spec 074 § 8).
 7. Tests `testthat` : chaque règle de bord sur une série construite à la main ; un test rouge sur `main`.
 
+Acquis des missions 140 et 141 (PR nemeton #749 et #750, fusionnées le 2026-12-03), à réutiliser :
+
+- **Isoler l'étape** : mesurer le gap-filling d'abord en partant des entrées d'IOTA² elles-mêmes, `*_FRE_STACK.tif` (bandes reprojetées par OTB, couches B4 = 3, B5 = 4, B6 = 5, B8A = 8, B11 = 9, B12 = 10, NoData -10000) et `*_BINARY_MASK.tif` de la référence, pour que l'écart mesuré soit celui du seul gap-filling ; puis de bout en bout avec les sorties natives des étapes 1 et 2.
+- **Conversion int16 : troncature vers 0** chez OTB (étape 2 : `round` donnait 49,4 % d'identité, `trunc` 99,998 %). La spec § 4 dit « arrondies » : ne pas trancher le texte ; mesurer les deux (troncature et arrondi) et dire laquelle reproduit IOTA².
+- **Bande de bord de 3 pixels** (1,2 % de la tuile) : l'étape 2 y diffère d'OTB. Pascal n'a pas encore dit si on l'accepte : donner chaque mesure du § 6 **deux fois**, tuile entière et hors bord de 3 pixels, sans conclure à sa place.
+- 89 dates avec données sur 263 ; certaines dates ont deux scènes dont une vide (ex. 20251013, A et B) : l'axe temporel doit les traiter sans doublon.
+- Fonctions internes existantes : `R/reconfort_natif_masque.R` (masque), `R/reconfort_natif_bandes.R` (bandes) ; mesures et rapport dans `specs/074-reconfort-moteur-natif/` (`mesures/`, `equivalence.md`).
+- `.claude/test-command` (niveau rapide) ne prend pas les tests `reconfort-natif` : lancer aussi `testthat::test_file()` sur chacun.
+- Les seuils se jugent sur l'échantillon de 1000 pixels **et** sont rapportés aussi en tuile entière si le temps le permet (pas de calcul de plus de 30 min sans le dire).
+
 Règles communes (toutes les missions 140 à 145) :
 
 - **Référence IOTA² : la zone 76** (tuile T31TFN, v3, 2026, 263 masques `*_BINARY_MASK.tif`, `final/Classif_Seed_0.tif`, `final/Final_Proba_map_masked2026.tif`) : `~/.cache/nemetonplateforme/reference-reconfort/zone76-2026-run20261202T184943/` (copie figée en lecture seule, le 2026-12-02, de la sortie IOTA² du projet `20261008_212542_uywc`, `cache/layers/reconfort_theia/output_zone_76/` ; run 20261202T184943, `status: completed`). Décision de Pascal du 2026-12-02 : la zone 63 de la spec (Couchey 2025) n'est plus sur la machine ; la zone 76 passe en première référence, la zone 63 en seconde tuile-année si elle est retrouvée ou relancée. La mission 140 amende le § 6 de la spec 074 dans ce sens. Lecture seule : ne jamais écrire dans ce dossier ni dans celui du projet.
