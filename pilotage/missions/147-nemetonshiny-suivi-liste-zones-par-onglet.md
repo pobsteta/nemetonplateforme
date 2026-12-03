@@ -31,6 +31,10 @@ Hors mission : le calcul des outils dans nemeton ; les notifications ntfy (l'ICD
 - Au passage (mineurs de la 146) : corriger les commentaires d'emplacement périmés (« juste sous Base de suivi connectée / au-dessus des sous-onglets ») de `R/mod_monitoring_reconfort_map.R:76-79` et `:323-326`, `R/mod_monitoring.R:1277` et `:3714`, `R/utils_i18n.R:5756` ; retirer la règle `table` sans effet de `inst/app/www/css/custom.css:863-866` ; rendre robuste le sélecteur `contains(@class,'main')` de `test-mod_monitoring_bandeaux_sidebar.R:19`.
 - L'E2E `test-monitoring-smoke-e2e.R:35-39` est instable (`Sys.sleep(0.5)` fixe, déjà vu le 2026-11-28) : remplacer par `app$wait_for_value(input = "main_nav")` ; ne pas le confondre avec une régression.
 
+## Règle de Pascal du 2026-12-03 (23 h 10)
+
+« FAST est censé être calculé sur la zone totale et affiché par masque le reste des zones » : le calcul FAST se fait toujours sur la zone `_tot` ; les zones feuillus, résineux et mixte ne sont que des **masques d'affichage** appliqués à ce calcul. La liste de l'onglet FAST choisit ce masque (affichage, et bornage du plan de validation) et ne déclenche ni ne change aucun calcul. Le comportement de repli existant sur `main` quand la zone `_tot` manque (`test-mod_monitoring_fast_ingest_tot.R`) ne change pas.
+
 ## L'Homme
 
 `dev` (sonnet), worktree de nemetonshiny, relu par le `relecteur`, tests rejoués par l'orchestrateur (`preuve.sh`). Budget 4 $.
