@@ -28,8 +28,7 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [141-nemeton-reconfort-natif-bicubique](missions/141-nemeton-reconfort-natif-bicubique.md) · nemeton · depuis le cycle 21 · étape 2 · lancée le 2026-12-03
-- [142-nemeton-reconfort-natif-gap-filling](missions/142-nemeton-reconfort-natif-gap-filling.md) · nemeton · depuis le cycle 21 · étape 3 · après la 141 · **arrêt et compte rendu à Pascal si les quatre seuils ne sont pas tenus**
+- [142-nemeton-reconfort-natif-gap-filling](missions/142-nemeton-reconfort-natif-gap-filling.md) · nemeton · depuis le cycle 21 · étape 3 · lancée le 2026-12-03 · **arrêt et compte rendu à Pascal si les quatre seuils ne sont pas tenus**
 - [143-nemeton-reconfort-natif-predicteur-rust](missions/143-nemeton-reconfort-natif-predicteur-rust.md) · nemeton · depuis le cycle 21 · étape 4 · après la 142 et ses seuils
 - [144-nemeton-reconfort-natif-moteur](missions/144-nemeton-reconfort-natif-moteur.md) · nemeton · depuis le cycle 21 · étape 5 · après la 143
 - [145-nemeton-reconfort-natif-zone-76-rapport](missions/145-nemeton-reconfort-natif-zone-76-rapport.md) · nemeton · depuis le cycle 21 · étape 6 · seconde tuile-année (zone 63) · après la 144
@@ -41,6 +40,7 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [141-nemeton-reconfort-natif-bicubique](missions/141-nemeton-reconfort-natif-bicubique.md) · nemeton · PR #750 fusionnée (b691289) le 2026-12-03 · 1 aller-retour · `terra` cubic + troncature = `Superimpose bco` à 99,998 % hors bord de 3 pixels ; bord (1,2 %) différent · coût 1,71 $
 - [140-nemeton-reconfort-natif-masque](missions/140-nemeton-reconfort-natif-masque.md) · nemeton · PR #749 fusionnée (6d3c1ae) le 2026-12-03 · 1 aller-retour · zone 76 : 100 % de pixels identiques sur 263 dates (83 départageantes) · coût 1,97 $
 - [139-nemeton-inventaire-video-1-8-0](missions/139-nemeton-inventaire-video-1-8-0.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour · suites possibles : couche des perches (plus tard, Pascal), § 5 du brief Groma (nemetonshiny), 4 mineurs de relecture
 - [138-nemeton-recopie-cas-deperis](missions/138-nemeton-recopie-cas-deperis.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour
