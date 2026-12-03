@@ -37,6 +37,13 @@ Hors mission : les étapes suivantes du § 8 (une mission chacune, dans l'ordre)
 - **À combler en tête de mission** : (m1) l'ADR 0003 veut un `cargo test` pour toute fonction Rust ; `src/rust/src/sharkrf.rs` n'a pas de bloc `#[cfg(test)]` : en ajouter un petit. (m2) `equivalence.md:482` attribue « ~1,1 Go » au modèle et à la sortie : le modèle compact pèse ~0,1 Go, la sortie 12 Mo, le pic de 3,77 Go vient du script de mesure (`runif` + `matrix`) : reformuler. (m3) `equivalence.md:473-475`, `PLAN.md:116` et NEWS disent la comparaison OTB « pas mesurée » : écrire le résultat (100 %) et sa cause (`OTB_APPLICATION_PATH`) ; le test `test-reconfort-sharkrf.R:163` (« prédicteur R = otbcli ») vise la voie Rust quand elle est compilée : le renommer.
 - Tests sur le vrai v3 : `NEMETON_TEST_V3_MODELE=<chemin du modèle v3>` ; ils tournent malgré `setup-hermetique.R`.
 
+## Décisions de Pascal du 2026-12-03 (troisième reprise)
+
+- **Plusieurs tuiles en natif** (« b », contre « une seule tuile par run ») : chaque tuile MGRS est calculée sur sa propre grille (B2 de sa première date), puis la carte de la zone est assemblée, comme IOTA². Retirer l'erreur « une seule tuile ».
+- **Diagnostic pixel en natif** (« a ») : écrire le bundle de caractéristiques par pixel attendu par l'application (même format que la voie IOTA², `features_bundle`), pour que le diagnostic pixel marche en natif.
+- **Plafond de la mission porté à 7 $** (« a »).
+- Toujours ouvert : la carte brute à 0 hors du masque (IOTA² couvre toute l'image).
+
 ## L'Homme
 
 `dev` (sonnet), worktree de nemeton, relu par le `relecteur`, tests rejoués par l'orchestrateur (`preuve.sh`). Budget 4 $.
