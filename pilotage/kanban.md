@@ -34,11 +34,11 @@ _Modèle de carte :_
 
 
 ## En cours
-- [147-nemetonshiny-suivi-liste-zones-par-onglet](missions/147-nemetonshiny-suivi-liste-zones-par-onglet.md) · nemetonshiny · lancée le 2026-12-03 · une liste de zones par onglet du Suivi sanitaire
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [147-nemetonshiny-suivi-liste-zones-par-onglet](missions/147-nemetonshiny-suivi-liste-zones-par-onglet.md) · nemetonshiny · PR #369 fusionnée le 2026-12-04 · une liste de zones par onglet ; règle FAST de Pascal tenue (calcul sur `_tot`, strates en masques d'affichage) · coût 1,68 $
 - [146-nemetonshiny-suivi-bandeaux-sidebar](missions/146-nemetonshiny-suivi-bandeaux-sidebar.md) · nemetonshiny · PR #368 fusionnée le 2026-12-03 · seul « Base de suivi connectée » reste au-dessus des sous-onglets, 4 bandeaux dans la barre latérale
 - [143-nemeton-reconfort-natif-predicteur-rust](missions/143-nemeton-reconfort-natif-predicteur-rust.md) · nemeton · PR #752 fusionnée (7a498f2) le 2026-12-03 · prédicteur Rust = repli R = OTB à 100 % (16 400 px dont 6 400 réels zone 76) ; 163 s / M px en un fil · coût 1,40 $
 - [142-nemeton-reconfort-natif-gap-filling](missions/142-nemeton-reconfort-natif-gap-filling.md) · nemeton · PR #751 fusionnée (b658c99) le 2026-12-03 · 3 allers-retours · gap-filling = OTB à 100 % ; bogue du lecteur SharkRF de main (mission 095) corrigé, cache `sharkrf_v3_` ; défaut « sans conversion » : 100 % de classes identiques à IOTA² (1000 pixels, zone 76) · coût 5,48 $ (plafond relevé à 6 $ par Pascal)
