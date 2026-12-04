@@ -28,12 +28,12 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [148-nemeton-reconfort-natif-suite-tuiles](missions/148-nemeton-reconfort-natif-suite-tuiles.md) · nemeton · depuis le 2026-12-04 · assemblage multi-tuiles fidèle à IOTA², résultats de la zone 76 dans equivalence.md
 - [145-nemeton-reconfort-natif-zone-76-rapport](missions/145-nemeton-reconfort-natif-zone-76-rapport.md) · nemeton · depuis le cycle 21 · étape 6 · seconde tuile-année (zone 63) · après la 144
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
+- [148-nemeton-reconfort-natif-suite-tuiles](missions/148-nemeton-reconfort-natif-suite-tuiles.md) · nemeton · depuis le 2026-12-04 · lancée le 2026-12-04 · assemblage multi-tuiles fidèle à IOTA², résultats de la zone 76 dans equivalence.md ; carte brute comme IOTA²
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 

@@ -1,6 +1,6 @@
 # Mission 148 — nemeton-reconfort-natif-suite-tuiles
 
-> Ouverte le 2026-12-04 par l'orchestrateur avec les mineurs des relectures de la mission 144 (nemeton #753, fusionnée en 0732571d5). Dépôt : `nemeton`. Spec 074.
+> Ouverte le 2026-12-04 par l'orchestrateur avec les mineurs des relectures de la mission 144 (nemeton #753, fusionnée en 0732571d5). Dépôt : `nemeton`. Spec 074. Lancée le 2026-12-04 sur l'accord de Pascal (« ok continue »), avec le point 8 ajouté sur sa décision.
 
 ## Mission
 
@@ -17,8 +17,9 @@
 5. **Emprise** : noter et, si simple, traiter l'union des empreintes des dates (`iota2/sensors/sentinel2.py:618`) au lieu du rectangle de la grille (AOI au bord d'une orbite).
 6. **Résultats de la carte complète** (commentaire de l'orchestrateur sur nemeton #753) dans `equivalence.md`, étape 5 : 525 032 pixels, 263 scènes, classe identique 99,94 %, votes 0,21, parts −0,005 / +0,001 / −0,006 point, 326 vides d'un seul côté, 3,4 Go, 18 min ; et la mesure précédente (0,514 point, 4 441 pixels du cadre).
 7. Mineurs : caractère non ASCII `R/reconfort_natif_assembler.R:51`.
+8. **Carte brute comme IOTA²** (décision de Pascal du 2026-12-04, « comme IOTA2 ») : le natif classe toute l'image, dans le masque commun des dates, comme IOTA², au lieu de laisser 0 hors du masque OSO (`R/reconfort_pipeline.R:1343`, `masque_path = if (do_mask) mask_path else NULL`). Le masque OSO s'applique ensuite par la même étape que la voie iota2 (phase 7, « IOTA2 x2 + mask + score »), pour les deux moteurs. Tests : carte brute non nulle hors masque OSO, sorties masquées identiques entre les deux voies sur un jeu synthétique. Mesure : relancer `specs/074-reconfort-moteur-natif/mesures/etape5_carte.R` sur la zone 76 (après la relecture, par l'orchestrateur) en comparant toute l'image d'IOTA², pas seulement le masque OSO ; noter le temps et le pic mémoire face à la cible de 4 Go, et le dire dans `equivalence.md`.
 
-Hors mission : la carte brute à 0 hors masque (question ouverte pour Pascal), le basculement du défaut vers `natif`.
+Hors mission : le basculement du défaut vers `natif`.
 
 ## L'Homme
 
