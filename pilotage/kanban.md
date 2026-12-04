@@ -28,7 +28,7 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [144-nemeton-reconfort-natif-moteur](missions/144-nemeton-reconfort-natif-moteur.md) · nemeton · lancée le 2026-12-03 · étape 5 : moteur `natif` dans `run_reconfort_dieback()`
+- [148-nemeton-reconfort-natif-suite-tuiles](missions/148-nemeton-reconfort-natif-suite-tuiles.md) · nemeton · depuis le 2026-12-04 · assemblage multi-tuiles fidèle à IOTA², résultats de la zone 76 dans equivalence.md
 - [145-nemeton-reconfort-natif-zone-76-rapport](missions/145-nemeton-reconfort-natif-zone-76-rapport.md) · nemeton · depuis le cycle 21 · étape 6 · seconde tuile-année (zone 63) · après la 144
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
@@ -38,6 +38,7 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [144-nemeton-reconfort-natif-moteur](missions/144-nemeton-reconfort-natif-moteur.md) · nemeton · PR #753 fusionnée (0732571) le 2026-12-04 · moteur `natif` dans `run_reconfort_dieback()`, plusieurs tuiles, diagnostic pixel ; carte complète zone 76 : 99,94 %, votes 0,21, parts ≤ 0,006 pt, 3,4 Go · 5 passes · coût 6,26 $ (plafond 7 $)
 - [147-nemetonshiny-suivi-liste-zones-par-onglet](missions/147-nemetonshiny-suivi-liste-zones-par-onglet.md) · nemetonshiny · PR #369 fusionnée le 2026-12-04 · une liste de zones par onglet ; règle FAST de Pascal tenue (calcul sur `_tot`, strates en masques d'affichage) · coût 1,68 $
 - [146-nemetonshiny-suivi-bandeaux-sidebar](missions/146-nemetonshiny-suivi-bandeaux-sidebar.md) · nemetonshiny · PR #368 fusionnée le 2026-12-03 · seul « Base de suivi connectée » reste au-dessus des sous-onglets, 4 bandeaux dans la barre latérale
 - [143-nemeton-reconfort-natif-predicteur-rust](missions/143-nemeton-reconfort-natif-predicteur-rust.md) · nemeton · PR #752 fusionnée (7a498f2) le 2026-12-03 · prédicteur Rust = repli R = OTB à 100 % (16 400 px dont 6 400 réels zone 76) ; 163 s / M px en un fil · coût 1,40 $
