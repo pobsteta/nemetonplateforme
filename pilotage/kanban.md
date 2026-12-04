@@ -28,6 +28,9 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- [157-nemeton-reconfort-natif-par-defaut](missions/157-nemeton-reconfort-natif-par-defaut.md) · nemeton · planifiée le 2026-12-04 · natif par défaut de RECONFORT (décision de Pascal) · après la 145
+- [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · planifiée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
+- [159-nemetonshiny-reconfort-natif-par-defaut](missions/159-nemetonshiny-reconfort-natif-par-defaut.md) · nemetonshiny · planifiée le 2026-12-04 · onglet RECONFORT avec le natif par défaut · après la 157
 - [156-nemeton-fordead-natif-equivalence-jura](missions/156-nemeton-fordead-natif-equivalence-jura.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 6, bascule si critère tenu · après la 155
 - [155-nemeton-fordead-natif-moteur-pipeline](missions/155-nemeton-fordead-natif-moteur-pipeline.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 5 · après la 154
 - [154-nemeton-fordead-natif-classes-sorties](missions/154-nemeton-fordead-natif-classes-sorties.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 4 · après la 153
