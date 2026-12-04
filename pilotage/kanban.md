@@ -34,11 +34,11 @@ _Modèle de carte :_
 - [156-nemeton-fordead-natif-equivalence-jura](missions/156-nemeton-fordead-natif-equivalence-jura.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 6, bascule si critère tenu · après la 155
 - [155-nemeton-fordead-natif-moteur-pipeline](missions/155-nemeton-fordead-natif-moteur-pipeline.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 5 · après la 154
 - [154-nemeton-fordead-natif-classes-sorties](missions/154-nemeton-fordead-natif-classes-sorties.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 4 · après la 153
-- [153-nemeton-fordead-natif-noyau](missions/153-nemeton-fordead-natif-noyau.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 3, arrêt si seuils non tenus · après la 152
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
+- [153-nemeton-fordead-natif-noyau](missions/153-nemeton-fordead-natif-noyau.md) · nemeton · lancée le 2026-12-04 · spec 075 étape 3, arrêt si seuils non tenus · après la 152
 - [145-nemeton-reconfort-natif-zone-76-rapport](missions/145-nemeton-reconfort-natif-zone-76-rapport.md) · nemeton · depuis le cycle 21 · étape 6 · seconde tuile-année : Marsannay zone 67, 2025 · lancée le 2026-12-04
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
