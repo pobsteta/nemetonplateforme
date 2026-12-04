@@ -33,6 +33,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- [149-nemeton-reconfort-natif-cible-memoire](missions/149-nemeton-reconfort-natif-cible-memoire.md) · nemeton · lancée le 2026-12-04 · cible mémoire du natif à 5 Go, mesure de toute l'image dans equivalence.md
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
