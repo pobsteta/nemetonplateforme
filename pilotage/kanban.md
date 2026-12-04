@@ -28,7 +28,6 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [157-nemeton-reconfort-natif-par-defaut](missions/157-nemeton-reconfort-natif-par-defaut.md) · nemeton · planifiée le 2026-12-04 · natif par défaut de RECONFORT (décision de Pascal) · après la 145
 - [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · planifiée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
 - [159-nemetonshiny-reconfort-natif-par-defaut](missions/159-nemetonshiny-reconfort-natif-par-defaut.md) · nemetonshiny · planifiée le 2026-12-04 · onglet RECONFORT avec le natif par défaut · après la 157
 - [156-nemeton-fordead-natif-equivalence-jura](missions/156-nemeton-fordead-natif-equivalence-jura.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 6, bascule si critère tenu · après la 155
@@ -38,12 +37,13 @@ _Modèle de carte :_
 
 
 ## En cours
+- [157-nemeton-reconfort-natif-par-defaut](missions/157-nemeton-reconfort-natif-par-defaut.md) · nemeton · lancée le 2026-12-04 · natif par défaut de RECONFORT (décision de Pascal) · après la 145
 - [153-nemeton-fordead-natif-noyau](missions/153-nemeton-fordead-natif-noyau.md) · nemeton · lancée le 2026-12-04 · spec 075 étape 3, arrêt si seuils non tenus · après la 152
-- [145-nemeton-reconfort-natif-zone-76-rapport](missions/145-nemeton-reconfort-natif-zone-76-rapport.md) · nemeton · depuis le cycle 21 · étape 6 · seconde tuile-année : Marsannay zone 67, 2025 · lancée le 2026-12-04
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [145-nemeton-reconfort-natif-zone-76-rapport](missions/145-nemeton-reconfort-natif-zone-76-rapport.md) · nemeton · depuis le cycle 21 · étape 6 · seconde tuile-année : Marsannay zone 67, 2025 · lancée le 2026-12-04 · fusionnée le 2026-12-04 (nemeton #758)
 - [152-nemeton-fordead-natif-crswir-masques](missions/152-nemeton-fordead-natif-crswir-masques.md) · nemeton · lancée le 2026-12-04 · spec 075 étape 2 · après la 151 · fusionnée le 2026-12-04 (nemeton #759)
 - [151-nemeton-fordead-natif-reference-lecture](missions/151-nemeton-fordead-natif-reference-lecture.md) · nemeton · lancée le 2026-12-04 · spec 075 étapes 0-1 : référence du Jura décrite, lecture native des bandes · fusionnée le 2026-12-04 (nemeton #757)
 - [150-nemeton-fordead-natif-spec](missions/150-nemeton-fordead-natif-spec.md) · nemeton · lancée le 2026-12-04 · spec 075 du portage natif de FORDEAD (R + Rust), à valider par Pascal · spec validée par Pascal le 2026-12-04 · fusionnée (nemeton #756) avec l'ADR 0005
