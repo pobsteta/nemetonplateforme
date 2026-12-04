@@ -32,11 +32,11 @@ _Modèle de carte :_
 - [159-nemetonshiny-reconfort-natif-par-defaut](missions/159-nemetonshiny-reconfort-natif-par-defaut.md) · nemetonshiny · planifiée le 2026-12-04 · onglet RECONFORT avec le natif par défaut · après la 157
 - [156-nemeton-fordead-natif-equivalence-jura](missions/156-nemeton-fordead-natif-equivalence-jura.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 6, bascule si critère tenu · après la 155
 - [155-nemeton-fordead-natif-moteur-pipeline](missions/155-nemeton-fordead-natif-moteur-pipeline.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 5 · après la 154
-- [154-nemeton-fordead-natif-classes-sorties](missions/154-nemeton-fordead-natif-classes-sorties.md) · nemeton · planifiée le 2026-12-04 · spec 075 étape 4 · après la 153
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
+- [154-nemeton-fordead-natif-classes-sorties](missions/154-nemeton-fordead-natif-classes-sorties.md) · nemeton · lancée le 2026-12-04 · spec 075 étape 4 · après la 153
 - [157-nemeton-reconfort-natif-par-defaut](missions/157-nemeton-reconfort-natif-par-defaut.md) · nemeton · lancée le 2026-12-04 · natif par défaut de RECONFORT (décision de Pascal) · après la 145
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
