@@ -33,6 +33,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- [150-nemeton-fordead-natif-spec](missions/150-nemeton-fordead-natif-spec.md) · nemeton · lancée le 2026-12-04 · spec 075 du portage natif de FORDEAD (R + Rust), à valider par Pascal
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
