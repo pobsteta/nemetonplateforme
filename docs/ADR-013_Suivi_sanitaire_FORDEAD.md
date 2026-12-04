@@ -166,6 +166,8 @@ R5 retourne **NA** quand l'UGF :
 **Contre** : maintenance lourde, divergence inévitable du upstream, redéveloppement de xarray/dask en R.
 **Verdict** : rejeté (rapport coût/bénéfice catastrophique).
 
+> **Amendée le 2026-12-04 par l'ADR 0005** (`docs/adr/0005-fordead-moteur-natif.md`, décision de Pascal) : un portage du seul cœur par pixel de fordead 2.1.1 (Rust, repli R pur), lecture en R par blocs, sans redéveloppement de xarray/dask, affiché « portage de FORDEAD 2.1.1 » ; la validation ONF/DSF reste rattachée au moteur Python jusqu'à l'équivalence prouvée sur une zone de validité.
+
 ---
 
 ## Mise à jour à prévoir dans la documentation projet
