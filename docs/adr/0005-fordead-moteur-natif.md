@@ -14,8 +14,8 @@
 ## Contexte
 
 - FORDEAD tourne aujourd'hui en Python (fordead 2.1.1 de l'INRAE, `simplestac`, dask) dans l'interpréteur embarqué du processus R, via reticulate et un virtualenv d'environ 117 paquets ; deux OOM ont conduit à `run_memory_capped()` (NEWS 0.157.0).
-- L'étude `docs/etudes/2026-11-24-fordead-rust.md` mesurait le calcul utile à environ 1 % du temps de FORDEAD (3,1 s contre 234 s sur Couchey, 156 000 px, 187 dates), le reste partant dans dask et les écritures date par date. Elle recommandait de garder Python en l'allégeant (option c) et de ne rouvrir le Rust qu'au-delà de 10 000 ha ou de 30 min de calcul.
-- Mesure à l'échelle (Jura, tuile 31TGM, 470 596 px, 110 dates ; fichiers dans `~/.cache/nemetonplateforme/reference-fordead/jura-31TGM-686-etude-ser/`) : fordead 237 s, 1,5 Go ; avec les seules couches utiles, 264 s et 2,8 Go : alléger Python n'accélère pas. Extrapolé linéairement (non mesuré) à 1 Mha : environ 14 h pour fordead, de l'ordre de 20 min pour un calcul en flux sur un cœur.
+- L'étude `docs/etudes/2026-11-24-fordead-rust.md` mesurait le calcul utile à environ 1 % du temps de FORDEAD (3,1 s contre 234 s sur Couchey, 156 000 px, 187 dates), le reste partant dans dask et les écritures date par date. Elle recommandait de garder Python en l'allégeant (option c) et de ne rouvrir le Rust que sur une zone d'au moins 10 000 ha où le calcul dépasserait 30 min après (c), ou si les OOM revenaient (étude l. 370-371).
+- Mesure à l'échelle (Jura, tuile 31TGM, 470 596 px, 110 dates ; fichiers dans `~/.cache/nemetonplateforme/reference-fordead/jura-31TGM-686-etude-ser/`) : fordead écrivant toutes les couches : fit + predict 234 s, durée totale 243 s, pic 1,5 Go ; avec les seules couches utiles : 252 s, 264 s et 2,8 Go. Alléger Python n'accélère pas. Extrapolations linéaires, non mesurées, pour 1 Mha et 110 dates : environ 14 h pour fordead (0,5 ms par pixel) ; de l'ordre de 20 min pour le calcul nu en numpy sur un cœur (micro-banc de l'étude, § 2.3 : 3,1 s pour 155 916 px).
 - Depuis l'étude : `nemeton` a un crate Rust (`src/rust/`, ADR 0003) et un moteur natif RECONFORT (ADR 0004, spec 074) ; la lecture fenêtrée des bandes est livrée (PR nemeton #692, release 2026.11.45).
 
 ## Options
@@ -24,10 +24,10 @@
 |---|---|---|---|
 | a | tout FORDEAD en Rust, lecture comprise (crate gdal) | une seule pile | environ 3 fois le code de (b) ; libgdal liée côté Rust ; rien de plus gagné : la lecture passe par GDAL dans les deux cas |
 | **b** | **cœur par pixel en Rust, lecture et rééchantillonnage en R par blocs** | **le plus efficace sur grandes surfaces ; mémoire bornée ; chaîne Rust déjà en place** | **fidélité du rééchantillonnage à prouver (piège 4) ; validation ONF/DSF non héritée d'office** |
-| c | garder Python, l'alléger | aucune réécriture | mesuré sans gain de temps (264 s contre 237 s) ; mémoire en hausse |
+| c | garder Python, l'alléger | aucune réécriture | mesuré sans gain de temps (252 s contre 234 s en fit + predict) ; mémoire en hausse |
 | d | ne rien faire | aucun coût | ne passe pas à l'échelle (environ 14 h par Mha, extrapolé) |
 
-**Retenue : b** (Pascal, 2026-12-04 : « Je retiens ce qu'il y a de plus efficace »). Elle s'écarte de la recommandation de l'étude : c'est une décision de valeur de Pascal, prise sur la mesure à l'échelle.
+**Retenue : b** (Pascal, 2026-12-04 : « Je retiens ce qu'il y a de plus efficace »). Elle s'écarte de la recommandation de l'étude, et aucune de ses conditions de réouverture n'est établie par une mesure : c'est une décision de valeur de Pascal (portage demandé le 2026-12-02, périmètre choisi le 2026-12-04).
 
 ## Critère d'équivalence (tranché par Pascal le 2026-12-04)
 
@@ -52,7 +52,7 @@ Trois niveaux de preuve : une zone synthétique en test unitaire (un cas par pi�
 
 | Lettre | Question | Réponse (une ligne) | Ce que ça coûte | Prêts à payer ? |
 |---|---|---|---|---|
-| **F**rugale | La plus simple qui tienne ? | b réutilise le crate Rust et la lecture par blocs du natif RECONFORT ; seul le cœur fordead est nouveau | 6 à 9 jours estimés par la spec (l'étude disait « des semaines ») | Pascal, 2026-12-04 : oui (choix de b) |
+| **F**rugale | La plus simple qui tienne ? | b réutilise le crate Rust et la structure par blocs du natif RECONFORT (pas sa lecture bicubique) ; le cœur fordead et sa lecture sont nouveaux | 6 à 9 jours estimés par la spec (l'étude disait « des semaines ») | Pascal, 2026-12-04 : oui (choix de b) |
 | **R**esponsable | Qui fait quoi ? | `nemeton` porte le moteur ; l'INRAE garde la méthode ; la plateforme garde l'ADR | un fork à suivre | idem |
 | **A**nticiper | Et si l'imprévu arrive ? | critère non tenu → retour à Pascal ; `moteur = "python"` reste disponible | — | idem |
 | **N**ovateur | Toutes les idées écoutées ? | a, b, c, d | — | — |
@@ -63,11 +63,12 @@ Trois niveaux de preuve : une zone synthétique en test unitaire (un cas par pi�
 
 - `run_fordead_dieback()` gagne `moteur = c("python", "natif")`.
 - Bascule (Pascal, 2026-12-04, « B ») : le natif devient le défaut **dès** que le critère est tenu, sans période en option ni nouvelle décision ; `"python"` reste disponible ; le retrait de Python et du virtualenv (phase C) reste une décision de Pascal.
-- ADR-013 : l'option D est amendée par cette ADR (portage du cœur, pas de redéveloppement de xarray/dask : les motifs du rejet ne tiennent plus pour b).
+- ADR-013 : l'option D est amendée par cette ADR. Des trois motifs du rejet, seul le redéveloppement de xarray/dask tombe pour b ; la maintenance lourde et la divergence avec l'amont subsistent et sont acceptées par Pascal (valeurs sacrifiées).
 
 ## Valeurs sacrifiées
 
 - **La référence externe éprouvée** (fordead, validé par l'ONF/DSF) au profit d'une pile maîtrisée : le natif n'est qu'un portage, fidèle sur les zones mesurées.
+- **Une maintenance et une divergence possibles** avec fordead amont, motifs du rejet de l'option D de l'ADR-013 qui subsistent.
 - **Condition de révision :** rouvrir si fordead amont change de méthode (au-delà de 2.1.1), ou si le critère ne tient pas sur la zone du Jura.
 
 ## Sources
