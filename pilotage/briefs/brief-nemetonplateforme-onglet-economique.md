@@ -6,13 +6,45 @@
 * **Type** : `feat:`.
 * **Date** : 2026-12-04.
 * **Demande de Pascal** : « Peux-tu me faire un onglet supplémentaire économique, dont il faudra trouver le nom, et créer un brief pour nemetonplateforme qui présentent toutes ces approches ? », puis « Mets les sur le dépôt nemetonplateforme » (2026-12-04).
-* **Statut** : proposition de Claude, non validée. Le nom, le périmètre et les valeurs par défaut reviennent à Pascal (section 11).
+* **Statut** : proposition de Claude, non validée. Révisée le 2026-12-04 après lecture des dépôts (section 0). Le nom, le périmètre et les valeurs par défaut reviennent à Pascal (section 11).
+
+## 0. Ce qui existe déjà (lecture du 2026-12-04)
+
+La première version de ce brief ignorait l'existant. Lecture faite le 2026-12-04 sur `nemeton` 2026.12.3.9000 (dd6fd15), `nemetonshiny` 2026.12.1.9003 (7f182b9) et `sommieR` 2026.11.2.9000 (dfac77e) : **l'indicateur P4 « rendement net du risque » (spec 072 de `nemeton`) couvre déjà le cœur de ce brief.**
+
+| Notion de ce brief | Déjà en place | Où |
+|---|---|---|
+| Valeur de consommation Vc | `p4_capital` (€/ha), selon le NDP | `nemeton` spec 072 § 4, `indicateur_p4_rendement_net()` |
+| Accroissement en valeur δ | `p4_gain_valeur` (€/ha/an), passages de catégorie compris à NDP 3 | idem |
+| Taux de fonctionnement δ / Vc | `p4_rendement_brut` | spec 072 § 2 |
+| Risque λ (1 − s) | `p4_pertes_attendues` = somme des `p_max × (1 − Ri_norm / 100) × part_perdue` | spec 072 § 2, `p4_parametres.yml` |
+| Règle δ / Vc > r + λ (1 − s) | `p4_ecart` et `p4_decision` (capitaliser, équilibre, récolter, surveiller) | spec 072 § 2 |
+| Taux r | `taux_exige` par vocation de l'UGF, et non un taux du propriétaire | `p4_parametres.yml` |
+| Capital exposé, part du capital à récolter | `pertes_attendues_eur_an`, `part_capital_ecart_negatif` | `p4_synthese_foret()` |
+| Sinistre majeur, concentration, plafond d'exposition | risque de ruine, rendement géométrique | spec 072 § 7 bis, `p4_ruine_foret()` |
+| Arbitrage entre objectifs | front de Pareto P4 contre trois familles | spec 072 § 8 |
+| Grille de prix | `p4_prix_reference()` : France Bois Forêt (privé), ONF par classe de diamètre (public) ; jamais appliquée par défaut | `nemeton/R/p4_prix_reference.R` |
+| Affichage | panneau P4 dans la famille P, la synthèse et l'export ; plan d'actions P4 | `nemetonshiny` : `mod_p4.R`, `mod_p4_plan.R`, `service_p4.R` |
+| Recettes et dépenses | registre 7, `sommier_bilan_financier()`, budget prévisionnel | `sommieR/R/comptabilite.R` |
+| Références | Faustmann, Reed (1984), Hartman (1976), citées en entier | spec 072 § 14 |
+
+Ce qui reste réellement nouveau :
+
+1. **Le bilan complet** : recettes − dépenses (déjà dans `sommieR`) + évolution du capital entre deux inventaires (capital déjà dans P4). Aucun lien n'existe aujourd'hui entre `sommier_bilan_financier()` et P4. C'est le manque principal, et il traverse `sommieR`, `nemeton` et `nemetonshiny`.
+2. **La décomposition de δ** en part prix et part volume (formule de la section 3) : non trouvée dans le code de P4.
+3. **La diversification du capital par essence** et la part de capital en essences vulnérables : P4 mesure la concentration par UGF, pas par essence.
+4. **Les scénarios** : coefficient climatique sur la croissance, test de crise prix et sinistre, simulation, tableau de regret. La spec 072 les met hors périmètre de sa version 1 et pose la simulation en question ouverte n° 9.
+5. **Le bilan élargi** aux autres capitaux.
+6. **Les sinistres constatés** dans le sommier, pour caler `p_max` et `part_perdue` (question ouverte n° 1 de la spec 072).
+7. **Un onglet à part** : P4 s'affiche aujourd'hui dans la famille P et la synthèse. La question n'est donc plus seulement le nom, mais l'utilité d'un onglet distinct.
+
+Les sections 3 à 10 ci-dessous sont gardées comme exposé des approches ; là où elles recoupent la spec 072, c'est la spec 072 qui fait foi.
 
 ## 1. Besoin
 
-La plateforme doit recevoir un onglet économique qui transforme l'inventaire et le sommier en trois lectures : la valeur du capital sur pied, la valeur qu'il produit chaque année, et ce que le risque climatique lui retire.
+Donner à la plateforme une lecture économique complète d'une gestion : la valeur du capital sur pied, la valeur qu'il produit chaque année, ce que le risque climatique lui retire, et le bilan de la période.
 
-Aujourd'hui, les indicateurs Nemeton décrivent le capital en nature (P1 volume, P2 productivité de la station, P3 qualité, E1 bois-énergie), sur une échelle de 0 à 100. Ils ne donnent ni euros ni flux. Le bilan d'une gestion (recettes, dépenses, évolution du capital) reste donc invisible.
+P4 fournit déjà les trois premières lectures, en taux et par UGF. Il manque le bilan, qui demande de rapprocher les flux du sommier et l'évolution du capital, ainsi que les compléments listés en section 0.
 
 ## 2. Nom de l'onglet
 
@@ -101,7 +133,7 @@ Le passage des scores R (0 à 100) à une probabilité λ est le point le plus f
 
 ## 7. Données à ajouter au sommier
 
-L'état actuel de `sommieR` n'a pas été lu pour ce brief : la première tâche est de vérifier ce qu'il porte déjà.
+`sommieR` porte déjà les recettes et les dépenses (registre 7, `sommier_bilan_financier()`) ; `nemeton` porte déjà une grille de prix de référence (`p4_prix_reference()`). Le tableau liste le besoin complet ; les lignes déjà couvertes sont à retirer lors du découpage.
 
 | Donnée | Maille | Rythme | Sert à |
 |---|---|---|---|
@@ -173,7 +205,8 @@ Quatre lots, chacun utilisable seul, du plus simple au plus exigeant en données
 
 Questions ouvertes :
 
-* Quel nom pour l'onglet (section 2) ?
+* Faut-il un onglet distinct, ou étendre l'affichage de P4 dans la famille P et la synthèse ? S'il y a un onglet, quel nom (section 2) ?
+* Le taux reste-t-il le `taux_exige` par vocation de P4, ou ajoute-t-on un taux r propre au propriétaire ?
 * Quels projets portent quoi (`sommieR`, `nemeton`, `nemetonshiny`), et dans quel ordre de release ?
 * Quelle source pour la grille de prix (ventes de la forêt, mercuriales régionales, saisie libre) ?
 * Quel taux r par défaut, et le laisse-t-on vide pour obliger à le choisir ?
@@ -184,6 +217,7 @@ Questions ouvertes :
 
 ## 12. Réserves
 
-* Les références Reed (1984), Hartman et Knoke sont citées de mémoire, sans document lu. Elles sont à vérifier et à sourcer avant toute reprise dans une documentation publiée.
-* La règle avec part récupérable s (section 5) est une approximation de premier ordre proposée par Claude, pas une formule tirée d'une source.
-* Les indicateurs P1 à P3, E1 et R1 à R4 sont cités d'après des échanges antérieurs avec Pascal, sans relecture du code de `nemeton` à cette date.
+* Les références Reed (1984) et Hartman (1976) sont citées en entier dans la spec 072 § 14. Celle de Knoke (théorie du portefeuille) reste citée de mémoire, sans document lu.
+* La règle avec part récupérable s (section 5) est une approximation de premier ordre ; P4 l'exprime déjà par `part_perdue`.
+* La lecture du 2026-12-04 est une recherche par mots-clés et une lecture de la spec 072, des en-têtes de `indicateur_p4_rendement_net.R`, `p4_prix_reference.R`, `comptabilite.R` et `mod_p4.R`. Les fichiers `p4_foret.R`, `p4_actions.R` et `service_p4.R` n'ont pas été lus en entier.
+* Aucun test n'a été lancé : R n'est pas installé dans la session qui a fait cette lecture.
