@@ -1511,3 +1511,5 @@
 - 2026-12-05 · Pascal · brief économique · Q8 : à l'arbre quand l'inventaire est en plein, regroupé par classe de diamètre à l'affichage ; à la classe pour un inventaire par échantillonnage.
 - 2026-12-05 · Pascal · brief économique · Q9 : bilan élargi = carbone en euros (prix affiché, modifiable) et biodiversité à côté par ses indicateurs, sans monétisation (c).
 - 2026-12-05 · Pascal · 161 · « oui » à la rédaction de la spec du lot 1 de « Valeur & risque » ; mission 161 lancée (spec 076 de nemeton et contrat des flux, sans code).
+- 2026-12-05 · orchestrateur · 156 · reprise (15a034f20) : arrêt tôt et message clair si CRS multiples, limite dans NEWS et `@param moteur`, mineurs. Preuve verte (code 0, 259 s), `devtools::test(filter = "fordead")` 937 réussis, CI verte ; nemeton #765 fusionnée sous la porte n° 3 (4fab9f156) : le natif est le défaut de FORDEAD. Mission 160 lancée (reprojection native), avant la release.
+- 2026-12-05 · orchestrateur · 161 · spec 076 et contrat des flux rédigés (nemeton #766, e89eb581a, 0,94 $) ; critique confiée au contradicteur avant la porte n° 1.
