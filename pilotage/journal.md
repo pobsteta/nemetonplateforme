@@ -1520,3 +1520,5 @@
 - 2026-12-05 · Pascal · spec 076 · Q4 : vente sur pied non exploitée au second inventaire : lots vendus retirés du capital (a).
 - 2026-12-05 · Pascal · spec 076 · Q5 : bilan en fourchette quand le plan d'échantillonnage est connu, marqué « indicatif » sinon (a).
 - 2026-12-05 · Pascal · 162 · CRS de la grille du natif FORDEAD fixé par le centre de la zone, et non par la première scène (« On part sur b ») ; mission 162 lancée avant la release.
+- 2026-12-05 · Pascal · consigne · le suffixe `.9000` est réservé au développement : jamais `.9001`, `.9002`, etc., dans aucun projet. Ajouté aux règles techniques communes de ce dépôt et aux `CLAUDE.md` de nemeton (#769), foretaccess (#174), nemetonshiny (#370, qui poussait jusqu'ici le quatrième segment ; sa version `.9003` reste jusqu'à la prochaine release), sommieR (#94), sylvostation (#7). nemetonmcp n'a pas de `CLAUDE.md` : la règle commune vaut.
+- 2026-12-05 · Pascal · spec 076 · Q10 affouage (précise Q3) : la taxe d'affouage, encaissée, entre en recette ; le bois délivré sort du capital ; l'écart valeur sur pied − taxe est montré à part comme « avantage aux habitants ».

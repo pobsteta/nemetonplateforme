@@ -100,6 +100,7 @@ d'origine, lu dans le plugin 0.7.0, est dans l'ADR.)
 
 ## Règles techniques communes
 
+- **Le suffixe `.9000` est réservé au développement et ne bouge pas** : entre deux releases, `DESCRIPTION` porte `….9000` et y reste ; jamais `.9001`, `.9002`, etc. (règle de Pascal du 2026-12-05, commune à tous les projets). Vaut pour les projets R (`DESCRIPTION`) et pour tout projet qui suit la même convention.
 - **Pas de code sans tests.** Commande de tests : celle du projet où l'on écrit
   (`.claude/test-command` de ce projet).
 - **Formats ouverts, logiciels libres** de préférence (test du successeur).
