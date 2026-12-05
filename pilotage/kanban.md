@@ -32,7 +32,6 @@ _Modèle de carte :_
 
 
 ## En cours
-- [159-nemetonshiny-reconfort-natif-par-defaut](missions/159-nemetonshiny-reconfort-natif-par-defaut.md) · nemetonshiny · planifiée le 2026-12-04 · onglet RECONFORT avec le natif par défaut · après la 157 · lancée le 2026-12-05 après nemeton v2026.12.4 (FORDEAD et RECONFORT)
 - [163-nemetonshiny-tout-calculer-etapes-a-jour](missions/163-nemetonshiny-tout-calculer-etapes-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · « Tout calculer » saute les étapes à jour : mécanisme, desserte, accessibilité (164 et 165 à suivre)
 - [161-nemeton-spec-valeur-risque-lot1](missions/161-nemeton-spec-valeur-risque-lot1.md) · nemeton · lancée le 2026-12-05 · spec 076 « Valeur & risque », lot 1 et contrat des flux
 - [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · lancée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
@@ -40,6 +39,7 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [159-nemetonshiny-reconfort-natif-par-defaut](missions/159-nemetonshiny-reconfort-natif-par-defaut.md) · nemetonshiny · planifiée le 2026-12-04 · onglet RECONFORT avec le natif par défaut · après la 157 · lancée le 2026-12-05 après nemeton v2026.12.4 (FORDEAD et RECONFORT) · fusionnée le 2026-12-05 (nemetonshiny #372)
 - [162-nemeton-fordead-natif-crs-zone](missions/162-nemeton-fordead-natif-crs-zone.md) · nemeton · lancée le 2026-12-05 · CRS de la grille natif FORDEAD fixé par la zone · fusionnée le 2026-12-05 (nemeton #768)
 - [160-nemeton-fordead-natif-reprojection](missions/160-nemeton-fordead-natif-reprojection.md) · nemeton · lancée le 2026-12-05 · reprojection native des dates d'un autre fuseau UTM · après la 156, avant la release · fusionnée le 2026-12-05 (nemeton #767)
 - [156-nemeton-fordead-natif-equivalence-jura](missions/156-nemeton-fordead-natif-equivalence-jura.md) · nemeton · lancée le 2026-12-05 · spec 075 étape 6, bascule si critère tenu · après la 155 · fusionnée le 2026-12-05 (nemeton #765)
