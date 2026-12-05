@@ -33,13 +33,13 @@ _Modèle de carte :_
 
 
 ## En cours
-- [162-nemeton-fordead-natif-crs-zone](missions/162-nemeton-fordead-natif-crs-zone.md) · nemeton · lancée le 2026-12-05 · CRS de la grille natif FORDEAD fixé par la zone
 - [161-nemeton-spec-valeur-risque-lot1](missions/161-nemeton-spec-valeur-risque-lot1.md) · nemeton · lancée le 2026-12-05 · spec 076 « Valeur & risque », lot 1 et contrat des flux
 - [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · lancée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [162-nemeton-fordead-natif-crs-zone](missions/162-nemeton-fordead-natif-crs-zone.md) · nemeton · lancée le 2026-12-05 · CRS de la grille natif FORDEAD fixé par la zone · fusionnée le 2026-12-05 (nemeton #768)
 - [160-nemeton-fordead-natif-reprojection](missions/160-nemeton-fordead-natif-reprojection.md) · nemeton · lancée le 2026-12-05 · reprojection native des dates d'un autre fuseau UTM · après la 156, avant la release · fusionnée le 2026-12-05 (nemeton #767)
 - [156-nemeton-fordead-natif-equivalence-jura](missions/156-nemeton-fordead-natif-equivalence-jura.md) · nemeton · lancée le 2026-12-05 · spec 075 étape 6, bascule si critère tenu · après la 155 · fusionnée le 2026-12-05 (nemeton #765)
 - [155-nemeton-fordead-natif-moteur-pipeline](missions/155-nemeton-fordead-natif-moteur-pipeline.md) · nemeton · lancée le 2026-12-04 · spec 075 étape 5 · après la 154 · fusionnée le 2026-12-05 (nemeton #763)
