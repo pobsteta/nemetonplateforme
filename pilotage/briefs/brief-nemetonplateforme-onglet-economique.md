@@ -215,6 +215,18 @@ Questions ouvertes :
 * Le calcul se fait-il à l'arbre ou à la classe quand l'inventaire est en plein ?
 * Quels capitaux entrent dans le bilan élargi (carbone seul, ou aussi biodiversité) ?
 
+## 11 bis. Décisions de Pascal (2026-12-05)
+
+1. **Onglet distinct**, nommé **« Valeur & risque »**.
+2. **Taux** : le `taux_exige` par vocation reste le défaut ; le propriétaire peut saisir son propre taux pour toute sa forêt, qui le remplace ; l'onglet affiche le taux utilisé.
+3. **Partage** : `nemeton` fait tous les calculs (bilan, décomposition prix et volume, risque, scénarios) et reçoit les flux comme un tableau d'entrée au format d'un contrat, sans dépendre de `sommieR` ; `sommieR` exporte ses flux (recettes, dépenses, prélèvements, puis sinistres constatés) dans ce format ; `nemetonshiny` affiche l'onglet, relit l'export de `sommieR`, appelle `nemeton` et se passe du bilan sans sommier. Releases : `nemeton`, puis `sommieR`, puis `nemetonshiny`, lot par lot.
+4. **Prix** : ventes réelles de la forêt (sommier) quand il y en a pour l'essence, sinon référence publique (`p4_prix_reference()` : France Bois Forêt, ONF) marquée provisoire ; la saisie libre l'emporte toujours ; la source est affichée.
+5. **Taux par défaut** : sans objet après la décision 2 (taux de la vocation tant que le propriétaire n'a pas saisi le sien).
+6. **Risque** : la formule de P4 est gardée (`p_max × (1 − R/100) × part_perdue`) ; calage sur la mortalité et les chablis de l'IFN par SER et essence, puis sur les sinistres constatés du sommier ; affichage en fourchette d'ici là.
+7. **Part perdue** : par aléa comme aujourd'hui (provisoire), affinée par essence seulement sur source écrite, puis calée sur les ventes de bois sinistrés du sommier (prix réel contre bois sain).
+8. **Niveau de calcul** : à l'arbre quand l'inventaire est en plein, regroupé par classe de diamètre à l'affichage ; à la classe pour un inventaire par échantillonnage.
+9. **Bilan élargi** : carbone en euros (prix du carbone affiché et modifiable) ; biodiversité à côté par ses indicateurs `nemeton` et son évolution entre deux inventaires, sans monétisation.
+
 ## 12. Réserves
 
 * Les références Reed (1984) et Hartman (1976) sont citées en entier dans la spec 072 § 14. Celle de Knoke (théorie du portefeuille) reste citée de mémoire, sans document lu.
