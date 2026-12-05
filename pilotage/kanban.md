@@ -32,13 +32,14 @@ _Modèle de carte :_
 
 
 ## En cours
-- [164-nemetonshiny-tout-calculer-regeneration-a-jour](missions/164-nemetonshiny-tout-calculer-regeneration-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · étapes à jour : reGeneration et climat
+- [165-nemetonshiny-tout-calculer-sante-indicateurs-ia-a-jour](missions/165-nemetonshiny-tout-calculer-sante-indicateurs-ia-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · étapes à jour : santé, indicateurs, IA
 - [161-nemeton-spec-valeur-risque-lot1](missions/161-nemeton-spec-valeur-risque-lot1.md) · nemeton · lancée le 2026-12-05 · spec 076 « Valeur & risque », lot 1 et contrat des flux
 - [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · lancée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [164-nemetonshiny-tout-calculer-regeneration-a-jour](missions/164-nemetonshiny-tout-calculer-regeneration-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · étapes à jour : reGeneration et climat · fusionnée le 2026-12-05 (nemetonshiny #373)
 - [163-nemetonshiny-tout-calculer-etapes-a-jour](missions/163-nemetonshiny-tout-calculer-etapes-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · « Tout calculer » saute les étapes à jour : mécanisme, desserte, accessibilité (164 et 165 à suivre) · fusionnée le 2026-12-05 (nemetonshiny #371)
 - [159-nemetonshiny-reconfort-natif-par-defaut](missions/159-nemetonshiny-reconfort-natif-par-defaut.md) · nemetonshiny · planifiée le 2026-12-04 · onglet RECONFORT avec le natif par défaut · après la 157 · lancée le 2026-12-05 après nemeton v2026.12.4 (FORDEAD et RECONFORT) · fusionnée le 2026-12-05 (nemetonshiny #372)
 - [162-nemeton-fordead-natif-crs-zone](missions/162-nemeton-fordead-natif-crs-zone.md) · nemeton · lancée le 2026-12-05 · CRS de la grille natif FORDEAD fixé par la zone · fusionnée le 2026-12-05 (nemeton #768)
