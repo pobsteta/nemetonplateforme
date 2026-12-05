@@ -1510,3 +1510,4 @@
 - 2026-12-05 · Pascal · brief économique · Q7 : part perdue par aléa (provisoire), affinée par essence seulement sur source écrite, puis calée sur les ventes de bois sinistrés du sommier.
 - 2026-12-05 · Pascal · brief économique · Q8 : à l'arbre quand l'inventaire est en plein, regroupé par classe de diamètre à l'affichage ; à la classe pour un inventaire par échantillonnage.
 - 2026-12-05 · Pascal · brief économique · Q9 : bilan élargi = carbone en euros (prix affiché, modifiable) et biodiversité à côté par ses indicateurs, sans monétisation (c).
+- 2026-12-05 · Pascal · 161 · « oui » à la rédaction de la spec du lot 1 de « Valeur & risque » ; mission 161 lancée (spec 076 de nemeton et contrat des flux, sans code).
