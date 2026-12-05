@@ -32,6 +32,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- [164-nemetonshiny-tout-calculer-regeneration-a-jour](missions/164-nemetonshiny-tout-calculer-regeneration-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · étapes à jour : reGeneration et climat
 - [161-nemeton-spec-valeur-risque-lot1](missions/161-nemeton-spec-valeur-risque-lot1.md) · nemeton · lancée le 2026-12-05 · spec 076 « Valeur & risque », lot 1 et contrat des flux
 - [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · lancée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
