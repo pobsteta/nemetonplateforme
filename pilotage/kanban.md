@@ -28,6 +28,7 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- [187-nemetonshiny-graphiques-source-des-cartes](missions/187-nemetonshiny-graphiques-source-des-cartes.md) · nemetonshiny · demande de Pascal · après la fusion de la 186
 - [169-nemeton-vr-deflateur](missions/169-nemeton-vr-deflateur.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [170-nemeton-vr-grille-prix](missions/170-nemeton-vr-grille-prix.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [171-nemeton-vr-capital](missions/171-nemeton-vr-capital.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
