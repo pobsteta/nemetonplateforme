@@ -42,3 +42,11 @@ Dans l'application : chaque vue du suivi sanitaire commence par sa carte ; les b
 ## Dépend de
 
 186 (même fichier ICD et `mod_monitoring.R`), avant 187 (mêmes modules). Ordre : 186 → 190 → 187.
+
+## Reprises venues de la relecture de la 186 (mêmes fichiers ; décisions de l'orchestrateur)
+
+1. La comparaison ICD ↔ FAST reste calculée sur `_tot` (fonction du cœur) : l'afficher avec la mention « sur la surface totale » (clé i18n FR/EN) quand la strate affichée n'est pas `_tot`.
+2. Le plan de validation ICD suit désormais la strate choisie, comme FAST : l'écrire dans NEWS et le tester.
+3. NEWS : réécrire la puce de la 186 qui dit encore « l'ICD ne garde que Surface totale ».
+4. Changer de langue ne doit pas remettre les listes de zones sur « Surface totale » : garder la sélection courante (isoler la sélection dans l'observateur des listes), avec un test.
+5. Strate sans pixel ICD : un état « aucun pixel ICD sur cette surface » (sur le modèle de l'état « strate sans alerte » de la mission 022, `.etat_strate_sante`), pas d'`addRasterImage` d'un raster entièrement NA ; un clic hors de la strate est ignoré avec un message. Tests.
