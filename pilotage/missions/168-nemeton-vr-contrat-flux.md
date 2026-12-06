@@ -45,6 +45,10 @@ _À remplir par Pascal seul._
 
 - **Valeur provisoire :** aucune.
 
+## Entrées de la mission 166 (fusionnée, nemeton #772)
+
+Les tests T14, T15, T24, T25, T29, T30 et `tests/testthat/fixtures/valeur_risque/INTERFACE.md` (choix 1 à 11) fixent l'interface : les suivre ; un écart à l'interface se dit dans la PR, il ne se décide pas seul. Le lecteur suit le descripteur Frictionless (ressources, Table Schema, clés étrangères), jamais les noms de fichiers. Permis en plus du périmètre : corriger dans `tests/testthat/fixtures/valeur_risque/outils.R` la clé étrangère orpheline du paquet du test d'outillage (m13 : lot `L1` vers un `id_flux` absent) et l'espace manquante `dir <-withr` (m14), sans changer aucune valeur attendue.
+
 ## Tests
 
 T14, T15, T24, T25, T29, T30 verts.
