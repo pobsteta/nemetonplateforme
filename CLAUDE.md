@@ -58,7 +58,8 @@ Pascal le 2026-11-16, l'orchestrateur fusionne et publie quand tout est vert, au
 
 `nemeton`, `foretaccess`, `nemetonshiny`, `nemetonmcp`, `victor`, `aigora`, `terrain`,
 `marculus`, `surculus`, `ramulus`, `groma`, `sylvostation`, `aigora-nemeton` (les sept
-derniers ajoutés par Pascal le 2026-11-16), `sommieR` (ajouté par Pascal le 2026-11-17).
+derniers ajoutés par Pascal le 2026-11-16), `sommieR` (ajouté par Pascal le 2026-11-17), `typopeuplement` (ajouté par Pascal le
+2026-12-06).
 La liste et les liens entre eux sont dans `docs/carte.yaml` (la carte en prose,
 `docs/carte-dependances.md`, en garde le schéma et l'explication) ; Pascal y ajoute ou en retire
 un projet.
