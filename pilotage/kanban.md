@@ -46,6 +46,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- 191 · nemeton · inventaire du projet au format du bilan Valeur & risque (réponse « c » de Pascal), plan d'abord
 - [190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar](missions/190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar.md) · nemetonshiny · demande de Pascal · lancée le 2026-12-06
 - [178-sommier-vr-tests-export](missions/178-sommier-vr-tests-export.md) · sommieR · lot 1 « Valeur & risque » · lancée le 2026-12-06
 - [183-nemetonshiny-vr-tests-onglet](missions/183-nemetonshiny-vr-tests-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · lancée le 2026-12-06
