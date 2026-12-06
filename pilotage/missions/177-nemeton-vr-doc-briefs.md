@@ -61,3 +61,8 @@ Forêt fictive des fixtures de la 166 ; à la release de nemetonshiny, un projet
 ## Qui tranche
 
 Pascal pour le sens ; l'orchestrateur fusionne sous la porte n° 3 quand tout est vert.
+
+## Reprises venues des missions précédentes
+
+- 169 : `inst/extdata/deflateur_ipc_SOURCES.md` renvoie vers `ipc_insee.csv` et `rapport-prix.md` (absents du dépôt) et parle des prix : ajouter un en-tête qui renvoie au CSV livré, retirer la section prix, noter que la relecture contre l'API est faite (0 écart, 2026-12-06). `man/lire_deflateur_ipc.Rd` à faire régénérer par roxygen ; commentaire de `.vr_deflateur_infos` à corriger.
+- 167 : date de l'article ONF (2025 dans le CSV, 2026-02-23 sur la page) et lien `url` des lignes ONF, qui pointe vers une figure.

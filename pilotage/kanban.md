@@ -51,7 +51,6 @@ _Modèle de carte :_
 - [183-nemetonshiny-vr-tests-onglet](missions/183-nemetonshiny-vr-tests-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · lancée le 2026-12-06
 - [172-nemeton-vr-postes-solde](missions/172-nemeton-vr-postes-solde.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
 - [170-nemeton-vr-grille-prix](missions/170-nemeton-vr-grille-prix.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
-- [169-nemeton-vr-deflateur](missions/169-nemeton-vr-deflateur.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
 - [188-nemeton-cache-par-methode](missions/188-nemeton-cache-par-methode.md) · nemeton · demande de Pascal · lancée le 2026-12-06 (plan d'abord)
 - [186-nemetonshiny-suivi-sanitaire-liste-surfaces](missions/186-nemetonshiny-suivi-sanitaire-liste-surfaces.md) · nemetonshiny · demande de Pascal · lancée le 2026-12-06
 - [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · lancée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
@@ -59,6 +58,7 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [169-nemeton-vr-deflateur](missions/169-nemeton-vr-deflateur.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #775)
 - [168-nemeton-vr-contrat-flux](missions/168-nemeton-vr-contrat-flux.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #773)
 - [166-nemeton-vr-tests-acceptation](missions/166-nemeton-vr-tests-acceptation.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #772)
 - [167-nemeton-vr-referentiels-ipc-prix](missions/167-nemeton-vr-referentiels-ipc-prix.md) · nemeton · lot 1 « Valeur & risque » · terminée le 2026-12-06 (livrables dans `~/dev/briefs/m167/`, portés dans nemeton par la 169)

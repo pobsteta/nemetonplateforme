@@ -61,3 +61,7 @@ Forêt fictive des fixtures de la 166 ; à la release de nemetonshiny, un projet
 ## Qui tranche
 
 Pascal pour le sens ; l'orchestrateur fusionne sous la porte n° 3 quand tout est vert.
+
+## Décision de l'orchestrateur (d'après la relecture de la 169)
+
+Série de l'appelant sans année à 100 : `annee_base_indice` vaut `NA`, et l'affichage dit « base de l'indice non à 100 (série fournie) » à la place de l'année ; la source et l'identifiant de série sont toujours affichés (spec § 4.3).
