@@ -55,7 +55,7 @@ Forêt fictive des fixtures de la 166 ; à la release de nemetonshiny, un projet
 
 ## Dépend de / rouge attendu jusqu'à
 
-- **Dépend de :** release de nemeton (177).
+- **Dépend de :** rien pour écrire les tests (accélération du 2026-12-06). **Rôle : testeur, tests et jeux d'essai seulement**, aucun fichier de `R/`. Les tests suivent le contrat `specs/076-valeur-et-risque/contrat-flux.md` de nemeton (origin/main, révision 4) et se sautent proprement tant que l'export n'existe pas (`skip_if_not(exists(...))`) ; la validation par le lecteur de nemeton se saute si `nemeton::lire_paquet_flux` est absent (`skip_if_not("lire_paquet_flux" %in% getNamespaceExports("nemeton"))`). Lire d'abord le `CLAUDE.md` de sommieR.
 - **Ordre de fusion :** celui des numéros, sauf missions sans dépendance entre elles (voir `pilotage/equipe.md`).
 
 ## Qui tranche
