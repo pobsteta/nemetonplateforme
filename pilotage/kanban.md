@@ -32,12 +32,12 @@ _Modèle de carte :_
 
 
 ## En cours
-- [161-nemeton-spec-valeur-risque-lot1](missions/161-nemeton-spec-valeur-risque-lot1.md) · nemeton · lancée le 2026-12-05 · spec 076 « Valeur & risque », lot 1 et contrat des flux
 - [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · lancée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [161-nemeton-spec-valeur-risque-lot1](missions/161-nemeton-spec-valeur-risque-lot1.md) · nemeton · lancée le 2026-12-05 · spec 076 « Valeur & risque », lot 1 et contrat des flux · spec validée par Pascal (porte n° 1) et fusionnée le 2026-12-06 (nemeton #766)
 - [165-nemetonshiny-tout-calculer-sante-indicateurs-ia-a-jour](missions/165-nemetonshiny-tout-calculer-sante-indicateurs-ia-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · étapes à jour : santé, indicateurs, IA · fusionnée le 2026-12-06 (nemetonshiny #374)
 - [164-nemetonshiny-tout-calculer-regeneration-a-jour](missions/164-nemetonshiny-tout-calculer-regeneration-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · étapes à jour : reGeneration et climat · fusionnée le 2026-12-05 (nemetonshiny #373)
 - [163-nemetonshiny-tout-calculer-etapes-a-jour](missions/163-nemetonshiny-tout-calculer-etapes-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · « Tout calculer » saute les étapes à jour : mécanisme, desserte, accessibilité (164 et 165 à suivre) · fusionnée le 2026-12-05 (nemetonshiny #371)
