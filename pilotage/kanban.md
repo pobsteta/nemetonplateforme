@@ -37,7 +37,6 @@ _Modèle de carte :_
 - [175-nemeton-vr-bilan](missions/175-nemeton-vr-bilan.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [176-nemeton-vr-fourchette](missions/176-nemeton-vr-fourchette.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [177-nemeton-vr-doc-briefs](missions/177-nemeton-vr-doc-briefs.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [178-sommier-vr-tests-export](missions/178-sommier-vr-tests-export.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [179-sommier-vr-postes-dedies](missions/179-sommier-vr-postes-dedies.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [180-sommier-vr-ventes-essence-lot](missions/180-sommier-vr-ventes-essence-lot.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [181-sommier-vr-tva-foret](missions/181-sommier-vr-tva-foret.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
@@ -48,6 +47,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- [178-sommier-vr-tests-export](missions/178-sommier-vr-tests-export.md) · sommieR · lot 1 « Valeur & risque » · lancée le 2026-12-06
 - [183-nemetonshiny-vr-tests-onglet](missions/183-nemetonshiny-vr-tests-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · lancée le 2026-12-06
 - [172-nemeton-vr-postes-solde](missions/172-nemeton-vr-postes-solde.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
 - [170-nemeton-vr-grille-prix](missions/170-nemeton-vr-grille-prix.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
