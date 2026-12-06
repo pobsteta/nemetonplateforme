@@ -55,7 +55,7 @@ Forêt fictive des fixtures de la 166 ; à la release de nemetonshiny, un projet
 
 ## Dépend de / rouge attendu jusqu'à
 
-- **Dépend de :** releases de nemeton et de sommieR.
+- **Dépend de :** rien pour écrire les tests (accélération du 2026-12-06) : ils se sautent proprement (`skip_if_not(exists(...))`, `skip_if_not_installed`) tant que le module, `nemeton::bilan_valeur_risque()` ou l'export de sommieR manquent ; l'interface suit `tests/testthat/fixtures/valeur_risque/INTERFACE.md` de nemeton (origin/main). Rôle : testeur, tests seulement.
 - **Ordre de fusion :** celui des numéros, sauf missions sans dépendance entre elles (voir `pilotage/equipe.md`).
 
 ## Qui tranche
