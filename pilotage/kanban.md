@@ -31,9 +31,7 @@ _Modèle de carte :_
 - [190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar](missions/190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar.md) · nemetonshiny · demande de Pascal · après la fusion de la 186, avant la 187
 - [189-nemetonshiny-cache-par-methode](missions/189-nemetonshiny-cache-par-methode.md) · nemetonshiny · après la release de la 188 et la fusion de la 187
 - [187-nemetonshiny-graphiques-source-des-cartes](missions/187-nemetonshiny-graphiques-source-des-cartes.md) · nemetonshiny · demande de Pascal · après la fusion de la 186
-- [170-nemeton-vr-grille-prix](missions/170-nemeton-vr-grille-prix.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [171-nemeton-vr-capital](missions/171-nemeton-vr-capital.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [172-nemeton-vr-postes-solde](missions/172-nemeton-vr-postes-solde.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [173-nemeton-vr-affouage](missions/173-nemeton-vr-affouage.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [174-nemeton-vr-variation-capital](missions/174-nemeton-vr-variation-capital.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [175-nemeton-vr-bilan](missions/175-nemeton-vr-bilan.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
@@ -44,13 +42,15 @@ _Modèle de carte :_
 - [180-sommier-vr-ventes-essence-lot](missions/180-sommier-vr-ventes-essence-lot.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [181-sommier-vr-tva-foret](missions/181-sommier-vr-tva-foret.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [182-sommier-vr-export-paquet](missions/182-sommier-vr-export-paquet.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [183-nemetonshiny-vr-tests-onglet](missions/183-nemetonshiny-vr-tests-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [184-nemetonshiny-vr-onglet](missions/184-nemetonshiny-vr-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - [185-nemetonshiny-vr-lecture-sommier](missions/185-nemetonshiny-vr-lecture-sommier.md) · nemetonshiny · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
+- [183-nemetonshiny-vr-tests-onglet](missions/183-nemetonshiny-vr-tests-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · lancée le 2026-12-06
+- [172-nemeton-vr-postes-solde](missions/172-nemeton-vr-postes-solde.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
+- [170-nemeton-vr-grille-prix](missions/170-nemeton-vr-grille-prix.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
 - [169-nemeton-vr-deflateur](missions/169-nemeton-vr-deflateur.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
 - [188-nemeton-cache-par-methode](missions/188-nemeton-cache-par-methode.md) · nemeton · demande de Pascal · lancée le 2026-12-06 (plan d'abord)
 - [186-nemetonshiny-suivi-sanitaire-liste-surfaces](missions/186-nemetonshiny-suivi-sanitaire-liste-surfaces.md) · nemetonshiny · demande de Pascal · lancée le 2026-12-06
