@@ -32,6 +32,16 @@ Les bandes brutes `sentinel2_sen2cor` et `sentinel2_theia` restent à la racine 
 
 **Temps de la main :** **prendre** (disposition durable des données de tous les projets). **Degré :** le chef tranche.
 
+## Plan relu par l'orchestrateur (2026-12-06)
+
+Le plan complet est dans `~/dev/briefs/plan-mission-188.md` (inventaire fichier par fichier, interface, migration, 14 tests, risques) : **le suivre**. En bref : nouvelle disposition liée à un marqueur par projet `<L>/.migration_methode.json` (sans marqueur, le cœur fait exactement ce qu'il fait aujourd'hui, l'application actuelle reste intacte) ; `s2_dossier_methode()`, `s2_migrer_dossiers_methode()`, `s2_disposition_methode()` exportées ; traducteur central `.s2_chemin_methode()` ; lecture nouveau → à plat → ancien ; migration par `file.rename` (réutilise `.migration_appliquer`), journal `.migration_methode_journal.json` reprenable, marqueur seulement sans échec, conflit ou verrou ; garde-fou : la migration 108 ne retravaille jamais un projet migré par méthode ; `s2_disposition_projet()` et `s2_dossier_source()` inchangées.
+
+Décisions de l'orchestrateur sur les deux questions du plan :
+1. Un ancien dossier **vidé** par une fusion est retiré (il n'est plus que vide) ; un dossier non vide ne l'est jamais.
+2. Les dossiers FAST par défaut du cœur `fast_<s>` (masque) et `fast_raster_<s>` vont dans `fast/mask_<s>` et `fast/raster_<s>` (pas de fusion avec `alert*`, pas de collision).
+
+Périmètre élargi à `R/source_s2_migration.R`, `NAMESPACE` (roxygen) et `_pkgdown.yml`.
+
 ## L'Homme
 
 - **Agent :** `dev` · **Modèle :** opus.
