@@ -28,14 +28,66 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- [189-nemetonshiny-cache-par-methode](missions/189-nemetonshiny-cache-par-methode.md) · nemetonshiny · après la release de la 188 et la fusion de la 187
+- [187-nemetonshiny-graphiques-source-des-cartes](missions/187-nemetonshiny-graphiques-source-des-cartes.md) · nemetonshiny · demande de Pascal · après la fusion de la 186
+- [171-nemeton-vr-capital](missions/171-nemeton-vr-capital.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [173-nemeton-vr-affouage](missions/173-nemeton-vr-affouage.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [174-nemeton-vr-variation-capital](missions/174-nemeton-vr-variation-capital.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [175-nemeton-vr-bilan](missions/175-nemeton-vr-bilan.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [176-nemeton-vr-fourchette](missions/176-nemeton-vr-fourchette.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [177-nemeton-vr-doc-briefs](missions/177-nemeton-vr-doc-briefs.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [179-sommier-vr-postes-dedies](missions/179-sommier-vr-postes-dedies.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [180-sommier-vr-ventes-essence-lot](missions/180-sommier-vr-ventes-essence-lot.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [181-sommier-vr-tva-foret](missions/181-sommier-vr-tva-foret.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [182-sommier-vr-export-paquet](missions/182-sommier-vr-export-paquet.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [184-nemetonshiny-vr-onglet](missions/184-nemetonshiny-vr-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
+- [185-nemetonshiny-vr-lecture-sommier](missions/185-nemetonshiny-vr-lecture-sommier.md) · nemetonshiny · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
 - 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
+- 191 · nemeton · inventaire du projet au format du bilan Valeur & risque (réponse « c » de Pascal), plan d'abord
+- [190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar](missions/190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar.md) · nemetonshiny · demande de Pascal · lancée le 2026-12-06
+- [178-sommier-vr-tests-export](missions/178-sommier-vr-tests-export.md) · sommieR · lot 1 « Valeur & risque » · lancée le 2026-12-06
+- [183-nemetonshiny-vr-tests-onglet](missions/183-nemetonshiny-vr-tests-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · lancée le 2026-12-06
+- [172-nemeton-vr-postes-solde](missions/172-nemeton-vr-postes-solde.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
+- [170-nemeton-vr-grille-prix](missions/170-nemeton-vr-grille-prix.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
+- [188-nemeton-cache-par-methode](missions/188-nemeton-cache-par-methode.md) · nemeton · demande de Pascal · lancée le 2026-12-06 (plan d'abord)
+- [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · lancée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [186-nemetonshiny-suivi-sanitaire-liste-surfaces](missions/186-nemetonshiny-suivi-sanitaire-liste-surfaces.md) · nemetonshiny · demande de Pascal · fusionnée le 2026-12-06 (nemetonshiny #375)
+- [169-nemeton-vr-deflateur](missions/169-nemeton-vr-deflateur.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #775)
+- [168-nemeton-vr-contrat-flux](missions/168-nemeton-vr-contrat-flux.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #773)
+- [166-nemeton-vr-tests-acceptation](missions/166-nemeton-vr-tests-acceptation.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #772)
+- [167-nemeton-vr-referentiels-ipc-prix](missions/167-nemeton-vr-referentiels-ipc-prix.md) · nemeton · lot 1 « Valeur & risque » · terminée le 2026-12-06 (livrables dans `~/dev/briefs/m167/`, portés dans nemeton par la 169)
+- [161-nemeton-spec-valeur-risque-lot1](missions/161-nemeton-spec-valeur-risque-lot1.md) · nemeton · lancée le 2026-12-05 · spec 076 « Valeur & risque », lot 1 et contrat des flux · spec validée par Pascal (porte n° 1) et fusionnée le 2026-12-06 (nemeton #766)
+- [165-nemetonshiny-tout-calculer-sante-indicateurs-ia-a-jour](missions/165-nemetonshiny-tout-calculer-sante-indicateurs-ia-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · étapes à jour : santé, indicateurs, IA · fusionnée le 2026-12-06 (nemetonshiny #374)
+- [164-nemetonshiny-tout-calculer-regeneration-a-jour](missions/164-nemetonshiny-tout-calculer-regeneration-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · étapes à jour : reGeneration et climat · fusionnée le 2026-12-05 (nemetonshiny #373)
+- [163-nemetonshiny-tout-calculer-etapes-a-jour](missions/163-nemetonshiny-tout-calculer-etapes-a-jour.md) · nemetonshiny · lancée le 2026-12-05 · « Tout calculer » saute les étapes à jour : mécanisme, desserte, accessibilité (164 et 165 à suivre) · fusionnée le 2026-12-05 (nemetonshiny #371)
+- [159-nemetonshiny-reconfort-natif-par-defaut](missions/159-nemetonshiny-reconfort-natif-par-defaut.md) · nemetonshiny · planifiée le 2026-12-04 · onglet RECONFORT avec le natif par défaut · après la 157 · lancée le 2026-12-05 après nemeton v2026.12.4 (FORDEAD et RECONFORT) · fusionnée le 2026-12-05 (nemetonshiny #372)
+- [162-nemeton-fordead-natif-crs-zone](missions/162-nemeton-fordead-natif-crs-zone.md) · nemeton · lancée le 2026-12-05 · CRS de la grille natif FORDEAD fixé par la zone · fusionnée le 2026-12-05 (nemeton #768)
+- [160-nemeton-fordead-natif-reprojection](missions/160-nemeton-fordead-natif-reprojection.md) · nemeton · lancée le 2026-12-05 · reprojection native des dates d'un autre fuseau UTM · après la 156, avant la release · fusionnée le 2026-12-05 (nemeton #767)
+- [156-nemeton-fordead-natif-equivalence-jura](missions/156-nemeton-fordead-natif-equivalence-jura.md) · nemeton · lancée le 2026-12-05 · spec 075 étape 6, bascule si critère tenu · après la 155 · fusionnée le 2026-12-05 (nemeton #765)
+- [155-nemeton-fordead-natif-moteur-pipeline](missions/155-nemeton-fordead-natif-moteur-pipeline.md) · nemeton · lancée le 2026-12-04 · spec 075 étape 5 · après la 154 · fusionnée le 2026-12-05 (nemeton #763)
+- [157-nemeton-reconfort-natif-par-defaut](missions/157-nemeton-reconfort-natif-par-defaut.md) · nemeton · lancée le 2026-12-04 · natif par défaut de RECONFORT (décision de Pascal) · après la 145 · fusionnée le 2026-12-04 (nemeton #761)
+- [154-nemeton-fordead-natif-classes-sorties](missions/154-nemeton-fordead-natif-classes-sorties.md) · nemeton · lancée le 2026-12-04 · spec 075 étape 4 · après la 153 · fusionnée le 2026-12-04 (nemeton #762)
+- [153-nemeton-fordead-natif-noyau](missions/153-nemeton-fordead-natif-noyau.md) · nemeton · lancée le 2026-12-04 · spec 075 étape 3, arrêt si seuils non tenus · après la 152 · fusionnée le 2026-12-04 (nemeton #760)
+- [145-nemeton-reconfort-natif-zone-76-rapport](missions/145-nemeton-reconfort-natif-zone-76-rapport.md) · nemeton · depuis le cycle 21 · étape 6 · seconde tuile-année : Marsannay zone 67, 2025 · lancée le 2026-12-04 · fusionnée le 2026-12-04 (nemeton #758)
+- [152-nemeton-fordead-natif-crswir-masques](missions/152-nemeton-fordead-natif-crswir-masques.md) · nemeton · lancée le 2026-12-04 · spec 075 étape 2 · après la 151 · fusionnée le 2026-12-04 (nemeton #759)
+- [151-nemeton-fordead-natif-reference-lecture](missions/151-nemeton-fordead-natif-reference-lecture.md) · nemeton · lancée le 2026-12-04 · spec 075 étapes 0-1 : référence du Jura décrite, lecture native des bandes · fusionnée le 2026-12-04 (nemeton #757)
+- [150-nemeton-fordead-natif-spec](missions/150-nemeton-fordead-natif-spec.md) · nemeton · lancée le 2026-12-04 · spec 075 du portage natif de FORDEAD (R + Rust), à valider par Pascal · spec validée par Pascal le 2026-12-04 · fusionnée (nemeton #756) avec l'ADR 0005
+- [149-nemeton-reconfort-natif-cible-memoire](missions/149-nemeton-reconfort-natif-cible-memoire.md) · nemeton · lancée le 2026-12-04 · cible mémoire du natif à 5 Go, mesure de toute l'image dans equivalence.md · fusionnée le 2026-12-04 (nemeton #755)
+- [148-nemeton-reconfort-natif-suite-tuiles](missions/148-nemeton-reconfort-natif-suite-tuiles.md) · nemeton · depuis le 2026-12-04 · lancée le 2026-12-04 · assemblage multi-tuiles fidèle à IOTA², résultats de la zone 76 dans equivalence.md ; carte brute comme IOTA² · fusionnée le 2026-12-04 (nemeton #754, 22a98799e)
+- [144-nemeton-reconfort-natif-moteur](missions/144-nemeton-reconfort-natif-moteur.md) · nemeton · PR #753 fusionnée (0732571) le 2026-12-04 · moteur `natif` dans `run_reconfort_dieback()`, plusieurs tuiles, diagnostic pixel ; carte complète zone 76 : 99,94 %, votes 0,21, parts ≤ 0,006 pt, 3,4 Go · 5 passes · coût 6,26 $ (plafond 7 $)
+- [147-nemetonshiny-suivi-liste-zones-par-onglet](missions/147-nemetonshiny-suivi-liste-zones-par-onglet.md) · nemetonshiny · PR #369 fusionnée le 2026-12-04 · une liste de zones par onglet ; règle FAST de Pascal tenue (calcul sur `_tot`, strates en masques d'affichage) · coût 1,68 $
+- [146-nemetonshiny-suivi-bandeaux-sidebar](missions/146-nemetonshiny-suivi-bandeaux-sidebar.md) · nemetonshiny · PR #368 fusionnée le 2026-12-03 · seul « Base de suivi connectée » reste au-dessus des sous-onglets, 4 bandeaux dans la barre latérale
+- [143-nemeton-reconfort-natif-predicteur-rust](missions/143-nemeton-reconfort-natif-predicteur-rust.md) · nemeton · PR #752 fusionnée (7a498f2) le 2026-12-03 · prédicteur Rust = repli R = OTB à 100 % (16 400 px dont 6 400 réels zone 76) ; 163 s / M px en un fil · coût 1,40 $
+- [142-nemeton-reconfort-natif-gap-filling](missions/142-nemeton-reconfort-natif-gap-filling.md) · nemeton · PR #751 fusionnée (b658c99) le 2026-12-03 · 3 allers-retours · gap-filling = OTB à 100 % ; bogue du lecteur SharkRF de main (mission 095) corrigé, cache `sharkrf_v3_` ; défaut « sans conversion » : 100 % de classes identiques à IOTA² (1000 pixels, zone 76) · coût 5,48 $ (plafond relevé à 6 $ par Pascal)
+- [141-nemeton-reconfort-natif-bicubique](missions/141-nemeton-reconfort-natif-bicubique.md) · nemeton · PR #750 fusionnée (b691289) le 2026-12-03 · 1 aller-retour · `terra` cubic + troncature = `Superimpose bco` à 99,998 % hors bord de 3 pixels ; bord (1,2 %) différent · coût 1,71 $
+- [140-nemeton-reconfort-natif-masque](missions/140-nemeton-reconfort-natif-masque.md) · nemeton · PR #749 fusionnée (6d3c1ae) le 2026-12-03 · 1 aller-retour · zone 76 : 100 % de pixels identiques sur 263 dates (83 départageantes) · coût 1,97 $
 - [139-nemeton-inventaire-video-1-8-0](missions/139-nemeton-inventaire-video-1-8-0.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour · suites possibles : couche des perches (plus tard, Pascal), § 5 du brief Groma (nemetonshiny), 4 mineurs de relecture
 - [138-nemeton-recopie-cas-deperis](missions/138-nemeton-recopie-cas-deperis.md) · nemeton · PR #743 fusionnée (7bc9ab5) le 2026-12-02 · 0 aller-retour
 - [137-ramulus-seuil-et-delai](missions/137-ramulus-seuil-et-delai.md) · ramulus · PR #28 fusionnée (da2bd67) le 2026-12-02 · 2 allers-retours · brief de recopie vers nemeton daté du SHA de fusion (PR #29, a54c0f4), à déposer par Pascal

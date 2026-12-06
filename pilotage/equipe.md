@@ -12,7 +12,7 @@
 > **Ce qu'il compte** (cap de Pascal du 2026-11-16, qui remplace « toutes les PR de tous
 > les projets ») : les PR ouvertes par l'orchestrateur de `nemetonplateforme`, dans quelque dépôt que ce soit ; les PR que chaque projet ouvre dans son propre pilotage relèvent de son plafond local.
 
-- **PR ouvertes en même temps par l'orchestrateur, au plus :** 3 _(d'abord confirmé par
+- **PR ouvertes en même temps par l'orchestrateur, au plus :** 8 _(porté de 3 à 8 par Pascal le 2026-12-06 : « Je valide le passage de 3 à 8 si c'est possible », pour accélérer le résultat final ; borne pratique : 8 cœurs, 31 Go, contrôle de charge d'E/S de l'ADR 0001 à chaque départ. Historique : d'abord confirmé par
   Pascal le 2026-11-16 : ce plafond global l'emporte toujours sur le plafond local d'un
   projet, qui n'est qu'une limite de plus dans ce projet ; il compte toutes les PR qui
   attendent la relecture de Pascal, quel que soit le dépôt ; revu le même jour : ne
@@ -128,6 +128,26 @@
 | [135](missions/135-ramulus-deperis-retour.md) retour de nemeton sur deperis-v1 | `ramulus` | `archiviste` | sonnet | appuyer | 3 oui | 19 |
 | [136](missions/136-groma-placettes-calibration.md) placettes de calibration LiDAR | `groma` | `dev` | sonnet | appuyer | 3 oui | 19 |
 | [137](missions/137-ramulus-seuil-et-delai.md) seuil retenu, délai vide, cas communs | `ramulus` | `dev` | sonnet | appuyer | 3 oui | 19 |
+| [166](missions/166-nemeton-vr-tests-acceptation.md) écrire | `nemeton` | `testeur` | sonnet | donner | 3 oui | lot 1 VR |
+| [167](missions/167-nemeton-vr-referentiels-ipc-prix.md) réunir et dater les référentiels dont dépend le calcul : la série IPC  | `nemeton` | `acquereur` | sonnet | donner | 3 oui | lot 1 VR |
+| [168](missions/168-nemeton-vr-contrat-flux.md) lire et valider le paquet de flux au contrat 1.0 (`datapackage.json` | `nemeton` | `dev` | opus | prendre | 3 oui | lot 1 VR |
+| [169](missions/169-nemeton-vr-deflateur.md) fournir le déflateur IPC daté et la mise en euros de l'année du second | `nemeton` | `dev` | sonnet | donner | 3 oui | lot 1 VR |
+| [170](missions/170-nemeton-vr-grille-prix.md) calculer la grille de prix à trois niveaux (saisie | `nemeton` | `dev` | sonnet | donner | 3 oui | lot 1 VR |
+| [171](missions/171-nemeton-vr-capital.md) calculer le capital sur pied à l'arbre ou à la classe et sa cohérence  | `nemeton` | `dev` | sonnet | donner | 3 oui | lot 1 VR |
+| [172](missions/172-nemeton-vr-postes-solde.md) classer les postes et calculer le solde de gestion avec et sans aide | `nemeton` | `dev` | sonnet | donner | 3 oui | lot 1 VR |
+| [173](missions/173-nemeton-vr-affouage.md) calculer la taxe d'affouage en recette et l'avantage aux habitants à p | `nemeton` | `dev` | sonnet | donner | 3 oui | lot 1 VR |
+| [174](missions/174-nemeton-vr-variation-capital.md) calculer la variation du capital en comptes d'actifs (SEEA) | `nemeton` | `dev` | opus | donner | 3 oui | lot 1 VR |
+| [175](missions/175-nemeton-vr-bilan.md) assembler le bilan (fonction exportée) | `nemeton` | `dev` | opus | donner | 3 oui | lot 1 VR |
+| [176](missions/176-nemeton-vr-fourchette.md) calculer la fourchette d'échantillonnage du bilan quand le plan est co | `nemeton` | `dev` | sonnet | donner | 3 oui | lot 1 VR |
+| [177](missions/177-nemeton-vr-doc-briefs.md) documenter la fonction et la spec | `nemeton` | `archiviste` | sonnet | donner | 3 oui | lot 1 VR |
+| [178](missions/178-sommier-vr-tests-export.md) écrire | `sommieR` | `testeur` | sonnet | donner | 3 oui | lot 1 VR |
+| [179](missions/179-sommier-vr-postes-dedies.md) créer les postes dédiés (assurances | `sommieR` | `dev` | sonnet | donner | 3 oui | lot 1 VR |
+| [180](missions/180-sommier-vr-ventes-essence-lot.md) ajouter l'essence | `sommieR` | `dev` | opus | prendre | 3 oui | lot 1 VR |
+| [181](missions/181-sommier-vr-tva-foret.md) déclarer le régime de TVA par forêt (ht | `sommieR` | `dev` | sonnet | donner | 3 oui | lot 1 VR |
+| [182](missions/182-sommier-vr-export-paquet.md) exporter le paquet de flux au contrat 1.0 (`flux.csv` | `sommieR` | `dev` | sonnet | donner | 3 oui | lot 1 VR |
+| [183](missions/183-nemetonshiny-vr-tests-onglet.md) écrire | `nemetonshiny` | `testeur` | sonnet | donner | 3 oui | lot 1 VR |
+| [184](missions/184-nemetonshiny-vr-onglet.md) créer l'onglet « Valeur & risque » (textes i18n FR/EN | `nemetonshiny` | `afficheur` | sonnet | donner | 3 oui | lot 1 VR |
+| [185](missions/185-nemetonshiny-vr-lecture-sommier.md) relire l'export de sommieR | `nemetonshiny` | `dev` | sonnet | donner | 2 oui, plan d’abord | lot 1 VR |
 
 Chaque mission est exécutée par une session ouverte dans le dépôt du projet (ADR 0001),
 relue par le `relecteur`, puis prouvée et fusionnée par l'orchestrateur (spec § 5).

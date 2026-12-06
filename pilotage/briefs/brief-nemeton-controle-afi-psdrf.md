@@ -3,6 +3,7 @@
 > De : session Claude de Pascal, le 2026-12-02, sur la demande de Pascal du même jour (« Prépare un brief à mettre dans nemetonplateforme pour l'ensemble des indicateurs cités avec le protocole AFI et PSDRF à ajouter également »).
 > Source de l'idée : exposé de Max Bruciamacchie (AgroParisTech Nancy, directeur scientifique de l'AFI), « La futaie irrégulière : quelles modifications des besoins de connaissance ? », soirée Pro Silva France, Montpellier, octobre 2023 (vidéo YouTube `sSgmfRrrvKs`, de 1:35:27 à 2:27:03). Ce qui vient de l'exposé est signalé « (exposé) » ; ce sont des propos oraux, pas des valeurs publiées.
 > Voisin : `brief-nemeton-microclimat-lidar.md` (même soirée, exposé de Jonathan Lenoir). Les deux briefs ne se recouvrent pas : celui-là traite le microclimat par LiDAR, celui-ci les placettes permanentes.
+> Complément du 2026-12-06 : réponses écrites de Max Bruciamacchie à quatre questions de Pascal sur la méthode par les flux de trésorerie, transmises par Pascal (section 4.7). Elles confirment la formule du gain et fixent le taux d'actualisation de l'AFI.
 > Statut : proposé. Aucune mission n'est ouverte. Les choix laissés à Pascal sont en section 8. Rien ne se code avant.
 
 ## 1. Objectif
@@ -200,7 +201,7 @@ AcctV   = TauxV × V × AccD                         accroissement annuel en vol
 Vp      = Gain / TauxR                             valeur potentielle
 ```
 
-`TauxR` est le taux d'actualisation, 0,03 par défaut dans le code. Le mémoire lu en section 2 donne 4 % pour l'AFI : **le taux est un paramètre, à faire confirmer**. Un arbre mort a un accroissement nul, donc une valeur potentielle nulle. Lecture : la valeur potentielle est le capital qui, placé au taux d'actualisation, rapporterait chaque année le gain en valeur de l'arbre. Un arbre vaut donc par ce qu'il gagne, non par ce qu'il pèse, ce qui est le propos de l'exposé.
+`TauxR` est le taux d'actualisation, 0,03 par défaut dans le code. **L'AFI retient 4 %** (confirmé par Max Bruciamacchie le 2026-12-06, section 4.7) : le taux reste un paramètre, choisi par le propriétaire. Un arbre mort a un accroissement nul, donc une valeur potentielle nulle. Lecture : la valeur potentielle est le capital qui, placé au taux d'actualisation, rapporterait chaque année le gain en valeur de l'arbre. Un arbre vaut donc par ce qu'il gagne, non par ce qu'il pèse, ce qui est le propos de l'exposé.
 
 Deux conséquences :
 
@@ -225,6 +226,25 @@ Conséquences pour ce brief : le modèle doit accepter un protocole à rayon fix
 
 **La résolution de Strasbourg (1990)** fonde le suivi européen de la santé des forêts sur deux niveaux de placettes permanentes : un réseau **systématique** sur une grille d'inventaire, qui seul permet des bilans régionaux et des statistiques, et un réseau de **surveillance intensive**, qui seul permet de relier la réaction des écosystèmes aux facteurs du milieu (peuplement, feuillage, végétation, sol, climat, dépôts). Elle pose trois principes repris ici : des méthodes harmonisées pour des données comparables, la priorité à la continuité des séries déjà commencées, et la dimension historique des fluctuations. Ces réseaux ne sont pas des protocoles à importer dans ce brief ; ils rappellent qu'une placette de gestionnaire (AFI, Alcina) décrit un peuplement choisi, alors qu'un réseau systématique décrit un territoire.
 
+### 4.7 Ce que répond Max Bruciamacchie (mail transmis par Pascal le 2026-12-06)
+
+Réponses à quatre questions de Pascal sur son document consacré à la méthode par les flux de trésorerie. Ce qui touche ce brief :
+
+1. **La valeur potentielle doit devenir la base du capital dès qu'un inventaire existe.** Pour des peuplements riches en petits bois et bois moyens, la valeur de consommation ne compte pas ce que le guide d'estimation des Experts forestiers de France appelle « valeur d'avenir actuelle », et que Max Bruciamacchie préfère appeler valeur potentielle.
+2. **La formule est confirmée** : valeur potentielle = gain / taux d'actualisation, avec gain (€/an) = Vc × AcctD × (variation relative du prix unitaire + variation relative du volume). C'est celle de `gf_Calculs()` (4.5 e).
+3. **Gain brut à l'échelle de l'arbre.** Les dépenses (taxes foncières, frais de gestion, fonds, PSG, desserte, martelages) ne s'affectent pas à un arbre : les gains bruts sont sommés par surface, UGF, canton ou propriété, et les frais affectés à la surface sont retirés à ce niveau.
+4. **Cohérence avec la mercuriale.** Les mercuriales sont en général en bois sur pied. Si les prix sont bord de route, les frais d'exploitation s'ajoutent aux dépenses.
+5. **Taux d'actualisation.** En gestion, le propriétaire choisit son taux pour ses besoins internes (martelage, rentabilité d'un investissement) ; il sert à comparer des unités de gestion ou des tiges entre elles, et le changer ne modifie pas les classements. L'AFI a retenu 4 %, loin des taux de marché. En estimation, on raisonne en valeur absolue et le taux doit rester dans la fourchette des taux de marché.
+6. **Un taux déclaré par le propriétaire pour l'ensemble**, plutôt qu'une moyenne des taux des UGF pondérée par le capital.
+7. **Vocabulaire** : taux brut à l'échelle de l'arbre, taux net à l'échelle de la propriété. Le risque vient en diminution du gain, et se répercute sur le taux brut ou net.
+
+Conséquences pour ce brief :
+
+- Le point ouvert « 3 % dans le code, 4 % dans un mémoire » est levé : 4 % est le taux de l'AFI, et le taux reste un paramètre du propriétaire. Il se lit là où la décision Q2 du 2026-12-05 l'a placé (`brief-nemetonplateforme-onglet-economique.md`, section 11 bis) : un seul endroit pour ce taux dans toute la plateforme.
+- Les indicateurs de valeur de 5.2 se calculent **bruts à l'arbre**, puis se somment ; les dépenses n'entrent qu'à l'échelle de l'UGF ou de la propriété, par les flux du sommier (décision Q3 du 2026-12-05).
+- Chaque valeur garde la nature de sa mercuriale, sur pied ou bord de route (règle 6 de la section 6).
+- **Remarque de la session, non confirmée par Max Bruciamacchie** : si la valeur potentielle sert de base au capital et que le gain est rapporté à cette même base, gain / valeur potentielle vaut le taux d'actualisation par construction. Le rapport utile reste donc gain / valeur de consommation (le « taux de fonctionnement »), comparé au taux du propriétaire, ce qui revient à regarder si la valeur potentielle dépasse la valeur de consommation. La question lui est posée ; rien ne se code sur ce point avant sa réponse.
+
 ## 5. Les indicateurs
 
 **Numérotation : à déterminer par Claude Code**, comme dans le brief microclimat. Avant de coder, relever les codes pris dans chaque famille et attribuer le premier code libre. Les indicateurs sont désignés ici par leur nom.
@@ -246,7 +266,7 @@ Tous conditionnels : `NA` et un statut `skipped_no_placettes` sans placette, `sk
 | Nom | Famille proposée | Protocole | Cycles | Calcul |
 |---|---|---|---|---|
 | Valeur de consommation | P | AFI ; PSDRF si qualité relevée | 1 | Σ volume × prix unitaire par essence, classe de diamètre de 5 cm et qualité, en €/ha. Grille par défaut proposée : `PUafi` (4.4 a) |
-| Valeur potentielle | P | AFI | 1 | Gain annuel en valeur de chaque tige, capitalisé au taux d'actualisation : formule de `gf_Calculs()` en 4.5 e. Demande un accroissement sur le diamètre par essence et par classe. Taux d'actualisation à confirmer (3 % dans le code, 4 % dans un mémoire) |
+| Valeur potentielle | P | AFI | 1 | Gain annuel en valeur de chaque tige, capitalisé au taux d'actualisation : formule de `gf_Calculs()` en 4.5 e. Demande un accroissement sur le diamètre par essence et par classe. Taux d'actualisation : celui du propriétaire, 4 % à l'AFI (4.7). Calcul brut à l'arbre |
 | Accroissement en valeur | P | AFI | 2 | Écart de valeur entre deux cycles, prélèvements réintégrés, en €/ha/an |
 | Temps de rotation du capital, en volume | P | les deux | 2 | Stock / accroissement courant annuel, en années |
 | Temps de rotation du capital, en valeur | P | AFI | 2 | Valeur de consommation / accroissement annuel en valeur, en années |
@@ -299,7 +319,7 @@ Vie du sol (vers de terre, collemboles, microbiologie), variabilité génétique
 4. **Catégories de grosseur.** Garder pour toute la plateforme les bornes retenues le 2026-11-30, ou suivre celles de la base AFI (PB 17,5 à 27,5 ; BM 27,5 à 47,5 ; GB 47,5 à 67,5 ; TGB au-delà), qui ne distinguent pas feuillus et résineux.
 5. **Nombre minimal de placettes** en dessous duquel un indicateur est refusé ou seulement signalé. Proposition : pas de nombre fixe, mais une erreur visée, le nombre se déduisant du coefficient de variation local à la manière de `CvIFN()` (4.4 d).
 6. **Relevé de terrain.** Groma relève des placettes à rayon fixe de 15 m. Faut-il lui ajouter un mode « angle fixe », le bois mort, les sous-placettes de régénération et les dendro-microhabitats, ou se limiter à importer des placettes relevées ailleurs ?
-7. **Accès aux données et au protocole AFI.** Le code de 2014 donne la structure des classeurs et la formule de la valeur potentielle (4.5). Restent à demander à l'association : le protocole de relevé en vigueur, la version actuelle du traitement si elle est diffusable, le taux d'actualisation retenu, le référentiel actuel des dendro-microhabitats, et un dispositif d'exemple utilisable en test. Le classeur d'exemple du dépôt `GF` est celui d'une forêt réelle : il ne se reprend pas dans les tests sans accord.
+7. **Accès aux données et au protocole AFI.** Le code de 2014 donne la structure des classeurs et la formule de la valeur potentielle (4.5). Restent à demander à l'association : le protocole de relevé en vigueur, la version actuelle du traitement si elle est diffusable, le référentiel actuel des dendro-microhabitats, et un dispositif d'exemple utilisable en test. Le taux d'actualisation de l'AFI est connu depuis le 2026-12-06 (4 %, section 4.7). Le classeur d'exemple du dépôt `GF` est celui d'une forêt réelle : il ne se reprend pas dans les tests sans accord.
 8. **Seuils de capital par essence.** Qui les fournit, et sur quelle source.
 9. **Licence et droit d'usage.** PPtools, DataForet et PermPSDRF sont en `GPL-2`, PermGF est sans licence, nemeton en `GPL-3`. Trois voies : demander à Max Bruciamacchie et à l'AFI l'accord d'embarquer la mercuriale et de s'inspirer du code ; garder DataForet en `Suggests` sans rien copier ; ou n'utiliser que des prix fournis par l'utilisateur.
 10. **Protocole décrit par ses paramètres.** Retenir le modèle de la feuille `Echantillonnage` de PermGF (4.5 a), qui couvre l'AFI, le PSDRF et les placettes à rayon fixe d'un gestionnaire ou de Groma avec un seul lecteur ?
