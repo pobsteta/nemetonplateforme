@@ -4,6 +4,8 @@
 
 ## Mission
 
+> **Rôle :** la session est lancée par `lance.sh` (consigne de rôle `dev`) ; pour cette fiche, tu tiens le rôle **`testeur`** : tu écris des tests et des jeux d'essai seulement, aucun fichier de `R/`. Chaque test appelle les fonctions que la spec nomme (ou, si la spec ne les nomme pas, une interface que tu proposes dans un fichier `tests/testthat/fixtures/valeur_risque/INTERFACE.md`, que les missions 168 à 176 suivront) et se saute proprement (`skip_if_not(exists("...", mode = "function"))`) tant que la fonction n'existe pas : la CI reste verte, les tests mordent dès que le code arrive.
+
 **En une phrase (quoi, et pourquoi) :** écrire, sans lire le code à venir, les 39 tests d'acceptation T1 à T39 de la spec 076 et leurs jeux d'essai synthétiques (forêt fictive, deux inventaires, paquet de flux au contrat 1.0), pour que les missions 168 à 177 ne s'auto-évaluent pas.
 
 **Redite par l'agent :** _à compléter par l'agent avant d'agir — s'il n'y arrive pas, il s'arrête._
