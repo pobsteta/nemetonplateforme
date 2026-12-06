@@ -61,3 +61,10 @@ Forêt fictive des fixtures de la 166 ; à la release de nemetonshiny, un projet
 ## Qui tranche
 
 Pascal pour le sens ; l'orchestrateur fusionne sous la porte n° 3 quand tout est vert.
+
+## Décisions de Pascal et de l'orchestrateur (2026-12-06), qui priment sur la phrase ci-dessus
+
+- **Rattachement à une unité de gestion (Pascal, « a »)** : une écriture du registre 7 accepte un `ug_uuid` facultatif, champ ajouté pour les nouvelles écritures ; les écritures passées ne changent pas ; exporté dans `flux.csv` (`ug_uuid` vers `correspondance_ugf`).
+- **Lots de coupe (Pascal, « a »)** : les lots et leur date d'exploitation vivent dans le **registre 5** (une entrée par lot, liée à la vente du registre 7 par son identifiant), jamais dans l'écriture de la vente ; la date d'exploitation s'inscrit le moment venu sur l'entrée du lot (ajout seul, correction par `corrige_id` du lot si besoin). Adapter les tests de la 178 (sommieR #95) qui supposent un argument `lots` de `registre7_ecriture()`, sans affaiblir ce qu'ils vérifient de l'export (`prelevements.csv`, clés étrangères, volumes, date).
+- **Essence (orchestrateur)** : texte libre au registre 7, comme aux registres 5, 6 et 9 ; traduite à l'export par `correspondance_essences.csv` (contrat). Adapter le test de la 178 qui impose quatre majuscules.
+- **Temps de la main** : prendre (registre légal haché) ; plan d'abord, relu par l'orchestrateur.
