@@ -45,6 +45,10 @@ _À remplir par Pascal seul._
 
 - **Valeur provisoire :** fenêtre de 3 ans et seuil de 2 ventes (réponses déléguées, ratifiées par Pascal) ; classes de 5 cm (C6).
 
+## Décision de l'orchestrateur (délégation, d'après le rapport de la 167)
+
+Rattachement des classes de 5 cm (C6) aux catégories ONF : une classe prend le prix de la catégorie ONF de son essence dont l'intervalle la contient ; une classe hors de toute catégorie (trous entre catégories, par exemple chêne 46 à 49 cm) et toute essence sans catégorie prennent le prix `total` de l'essence, avec l'avertissement `nemeton_vr_prix_moyen_toutes_classes`. Forêt privée (France Bois Forêt) : aucune classe, prix par essence et même avertissement. Essences absentes de la forêt publique (douglas, frêne, châtaignier, peuplier, Sitka, laricio) : `NA`. Lire `~/dev/briefs/m167/rapport-prix.md`.
+
 ## Tests
 
 T7, T8, T22, T31, T32, T36, T37, T39.

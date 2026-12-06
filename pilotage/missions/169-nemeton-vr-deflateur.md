@@ -32,7 +32,7 @@ _À remplir par Pascal seul._
 
 ## Harnais
 
-- **Peut (périmètre) :** `R/vr_deflateur.R`.
+- **Peut (périmètre) :** `R/vr_deflateur.R`, `inst/extdata/deflateur_ipc.csv` (à copier tel quel depuis `~/dev/briefs/m167/deflateur_ipc.csv`, livré par la mission 167 et relu par l'orchestrateur contre l'API de l'Insee : 36 années, 0 écart), et sa source dans `inst/extdata/SOURCES` ou équivalent du dépôt (contenu de `~/dev/briefs/m167/SOURCES.md`).
 - **Câblé (ne peut pas) :** pas de `main`, pas de « terminé » sans tests verts, journal en ajout seul ; règles du dépôt.
 - **Ne doit pas (écrit) :** sortir du périmètre ; inventer un prix, un taux, un code ou une valeur non sourcée ; faire dépendre nemeton de sommieR ; pousser la version au-delà de `.9000`.
 - **Sources autorisées :** la spec 076 et son contrat, le `CLAUDE.md` du dépôt, les fichiers cités par la spec ; rien d'autre sans le dire.
@@ -43,7 +43,7 @@ _À remplir par Pascal seul._
 
 ## Valeur provisoire (chiffre, réglage)
 
-- **Valeur provisoire :** IPC selon la 167.
+- **Valeur provisoire :** IPC Insee idBank 001764363 (base 2015, 1990-2025, série arrêtée en décembre 2025) ; pour `t1` ≥ 2026, erreur `nemeton_vr_deflateur_manquant` jusqu'à la publication de la moyenne 2026 (janvier 2027) et au raccord en base 2025 publié par l'Insee, jamais calculé par nous.
 
 ## Tests
 
