@@ -46,6 +46,7 @@ _Modèle de carte :_
 
 
 ## En cours
+- 194 · sommieR · intégrité (UG d'une autre forêt, vente corrigée, double correction) et code d'essence proposé à la saisie
 - 193 · nemetonshiny · suite de la 189 (RECONFORT par le cœur, lecture seule bloque les lancements)
 - 192 · typopeuplement · mission 018 du projet (carte SRGS, AOI pilote), fusion groupée avec sa PR #6
 - 191 · nemeton · inventaire du projet au format du bilan Valeur & risque (réponse « c » de Pascal), plan d'abord
