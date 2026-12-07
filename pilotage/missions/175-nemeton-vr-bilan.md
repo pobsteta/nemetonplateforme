@@ -65,3 +65,17 @@ Pascal pour le sens ; l'orchestrateur fusionne sous la porte n° 3 quand tout es
 ## Décision de l'orchestrateur (d'après la relecture de la 169)
 
 Série de l'appelant sans année à 100 : `annee_base_indice` vaut `NA`, et l'affichage dit « base de l'indice non à 100 (série fournie) » à la place de l'année ; la source et l'identifiant de série sont toujours affichés (spec § 4.3).
+
+## Compléments de l'orchestrateur (2026-12-07, délégation)
+
+Ils s'ajoutent à la fiche ; rien de ce qui précède n'est retiré.
+
+- **Contrat d'appel (INTERFACE, amendement 29, mission 174).** `bilan_valeur_risque()` passe `affouage` à la variation. Sinon, les lots rattachés à `bois_delivres` ne sont comptés nulle part. Il passe aussi `capital_t0` et `capital_t1`, pour garder le drapeau `indicatif`. Les flux sont déflatés, et `grille_t0` est exprimée en euros de t1.
+- **Affouage (amendement 27).** Le bilan passe toujours l'inventaire à l'affouage. Sans volume d'inventaire, le prix retombe sur la moyenne simple des classes.
+- **Inventaire.** `valider_inventaire_vr()` (mission 191) est appelé avant l'estimation.
+- **Mineurs de la 191 à corriger ici :**
+  - quand `poids` et la surface manquent tous les deux, le message les cite tous les deux ;
+  - l'avertissement `nemeton_vr_plan_inconnu` ne sort qu'une fois dans la chaîne inventaire → capital, au lieu de deux (validateur puis capital), avec un seul message.
+- **Sans second inventaire.** Le statut `sans_second_inventaire` (§ 4.6) relève de l'assembleur : un t0 absent ne doit pas sortir en erreur de `.vr_capital`.
+- **UGF communes (T20).** L'assembleur restreint t0 et t1 aux UGF communes, avant la variation.
+- **Tests du bilan.** T13, T21, T33 et T35 de `test-valeur-risque-bilan.R` doivent passer, sans saut, une fois `bilan_valeur_risque()` exportée.
