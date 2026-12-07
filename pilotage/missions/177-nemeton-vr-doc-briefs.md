@@ -66,3 +66,18 @@ Pascal pour le sens ; l'orchestrateur fusionne sous la porte n° 3 quand tout es
 
 - 169 : `inst/extdata/deflateur_ipc_SOURCES.md` renvoie vers `ipc_insee.csv` et `rapport-prix.md` (absents du dépôt) et parle des prix : ajouter un en-tête qui renvoie au CSV livré, retirer la section prix, noter que la relecture contre l'API est faite (0 écart, 2026-12-06). `man/lire_deflateur_ipc.Rd` à faire régénérer par roxygen ; commentaire de `.vr_deflateur_infos` à corriger.
 - 167 : date de l'article ONF (2025 dans le CSV, 2026-02-23 sur la page) et lien `url` des lignes ONF, qui pointe vers une figure.
+
+## Compléments de l'orchestrateur (2026-12-07, délégation)
+
+Ils s'ajoutent à la fiche ; rien de ce qui précède n'est retiré.
+
+- **Amendement de la spec, annexe B n° 11** (décision de Pascal du 2026-12-06, « a ») : un seul poste de reboisement, `reboisement`. Le poste `reboisement_investissement` est retiré. On compte donc **trois postes dédiés au lieu de quatre**. nemeton compte tout reboisement en investissement durable (spec 076, Q9). Porte cet amendement dans la spec, en ajout daté, et dans la documentation.
+- **Décisions à documenter**, prises du 2026-12-06 au 2026-12-07 et tenues par INTERFACE (amendements 23 à 31) :
+  - l'estimateur `S × moyenne pondérée` ;
+  - le plan inconnu : poids égaux et indicatif, ou `NA` sans surface ; `id_placette` absent = plan inconnu ;
+  - l'affouage : taxe encaissée, date de délivrance, prix lu dans la grille, moyenne simple sans inventaire ;
+  - les prélèvements datés par `date_exploitation` ;
+  - les statuts (un bilan `NA` n'est jamais `complet`, un échantillon sans fourchette non plus) ;
+  - la méthode de la fourchette.
+- **Terrain** : la forêt fictive des fixtures de la 166, puis un projet réel avec sommier, à nommer par Pascal.
+- **Après la 177** : l'orchestrateur publie la release de nemeton.
