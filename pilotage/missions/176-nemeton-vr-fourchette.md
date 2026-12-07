@@ -61,3 +61,11 @@ Forêt fictive des fixtures de la 166 ; à la release de nemetonshiny, un projet
 ## Qui tranche
 
 Pascal pour le sens ; l'orchestrateur fusionne sous la porte n° 3 quand tout est vert.
+
+## Compléments de l'orchestrateur (2026-12-07, délégation)
+
+Ce qui suit s'ajoute à la fiche, sans rien en retirer.
+
+- **Base de la branche.** Pars de la branche `mission/175` (PR nemeton #784, fed5d1d1f), et non de `main`, puis ouvre ta PR contre `main`. Les deux PR fusionnent ensemble : la #784 d'abord, la tienne aussitôt après.
+- **Rouge à faire passer au vert.** Six assertions d'intervalle de `tests/testthat/test-valeur-risque-fourchette.R` sont rouges en attendant ta mission : lignes 37 à 40 (T27), 47 (T28, plan connu) et 69 (T28, strate). Elles attendent `fourchette`, que la 175 laisse à NULL. Fais-les passer sans en retirer aucune.
+- **Ce qui te revient côté statut.** La 175 tient les statuts (amendement 30 d'INTERFACE : `id_placette` absent = plan inconnu, `indicatif`). La fourchette n'en change aucun.
