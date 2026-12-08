@@ -46,9 +46,8 @@ _Modèle de carte :_
 
 
 ## En cours
-- 194 · sommieR · intégrité (UG d'une autre forêt, vente corrigée, double correction) et code d'essence proposé à la saisie
 - 193 · nemetonshiny · suite de la 189 (RECONFORT par le cœur, lecture seule bloque les lancements)
-- 192 · typopeuplement · mission 018 du projet (carte SRGS, AOI pilote), fusion groupée avec sa PR #6
+- [208-typopeuplement-carte-srgs-aoi-calcul](missions/208-typopeuplement-carte-srgs-aoi-calcul.md) · typopeuplement · calcul de la carte SRGS et GSM de Léoncel (fin de la 192) · lancée le 2026-12-08
 - 191 · nemeton · inventaire du projet au format du bilan Valeur & risque (réponse « c » de Pascal), plan d'abord
 - [190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar](missions/190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar.md) · nemetonshiny · demande de Pascal · lancée le 2026-12-06
 - [178-sommier-vr-tests-export](missions/178-sommier-vr-tests-export.md) · sommieR · lot 1 « Valeur & risque » · lancée le 2026-12-06
@@ -61,6 +60,16 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [207-typopeuplement-carte-srgs-aoi-plan](missions/207-typopeuplement-carte-srgs-aoi-plan.md) · typopeuplement · plan de la carte de Léoncel (192, partie 2) · fusionnée le 2026-12-08 (typopeuplement #16)
+- [206-nemetonshiny-vr-traduction-202-205](missions/206-nemetonshiny-vr-traduction-202-205.md) · nemetonshiny · fusionnée le 2026-12-08 (nemetonshiny #387), publiée en v2026.12.3
+- [205-nemeton-vr-deflateur-fourchette-appariee](missions/205-nemeton-vr-deflateur-fourchette-appariee.md) · nemeton · fusionnée le 2026-12-08 (nemeton #794), publiée en v2026.12.8
+- 204 · sommieR · id_ugf = ug_id du projet · fusionnée le 2026-12-07 (sommieR #105), publiée en v2026.12.3
+- 203 · nemetonshiny · suites de l'essai terrain · fusionnée le 2026-12-07 (nemetonshiny #386)
+- 202 · nemeton · suites de l'essai terrain · fusionnée le 2026-12-07 (nemeton #793)
+- 201 · sylvostation · deux masques (ADR 0009) · fusionnée le 2026-12-08 (sylvostation #10)
+- 197 · typopeuplement · h_pot de Marsannay · fusionnée le 2026-12-08 (typopeuplement #15)
+- 194 · sommieR · intégrité et code d'essence à la saisie · fusionnée le 2026-12-07
+- 192 (partie 1) · typopeuplement · branchement de la clé SRGS · fusionnée le 2026-12-06 (typopeuplement #14)
 - [186-nemetonshiny-suivi-sanitaire-liste-surfaces](missions/186-nemetonshiny-suivi-sanitaire-liste-surfaces.md) · nemetonshiny · demande de Pascal · fusionnée le 2026-12-06 (nemetonshiny #375)
 - [169-nemeton-vr-deflateur](missions/169-nemeton-vr-deflateur.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #775)
 - [168-nemeton-vr-contrat-flux](missions/168-nemeton-vr-contrat-flux.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #773)
