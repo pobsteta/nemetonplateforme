@@ -46,16 +46,7 @@ _Modèle de carte :_
 
 
 ## En cours
-- 193 · nemetonshiny · suite de la 189 (RECONFORT par le cœur, lecture seule bloque les lancements)
 - [208-typopeuplement-carte-srgs-aoi-calcul](missions/208-typopeuplement-carte-srgs-aoi-calcul.md) · typopeuplement · calcul de la carte SRGS et GSM de Léoncel (fin de la 192) · lancée le 2026-12-08
-- 191 · nemeton · inventaire du projet au format du bilan Valeur & risque (réponse « c » de Pascal), plan d'abord
-- [190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar](missions/190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar.md) · nemetonshiny · demande de Pascal · lancée le 2026-12-06
-- [178-sommier-vr-tests-export](missions/178-sommier-vr-tests-export.md) · sommieR · lot 1 « Valeur & risque » · lancée le 2026-12-06
-- [183-nemetonshiny-vr-tests-onglet](missions/183-nemetonshiny-vr-tests-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · lancée le 2026-12-06
-- [172-nemeton-vr-postes-solde](missions/172-nemeton-vr-postes-solde.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
-- [170-nemeton-vr-grille-prix](missions/170-nemeton-vr-grille-prix.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
-- [188-nemeton-cache-par-methode](missions/188-nemeton-cache-par-methode.md) · nemeton · demande de Pascal · lancée le 2026-12-06 (plan d'abord)
-- [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · lancée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
@@ -69,7 +60,16 @@ _Modèle de carte :_
 - 201 · sylvostation · deux masques (ADR 0009) · fusionnée le 2026-12-08 (sylvostation #10)
 - 197 · typopeuplement · h_pot de Marsannay · fusionnée le 2026-12-08 (typopeuplement #15)
 - 194 · sommieR · intégrité et code d'essence à la saisie · fusionnée le 2026-12-07
+- 193 · nemetonshiny · suite de la 189 (RECONFORT par le cœur, lecture seule bloque les lancements) · fusionnée le 2026-12-07 (nemetonshiny #381)
 - 192 (partie 1) · typopeuplement · branchement de la clé SRGS · fusionnée le 2026-12-06 (typopeuplement #14)
+- 191 · nemeton · inventaire du projet au format du bilan Valeur & risque · fusionnée le 2026-12-06 (nemeton #780)
+- [190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar](missions/190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar.md) · nemetonshiny · demande de Pascal · fusionnée le 2026-12-06 (nemetonshiny #377)
+- [183-nemetonshiny-vr-tests-onglet](missions/183-nemetonshiny-vr-tests-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemetonshiny #376)
+- [178-sommier-vr-tests-export](missions/178-sommier-vr-tests-export.md) · sommieR · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (sommieR #95)
+- [188-nemeton-cache-par-methode](missions/188-nemeton-cache-par-methode.md) · nemeton · demande de Pascal · fusionnée le 2026-12-06 (nemeton #774), publiée en v2026.12.5
+- [172-nemeton-vr-postes-solde](missions/172-nemeton-vr-postes-solde.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #776), publiée en v2026.12.5
+- [170-nemeton-vr-grille-prix](missions/170-nemeton-vr-grille-prix.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #777)
+- [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · arrondi int16 du gap-filling · fusionnée le 2026-12-05 (nemeton #764)
 - [186-nemetonshiny-suivi-sanitaire-liste-surfaces](missions/186-nemetonshiny-suivi-sanitaire-liste-surfaces.md) · nemetonshiny · demande de Pascal · fusionnée le 2026-12-06 (nemetonshiny #375)
 - [169-nemeton-vr-deflateur](missions/169-nemeton-vr-deflateur.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #775)
 - [168-nemeton-vr-contrat-flux](missions/168-nemeton-vr-contrat-flux.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #773)
