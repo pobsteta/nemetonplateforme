@@ -46,11 +46,14 @@ _Modèle de carte :_
 
 
 ## En cours
-- [208-typopeuplement-carte-srgs-aoi-calcul](missions/208-typopeuplement-carte-srgs-aoi-calcul.md) · typopeuplement · calcul de la carte SRGS et GSM de Léoncel (fin de la 192) · lancée le 2026-12-08
+- [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · plan fusionné le 2026-12-08 (sylvigenese #34) ; étapes 1 à 3 en cours (sylvigenese #35, #36) ; étape 7 : C20 par catalogue de dalles (ADR 0006) ; plafond de 20 $ accordé par Pascal
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [211-typopeuplement-acceleration-strates](missions/211-typopeuplement-acceleration-strates.md) · typopeuplement · couvert des strates une fois, dalles en parallèle · fusionnée le 2026-12-08 (typopeuplement #18) · mesures à 2 et 4 processus encore à faire
+- [209-typopeuplement-marsannay-h-pot-20m](missions/209-typopeuplement-marsannay-h-pot-20m.md) · typopeuplement · h_pot de Marsannay en 20 m · fusionnée le 2026-12-08 (typopeuplement #17)
+- [208-typopeuplement-carte-srgs-aoi-calcul](missions/208-typopeuplement-carte-srgs-aoi-calcul.md) · typopeuplement · carte SRGS et GSM de Léoncel · fusionnée le 2026-12-08 (typopeuplement #19)
 - [207-typopeuplement-carte-srgs-aoi-plan](missions/207-typopeuplement-carte-srgs-aoi-plan.md) · typopeuplement · plan de la carte de Léoncel (192, partie 2) · fusionnée le 2026-12-08 (typopeuplement #16)
 - [206-nemetonshiny-vr-traduction-202-205](missions/206-nemetonshiny-vr-traduction-202-205.md) · nemetonshiny · fusionnée le 2026-12-08 (nemetonshiny #387), publiée en v2026.12.3
 - [205-nemeton-vr-deflateur-fourchette-appariee](missions/205-nemeton-vr-deflateur-fourchette-appariee.md) · nemeton · fusionnée le 2026-12-08 (nemeton #794), publiée en v2026.12.8
