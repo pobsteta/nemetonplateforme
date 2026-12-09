@@ -46,7 +46,7 @@ _Modèle de carte :_
 
 
 ## En cours
-- [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · plan fusionné le 2026-12-08 (sylvigenese #34) ; étapes 1 à 3 en cours (sylvigenese #35, #36) ; étape 7 : C20 par catalogue de dalles (ADR 0006) ; plafond de 20 $ accordé par Pascal
+- [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · plan (#34), étapes 1 à 3 (#35, #36) et 4 à 6 (#37) fusionnés le 2026-12-08 et le 2026-12-09 ; reste l'étape 7 : C20 par catalogue de dalles (ADR 0006) ; 17,51 $ dépensés sur 20 $
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
