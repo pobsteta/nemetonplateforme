@@ -46,11 +46,15 @@ _Modèle de carte :_
 
 
 ## En cours
-- [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · plan (#34), étapes 1 à 3 (#35, #36) et 4 à 6 (#37) fusionnés le 2026-12-08 et le 2026-12-09 ; reste l'étape 7 : C20 par catalogue de dalles (ADR 0006) ; 17,51 $ dépensés sur 20 $
+- [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · plan (#34), étapes 1 à 6 (#35 à #37) fusionnées ; étape 7 intermédiaire fusionnée le 2026-12-09 (#38 : identités de position, convolution par dalles, ordonnanceur hors mémoire testé mais non branché) ; reste : brancher l'ordonnanceur sur la simulation, puis 7c (mesure sur zone réelle) ; 26,60 $ dépensés sur 35 $
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [215-nemetonplateforme-garde-fou-memoire](missions/215-nemetonplateforme-garde-fou-memoire.md) · nemetonplateforme · contrôle de la mémoire avant départ, groupe systemd limité par mission · fusionnée le 2026-12-09 (nemetonplateforme #156)
+- [214-sylvigenese-allometrie-essence-54](missions/214-sylvigenese-allometrie-essence-54.md) · sylvigenese · pin noir par emprunt déclaré au pin sylvestre · fusionnée le 2026-12-09 (sylvigenese #40) · report dans data/marsannay/config.yml en attente de Pascal
+- [213-sylvigenese-trees-couchey-zero-arbre](missions/213-sylvigenese-trees-couchey-zero-arbre.md) · sylvigenese · zéro arbre sur le MNH entier de Couchey (focal en float32 sur disque) · fusionnée le 2026-12-09 (sylvigenese #39) · Couchey entier renvoyé au calcul par dalles (Pascal)
+- [212-typopeuplement-couchey-h-pot-20m](missions/212-typopeuplement-couchey-h-pot-20m.md) · typopeuplement · h_pot de Couchey en 20 m · fusionnée le 2026-12-09 (typopeuplement #21) · 5 389 cellules sans plafond, manque accepté par Pascal
 - [211-typopeuplement-acceleration-strates](missions/211-typopeuplement-acceleration-strates.md) · typopeuplement · couvert des strates une fois, dalles en parallèle · fusionnée le 2026-12-08 (typopeuplement #18) · mesures à 2 et 4 processus encore à faire
 - [209-typopeuplement-marsannay-h-pot-20m](missions/209-typopeuplement-marsannay-h-pot-20m.md) · typopeuplement · h_pot de Marsannay en 20 m · fusionnée le 2026-12-08 (typopeuplement #17)
 - [208-typopeuplement-carte-srgs-aoi-calcul](missions/208-typopeuplement-carte-srgs-aoi-calcul.md) · typopeuplement · carte SRGS et GSM de Léoncel · fusionnée le 2026-12-08 (typopeuplement #19)
