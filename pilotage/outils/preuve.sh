@@ -5,10 +5,12 @@
 . "$(dirname "$0")/commun.sh"
 n=$1; repo=$2; pr=$3; M=$CACHE/m$n; P=$M/preuve
 controle_charge || exit $?
+controle_memoire || exit $?
+groupe_memoire "preuve-$n"
 cd "$DEV/$repo" || exit 1
 if [ -n "$A_BLANC" ]; then
   if depot_a_base "$repo"; then b=", base sommier_test_mpreuve$n"; else b=", sans base (dépôt hors DEPOTS_AVEC_BASE)"; fi
-  echo "À BLANC : preuve de $repo#$pr dans $P (SHA lu par gh pr view)$b, puis bash .claude/test-command > $M/preuve.log"; exit 0
+  echo "À BLANC : preuve de $repo#$pr dans $P (SHA lu par gh pr view)$b, puis ${GROUPE[*]} bash .claude/test-command > $M/preuve.log"; exit 0
 fi
 sha=$(gh pr view "$pr" --json headRefOid -q .headRefOid)
 git worktree remove -f -f "$P" 2>/dev/null; git fetch -q origin; git worktree add -q --detach "$P" "$sha" || exit 1
@@ -17,6 +19,6 @@ if depot_a_base "$repo" && charge_renviron; then
   sed "s/^SOMMIER_TEST_DB=.*/SOMMIER_TEST_DB=sommier_test_mpreuve$n/" ~/.Renviron > "$M/Renviron.preuve"; export R_ENVIRON_USER=$M/Renviron.preuve
   prepare_base "sommier_test_mpreuve$n" recree || exit 1
 fi
-cd "$P"; s=$(date +%s); bash .claude/test-command > "$M/preuve.log" 2>&1; c=$?
+cd "$P"; s=$(date +%s); "${GROUPE[@]}" bash .claude/test-command > "$M/preuve.log" 2>&1; c=$?
 echo "$n $repo#$pr sha=$sha code=$c duree=$(( $(date +%s)-s ))s"
 cd "$DEV/$repo" && git worktree remove -f -f "$P"

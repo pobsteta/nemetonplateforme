@@ -21,6 +21,13 @@
 #   SYS_BLOCK           dossier des disques entiers (défaut /sys/block ; une partition n'y figure pas)
 #   PLAFOND_REPRISE     plafond de coût cumulé d'une mission, en dollars, au-delà duquel relance.sh
 #                       refuse une reprise (défaut 4 ; mission 048)
+#   SEUIL_MEMOIRE_GO    mémoire disponible (Go) sous laquelle un départ est refusé, code 3 (défaut 8 ;
+#                       mission 215, après les fermetures de session des 8 et 9 décembre 2026)
+#   MEMINFO_FICHIER     fichier lu pour MemAvailable (défaut /proc/meminfo ; pour les essais)
+#   MEMOIRE_MISSION     limite de mémoire (MemoryMax) du groupe systemd de chaque mission : entier avec
+#                       suffixe K, M, G ou T facultatif (défaut 10G) ; 0 = pas de limite (cas exceptionnel).
+#                       Sans systemd-run, ou si `systemd-run --user` échoue, la mission part sans limite,
+#                       avec un message.
 #   A_BLANC=1           affiche la commande au lieu de la lancer
 OUTILS=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 DEPOT=$(cd "$OUTILS/../.." && pwd)
@@ -56,6 +63,37 @@ controle_charge() {
     echo "ARRÊT : pression d'E/S ($fen) à $v % pour un seuil de $seuil % ; attendre que le disque se libère ou régler SEUIL_CHARGE_IO (ADR 0001, « Les outils d'exécution »)." >&2
     return 3
   fi
+}
+
+# Contrôle de la mémoire (mission 215) : s'arrête (code 3) si MemAvailable est sous SEUIL_MEMOIRE_GO.
+# Mêmes règles que controle_charge : seuil non numérique = défaut avec message ; fichier illisible
+# ou format inattendu = contrôle ignoré avec message.
+controle_memoire() {
+  local f=${MEMINFO_FICHIER:-/proc/meminfo} seuil=${SEUIL_MEMOIRE_GO:-8} kb num='^[0-9]+([.][0-9]+)?$' go
+  if [[ ! $seuil =~ $num ]]; then echo "contrôle de mémoire : SEUIL_MEMOIRE_GO='$seuil' non numérique, seuil par défaut (8)" >&2; seuil=8; fi
+  if [ ! -r "$f" ]; then echo "contrôle de mémoire ignoré : $f illisible" >&2; return 0; fi
+  kb=$(awk '$1=="MemAvailable:"{print $2}' "$f")
+  if [ -z "$kb" ]; then echo "contrôle de mémoire ignoré : MemAvailable introuvable dans $f (format inattendu)" >&2; return 0; fi
+  if [[ ! $kb =~ ^[0-9]+$ ]]; then echo "contrôle de mémoire ignoré : valeur '$kb' non numérique dans $f" >&2; return 0; fi
+  go=$(awk -v k="$kb" 'BEGIN{printf "%.1f", k/1048576}')
+  if awk -v k="$kb" -v s="$seuil" 'BEGIN{exit !(k/1048576 < s+0)}'; then
+    echo "ARRÊT : mémoire disponible $go Go pour un seuil de $seuil Go ; attendre qu'une mission se termine ou régler SEUIL_MEMOIRE_GO (ADR 0001, « Les outils d'exécution »)." >&2
+    return 3
+  fi
+}
+
+# Groupe systemd par mission (mission 215) : remplit le tableau GROUPE avec le préfixe
+# `systemd-run --user --scope …` à placer devant la commande lourde ; vide si pas de limite.
+# $1 = nom de l'unité (ex. mission-215, preuve-215), suivi de la date en secondes.
+# Jamais de départ silencieux sans limite : chaque repli le dit sur stderr.
+groupe_memoire() {
+  GROUPE=()
+  local lim=${MEMOIRE_MISSION:-10G}
+  if [ "$lim" = 0 ]; then echo "groupe mémoire : MEMOIRE_MISSION=0, la mission part SANS limite de mémoire" >&2; return 0; fi
+  if [[ ! $lim =~ ^[0-9]+[KMGT]?$ ]]; then echo "groupe mémoire : MEMOIRE_MISSION='$lim' invalide, valeur par défaut (10G)" >&2; lim=10G; fi
+  if ! command -v systemd-run >/dev/null 2>&1; then echo "groupe mémoire : systemd-run absent, la mission part SANS limite de mémoire" >&2; return 0; fi
+  if ! systemd-run --user --scope -q -p MemoryMax=200M true >/dev/null 2>&1; then echo "groupe mémoire : systemd-run --user échoue, la mission part SANS limite de mémoire" >&2; return 0; fi
+  GROUPE=(systemd-run --user --scope -q -p "MemoryMax=$lim" "--unit=$1-$(date +%s)")
 }
 
 # Relevé de /proc/diskstats : une ligne « disque io_ticks_ms » par disque entier (présent dans

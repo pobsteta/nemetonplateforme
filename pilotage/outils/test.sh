@@ -4,6 +4,8 @@
 O=$(cd "$(dirname "$0")" && pwd); T=$(mktemp -d); trap 'rm -rf "$T"' EXIT; rc=0
 # Garde (mission 048) : un faux claude en tête du PATH ; aucun cas de ce script ne peut lancer le vrai.
 mkdir "$T/bin"; printf '#!/bin/bash\necho "$@" >> "%s/CLAUDE_APPELE"\nexit 0\n' "$T" > "$T/bin/claude"; chmod +x "$T/bin/claude"
+# Idem (mission 215) : un faux systemd-run ; il réussit, sauf si $T/SYSTEMD_KO existe. Il ne lance rien.
+printf '#!/bin/bash\necho "$@" >> "%s/SYSTEMD_APPELE"\n[ -e "%s/SYSTEMD_KO" ] && exit 1\nexit 0\n' "$T" "$T" > "$T/bin/systemd-run"; chmod +x "$T/bin/systemd-run"
 export PATH="$T/bin:$PATH"
 ok(){ echo "ok    $1"; }; ko(){ echo "ECHEC $1"; rc=1; }
 for s in commun lance relance preuve resultat test; do bash -n "$O/$s.sh" && ok "bash -n $s.sh" || ko "bash -n $s.sh"; done
@@ -21,6 +23,10 @@ dk 1000 1000 1000 > "$T/d0"          # relevé de départ
 dk 1040 1100 1000 > "$T/d_libre"     # sur 1 s : sda 4 %, nvme0n1 10 %
 dk 1040 1700 1000 > "$T/d_occupe"    # nvme0n1 70 %
 dk 1000 1000 9000 > "$T/d_part"      # seule la partition sda1 bouge : ignorée
+printf 'MemTotal:       32000000 kB\nMemAvailable:   20971520 kB\n' > "$T/mem_haute"   # 20 Go
+printf 'MemTotal:       32000000 kB\nMemAvailable:    2097152 kB\n' > "$T/mem_basse"   # 2 Go
+printf 'MemTotal:       32000000 kB\n' > "$T/mem_sans"; printf 'MemAvailable:   abc kB\n' > "$T/mem_nan"
+export MEMINFO_FICHIER=$T/mem_haute
 export NEMETON_CACHE=$T/cache NEMETON_DEV=$T/dev NEMETON_RENVIRON=$T/absent A_BLANC=1 PRESSURE_IO_FICHIER=$T/bas DISKSTATS_FICHIER=$T/absent-diskstats SYS_BLOCK=$T/sys/block INTERVALLE_DISQUE=1
 bash "$O/lance.sh" 999 projet "$F" 2>&1 | grep -q "claude -p" && ok "lance.sh à blanc" || ko "lance.sh à blanc"
 bash "$O/preuve.sh" 999 projet 1 2>&1 | grep -q "À BLANC" && ok "preuve.sh à blanc" || ko "preuve.sh à blanc"
@@ -115,6 +121,37 @@ mk 907; res 3.99 > "$T/cache/m907/flux.jsonl"
 rl 907; { [ $c = 0 ] && grep -q "budget de la passe 0.01" "$T/sortie"; } && ok "plafond : coût 3.99, budget 0.01 accordé" || ko "plafond : coût 3.99 (code $c)"
 mk 908; printf '{"type":"result","subtype":"success","total_cost_usd":NaN,"session_id":"sn"}\n{"type":"result","subtype":"success","total_cost_usd":Infinity,"session_id":"si"}\n' > "$T/cache/m908/flux.jsonl"
 rl 908; { [ $c = 0 ] && grep -q "aucun coût lisible" "$T/sortie" && grep -q "coût cumulé 0 " "$T/sortie" && grep -q "budget de la passe 3.00" "$T/sortie"; } && ok "plafond : NaN et Infinity ignorés comme un coût illisible" || ko "plafond : NaN/Infinity (code $c)"
+# Mémoire et groupe par mission (mission 215).
+for s in lance preuve relance; do
+  MEMINFO_FICHIER=$T/mem_basse bash "$O/$s.sh" 999 projet "$F" "$T/msg.md" >"$T/sortie" 2>&1; c=$?
+  { [ $c = 3 ] && grep -q "ARRÊT : mémoire disponible 2.0 Go pour un seuil de 8 Go" "$T/sortie"; } && ok "$s.sh s'arrête si la mémoire est basse (code 3)" || ko "$s.sh mémoire basse (code $c)"
+  MEMINFO_FICHIER=$T/mem_haute bash "$O/$s.sh" 999 projet "$F" "$T/msg.md" >"$T/sortie" 2>&1; c=$?
+  { [ $c = 0 ] && ! grep -q "mémoire" "$T/sortie"; } && ok "$s.sh part si la mémoire est haute" || ko "$s.sh mémoire haute (code $c)"
+  SEUIL_MEMOIRE_GO=1 MEMINFO_FICHIER=$T/mem_basse bash "$O/$s.sh" 999 projet "$F" "$T/msg.md" 2>&1 | grep -q ARRÊT && ko "$s.sh : SEUIL_MEMOIRE_GO réglable" || ok "$s.sh : SEUIL_MEMOIRE_GO réglable"
+done
+SEUIL_MEMOIRE_GO=beaucoup MEMINFO_FICHIER=$T/mem_basse bash "$O/lance.sh" 999 projet "$F" >"$T/sortie" 2>&1; c=$?
+{ [ $c = 3 ] && grep -q "SEUIL_MEMOIRE_GO='beaucoup' non numérique" "$T/sortie"; } && ok "mémoire : seuil non numérique, défaut 8 Go appliqué" || ko "mémoire : seuil non numérique (code $c)"
+for m in absent mem_sans mem_nan; do
+  MEMINFO_FICHIER=$T/$m bash "$O/lance.sh" 999 projet "$F" >"$T/sortie" 2>&1; c=$?
+  { [ $c = 0 ] && grep -q "contrôle de mémoire ignoré" "$T/sortie"; } && ok "mémoire : $m, contrôle ignoré avec message" || ko "mémoire : $m (code $c)"
+done
+for s in lance relance; do
+  bash "$O/$s.sh" 999 projet "$F" "$T/msg.md" 2>&1 | grep -q "systemd-run --user --scope -q -p MemoryMax=10G --unit=mission-999-" && ok "$s.sh à blanc : systemd-run et MemoryMax=10G" || ko "$s.sh à blanc : préfixe systemd-run"
+  MEMOIRE_MISSION=4G bash "$O/$s.sh" 999 projet "$F" "$T/msg.md" 2>&1 | grep -q "MemoryMax=4G" && ok "$s.sh à blanc : MEMOIRE_MISSION=4G" || ko "$s.sh à blanc : MEMOIRE_MISSION=4G"
+  MEMOIRE_MISSION=0 bash "$O/$s.sh" 999 projet "$F" "$T/msg.md" >"$T/sortie" 2>&1
+  { ! grep -q "systemd-run --user\|MemoryMax" "$T/sortie" && grep -q "SANS limite" "$T/sortie"; } && ok "$s.sh : MEMOIRE_MISSION=0, pas de préfixe, dit sans limite" || ko "$s.sh : MEMOIRE_MISSION=0"
+done
+bash "$O/preuve.sh" 999 projet 1 2>&1 | grep -q "MemoryMax=10G --unit=preuve-999-" && ok "preuve.sh à blanc : systemd-run et MemoryMax=10G" || ko "preuve.sh à blanc : préfixe systemd-run"
+MEMOIRE_MISSION=0 bash "$O/preuve.sh" 999 projet 1 2>&1 | grep -q "systemd-run --user" && ko "preuve.sh : MEMOIRE_MISSION=0" || ok "preuve.sh : MEMOIRE_MISSION=0, pas de préfixe"
+MEMOIRE_MISSION=abc bash "$O/lance.sh" 999 projet "$F" >"$T/sortie" 2>&1; { grep -q "invalide, valeur par défaut" "$T/sortie" && grep -q "MemoryMax=10G" "$T/sortie"; } && ok "MEMOIRE_MISSION invalide : défaut 10G avec message" || ko "MEMOIRE_MISSION invalide"
+touch "$T/SYSTEMD_KO"
+bash "$O/lance.sh" 999 projet "$F" >"$T/sortie" 2>&1; c=$?
+{ [ $c = 0 ] && grep -q "systemd-run --user échoue, la mission part SANS limite" "$T/sortie" && ! grep -q "MemoryMax" "$T/sortie"; } && ok "systemd-run en échec : départ sans limite, avec message" || ko "systemd-run en échec (code $c)"
+rm "$T/SYSTEMD_KO"
+mkdir "$T/bin2"; ln -s "$T/bin/claude" "$T/bin2/claude"; ln -s "$(command -v bash)" "$T/bin2/bash"
+# Sans systemd-run dans le PATH (le vrai ne doit pas être trouvé non plus : PATH réduit aux outils indispensables).
+PATH="$T/bin2:/usr/bin-inexistant" "$(command -v bash)" -c '. "$0/commun.sh"; groupe_memoire mission-1; echo "n=${#GROUPE[@]}"' "$O" >"$T/sortie" 2>&1
+{ grep -q "systemd-run absent, la mission part SANS limite" "$T/sortie" && grep -q "n=0" "$T/sortie"; } && ok "systemd-run absent : départ sans limite, avec message" || ko "systemd-run absent"
 # Script de migration S2 (mission 129) : arbre factice, faux coeur, sans réseau.
 if ! command -v Rscript >/dev/null 2>&1; then echo "saute migrer-projets-source-s2.R (Rscript absent)"
 elif ! Rscript -e 'quit(status = !(requireNamespace("nemeton", quietly = TRUE) && utils::packageVersion("nemeton") >= "2026.12.1"))' >/dev/null 2>&1; then
