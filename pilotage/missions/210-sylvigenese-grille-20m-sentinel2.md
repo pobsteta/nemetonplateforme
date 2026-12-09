@@ -63,3 +63,17 @@ Rien. Côté typopeuplement, la mission 209 relivre `h_pot` de Marsannay en 20 m
 - **Pascal :** il a tranché le sens (la grille de 20 m pour sylvostation et sylvigenese).
 - **L'orchestrateur, par la délégation de sylvigenese :** il valide le plan et l'ADR, puis fusionne sous la porte n° 3.
 - **Retour à Pascal :** si le coût met en défaut la règle « moins de 30 minutes sur un portable » ou la plus grande SER, la question remonte à Pascal.
+
+## Étape 7 : périmètre donné par les reprises (ajout du 2026-12-09)
+
+> Le périmètre de l'étape 7 n'a été donné que par les consignes de reprise, hors dépôt. La seconde relecture de la PR sylvigenese #38 l'a relevé ; il est reporté ici.
+
+- **7a**, identités de position : l'identité d'un arbre est `identite(cellule, année de naissance, rang)`. Les références du niveau massif sont refigées sous l'avenant de l'ADR 0006 de sylvigenese ; les anciennes sont gardées, et leur lignée SHA-256 est testée.
+- **7b**, catalogue de dalles :
+  - convolution par dalles avec une bande d'échange de K cellules ;
+  - ordonnanceur hors mémoire : état sur disque, deux années à la fois, refus sous 60 Go libres, clé de reprise, écriture atomique.
+  Fusionné comme étape intermédiaire (PR #38) ; l'ordonnanceur n'est **pas encore branché** sur `simuler_et_ecrire`.
+- **7c**, mesure sur une zone réelle : à faire après le branchement.
+- **Limite mémoire** : session de mission limitée à 14 Go (mission 215), pas plus de 2 processus de test à la fois.
+- **Budget** : 35 $ accordés par Pascal ; 26,60 $ dépensés au 2026-12-09.
+- **Exception décidée par délégation**, à confirmer par Pascal au bilan : `valeurs_mises_a_zero` n'est pas invariant au découpage (bruit de FFT), alors que le motif des zéros l'est. Les tolérances sont chiffrées dans `docs/spec.md` de sylvigenese.
