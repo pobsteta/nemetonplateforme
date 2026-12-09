@@ -359,3 +359,15 @@ message) quand le budget de passe calculé serait inférieur à 0,01 $ (coût cu
 plafond de 4) ; un `total_cost_usd` non fini (`NaN`, `Infinity`) est ignoré comme un coût
 illisible ; `test.sh` place un faux `claude` en tête du PATH et échoue s'il est appelé, de sorte
 qu'aucun cas ne puisse lancer le vrai.
+
+**Note du 2026-12-09 (mission 215) : contrôle de la mémoire et groupe par mission.** Le
+8 décembre (fenêtre des missions à 26,9 Go) puis le 9 à 8 h 39 (28,6 Go sur 31, quatre missions
+en parallèle), systemd-oomd a tué tout le terminal, orchestrateur compris : le contrôle de charge
+ne regardait que l'E/S et les missions partageaient le groupe de processus du terminal. Désormais
+`controle_memoire` (`commun.sh`, appelé après `controle_charge` par `lance.sh`, `relance.sh` et
+`preuve.sh`) refuse le départ, code 3, si `MemAvailable` est sous `SEUIL_MEMOIRE_GO` (8 Go par
+défaut), et la commande lourde part sous `systemd-run --user --scope -p MemoryMax=$MEMOIRE_MISSION`
+(10G par défaut, `0` = sans limite), dans une unité `mission-NNN-<secondes>` : une mission qui
+déborde est seule arrêtée. Le pid du fichier `pid` reste celui de la commande (`--scope` ne crée
+pas de processus intermédiaire). Sans `systemd-run`, ou s'il échoue au test préalable, la mission
+part sans limite et le dit sur stderr.
