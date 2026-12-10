@@ -12,7 +12,7 @@
 > **Ce qu'il compte** (cap de Pascal du 2026-11-16, qui remplace « toutes les PR de tous
 > les projets ») : les PR ouvertes par l'orchestrateur de `nemetonplateforme`, dans quelque dépôt que ce soit ; les PR que chaque projet ouvre dans son propre pilotage relèvent de son plafond local.
 
-- **PR ouvertes en même temps par l'orchestrateur, au plus :** 8 _(porté de 3 à 8 par Pascal le 2026-12-06 : « Je valide le passage de 3 à 8 si c'est possible », pour accélérer le résultat final ; borne pratique : 8 cœurs, 31 Go, contrôle de charge d'E/S de l'ADR 0001 à chaque départ. Historique : d'abord confirmé par
+- **PR ouvertes en même temps par l'orchestrateur, au plus :** 5 _(règle fixée par Pascal le 2026-12-10 : « étend à 5 PR, mets le comme règle en lieu et place des 3 PR » ; elle remplace les 3 PR du CLAUDE.md et de la spec, et les 8 inscrits ici le 2026-12-06. Les sessions de mission restent sous le garde-fou mémoire de la mission 215. Historique : porté de 3 à 8 par Pascal le 2026-12-06 : « Je valide le passage de 3 à 8 si c'est possible », pour accélérer le résultat final ; borne pratique : 8 cœurs, 31 Go, contrôle de charge d'E/S de l'ADR 0001 à chaque départ. Historique : d'abord confirmé par
   Pascal le 2026-11-16 : ce plafond global l'emporte toujours sur le plafond local d'un
   projet, qui n'est qu'une limite de plus dans ce projet ; il compte toutes les PR qui
   attendent la relecture de Pascal, quel que soit le dépôt ; revu le même jour : ne

@@ -23,7 +23,7 @@ Pascal est le seul humain du parcours. Il ouvre une session Claude Code dans
 2. **S'orienter.** Pour chaque changement, il suit la carte vers l'aval et dépose un
    brief par projet impacté (§ 4).
 3. **Décider.** Il propose à Pascal les missions du cycle, dans la limite du plafond
-   (3 PR ouvertes par l'orchestrateur, dans quelque dépôt que ce soit ;
+   (5 PR ouvertes par l'orchestrateur, dans quelque dépôt que ce soit ;
    `pilotage/equipe.md`). Pascal
    retient, corrige ou rejette.
 4. **Agir.** Il confie les missions retenues, en série le long d'une chaîne, en parallèle
@@ -120,7 +120,7 @@ périmètre et les contrats entre projets :
 
 Chaque fusion et chaque release faite par l'orchestrateur est inscrite au journal (dépôt,
 PR ou tag, contrôles verts) et dite à Pascal au bilan du cycle. Le plafond est celui
-de `pilotage/equipe.md` : 3 PR ouvertes par l'orchestrateur.
+de `pilotage/equipe.md` : 5 PR ouvertes par l'orchestrateur.
 
 > **Note du 2026-11-24 (bilan ERA5, Pascal) : la réponse réelle avant la fusion.** Pour
 > toute PR qui ouvre ou change un chemin d'accès à une source externe (API, service de

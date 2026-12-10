@@ -85,7 +85,7 @@ Deux projets, `aigora` et `aigora-nemeton`, sont **seulement observés** (Pascal
    chacun, un brief déposé dans le projet impacté, selon la convention déjà en usage
    (`brief-<projet>-<sujet>.md`, rangé dans `briefs/traites/` une fois traité).
 3. **Décider** : proposer les missions du cycle dans la limite du **plafond humain**
-   de `pilotage/equipe.md` : 3 PR ouvertes par l'orchestrateur, dans quelque dépôt
+   de `pilotage/equipe.md` : 5 PR ouvertes par l'orchestrateur, dans quelque dépôt
    que ce soit (les PR propres au pilotage d'un projet n'y comptent pas).
 4. **Agir** : en série le long d'une chaîne de dépendances, en parallèle entre missions
    indépendantes. Une mission en aval ne part pas avant la release en amont dont elle
