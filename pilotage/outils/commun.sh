@@ -28,6 +28,10 @@
 #                       suffixe K, M, G ou T facultatif (défaut 10G) ; 0 = pas de limite (cas exceptionnel).
 #                       Sans systemd-run, ou si `systemd-run --user` échoue, la mission part sans limite,
 #                       avec un message.
+#   PROC_RACINE         racine de /proc lue pour le diagnostic d'E/S (défaut /proc ; pour les essais)
+#   PROC_RACINE2        2e relevé : s'il est fourni, on ne dort pas et on le lit à la place d'un second
+#                       passage sur PROC_RACINE (pour les essais)
+#   CGROUP_RACINE       racine des cgroups lue en fin de mission (défaut /sys/fs/cgroup ; pour les essais)
 #   A_BLANC=1           affiche la commande au lieu de la lancer
 OUTILS=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 DEPOT=$(cd "$OUTILS/../.." && pwd)
@@ -54,6 +58,7 @@ controle_charge() {
     if occ=$(occupation_disque); then
       if awk -v o="$occ" -v s="$sd" 'BEGIN{exit !(o+0>s+0)}'; then
         echo "ARRÊT : pression d'E/S ($fen) à $v % (seuil $seuil %), disque le plus occupé à $occ % (seuil $sd %) ; attendre que le disque se libère ou régler SEUIL_CHARGE_IO / SEUIL_DISQUE (ADR 0001, « Les outils d'exécution »)." >&2
+        diagnostic_io_refus
         return 3
       fi
       echo "contrôle de charge : pression à $v %, disque le plus occupé à $occ % : départ accepté" >&2
@@ -61,8 +66,17 @@ controle_charge() {
     fi
     echo "contrôle de charge : occupation des disques non mesurable (${occ:-raison inconnue}), repli sur la seule pression" >&2
     echo "ARRÊT : pression d'E/S ($fen) à $v % pour un seuil de $seuil % ; attendre que le disque se libère ou régler SEUIL_CHARGE_IO (ADR 0001, « Les outils d'exécution »)." >&2
+    diagnostic_io_refus
     return 3
   fi
+}
+
+# Ajoute au refus le nom des plus gros lecteurs/écrivains (mission 221), pour que l'orchestrateur
+# sache tout de suite quoi signaler.
+diagnostic_io_refus() {
+  local d; d=$(diagnostic_io)
+  if [ -n "$d" ]; then printf 'Processus qui lisent ou écrivent le plus :\n%s\n' "$d" >&2
+  else echo "Processus qui lisent ou écrivent le plus : aucun repéré parmi les vôtres (ou /proc/PID/io illisible)." >&2; fi
 }
 
 # Contrôle de la mémoire (mission 215) : s'arrête (code 3) si MemAvailable est sous SEUIL_MEMOIRE_GO.
@@ -87,13 +101,67 @@ controle_memoire() {
 # $1 = nom de l'unité (ex. mission-215, preuve-215), suivi de la date en secondes.
 # Jamais de départ silencieux sans limite : chaque repli le dit sur stderr.
 groupe_memoire() {
-  GROUPE=()
+  GROUPE=(); UNITE=
   local lim=${MEMOIRE_MISSION:-10G}
   if [ "$lim" = 0 ]; then echo "groupe mémoire : MEMOIRE_MISSION=0, la mission part SANS limite de mémoire" >&2; return 0; fi
   if [[ ! $lim =~ ^[0-9]+[KMGT]?$ ]]; then echo "groupe mémoire : MEMOIRE_MISSION='$lim' invalide, valeur par défaut (10G)" >&2; lim=10G; fi
   if ! command -v systemd-run >/dev/null 2>&1; then echo "groupe mémoire : systemd-run absent, la mission part SANS limite de mémoire" >&2; return 0; fi
   if ! systemd-run --user --scope -q -p MemoryMax=200M true >/dev/null 2>&1; then echo "groupe mémoire : systemd-run --user échoue, la mission part SANS limite de mémoire" >&2; return 0; fi
-  GROUPE=(systemd-run --user --scope -q -p "MemoryMax=$lim" "--unit=$1-$(date +%s)")
+  UNITE="$1-$(date +%s)"
+  GROUPE=(systemd-run --user --scope -q -p "MemoryMax=$lim" "--unit=$UNITE")
+}
+
+# Règle injectée dans la consigne de chaque mission (mission 221, décision de Pascal du 2026-12-10),
+# une ligne, sans dépendre de la fiche.
+REGLE_DISQUE="Jamais de recherche de fichiers sur / ou ~ (find, bfs, fd, locate, du récursif…) : cherche dans le dépôt ou dans un dossier nommé ; pour un paquet installé, demande à l'outil du langage (system.file(), find.package(), pip show, cargo metadata…)."
+
+# Fin de mission (mission 221) : écrit dans $2 ce qui restait dans le groupe systemd $1 (unité *.scope),
+# puis l'arrête, ce qui tue les processus restés dedans, détachés ou non (cgroup : un double fork ou
+# setsid n'en sort pas). Sans groupe (UNITE vide) ou sans systemctl : ne casse rien, le dit.
+arret_groupe() {
+  local u=$1 j=$2 cg p r=
+  { [ -n "$u" ] && command -v systemctl >/dev/null 2>&1; } || { echo "ce qui restait : non vérifiable (mission sans groupe systemd ou systemctl absent), rien arrêté" >> "$j"; return 0; }
+  cg=$(systemctl --user show -p ControlGroup --value "$u.scope" 2>/dev/null)
+  if [ -n "$cg" ] && [ -r "${CGROUP_RACINE:-/sys/fs/cgroup}$cg/cgroup.procs" ]; then
+    for p in $(cat "${CGROUP_RACINE:-/sys/fs/cgroup}$cg/cgroup.procs" 2>/dev/null); do
+      r="$r $p($(tr -d '\n' < /proc/$p/comm 2>/dev/null || echo ?))"
+    done
+  fi
+  echo "ce qui restait :${r:- rien} (groupe $u.scope)" >> "$j"
+  systemctl --user stop "$u.scope" >/dev/null 2>&1 || true
+}
+
+# Lance en arrière-plan la commande $4… de la mission (flux sur $1, erreurs sur $2) ; quand elle finit
+# (succès, échec ou timeout), arrête le groupe UNITE et note ce qui restait dans $3 (mission 221).
+# $! est le pid de la garde, qui vit autant que la commande.
+lance_gardee() {
+  local flux=$1 err=$2 j=$3; shift 3
+  ( trap '' HUP; "$@" > "$flux" 2> "$err" < /dev/null; rc=$?; arret_groupe "${UNITE:-}" "$j"; exit $rc ) > /dev/null 2>&1 &
+}
+
+# Diagnostic au refus d'E/S (mission 221) : les trois processus qui lisent ou écrivent le plus entre
+# deux relevés de /proc/PID/io (read_bytes + write_bytes, donc le disque réel), une ligne
+# « pid commande Mo/s » chacun. Rien d'écrit si rien ne bouge ou si /proc/PID/io est illisible
+# (processus d'un autre utilisateur : on ne voit que les siens).
+diagnostic_io() {
+  local r1=${PROC_RACINE:-/proc} r2=${PROC_RACINE2:-} iv=${INTERVALLE_DISQUE:-2} num='^[0-9]+([.][0-9]+)?$' a b
+  [[ $iv =~ $num ]] && awk -v i="$iv" 'BEGIN{exit !(i+0>0)}' || iv=2
+  a=$(releve_io "$r1"); if [ -n "$r2" ]; then b=$(releve_io "$r2"); else sleep "$iv"; b=$(releve_io "$r1"); fi
+  printf '%s\n--\n%s\n' "$a" "$b" | awk -v iv="$iv" '
+    $1=="--"{s=1;next}
+    !s{t[$1]=$3;next}
+    ($1 in t) && $3+0>t[$1]+0 {d=($3-t[$1])/iv/1048576; if(d>=0.1) printf "%.1f %s %s\n", d, $1, $2}' \
+    | sort -rn | head -3 | awk '{printf "  pid %s %s : %s Mo/s\n", $2, $3, $1}'
+}
+# Une ligne « pid commande octets » par processus dont /proc/PID/io est lisible.
+releve_io() {
+  local f p c
+  for f in "$1"/[0-9]*/io; do
+    [ -r "$f" ] || continue
+    p=${f%/io}; p=${p##*/}
+    c=$(tr -d '\n ' < "$1/$p/comm" 2>/dev/null); c=${c:-?}
+    awk -v p="$p" -v c="$c" '$1=="read_bytes:"{r=$2}$1=="write_bytes:"{w=$2}END{print p, c, r+w}' "$f" 2>/dev/null
+  done
 }
 
 # Relevé de /proc/diskstats : une ligne « disque io_ticks_ms » par disque entier (présent dans
