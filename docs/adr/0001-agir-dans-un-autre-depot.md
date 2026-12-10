@@ -290,10 +290,11 @@ l'orchestrateur avec les droits 600. Raison : le 2026-11-19, un disque saturé p
 calculs d'une autre session (pression à 77 %) a fait perdre deux passes à la mission 027.
 
 **Note du 2026-12-10 (mission 217) : résultat lu quel que soit le format, préparation de la preuve.**
-`resultat.sh` choisit le flux au numéro le plus haut (`flux.jsonl` = passe 1, puis `flux2`,
-`flux3`… `flux10` après `flux3`), prend la sortie structurée dans `structured_output` de la
-ligne `result` si elle y est, sinon dans l'entrée du dernier appel `StructuredOutput` (les
-reprises récentes ne l'écrivent que là), affiche le coût cumulé de `cout_cumule` (maximum, jamais
+`resultat.sh` choisit le flux au numéro le plus haut (`flux.jsonl` compte pour 0, puis `flux1`, `flux2`…
+`flux10` après `flux3`, sans dépendre de la locale), prend le résultat structuré le plus tardif du
+flux, qu'il vienne de `structured_output` d'une ligne `result` ou de l'entrée d'un appel
+`StructuredOutput` (les reprises récentes ne l'écrivent que dans l'appel, et un flux peut
+continuer après un `result`, d'où un avertissement sur le coût), affiche le coût cumulé de `cout_cumule` (maximum, jamais
 somme), dit en clair un flux sans résultat et remplace les octets non UTF-8. `preuve.sh`
 prépare le worktree avant les tests : si le dépôt a un `.claude/preuve-preparation` exécutable,
 il est lancé dans le worktree ; sinon `npm ci` dans le dossier de chaque `package-lock.json`
@@ -302,7 +303,9 @@ hors `node_modules`. Sortie dans `preparation.log`. Le PATH est celui de l'appel
 faire poser par son `.claude/preuve-preparation`). Un échec de la préparation arrête la preuve
 avec le **code 5** et un message « ÉCHEC DE LA PRÉPARATION » (les tests n'ont pas tourné ; 3
 reste l'arrêt sous charge ; le code des tests est celui de « code= »). Choix : le fichier du dépôt
-prime sur le repli `npm ci`, qui n'est donc lancé que pour un dépôt sans préparation propre.
+prime sur le repli `npm ci` ; un fichier présent mais non exécutable donne un avertissement,
+puis le repli. La préparation tourne sous le même groupe mémoire que les tests (`MemoryMax`),
+car elle peut compiler.
 
 **Ce qui reste hors dépôt**, par nécessité : le fichier d'environnement de la base (mot de
 passe), le `~/.Renviron` de l'utilisateur, les traces `mNNN/` (jetables) et les boîtes

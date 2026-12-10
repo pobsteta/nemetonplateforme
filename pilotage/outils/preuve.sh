@@ -7,6 +7,9 @@
 #   package-lock.json hors node_modules, « npm ci » dans son dossier. Sortie : preparation.log.
 #   Le PATH est celui de l'appelant : pour sylvigenese, lancer preuve.sh avec son venv Python
 #   et sa toolchain Rust dans le PATH (ou les faire poser par .claude/preuve-preparation).
+#   La préparation tourne sous le même groupe mémoire que les tests (${GROUPE[@]}, MemoryMax),
+#   car elle peut compiler. Un .claude/preuve-preparation non exécutable : avertissement, puis
+#   repli sur npm ci.
 #   Échec de la préparation : message clair, worktree retiré, code 5 (tests non lancés ; 3 reste
 #   l'arrêt sous charge ; le code des tests, lui, est affiché dans « code= »).
 . "$(dirname "$0")/commun.sh"
@@ -28,11 +31,14 @@ if depot_a_base "$repo" && charge_renviron; then
 fi
 cd "$P" || exit 1
 rm -f "$M/preparation.log"; c=0; quoi=
+if [ -e .claude/preuve-preparation ] && [ ! -x .claude/preuve-preparation ]; then
+  echo "AVERTISSEMENT : .claude/preuve-preparation existe mais n'est pas exécutable (chmod +x) : ignoré, repli sur npm ci" >&2
+fi
 if [ -x .claude/preuve-preparation ]; then
-  ./.claude/preuve-preparation >> "$M/preparation.log" 2>&1; c=$?; quoi=".claude/preuve-preparation"
+  "${GROUPE[@]}" ./.claude/preuve-preparation >> "$M/preparation.log" 2>&1; c=$?; quoi=".claude/preuve-preparation"
 else
   while IFS= read -r l; do
-    (cd "$(dirname "$l")" && npm ci) >> "$M/preparation.log" 2>&1 || { c=$?; quoi="npm ci dans $(dirname "$l")"; break; }
+    "${GROUPE[@]}" bash -c 'cd "$1" && npm ci' _ "$(dirname "$l")" >> "$M/preparation.log" 2>&1 || { c=$?; quoi="npm ci dans $(dirname "$l")"; break; }
   done < <(find . -name package-lock.json -not -path '*/node_modules/*' | sort)
 fi
 if [ "$c" != 0 ]; then
