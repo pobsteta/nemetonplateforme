@@ -26,7 +26,6 @@ _Modèle de carte :_
 ## Bac à sable
 
 ## Validé
-- [222-nemetonshiny-b5-sans-nuage](missions/222-nemetonshiny-b5-sans-nuage.md) · nemetonshiny · B5 non annoncé sans nuage LiDAR, le rapport dit pourquoi · décision de Pascal du 2026-12-10 (bilan du cycle 19, question 6) · worktree préparé, pas encore lancée
 
 ## Planifié
 
@@ -38,6 +37,7 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [222-nemetonshiny-b5-sans-nuage](missions/222-nemetonshiny-b5-sans-nuage.md) · nemetonshiny · voie 2 : le rapport dit « B5 non calculable : pas de nuage de points » · fusionnée le 2026-12-10 (nemetonshiny #393), publiée en v2026.12.4
 - [143bis-nemeton-microclimat-metriques](missions/143bis-nemeton-microclimat-metriques.md) · nemeton · metrics_microclimat() · fusionnée (nemeton #747) · versée le 2026-12-10 depuis une branche cloud
 - [142bis-nemeton-microclimat-modele](missions/142bis-nemeton-microclimat-modele.md) · nemeton · modèle de Gril et al. (2023) · fusionnée (nemeton #746) · versée le 2026-12-10 depuis une branche cloud
 - [141bis-nemetonshiny-campagne-calibration](missions/141bis-nemetonshiny-campagne-calibration.md) · nemetonshiny · campagne de calibration du LiDAR · fusionnée (nemetonshiny #367) · versée le 2026-12-10 depuis une branche cloud
