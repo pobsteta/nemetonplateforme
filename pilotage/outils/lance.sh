@@ -21,6 +21,7 @@ Règles :
 - Pousse, ouvre une PR vers main (français ; corps : ce qui est fait pour chaque demande du brief, les choix tranchés, terminé par « 🤖 Generated with [Claude Code](https://claude.com/claude-code) »), puis attends la CI (\`gh pr checks --watch\`) et corrige jusqu'au vert. Ne fusionne jamais.
 - Ne touche à aucun autre dépôt (sauf la boîte ~/dev/briefs/vers-<projet>/ si la fiche demande d'y écrire une réponse).
 - Commits terminés par : Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+- $REGLE_DISQUE
 Rends le résultat selon le schéma JSON fourni.
 EOC
 [ -z "$A_BLANC" ] && printf '%s\n' "$CONSIGNE" > "$M/consigne.txt"
@@ -34,5 +35,5 @@ fi
 groupe_memoire "mission-$n"
 CMD=("${GROUPE[@]}" timeout 7200 claude -p "$CONSIGNE" -w mission-$n --model sonnet --settings '{"enabledPlugins":{"imperatrice@pobsteta":true}}' --permission-mode auto --permission-prompts none --disallowedTools "Bash(gh pr merge *)" --max-budget-usd 3 --output-format stream-json --verbose --json-schema "$(cat "$OUTILS/schema.json")")
 if [ -n "$A_BLANC" ]; then echo "À BLANC, dans $PWD (SOMMIER_TEST_DB=${SOMMIER_TEST_DB:-}) :"; printf '%q ' "${CMD[@]}" | cut -c1-600; echo; exit 0; fi
-nohup "${CMD[@]}" > "$M/flux.jsonl" 2> "$M/err.log" < /dev/null &
+lance_gardee "$M/flux.jsonl" "$M/err.log" "$M/fin.log" "${CMD[@]}"
 echo $! > "$M/pid"; echo "lancée $n pid $(cat "$M/pid")"

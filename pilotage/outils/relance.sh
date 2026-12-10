@@ -19,7 +19,7 @@ sid=$(grep -ho '"session_id":"[^"]*"' "$M"/flux*.jsonl | tail -1 | cut -d'"' -f4
 cd "$DEV/$repo/.claude/worktrees/mission-$n" || exit 1
 if depot_a_base "$repo" && charge_renviron; then export SOMMIER_TEST_DB=sommier_test_m$n; export R_ENVIRON_USER=$M/Renviron; fi
 groupe_memoire "mission-$n"
-CMD=("${GROUPE[@]}" timeout 7200 claude -p "$(cat "$msg")" --resume "$sid" --model sonnet --settings '{"enabledPlugins":{"imperatrice@pobsteta":true}}' --permission-mode auto --permission-prompts none --disallowedTools "Bash(gh pr merge *)" --max-budget-usd "$budget" --output-format stream-json --verbose --json-schema "$(cat "$OUTILS/schema.json")")
+CMD=("${GROUPE[@]}" timeout 7200 claude -p "$(cat "$msg")"$'\n\n'"Rappel : $REGLE_DISQUE" --resume "$sid" --model sonnet --settings '{"enabledPlugins":{"imperatrice@pobsteta":true}}' --permission-mode auto --permission-prompts none --disallowedTools "Bash(gh pr merge *)" --max-budget-usd "$budget" --output-format stream-json --verbose --json-schema "$(cat "$OUTILS/schema.json")")
 if [ -n "$A_BLANC" ]; then echo "À BLANC, dans $PWD (session $sid ; coût cumulé $cout \$, plafond $plafond \$, budget de la passe $budget \$) :"; printf '%q ' "${CMD[@]}" | cut -c1-600; echo; exit 0; fi
-nohup "${CMD[@]}" > "$M/flux$k.jsonl" 2> "$M/err$k.log" < /dev/null &
+lance_gardee "$M/flux$k.jsonl" "$M/err$k.log" "$M/fin$k.log" "${CMD[@]}"
 echo $! > "$M/pid$k"; echo "relancée $n ($sid) pid $(cat "$M/pid$k")"

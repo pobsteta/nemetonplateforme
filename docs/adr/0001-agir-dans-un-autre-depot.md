@@ -389,3 +389,29 @@ défaut), et la commande lourde part sous `systemd-run --user --scope -p MemoryM
 déborde est seule arrêtée. Le pid du fichier `pid` reste celui de la commande (`--scope` ne crée
 pas de processus intermédiaire). Sans `systemd-run`, ou s'il échoue au test préalable, la mission
 part sans limite et le dit sur stderr.
+
+**Note du 2026-12-10 (mission 221) : pas de recherche sur tout le disque, et rien ne survit à sa mission.**
+Le 24 novembre puis le 10 décembre (de 8 h 11 à environ 9 h 35, heure de Paris), un sous-agent a
+laissé une recherche de fichier sur `/` (`bfs / -name lasR*.tar.gz`, rattachée à `systemd --user`) :
+pression d'E/S à 75-85 %, départs refusés pendant 1 h 20. Quatre mesures, décidées par Pascal le
+2026-12-10 :
+1. **Règle écrite** : `CLAUDE.md`, « Règles techniques communes ».
+2. **Règle injectée** : `commun.sh` porte la règle en une ligne (`REGLE_DISQUE`) ; `lance.sh` l'ajoute
+   à la consigne, `relance.sh` au message de reprise (« Rappel : … »), sans dépendre de la fiche.
+3. **Garde de fin de mission** : `lance.sh` et `relance.sh` lancent la commande par `lance_gardee`
+   (`commun.sh`). Quand la commande finit (succès, échec ou `timeout`), `arret_groupe` écrit dans
+   `$CACHE/mNNN/fin.log` (`finK.log` pour la reprise K) la ligne `ce qui restait : pid(commande)…`
+   (lue dans le `cgroup.procs` de l'unité `mission-NNN-<secondes>.scope`), puis arrête l'unité
+   (`systemctl --user stop`), ce qui tue tous les processus restés dedans. Le groupe étant un cgroup,
+   un processus détaché (double fork, `setsid`, `nohup`) n'en sort pas : `test.sh` le vérifie avec un
+   vrai `systemd-run --user` quand il est disponible. Sans groupe systemd (`MEMOIRE_MISSION=0`, pas de
+   `systemd-run`, ou échec du test préalable), la fin de mission ne touche à rien et `fin.log` dit
+   « non vérifiable… rien arrêté ». **Changement** : le fichier `pid` contient désormais le pid de la
+   garde (un sous-shell qui vit autant que la commande), non plus celui de la commande ; il sert
+   toujours à savoir si la mission tourne. `preuve.sh` n'est pas concernée (premier plan).
+4. **Diagnostic au refus** : quand `controle_charge` refuse un départ pour pression d'E/S (code 3),
+   il ajoute les trois processus qui lisent ou écrivent le plus (`diagnostic_io` : deux relevés de
+   `/proc/PID/io`, `read_bytes + write_bytes`, séparés par `INTERVALLE_DISQUE`), au format
+   `pid 1234 bfs : 300.0 Mo/s`. Il ne voit que les processus de l'utilisateur (les autres ont un
+   `/proc/PID/io` illisible) ; si rien n'est repéré, il le dit. Variables d'essai : `PROC_RACINE`,
+   `PROC_RACINE2`, `CGROUP_RACINE`. Les seuils de charge ne changent pas.

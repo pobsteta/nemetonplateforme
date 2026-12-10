@@ -28,6 +28,12 @@ printf 'MemTotal:       32000000 kB\nMemAvailable:    2097152 kB\n' > "$T/mem_ba
 printf 'MemTotal:       32000000 kB\n' > "$T/mem_sans"; printf 'MemAvailable:   abc kB\n' > "$T/mem_nan"
 export MEMINFO_FICHIER=$T/mem_haute
 export NEMETON_CACHE=$T/cache NEMETON_DEV=$T/dev NEMETON_RENVIRON=$T/absent A_BLANC=1 PRESSURE_IO_FICHIER=$T/bas DISKSTATS_FICHIER=$T/absent-diskstats SYS_BLOCK=$T/sys/block INTERVALLE_DISQUE=1
+# Diagnostic d'E/S (mission 221) : /proc simulé, jamais le vrai ; aucune charge disque.
+mkdir -p "$T/p0" "$T/p1/123" "$T/p2/123" "$T/p1/456" "$T/p2/456" "$T/p1/789" "$T/p2/789"
+for n in 123:bfs 456:claude 789:calme; do pid=${n%%:*}; echo "${n##*:}" | tee "$T/p1/$pid/comm" > "$T/p2/$pid/comm"; done
+io(){ printf 'rchar: 1\nread_bytes: %s\nwrite_bytes: %s\n' "$2" "$3" > "$T/$1/io"; }
+io p1/123 0 0; io p2/123 314572800 0; io p1/456 0 0; io p2/456 0 2097152; io p1/789 5 5; io p2/789 6 6
+export PROC_RACINE=$T/p0 PROC_RACINE2=$T/p0
 bash "$O/lance.sh" 999 projet "$F" 2>&1 | grep -q "claude -p" && ok "lance.sh à blanc" || ko "lance.sh à blanc"
 bash "$O/preuve.sh" 999 projet 1 2>&1 | grep -q "À BLANC" && ok "preuve.sh à blanc" || ko "preuve.sh à blanc"
 bash "$O/relance.sh" 999 projet 2 "$T/msg.md" 2>&1 | grep -q "resume" && ok "relance.sh à blanc" || ko "relance.sh à blanc"
@@ -219,6 +225,41 @@ SHA=$(git -C "$D/depot" rev-parse HEAD); printf '#!/bin/bash\n[ "$1 $2 $3" = "pr
 SHA=$(git -C "$D/depot" rev-parse HEAD); printf '#!/bin/bash\n[ "$1 $2 $3" = "pr view 7" ] && echo "%s"\nexit 0\n' "$SHA" > "$T/bin/gh"
 rm -f "$T/NPM_APPELE" "$T/PREP_APPELE"; pv; { [ $c = 0 ] && grep -q "AVERTISSEMENT : .claude/preuve-preparation existe mais n'est pas exécutable" "$T/sortie" && [ ! -e "$T/PREP_APPELE" ] && grep -q "NPM ci" "$T/NPM_APPELE"; } && ok "preuve.sh : fichier non exécutable, avertissement puis repli sur npm ci" || { ko "preuve.sh : fichier non exécutable (code $c)"; cat "$T/sortie"; }
 rm -f "$T/NPM_KO" "$T/bin/gh" "$T/bin/npm"
+# Mission 221 : règle de disque, diagnostic au refus, arrêt du groupe en fin de mission.
+grep -q "Jamais de recherche de fichiers sur / ou ~" "$O/commun.sh" && ok "règle de disque : une ligne dans commun.sh" || ko "règle de disque absente de commun.sh"
+printf '#!/bin/bash\n[ "$1 $2" = "--user show" ] && echo /fake.slice/x.scope\necho "$@" >> "%s/SYSTEMCTL_APPELE"\nexit 0\n' "$T" > "$T/bin/systemctl"; chmod +x "$T/bin/systemctl"
+mkdir -p "$T/cg/fake.slice/x.scope"; sleep 301 & SP=$!; echo $SP > "$T/cg/fake.slice/x.scope/cgroup.procs"
+attend(){ for _ in $(seq 1 100); do [ -s "$1" ] && return 0; sleep 0.1; done; return 1; }
+rm -rf "$T/cache/m999"; : > "$T/SYSTEMD_APPELE"
+env -u A_BLANC CGROUP_RACINE=$T/cg bash "$O/lance.sh" 999 projet "$F" >"$T/sortie" 2>&1
+grep -q "Jamais de recherche de fichiers sur / ou ~" "$T/cache/m999/consigne.txt" 2>/dev/null && ok "lance.sh : la règle de disque est dans la consigne" || ko "lance.sh : règle absente de la consigne"
+attend "$T/cache/m999/fin.log"; sleep 0.3
+{ grep -q "ce qui restait : $SP(sleep) (groupe mission-999-" "$T/cache/m999/fin.log" && grep -q -- "--user stop mission-999-.*\.scope" "$T/SYSTEMCTL_APPELE"; } && ok "fin de mission : fin.log nomme ce qui restait, groupe arrêté" || { ko "fin de mission : fin.log / arrêt du groupe"; cat "$T/cache/m999/fin.log" "$T/SYSTEMCTL_APPELE" 2>&1; }
+kill $SP 2>/dev/null; wait $SP 2>/dev/null
+echo "message" > "$T/msg2.md"; mkdir -p "$T/dev/projet/.claude/worktrees/mission-999"; : > "$T/SYSTEMCTL_APPELE"; : > "$T/SYSTEMD_APPELE"
+env -u A_BLANC CGROUP_RACINE=$T/cg bash "$O/relance.sh" 999 projet 2 "$T/msg2.md" >"$T/sortie" 2>&1
+attend "$T/cache/m999/fin2.log"; sleep 0.3
+{ [ -s "$T/cache/m999/fin2.log" ] && grep -q "Rappel : Jamais de recherche de fichiers sur / ou ~" "$T/SYSTEMD_APPELE" && grep -q -- "--user stop mission-999-" "$T/SYSTEMCTL_APPELE"; } && ok "relance.sh : règle dans le message, groupe arrêté, fin2.log" || { ko "relance.sh : règle / arrêt / fin2.log"; cat "$T/sortie"; }
+rm -f "$T/cache/m999/fin.log"
+env -u A_BLANC MEMOIRE_MISSION=0 bash "$O/lance.sh" 999 projet "$F" >"$T/sortie" 2>&1
+attend "$T/cache/m999/fin.log"
+grep -q "ce qui restait : non vérifiable (mission sans groupe systemd" "$T/cache/m999/fin.log" && ok "sans groupe systemd : fin de mission ne casse rien, le dit" || ko "sans groupe systemd"
+# Diagnostic au refus : le processus d'E/S simulé est nommé (pid, commande, Mo/s) ; le calme et l'illisible non.
+for ref in "PRESSURE_IO_FICHIER=$T/haut SEUIL_DISQUE=50 DISKSTATS_FICHIER=$T/d0 DISKSTATS_FICHIER2=$T/d_occupe" "PRESSURE_IO_FICHIER=$T/haut DISKSTATS_FICHIER=$T/absent-diskstats"; do
+  env $ref PROC_RACINE=$T/p1 PROC_RACINE2=$T/p2 bash "$O/lance.sh" 999 projet "$F" >"$T/sortie" 2>&1; c=$?
+  { [ $c = 3 ] && grep -q "  pid 123 bfs : 300.0 Mo/s" "$T/sortie" && grep -q "  pid 456 claude : 2.0 Mo/s" "$T/sortie" && ! grep -q "calme" "$T/sortie" && [ "$(grep -n 'pid 123' "$T/sortie" | cut -d: -f1)" -lt "$(grep -n 'pid 456' "$T/sortie" | cut -d: -f1)" ]; } && ok "refus d'E/S : nomme bfs (pid, Mo/s) en tête (${ref##* })" || { ko "refus d'E/S : diagnostic (code $c)"; cat "$T/sortie"; }
+done
+PRESSURE_IO_FICHIER=$T/haut DISKSTATS_FICHIER=$T/absent-diskstats bash "$O/lance.sh" 999 projet "$F" >"$T/sortie" 2>&1; c=$?
+{ [ $c = 3 ] && grep -q "aucun repéré" "$T/sortie"; } && ok "refus d'E/S : aucun processus repéré, dit sans planter" || ko "refus d'E/S sans processus (code $c)"
+# Essai réel du cgroup (sans fausse commande systemd) : un processus détaché (setsid + nohup, double fork) reste dans le groupe et est arrêté.
+RB=$T/realbin; mkdir "$RB"; printf '#!/bin/bash\n(setsid nohup sleep 302 >/dev/null 2>&1 &)\nsleep 0.5\nexit 0\n' > "$RB/claude"; chmod +x "$RB/claude"
+if PATH=/usr/bin:/bin systemd-run --user --scope -q -p MemoryMax=200M true >/dev/null 2>&1; then
+  rm -f "$T/cache/m999/fin.log"
+  env -u A_BLANC PATH="$RB:/usr/bin:/bin" bash "$O/lance.sh" 999 projet "$F" >"$T/sortie" 2>&1
+  attend "$T/cache/m999/fin.log"; sleep 1
+  { grep -q "(sleep)" "$T/cache/m999/fin.log" && ! pgrep -f "sleep 302" >/dev/null; } && ok "cgroup réel : le processus détaché (setsid, double fork) est vu puis arrêté" || { ko "cgroup réel : détaché non arrêté"; cat "$T/cache/m999/fin.log"; pkill -f "sleep 302"; }
+else ok "cgroup réel : systemd --user indisponible ici, essai sauté (couvert par les fausses commandes)"; fi
+rm -f "$T/CLAUDE_APPELE"
 # Garde : aucun cas ci-dessus n'a attendu un lancement réel ; le faux claude ne doit jamais avoir été appelé.
 [ "$(command -v claude)" = "$T/bin/claude" ] && ok "garde : claude est le faux du PATH" || ko "garde : claude n'est pas le faux"
 [ ! -e "$T/CLAUDE_APPELE" ] && ok "garde : claude jamais appelé (aucun cas ne lance réellement)" || { ko "garde : claude a été appelé"; cat "$T/CLAUDE_APPELE"; }
