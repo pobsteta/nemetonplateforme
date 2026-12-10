@@ -30,3 +30,7 @@
 - **Peut :** `R/service_compute.R` (la liste et la fonction de condition), le rapport de la chaîne (`R/service_pipeline.R`, `R/mod_pipeline.R`), `R/utils_i18n.R` (le seul nouveau message), leurs tests, `NEWS.md`, `pilotage/journal.md`.
 - **Ne doit pas :** changer le calcul de B5 lui-même, ni la liste des autres indicateurs. Aucune recherche sur tout le disque.
 - **Budget :** 2,5 $.
+
+## Décision de Pascal (2026-12-10)
+
+Voie 2, après l’arrêt motivé de l’agent (le nuage est téléchargé pendant « Tout calculer », la liste est lue avant) : B5 reste annoncé ; seul le rapport final dit « B5 non calculable : pas de nuage de points » quand `.b5_status` le dit. Le point 1 de l’« Attendu » tombe.
