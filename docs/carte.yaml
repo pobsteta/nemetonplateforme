@@ -136,7 +136,21 @@ projets:
     briefs: ~/dev/briefs/vers-sommier
     fusion: squash
 
+  typopeuplement:
+    chemin: ~/dev/typopeuplement
+    depot: pobsteta/typopeuplement   # vérifié par gh le 2026-12-06 ; ajouté par Pascal le 2026-12-06
+    chaine: r+python   # paquet R et pipeline targets ; pyproject.toml (pytest)
+    methode: plugin+pilotage   # plugin imperatrice activé (.claude/settings.json), pilotage/ (relevé du 2026-12-06)
+    briefs: ~/dev/briefs/vers-typopeuplement
+    fusion: merge   # relevé 2026-12-06 : #1, #2, #8 par commit de fusion (2 parents)
+
 liens:
+  - aval: typopeuplement
+    amont: nemeton
+    nature: code-r
+    par: "Suggests: nemeton (Remotes pobsteta/nemeton) ; nemeton::localiser_ser(), nemeton::compute_site_index()"
+    source: typopeuplement/DESCRIPTION:35,42 ; typopeuplement/R/typer_peuplements.R:167 ; typopeuplement/R/hauteur_potentielle.R:244
+    confirme: oui
   - aval: sommieR
     amont: nemeton
     nature: code-r

@@ -243,8 +243,8 @@ la variable `NEMETON_RENVIRON` (défaut `~/.config/nemetonplateforme/renviron`).
 |---|---|---|
 | `lance.sh` | `lance.sh NNN depot fiche.md` | copie le schéma et la fiche dans `mNNN/`, écrit la consigne de l'agent `dev`, ouvre une session `claude -p` dans un worktree `mission-NNN` du dépôt cible, en tâche de fond (`flux.jsonl`, `err.log`, `pid`) |
 | `relance.sh` | `relance.sh NNN depot k message.md` | reprend la session de la mission (`--resume`, identifiant lu dans `flux*.jsonl`), sortie dans `fluxk.jsonl` |
-| `preuve.sh` | `preuve.sh NNN depot numero_pr` | prouve `.claude/test-command` sur le SHA exact de la PR, dans un worktree jetable, et affiche « sha, code, durée » pour la ligne de fusion du journal ; sortie dans `preuve.log` |
-| `resultat.sh` | `resultat.sh NNN [flux]` | résume un flux : coût, sortie structurée, dernier texte de l'agent |
+| `preuve.sh` | `preuve.sh NNN depot numero_pr` | prouve `.claude/test-command` sur le SHA exact de la PR, dans un worktree jetable, après une préparation des dépendances (note du 2026-12-10), et affiche « sha, code, durée » pour la ligne de fusion du journal ; sortie dans `preuve.log` |
+| `resultat.sh` | `resultat.sh NNN [flux]` | résume le flux le plus récent de la mission (numéro le plus haut) : coût cumulé, sortie structurée, dernier texte de l'agent |
 | `test.sh` | `bash pilotage/outils/test.sh` | `bash -n` de chaque script et essai à blanc (aucun appel à `claude`, `gh` ni `docker`, aucune écriture dans le cache) |
 
 **La commande `claude -p` complète** (celle de `lance.sh` ; `relance.sh` ajoute `--resume
@@ -288,6 +288,24 @@ numérique donne un avertissement et le seuil par défaut (60). Le fichier d'env
 la base est, par défaut, `~/.config/nemetonplateforme/renviron`, posé le 2026-11-20 par
 l'orchestrateur avec les droits 600. Raison : le 2026-11-19, un disque saturé par des
 calculs d'une autre session (pression à 77 %) a fait perdre deux passes à la mission 027.
+
+**Note du 2026-12-10 (mission 217) : résultat lu quel que soit le format, préparation de la preuve.**
+`resultat.sh` choisit le flux au numéro le plus haut (`flux.jsonl` compte pour 0, puis `flux1`, `flux2`…
+`flux10` après `flux3`, sans dépendre de la locale), prend le résultat structuré le plus tardif du
+flux, qu'il vienne de `structured_output` d'une ligne `result` ou de l'entrée d'un appel
+`StructuredOutput` (les reprises récentes ne l'écrivent que dans l'appel, et un flux peut
+continuer après un `result`, d'où un avertissement sur le coût), affiche le coût cumulé de `cout_cumule` (maximum, jamais
+somme), dit en clair un flux sans résultat et remplace les octets non UTF-8. `preuve.sh`
+prépare le worktree avant les tests : si le dépôt a un `.claude/preuve-preparation` exécutable,
+il est lancé dans le worktree ; sinon `npm ci` dans le dossier de chaque `package-lock.json`
+hors `node_modules`. Sortie dans `preparation.log`. Le PATH est celui de l'appelant : pour
+`sylvigenese`, lancer `preuve.sh` avec le venv Python et la toolchain Rust dans le PATH (ou les
+faire poser par son `.claude/preuve-preparation`). Un échec de la préparation arrête la preuve
+avec le **code 5** et un message « ÉCHEC DE LA PRÉPARATION » (les tests n'ont pas tourné ; 3
+reste l'arrêt sous charge ; le code des tests est celui de « code= »). Choix : le fichier du dépôt
+prime sur le repli `npm ci` ; un fichier présent mais non exécutable donne un avertissement,
+puis le repli. La préparation tourne sous le même groupe mémoire que les tests (`MemoryMax`),
+car elle peut compiler.
 
 **Ce qui reste hors dépôt**, par nécessité : le fichier d'environnement de la base (mot de
 passe), le `~/.Renviron` de l'utilisateur, les traces `mNNN/` (jetables) et les boîtes
@@ -359,3 +377,41 @@ message) quand le budget de passe calculé serait inférieur à 0,01 $ (coût cu
 plafond de 4) ; un `total_cost_usd` non fini (`NaN`, `Infinity`) est ignoré comme un coût
 illisible ; `test.sh` place un faux `claude` en tête du PATH et échoue s'il est appelé, de sorte
 qu'aucun cas ne puisse lancer le vrai.
+
+**Note du 2026-12-09 (mission 215) : contrôle de la mémoire et groupe par mission.** Le
+8 décembre (fenêtre des missions à 26,9 Go) puis le 9 à 8 h 39 (28,6 Go sur 31, quatre missions
+en parallèle), systemd-oomd a tué tout le terminal, orchestrateur compris : le contrôle de charge
+ne regardait que l'E/S et les missions partageaient le groupe de processus du terminal. Désormais
+`controle_memoire` (`commun.sh`, appelé après `controle_charge` par `lance.sh`, `relance.sh` et
+`preuve.sh`) refuse le départ, code 3, si `MemAvailable` est sous `SEUIL_MEMOIRE_GO` (8 Go par
+défaut), et la commande lourde part sous `systemd-run --user --scope -p MemoryMax=$MEMOIRE_MISSION`
+(10G par défaut, `0` = sans limite), dans une unité `mission-NNN-<secondes>` : une mission qui
+déborde est seule arrêtée. Le pid du fichier `pid` reste celui de la commande (`--scope` ne crée
+pas de processus intermédiaire). Sans `systemd-run`, ou s'il échoue au test préalable, la mission
+part sans limite et le dit sur stderr.
+
+**Note du 2026-12-10 (mission 221) : pas de recherche sur tout le disque, et rien ne survit à sa mission.**
+Le 24 novembre puis le 10 décembre (de 8 h 11 à environ 9 h 35, heure de Paris), un sous-agent a
+laissé une recherche de fichier sur `/` (`bfs / -name lasR*.tar.gz`, rattachée à `systemd --user`) :
+pression d'E/S à 75-85 %, départs refusés pendant 1 h 20. Quatre mesures, décidées par Pascal le
+2026-12-10 :
+1. **Règle écrite** : `CLAUDE.md`, « Règles techniques communes ».
+2. **Règle injectée** : `commun.sh` porte la règle en une ligne (`REGLE_DISQUE`) ; `lance.sh` l'ajoute
+   à la consigne, `relance.sh` au message de reprise (« Rappel : … »), sans dépendre de la fiche.
+3. **Garde de fin de mission** : `lance.sh` et `relance.sh` lancent la commande par `lance_gardee`
+   (`commun.sh`). Quand la commande finit (succès, échec ou `timeout`), `arret_groupe` écrit dans
+   `$CACHE/mNNN/fin.log` (`finK.log` pour la reprise K) la ligne `ce qui restait : pid(commande)…`
+   (lue dans le `cgroup.procs` de l'unité `mission-NNN-<secondes>.scope`), puis arrête l'unité
+   (`systemctl --user stop`), ce qui tue tous les processus restés dedans. Le groupe étant un cgroup,
+   un processus détaché (double fork, `setsid`, `nohup`) n'en sort pas : `test.sh` le vérifie avec un
+   vrai `systemd-run --user` quand il est disponible. Sans groupe systemd (`MEMOIRE_MISSION=0`, pas de
+   `systemd-run`, ou échec du test préalable), la fin de mission ne touche à rien et `fin.log` dit
+   « non vérifiable… rien arrêté ». **Changement** : le fichier `pid` contient désormais le pid de la
+   garde (un sous-shell qui vit autant que la commande), non plus celui de la commande ; il sert
+   toujours à savoir si la mission tourne. `preuve.sh` n'est pas concernée (premier plan).
+4. **Diagnostic au refus** : quand `controle_charge` refuse un départ pour pression d'E/S (code 3),
+   il ajoute les trois processus qui lisent ou écrivent le plus (`diagnostic_io` : deux relevés de
+   `/proc/PID/io`, `read_bytes + write_bytes`, séparés par `INTERVALLE_DISQUE`), au format
+   `pid 1234 bfs : 300.0 Mo/s`. Il ne voit que les processus de l'utilisateur (les autres ont un
+   `/proc/PID/io` illisible) ; si rien n'est repéré, il le dit. Variables d'essai : `PROC_RACINE`,
+   `PROC_RACINE2`, `CGROUP_RACINE`. Les seuils de charge ne changent pas.

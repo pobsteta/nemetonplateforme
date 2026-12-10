@@ -10,7 +10,7 @@
 > mission propre à un projet qui a son `pilotage/` reste dans le kanban de ce projet ;
 > ici, sa carte y renvoie par un lien, sans la recopier.
 
-**Dernier cycle :** 18 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
+**Dernier cycle :** 19 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
 rien lancé. Une carte est immobile quand dernier cycle − N ≥ 2.)_
 
 _Modèle de carte :_
@@ -26,38 +26,64 @@ _Modèle de carte :_
 ## Bac à sable
 
 ## Validé
+- [222-nemetonshiny-b5-sans-nuage](missions/222-nemetonshiny-b5-sans-nuage.md) · nemetonshiny · B5 non annoncé sans nuage LiDAR, le rapport dit pourquoi · décision de Pascal du 2026-12-10 (bilan du cycle 19, question 6) · worktree préparé, pas encore lancée
 
 ## Planifié
-- [189-nemetonshiny-cache-par-methode](missions/189-nemetonshiny-cache-par-methode.md) · nemetonshiny · après la release de la 188 et la fusion de la 187
-- [187-nemetonshiny-graphiques-source-des-cartes](missions/187-nemetonshiny-graphiques-source-des-cartes.md) · nemetonshiny · demande de Pascal · après la fusion de la 186
-- [171-nemeton-vr-capital](missions/171-nemeton-vr-capital.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [173-nemeton-vr-affouage](missions/173-nemeton-vr-affouage.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [174-nemeton-vr-variation-capital](missions/174-nemeton-vr-variation-capital.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [175-nemeton-vr-bilan](missions/175-nemeton-vr-bilan.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [176-nemeton-vr-fourchette](missions/176-nemeton-vr-fourchette.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [177-nemeton-vr-doc-briefs](missions/177-nemeton-vr-doc-briefs.md) · nemeton · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [179-sommier-vr-postes-dedies](missions/179-sommier-vr-postes-dedies.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [180-sommier-vr-ventes-essence-lot](missions/180-sommier-vr-ventes-essence-lot.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [181-sommier-vr-tva-foret](missions/181-sommier-vr-tva-foret.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [182-sommier-vr-export-paquet](missions/182-sommier-vr-export-paquet.md) · sommieR · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [184-nemetonshiny-vr-onglet](missions/184-nemetonshiny-vr-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- [185-nemetonshiny-vr-lecture-sommier](missions/185-nemetonshiny-vr-lecture-sommier.md) · nemetonshiny · lot 1 « Valeur & risque » · porte n° 2 validée le 2026-12-06
-- 110-nemeton-reconfort-bandes-gardees (scènes THEIA découpées sur l'AOI gardées et réutilisées) · après la 108 (fusionnée le 2026-11-29) · pas de fiche dans `pilotage/missions/`
 
 
 ## En cours
-- 191 · nemeton · inventaire du projet au format du bilan Valeur & risque (réponse « c » de Pascal), plan d'abord
-- [190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar](missions/190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar.md) · nemetonshiny · demande de Pascal · lancée le 2026-12-06
-- [178-sommier-vr-tests-export](missions/178-sommier-vr-tests-export.md) · sommieR · lot 1 « Valeur & risque » · lancée le 2026-12-06
-- [183-nemetonshiny-vr-tests-onglet](missions/183-nemetonshiny-vr-tests-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · lancée le 2026-12-06
-- [172-nemeton-vr-postes-solde](missions/172-nemeton-vr-postes-solde.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
-- [170-nemeton-vr-grille-prix](missions/170-nemeton-vr-grille-prix.md) · nemeton · lot 1 « Valeur & risque » · lancée le 2026-12-06
-- [188-nemeton-cache-par-methode](missions/188-nemeton-cache-par-methode.md) · nemeton · demande de Pascal · lancée le 2026-12-06 (plan d'abord)
-- [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · lancée le 2026-12-04 · arrondi int16 du gap-filling : fidélité à OTB · après la 157
+- [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · plan (#34), étapes 1 à 6 (#35 à #37) fusionnées ; étape 7 intermédiaire fusionnée le 2026-12-09 (#38 : identités de position, convolution par dalles, ordonnanceur hors mémoire testé mais non branché) ; reste : brancher l'ordonnanceur sur la simulation, puis 7c (mesure sur zone réelle) ; 26,60 $ dépensés sur 35 $ ; étape 7b intermédiaire fusionnée le 2026-12-10 (#41, f85650f : pas annuel par dalles branché au niveau SER derrière tiling_cells, prouvé égal au seul tenant ; la clé AUGMENTE encore la mémoire) · reste : niveau massif, état sur disque, sorties par dalle, verifier_disque, 7c (Marsannay 20 m) · budget de 35 $ atteint à 32,51 $ : suite à décider par Pascal
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [221-nemetonplateforme-pas-de-recherche-disque](missions/221-nemetonplateforme-pas-de-recherche-disque.md) · nemetonplateforme · pas de recherche sur / ou ~, arrêt du groupe en fin de mission · fusionnée le 2026-12-10 (nemetonplateforme #161)
+- [220-nemetonshiny-compte-indicateurs-attendus](missions/220-nemetonshiny-compte-indicateurs-attendus.md) · nemetonshiny · libellé de l'étape Indicateurs = ce que l'étape calcule · fusionnée le 2026-12-10 (nemetonshiny #391)
+- [219-nemetonshiny-tout-calculer-libelles-une-ligne](missions/219-nemetonshiny-tout-calculer-libelles-une-ligne.md) · nemetonshiny · étapes de « Lancer tous les calculs » sur une ligne · fusionnée le 2026-12-10 (nemetonshiny #390)
+- [218-typopeuplement-index-pkgdown](missions/218-typopeuplement-index-pkgdown.md) · typopeuplement · livrer_hpot_station dans l'index pkgdown, site réparé · fusionnée le 2026-12-10 (typopeuplement #23)
+- [217-nemetonplateforme-outils-resultat-preuve](missions/217-nemetonplateforme-outils-resultat-preuve.md) · nemetonplateforme · resultat.sh lit le résultat structuré le plus tardif, preuve.sh prépare le dépôt (npm ci) · fusionnée le 2026-12-10 (nemetonplateforme #159)
+- [216-typopeuplement-test-parallele-instable](missions/216-typopeuplement-test-parallele-instable.md) · typopeuplement · un tempdir() par processus fils (lasR écrivait pipeline.json au même endroit) · fusionnée le 2026-12-10 (typopeuplement #22)
+- [110-nemeton-reconfort-bandes-gardees](missions/110-nemeton-reconfort-bandes-gardees.md) · nemeton · scènes RECONFORT découpées gardées et relues sans téléchargement · fusionnée le 2026-12-10 (nemeton #797) · purge du cache : question pour Pascal
+- [189-nemetonshiny-cache-par-methode](missions/189-nemetonshiny-cache-par-methode.md) · nemetonshiny · fusionnée (vérifié par gh le 2026-12-10)
+- [187-nemetonshiny-graphiques-source-des-cartes](missions/187-nemetonshiny-graphiques-source-des-cartes.md) · nemetonshiny · fusionnée (vérifié par gh le 2026-12-10)
+- [171-nemeton-vr-capital](missions/171-nemeton-vr-capital.md) · nemeton · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [173-nemeton-vr-affouage](missions/173-nemeton-vr-affouage.md) · nemeton · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [174-nemeton-vr-variation-capital](missions/174-nemeton-vr-variation-capital.md) · nemeton · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [175-nemeton-vr-bilan](missions/175-nemeton-vr-bilan.md) · nemeton · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [176-nemeton-vr-fourchette](missions/176-nemeton-vr-fourchette.md) · nemeton · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [177-nemeton-vr-doc-briefs](missions/177-nemeton-vr-doc-briefs.md) · nemeton · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [179-sommier-vr-postes-dedies](missions/179-sommier-vr-postes-dedies.md) · sommieR · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [180-sommier-vr-ventes-essence-lot](missions/180-sommier-vr-ventes-essence-lot.md) · sommieR · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [181-sommier-vr-tva-foret](missions/181-sommier-vr-tva-foret.md) · sommieR · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [182-sommier-vr-export-paquet](missions/182-sommier-vr-export-paquet.md) · sommieR · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [184-nemetonshiny-vr-onglet](missions/184-nemetonshiny-vr-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [185-nemetonshiny-vr-lecture-sommier](missions/185-nemetonshiny-vr-lecture-sommier.md) · nemetonshiny · lot 1 « Valeur & risque » · fusionnée (vérifié par gh le 2026-12-10)
+- [215-nemetonplateforme-garde-fou-memoire](missions/215-nemetonplateforme-garde-fou-memoire.md) · nemetonplateforme · contrôle de la mémoire avant départ, groupe systemd limité par mission · fusionnée le 2026-12-09 (nemetonplateforme #156)
+- [214-sylvigenese-allometrie-essence-54](missions/214-sylvigenese-allometrie-essence-54.md) · sylvigenese · pin noir par emprunt déclaré au pin sylvestre · fusionnée le 2026-12-09 (sylvigenese #40) · report dans data/marsannay/config.yml en attente de Pascal
+- [213-sylvigenese-trees-couchey-zero-arbre](missions/213-sylvigenese-trees-couchey-zero-arbre.md) · sylvigenese · zéro arbre sur le MNH entier de Couchey (focal en float32 sur disque) · fusionnée le 2026-12-09 (sylvigenese #39) · Couchey entier renvoyé au calcul par dalles (Pascal)
+- [212-typopeuplement-couchey-h-pot-20m](missions/212-typopeuplement-couchey-h-pot-20m.md) · typopeuplement · h_pot de Couchey en 20 m · fusionnée le 2026-12-09 (typopeuplement #21) · 5 389 cellules sans plafond, manque accepté par Pascal
+- [211-typopeuplement-acceleration-strates](missions/211-typopeuplement-acceleration-strates.md) · typopeuplement · couvert des strates une fois, dalles en parallèle · fusionnée le 2026-12-08 (typopeuplement #18) · mesures à 2 et 4 processus encore à faire
+- [209-typopeuplement-marsannay-h-pot-20m](missions/209-typopeuplement-marsannay-h-pot-20m.md) · typopeuplement · h_pot de Marsannay en 20 m · fusionnée le 2026-12-08 (typopeuplement #17)
+- [208-typopeuplement-carte-srgs-aoi-calcul](missions/208-typopeuplement-carte-srgs-aoi-calcul.md) · typopeuplement · carte SRGS et GSM de Léoncel · fusionnée le 2026-12-08 (typopeuplement #19)
+- [207-typopeuplement-carte-srgs-aoi-plan](missions/207-typopeuplement-carte-srgs-aoi-plan.md) · typopeuplement · plan de la carte de Léoncel (192, partie 2) · fusionnée le 2026-12-08 (typopeuplement #16)
+- [206-nemetonshiny-vr-traduction-202-205](missions/206-nemetonshiny-vr-traduction-202-205.md) · nemetonshiny · fusionnée le 2026-12-08 (nemetonshiny #387), publiée en v2026.12.3
+- [205-nemeton-vr-deflateur-fourchette-appariee](missions/205-nemeton-vr-deflateur-fourchette-appariee.md) · nemeton · fusionnée le 2026-12-08 (nemeton #794), publiée en v2026.12.8
+- 204 · sommieR · id_ugf = ug_id du projet · fusionnée le 2026-12-07 (sommieR #105), publiée en v2026.12.3
+- 203 · nemetonshiny · suites de l'essai terrain · fusionnée le 2026-12-07 (nemetonshiny #386)
+- 202 · nemeton · suites de l'essai terrain · fusionnée le 2026-12-07 (nemeton #793)
+- 201 · sylvostation · deux masques (ADR 0009) · fusionnée le 2026-12-08 (sylvostation #10)
+- 197 · typopeuplement · h_pot de Marsannay · fusionnée le 2026-12-08 (typopeuplement #15)
+- 194 · sommieR · intégrité et code d'essence à la saisie · fusionnée le 2026-12-07
+- 193 · nemetonshiny · suite de la 189 (RECONFORT par le cœur, lecture seule bloque les lancements) · fusionnée le 2026-12-07 (nemetonshiny #381)
+- 192 (partie 1) · typopeuplement · branchement de la clé SRGS · fusionnée le 2026-12-06 (typopeuplement #14)
+- 191 · nemeton · inventaire du projet au format du bilan Valeur & risque · fusionnée le 2026-12-06 (nemeton #780)
+- [190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar](missions/190-nemetonshiny-suivi-sanitaire-bandeaux-sidebar.md) · nemetonshiny · demande de Pascal · fusionnée le 2026-12-06 (nemetonshiny #377)
+- [183-nemetonshiny-vr-tests-onglet](missions/183-nemetonshiny-vr-tests-onglet.md) · nemetonshiny · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemetonshiny #376)
+- [178-sommier-vr-tests-export](missions/178-sommier-vr-tests-export.md) · sommieR · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (sommieR #95)
+- [188-nemeton-cache-par-methode](missions/188-nemeton-cache-par-methode.md) · nemeton · demande de Pascal · fusionnée le 2026-12-06 (nemeton #774), publiée en v2026.12.5
+- [172-nemeton-vr-postes-solde](missions/172-nemeton-vr-postes-solde.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #776), publiée en v2026.12.5
+- [170-nemeton-vr-grille-prix](missions/170-nemeton-vr-grille-prix.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #777)
+- [158-nemeton-reconfort-natif-arrondi-int16](missions/158-nemeton-reconfort-natif-arrondi-int16.md) · nemeton · arrondi int16 du gap-filling · fusionnée le 2026-12-05 (nemeton #764)
 - [186-nemetonshiny-suivi-sanitaire-liste-surfaces](missions/186-nemetonshiny-suivi-sanitaire-liste-surfaces.md) · nemetonshiny · demande de Pascal · fusionnée le 2026-12-06 (nemetonshiny #375)
 - [169-nemeton-vr-deflateur](missions/169-nemeton-vr-deflateur.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #775)
 - [168-nemeton-vr-contrat-flux](missions/168-nemeton-vr-contrat-flux.md) · nemeton · lot 1 « Valeur & risque » · fusionnée le 2026-12-06 (nemeton #773)

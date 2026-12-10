@@ -58,7 +58,8 @@ Pascal le 2026-11-16, l'orchestrateur fusionne et publie quand tout est vert, au
 
 `nemeton`, `foretaccess`, `nemetonshiny`, `nemetonmcp`, `victor`, `aigora`, `terrain`,
 `marculus`, `surculus`, `ramulus`, `groma`, `sylvostation`, `aigora-nemeton` (les sept
-derniers ajoutés par Pascal le 2026-11-16), `sommieR` (ajouté par Pascal le 2026-11-17).
+derniers ajoutés par Pascal le 2026-11-16), `sommieR` (ajouté par Pascal le 2026-11-17), `typopeuplement` (ajouté par Pascal le
+2026-12-06).
 La liste et les liens entre eux sont dans `docs/carte.yaml` (la carte en prose,
 `docs/carte-dependances.md`, en garde le schéma et l'explication) ; Pascal y ajoute ou en retire
 un projet.
@@ -84,7 +85,7 @@ Deux projets, `aigora` et `aigora-nemeton`, sont **seulement observés** (Pascal
    chacun, un brief déposé dans le projet impacté, selon la convention déjà en usage
    (`brief-<projet>-<sujet>.md`, rangé dans `briefs/traites/` une fois traité).
 3. **Décider** : proposer les missions du cycle dans la limite du **plafond humain**
-   de `pilotage/equipe.md` : 3 PR ouvertes par l'orchestrateur, dans quelque dépôt
+   de `pilotage/equipe.md` : 5 PR ouvertes par l'orchestrateur, dans quelque dépôt
    que ce soit (les PR propres au pilotage d'un projet n'y comptent pas).
 4. **Agir** : en série le long d'une chaîne de dépendances, en parallèle entre missions
    indépendantes. Une mission en aval ne part pas avant la release en amont dont elle
@@ -103,6 +104,12 @@ d'origine, lu dans le plugin 0.7.0, est dans l'ADR.)
 - **Le suffixe `.9000` est réservé au développement et ne bouge pas** : entre deux releases, `DESCRIPTION` porte `….9000` et y reste ; jamais `.9001`, `.9002`, etc. (règle de Pascal du 2026-12-05, commune à tous les projets). Vaut pour les projets R (`DESCRIPTION`) et pour tout projet qui suit la même convention.
 - **Pas de code sans tests.** Commande de tests : celle du projet où l'on écrit
   (`.claude/test-command` de ce projet).
+- **Jamais de recherche de fichiers sur `/` ou `~`** (`find`, `bfs`, `fd`, `locate`, `du`
+  récursif, etc.) : chercher dans le dépôt ou dans un dossier nommé ; pour un paquet installé,
+  demander à l'outil du langage (`system.file()`, `find.package()`, `pip show`,
+  `cargo metadata`…). Décision de Pascal du 2026-12-10, après deux recherches laissées
+  tourner sur tout le disque ; la règle est aussi injectée dans la consigne des missions
+  (ADR 0001, « Les outils d'exécution »).
 - **Formats ouverts, logiciels libres** de préférence (test du successeur).
 - **Jamais de push direct sur `main`**, dans aucun dépôt. Tout passe par une PR.
 - **Heures à l'heure de Paris** (`Europe/Paris` : UTC+1 en hiver, UTC+2 en été). Toute heure

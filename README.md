@@ -1,5 +1,7 @@
 # nemetonplateforme
 
+![Méthode](https://img.shields.io/badge/m%C3%A9thode-Imp%C3%A9ratrice-8d6e63)
+
 Poste de pilotage de la plateforme Néméton. Ce dépôt ne contient aucun code produit :
 la documentation de la plateforme, ses ADR et le pilotage commun à ses projets. Le code
 vit dans les dépôts des projets. Il est conduit par une équipe d'agents IA selon la
