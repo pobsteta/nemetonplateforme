@@ -243,8 +243,8 @@ la variable `NEMETON_RENVIRON` (défaut `~/.config/nemetonplateforme/renviron`).
 |---|---|---|
 | `lance.sh` | `lance.sh NNN depot fiche.md` | copie le schéma et la fiche dans `mNNN/`, écrit la consigne de l'agent `dev`, ouvre une session `claude -p` dans un worktree `mission-NNN` du dépôt cible, en tâche de fond (`flux.jsonl`, `err.log`, `pid`) |
 | `relance.sh` | `relance.sh NNN depot k message.md` | reprend la session de la mission (`--resume`, identifiant lu dans `flux*.jsonl`), sortie dans `fluxk.jsonl` |
-| `preuve.sh` | `preuve.sh NNN depot numero_pr` | prouve `.claude/test-command` sur le SHA exact de la PR, dans un worktree jetable, et affiche « sha, code, durée » pour la ligne de fusion du journal ; sortie dans `preuve.log` |
-| `resultat.sh` | `resultat.sh NNN [flux]` | résume un flux : coût, sortie structurée, dernier texte de l'agent |
+| `preuve.sh` | `preuve.sh NNN depot numero_pr` | prouve `.claude/test-command` sur le SHA exact de la PR, dans un worktree jetable, après une préparation des dépendances (note du 2026-12-10), et affiche « sha, code, durée » pour la ligne de fusion du journal ; sortie dans `preuve.log` |
+| `resultat.sh` | `resultat.sh NNN [flux]` | résume le flux le plus récent de la mission (numéro le plus haut) : coût cumulé, sortie structurée, dernier texte de l'agent |
 | `test.sh` | `bash pilotage/outils/test.sh` | `bash -n` de chaque script et essai à blanc (aucun appel à `claude`, `gh` ni `docker`, aucune écriture dans le cache) |
 
 **La commande `claude -p` complète** (celle de `lance.sh` ; `relance.sh` ajoute `--resume
@@ -288,6 +288,21 @@ numérique donne un avertissement et le seuil par défaut (60). Le fichier d'env
 la base est, par défaut, `~/.config/nemetonplateforme/renviron`, posé le 2026-11-20 par
 l'orchestrateur avec les droits 600. Raison : le 2026-11-19, un disque saturé par des
 calculs d'une autre session (pression à 77 %) a fait perdre deux passes à la mission 027.
+
+**Note du 2026-12-10 (mission 217) : résultat lu quel que soit le format, préparation de la preuve.**
+`resultat.sh` choisit le flux au numéro le plus haut (`flux.jsonl` = passe 1, puis `flux2`,
+`flux3`… `flux10` après `flux3`), prend la sortie structurée dans `structured_output` de la
+ligne `result` si elle y est, sinon dans l'entrée du dernier appel `StructuredOutput` (les
+reprises récentes ne l'écrivent que là), affiche le coût cumulé de `cout_cumule` (maximum, jamais
+somme), dit en clair un flux sans résultat et remplace les octets non UTF-8. `preuve.sh`
+prépare le worktree avant les tests : si le dépôt a un `.claude/preuve-preparation` exécutable,
+il est lancé dans le worktree ; sinon `npm ci` dans le dossier de chaque `package-lock.json`
+hors `node_modules`. Sortie dans `preparation.log`. Le PATH est celui de l'appelant : pour
+`sylvigenese`, lancer `preuve.sh` avec le venv Python et la toolchain Rust dans le PATH (ou les
+faire poser par son `.claude/preuve-preparation`). Un échec de la préparation arrête la preuve
+avec le **code 5** et un message « ÉCHEC DE LA PRÉPARATION » (les tests n'ont pas tourné ; 3
+reste l'arrêt sous charge ; le code des tests est celui de « code= »). Choix : le fichier du dépôt
+prime sur le repli `npm ci`, qui n'est donc lancé que pour un dépôt sans préparation propre.
 
 **Ce qui reste hors dépôt**, par nécessité : le fichier d'environnement de la base (mot de
 passe), le `~/.Renviron` de l'utilisateur, les traces `mNNN/` (jetables) et les boîtes
