@@ -32,11 +32,18 @@ _Modèle de carte :_
 
 
 ## En cours
+- [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud
 - [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · plan (#34), étapes 1 à 6 (#35 à #37) fusionnées ; étape 7 intermédiaire fusionnée le 2026-12-09 (#38 : identités de position, convolution par dalles, ordonnanceur hors mémoire testé mais non branché) ; reste : brancher l'ordonnanceur sur la simulation, puis 7c (mesure sur zone réelle) ; 26,60 $ dépensés sur 35 $ ; étape 7b intermédiaire fusionnée le 2026-12-10 (#41, f85650f : pas annuel par dalles branché au niveau SER derrière tiling_cells, prouvé égal au seul tenant ; la clé AUGMENTE encore la mémoire) · reste : niveau massif, état sur disque, sorties par dalle, verifier_disque, 7c (Marsannay 20 m) · budget de 35 $ atteint à 32,51 $ : suite à décider par Pascal
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [143bis-nemeton-microclimat-metriques](missions/143bis-nemeton-microclimat-metriques.md) · nemeton · metrics_microclimat() · fusionnée (nemeton #747) · versée le 2026-12-10 depuis une branche cloud
+- [142bis-nemeton-microclimat-modele](missions/142bis-nemeton-microclimat-modele.md) · nemeton · modèle de Gril et al. (2023) · fusionnée (nemeton #746) · versée le 2026-12-10 depuis une branche cloud
+- [141bis-nemetonshiny-campagne-calibration](missions/141bis-nemetonshiny-campagne-calibration.md) · nemetonshiny · campagne de calibration du LiDAR · fusionnée (nemetonshiny #367) · versée le 2026-12-10 depuis une branche cloud
+- [140bis-nemeton-plan-calibration-lidar](missions/140bis-nemeton-plan-calibration-lidar.md) · nemeton · plan_calibration_lidar() · fusionnée (nemeton #744) · versée le 2026-12-10 depuis une branche cloud
+- [049ter-nemeton-era5-liste-annees-vide](missions/049ter-nemeton-era5-liste-annees-vide.md) · nemeton · liste d'années ERA5 vide · fusionnée (nemeton #697) · versée le 2026-12-10 depuis une branche cloud
+- [050ter-nemetonshiny-era5-textes-et-test](missions/050ter-nemetonshiny-era5-textes-et-test.md) · nemetonshiny · textes et test ERA5 timeseries · cycle 18 (voir le journal sous « 050 ») · versée le 2026-12-10 depuis une branche cloud
 - [221-nemetonplateforme-pas-de-recherche-disque](missions/221-nemetonplateforme-pas-de-recherche-disque.md) · nemetonplateforme · pas de recherche sur / ou ~, arrêt du groupe en fin de mission · fusionnée le 2026-12-10 (nemetonplateforme #161)
 - [220-nemetonshiny-compte-indicateurs-attendus](missions/220-nemetonshiny-compte-indicateurs-attendus.md) · nemetonshiny · libellé de l'étape Indicateurs = ce que l'étape calcule · fusionnée le 2026-12-10 (nemetonshiny #391)
 - [219-nemetonshiny-tout-calculer-libelles-une-ligne](missions/219-nemetonshiny-tout-calculer-libelles-une-ligne.md) · nemetonshiny · étapes de « Lancer tous les calculs » sur une ligne · fusionnée le 2026-12-10 (nemetonshiny #390)
@@ -507,6 +514,7 @@ _Modèle de carte :_
   - Dépend de : rien
 
 ## Abandonné
+- [049quater-nemeton-p4-rendement-net](missions/049quater-nemeton-p4-rendement-net.md) et [050quater-nemetonshiny-p4-exposition](missions/050quater-nemetonshiny-p4-exposition.md) · P4 · propositions du 2026-11-28 remplacées par les missions 101, 104 et 121 · versées le 2026-12-10
 
 _Avec la raison, en une ligne._
 
