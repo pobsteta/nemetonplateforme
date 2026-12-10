@@ -26,6 +26,7 @@ _Modèle de carte :_
 ## Bac à sable
 
 ## Validé
+- [222-nemetonshiny-b5-sans-nuage](missions/222-nemetonshiny-b5-sans-nuage.md) · nemetonshiny · B5 non annoncé sans nuage LiDAR, le rapport dit pourquoi · décision de Pascal du 2026-12-10 (bilan du cycle 19, question 6) · worktree préparé, pas encore lancée
 
 ## Planifié
 
@@ -36,6 +37,9 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [221-nemetonplateforme-pas-de-recherche-disque](missions/221-nemetonplateforme-pas-de-recherche-disque.md) · nemetonplateforme · pas de recherche sur / ou ~, arrêt du groupe en fin de mission · fusionnée le 2026-12-10 (nemetonplateforme #161)
+- [220-nemetonshiny-compte-indicateurs-attendus](missions/220-nemetonshiny-compte-indicateurs-attendus.md) · nemetonshiny · libellé de l'étape Indicateurs = ce que l'étape calcule · fusionnée le 2026-12-10 (nemetonshiny #391)
+- [219-nemetonshiny-tout-calculer-libelles-une-ligne](missions/219-nemetonshiny-tout-calculer-libelles-une-ligne.md) · nemetonshiny · étapes de « Lancer tous les calculs » sur une ligne · fusionnée le 2026-12-10 (nemetonshiny #390)
 - [218-typopeuplement-index-pkgdown](missions/218-typopeuplement-index-pkgdown.md) · typopeuplement · livrer_hpot_station dans l'index pkgdown, site réparé · fusionnée le 2026-12-10 (typopeuplement #23)
 - [217-nemetonplateforme-outils-resultat-preuve](missions/217-nemetonplateforme-outils-resultat-preuve.md) · nemetonplateforme · resultat.sh lit le résultat structuré le plus tardif, preuve.sh prépare le dépôt (npm ci) · fusionnée le 2026-12-10 (nemetonplateforme #159)
 - [216-typopeuplement-test-parallele-instable](missions/216-typopeuplement-test-parallele-instable.md) · typopeuplement · un tempdir() par processus fils (lasR écrivait pipeline.json au même endroit) · fusionnée le 2026-12-10 (typopeuplement #22)
