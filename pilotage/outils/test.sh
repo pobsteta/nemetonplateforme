@@ -32,7 +32,7 @@ bash "$O/lance.sh" 999 projet "$F" 2>&1 | grep -q "claude -p" && ok "lance.sh à
 bash "$O/preuve.sh" 999 projet 1 2>&1 | grep -q "À BLANC" && ok "preuve.sh à blanc" || ko "preuve.sh à blanc"
 bash "$O/relance.sh" 999 projet 2 "$T/msg.md" 2>&1 | grep -q "resume" && ok "relance.sh à blanc" || ko "relance.sh à blanc"
 unset A_BLANC
-bash "$O/resultat.sh" 999 2>&1 | grep -q "coût 1" && ok "resultat.sh" || ko "resultat.sh"
+bash "$O/resultat.sh" 999 2>&1 | grep -q "coût cumulé 1" && ok "resultat.sh" || ko "resultat.sh"
 export A_BLANC=1
 for s in lance preuve relance; do
   PRESSURE_IO_FICHIER=$T/haut bash "$O/$s.sh" 999 projet 1 "$T/msg.md" >"$T/sortie" 2>&1; c=$?
@@ -159,6 +159,66 @@ elif ! Rscript -e 'quit(status = !(requireNamespace("nemeton", quietly = TRUE) &
 else
   Rscript "$O/test-migrer-projets-source-s2.R" >"$T/sortie" 2>&1 && ok "migrer-projets-source-s2.R : restes comptés" || { ko "migrer-projets-source-s2.R"; sed 's/^/      /' "$T/sortie"; }
 fi
+# resultat.sh (mission 217) : tous les formats de flux, sans toucher au vrai cache.
+rs(){ env -u A_BLANC bash "$O/resultat.sh" "$@" 2>&1; }
+ast(){ printf '{"type":"assistant","message":{"content":[{"type":"tool_use","name":"StructuredOutput","input":{"redite":"%s"}},{"type":"text","text":"%s"}]}}\n' "$1" "$2"; }
+mkdir -p "$T/cache/m950" "$T/cache/m951" "$T/cache/m952" "$T/cache/m953" "$T/cache/m954"
+res 1.5 | sed 's/"session_id"/"structured_output":{"redite":"via result"},"session_id"/' > "$T/cache/m950/flux.jsonl"
+sortie=$(rs 950); { grep -q "via result" <<<"$sortie" && grep -q "coût cumulé 1.5" <<<"$sortie"; } && ok "resultat.sh : structured_output de la ligne result" || ko "resultat.sh : structured_output"
+{ ast "via outil" "dernier mot"; res 2.5; } > "$T/cache/m951/flux.jsonl"
+sortie=$(rs 951); { grep -q "via outil" <<<"$sortie" && grep -q "dernier mot" <<<"$sortie" && grep -q "coût cumulé 2.5" <<<"$sortie" && ! grep -q null <<<"$sortie"; } && ok "resultat.sh : seulement StructuredOutput (pas de null)" || ko "resultat.sh : StructuredOutput seul"
+{ ast "passe un" "t1"; res 1; } > "$T/cache/m952/flux.jsonl"; { ast "passe deux" "t2"; res 3; } > "$T/cache/m952/flux2.jsonl"
+{ ast "passe dix" "t10"; res 3.5; } > "$T/cache/m952/flux10.jsonl"; { ast "passe trois" "t3"; res 3.2; } > "$T/cache/m952/flux3.jsonl"
+sortie=$(rs 952); { grep -q "flux10.jsonl" <<<"$sortie" && grep -q "passe dix" <<<"$sortie" && grep -q "coût cumulé 3.5" <<<"$sortie"; } && ok "resultat.sh : flux numéroté le plus haut (10 après 3, tri numérique)" || ko "resultat.sh : flux le plus récent"
+sortie=$(rs 952 flux2); grep -q "passe deux" <<<"$sortie" && ok "resultat.sh : flux désigné" || ko "resultat.sh : flux désigné"
+printf '{"type":"system","subtype":"init"}\n{"type":"assistant","message":{"content":[{"type":"text","text":"rien"}]}}\n' > "$T/cache/m953/flux.jsonl"
+rs 953 >"$T/sortie"; c=$?; { [ $c = 0 ] && grep -q "aucun résultat structuré" "$T/sortie" && grep -q "aucune ligne « result »" "$T/sortie" && grep -q "coût cumulé 0" "$T/sortie"; } && ok "resultat.sh : flux sans résultat, dit sans planter" || ko "resultat.sh : flux sans résultat (code $c)"
+{ printf '{"type":"assistant","message":{"content":[{"type":"text","text":"caf\xe9 \xff\xfe"}]}}\n'; ast "octets" "fin"; res 1; } > "$T/cache/m954/flux.jsonl"
+rs 954 >"$T/sortie"; c=$?; { [ $c = 0 ] && grep -q "octets" "$T/sortie" && ! grep -qi "binary file" "$T/sortie"; } && ok "resultat.sh : octets non UTF-8 tolérés" || ko "resultat.sh : octets non UTF-8 (code $c)"
+rs 949 >"$T/sortie"; c=$?; { [ $c = 1 ] && grep -q "aucun flux lisible" "$T/sortie"; } && ok "resultat.sh : mission sans flux, code 1" || ko "resultat.sh : sans flux (code $c)"
+# preuve.sh, préparation (mission 217) : vrai dépôt git factice, faux gh et faux npm, tests réels (echo).
+D=$T/dev2; mkdir -p "$D/depot/.claude" "$D/depot/web" "$D/depot/web/node_modules/x" "$T/cache/m960"
+( cd "$D/depot" && git init -q . && git config user.email t@t && git config user.name t \
+  && echo 'echo TESTS_LANCES' > .claude/test-command && echo '{}' > web/package-lock.json && echo '{}' > web/node_modules/x/package-lock.json \
+  && git add -A && git commit -q -m init && git remote add origin "$D/depot" )
+SHA=$(git -C "$D/depot" rev-parse HEAD)
+printf '#!/bin/bash\n[ "$1 $2 $3" = "pr view 7" ] && echo "%s"\nexit 0\n' "$SHA" > "$T/bin/gh"; chmod +x "$T/bin/gh"
+printf '#!/bin/bash\necho "NPM $* dans $(pwd)" >> "%s/NPM_APPELE"\n[ -e "%s/NPM_KO" ] && { echo "npm en panne" >&2; exit 7; }\nexit 0\n' "$T" "$T" > "$T/bin/npm"; chmod +x "$T/bin/npm"
+pv(){ env -u A_BLANC MEMOIRE_MISSION=0 NEMETON_DEV="$D" bash "$O/preuve.sh" 960 depot 7 >"$T/sortie" 2>&1; c=$?; }
+pv; { [ $c = 0 ] && grep -q "code=0" "$T/sortie" && grep -c "NPM ci" "$T/NPM_APPELE" | grep -q '^1$' && grep -q "web$" "$T/NPM_APPELE" && ! grep -q node_modules "$T/NPM_APPELE" && grep -q TESTS_LANCES "$T/cache/m960/preuve.log"; } && ok "preuve.sh : npm ci par package-lock.json (hors node_modules), puis tests" || { ko "preuve.sh : npm ci (code $c)"; cat "$T/sortie"; }
+rm -f "$T/NPM_APPELE"; mkdir -p "$D/depot/.claude"
+printf '#!/bin/bash\necho "PREP dans $(pwd)" > "%s/PREP_APPELE"\n' "$T" > "$D/depot/.claude/preuve-preparation"; chmod +x "$D/depot/.claude/preuve-preparation"
+( cd "$D/depot" && git add -A && git commit -q -m prep )
+SHA=$(git -C "$D/depot" rev-parse HEAD); printf '#!/bin/bash\n[ "$1 $2 $3" = "pr view 7" ] && echo "%s"\nexit 0\n' "$SHA" > "$T/bin/gh"
+pv; { [ $c = 0 ] && [ -e "$T/PREP_APPELE" ] && [ ! -e "$T/NPM_APPELE" ] && grep -q "code=0" "$T/sortie"; } && ok "preuve.sh : .claude/preuve-preparation lancé, npm ci non" || { ko "preuve.sh : préparation par fichier (code $c)"; cat "$T/sortie"; }
+printf '#!/bin/bash\necho "échec voulu" >&2\nexit 9\n' > "$D/depot/.claude/preuve-preparation"
+( cd "$D/depot" && git add -A && git commit -q -m prep-ko )
+SHA=$(git -C "$D/depot" rev-parse HEAD); printf '#!/bin/bash\n[ "$1 $2 $3" = "pr view 7" ] && echo "%s"\nexit 0\n' "$SHA" > "$T/bin/gh"
+rm -f "$T/cache/m960/preuve.log"; pv; { [ $c = 5 ] && grep -q "ÉCHEC DE LA PRÉPARATION" "$T/sortie" && grep -q "code 9" "$T/sortie" && [ ! -e "$T/cache/m960/preuve.log" ] && [ ! -d "$T/cache/m960/preuve" ]; } && ok "preuve.sh : préparation par fichier en échec, code 5, tests non lancés" || { ko "preuve.sh : échec du fichier (code $c)"; cat "$T/sortie"; }
+( cd "$D/depot" && git rm -q .claude/preuve-preparation && git commit -q -m sans-prep )
+SHA=$(git -C "$D/depot" rev-parse HEAD); printf '#!/bin/bash\n[ "$1 $2 $3" = "pr view 7" ] && echo "%s"\nexit 0\n' "$SHA" > "$T/bin/gh"
+touch "$T/NPM_KO"; pv; { [ $c = 5 ] && grep -q "ÉCHEC DE LA PRÉPARATION (npm ci dans ./web, code 7)" "$T/sortie" && [ ! -e "$T/cache/m960/preuve.log" ]; } && ok "preuve.sh : npm ci en échec (faux npm), code 5, tests non lancés" || { ko "preuve.sh : échec de npm ci (code $c)"; cat "$T/sortie"; }
+# Reprise 1 de la relecture (mission 217) : résultat le plus tardif, avertissement, flux.jsonl = 0, groupe mémoire, fichier non exécutable.
+mkdir -p "$T/cache/m955" "$T/cache/m956"
+{ res 1 | sed 's/"session_id"/"structured_output":{"redite":"ancien"},"session_id"/'; printf '{"type":"system","subtype":"x"}\n'; ast "plus tardif" "suite"; } > "$T/cache/m955/flux.jsonl"
+sortie=$(rs 955); { grep -q "plus tardif" <<<"$sortie" && ! grep -q "ancien" <<<"$sortie" && grep -q "AVERTISSEMENT : le flux continue après sa ligne « result »" <<<"$sortie"; } && ok "resultat.sh : result puis StructuredOutput plus tardif, avertissement" || ko "resultat.sh : résultat le plus tardif"
+{ ast "avant" "t"; res 1 | sed 's/"session_id"/"structured_output":{"redite":"dernier"},"session_id"/'; } > "$T/cache/m956/flux.jsonl"
+sortie=$(rs 956); { grep -q "dernier" <<<"$sortie" && ! grep -q "avant" <<<"$sortie" && ! grep -q AVERTISSEMENT <<<"$sortie"; } && ok "resultat.sh : result final plus tardif que l'appel, sans avertissement" || ko "resultat.sh : result final"
+mkdir -p "$T/cache/m957"; { ast "zéro" "t"; res 1; } > "$T/cache/m957/flux.jsonl"; { ast "un" "t"; res 2; } > "$T/cache/m957/flux1.jsonl"
+for loc in C C.UTF-8 fr_FR.UTF-8; do sortie=$(LC_ALL=$loc rs 957); grep -q "flux1.jsonl" <<<"$sortie" && ok "resultat.sh : flux1 après flux.jsonl sous LC_ALL=$loc" || ko "resultat.sh : flux.jsonl contre flux1 sous LC_ALL=$loc"; done
+rm "$T/cache/m957/flux1.jsonl"; sortie=$(rs 957); grep -q "flux.jsonl" <<<"$sortie" && ok "resultat.sh : flux.jsonl seul" || ko "resultat.sh : flux.jsonl seul"
+: > "$T/SYSTEMD_APPELE"; rm -f "$T/NPM_KO" "$T/NPM_APPELE"
+env -u A_BLANC NEMETON_DEV="$D" bash "$O/preuve.sh" 960 depot 7 >"$T/sortie" 2>&1; c=$?
+{ [ $c = 0 ] && grep -q "MemoryMax=10G.* bash -c cd .*npm ci" "$T/SYSTEMD_APPELE" && grep -q "MemoryMax=10G.*bash .claude/test-command" "$T/SYSTEMD_APPELE"; } && ok "preuve.sh : npm ci sous le groupe mémoire" || { ko "preuve.sh : npm ci sous groupe mémoire (code $c)"; cat "$T/sortie" "$T/SYSTEMD_APPELE"; }
+printf '#!/bin/bash\necho "PREP dans $(pwd)" > "%s/PREP_APPELE"\n' "$T" > "$D/depot/.claude/preuve-preparation"; chmod 755 "$D/depot/.claude/preuve-preparation"
+( cd "$D/depot" && git add -A && git commit -q -m prep-x )
+SHA=$(git -C "$D/depot" rev-parse HEAD); printf '#!/bin/bash\n[ "$1 $2 $3" = "pr view 7" ] && echo "%s"\nexit 0\n' "$SHA" > "$T/bin/gh"
+: > "$T/SYSTEMD_APPELE"; env -u A_BLANC NEMETON_DEV="$D" bash "$O/preuve.sh" 960 depot 7 >"$T/sortie" 2>&1; c=$?
+{ [ $c = 0 ] && grep -q "MemoryMax=10G.*preuve-preparation" "$T/SYSTEMD_APPELE"; } && ok "preuve.sh : .claude/preuve-preparation sous le groupe mémoire" || { ko "preuve.sh : fichier sous groupe mémoire (code $c)"; cat "$T/sortie" "$T/SYSTEMD_APPELE"; }
+( cd "$D/depot" && chmod 644 .claude/preuve-preparation && git add -A && git commit -q -m prep-nonx )
+SHA=$(git -C "$D/depot" rev-parse HEAD); printf '#!/bin/bash\n[ "$1 $2 $3" = "pr view 7" ] && echo "%s"\nexit 0\n' "$SHA" > "$T/bin/gh"
+rm -f "$T/NPM_APPELE" "$T/PREP_APPELE"; pv; { [ $c = 0 ] && grep -q "AVERTISSEMENT : .claude/preuve-preparation existe mais n'est pas exécutable" "$T/sortie" && [ ! -e "$T/PREP_APPELE" ] && grep -q "NPM ci" "$T/NPM_APPELE"; } && ok "preuve.sh : fichier non exécutable, avertissement puis repli sur npm ci" || { ko "preuve.sh : fichier non exécutable (code $c)"; cat "$T/sortie"; }
+rm -f "$T/NPM_KO" "$T/bin/gh" "$T/bin/npm"
 # Garde : aucun cas ci-dessus n'a attendu un lancement réel ; le faux claude ne doit jamais avoir été appelé.
 [ "$(command -v claude)" = "$T/bin/claude" ] && ok "garde : claude est le faux du PATH" || ko "garde : claude n'est pas le faux"
 [ ! -e "$T/CLAUDE_APPELE" ] && ok "garde : claude jamais appelé (aucun cas ne lance réellement)" || { ko "garde : claude a été appelé"; cat "$T/CLAUDE_APPELE"; }
