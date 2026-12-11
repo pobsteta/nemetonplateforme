@@ -75,5 +75,12 @@ Rien. Côté typopeuplement, la mission 209 relivre `h_pot` de Marsannay en 20 m
   Fusionné comme étape intermédiaire (PR #38) ; l'ordonnanceur n'est **pas encore branché** sur `simuler_et_ecrire`.
 - **7c**, mesure sur une zone réelle : à faire après le branchement.
 - **Limite mémoire** : session de mission limitée à 14 Go (mission 215), pas plus de 2 processus de test à la fois.
-- **Budget** : 35 $ accordés par Pascal ; 26,60 $ dépensés au 2026-12-09.
+- **Budget** : 35 $ accordés par Pascal ; 26,60 $ dépensés au 2026-12-09. Porté à 50 $ par Pascal le 2026-12-10, puis à 55 $ le 2026-12-11 (39,83 $ dépensés après la reprise 11, PR #43). Cohortes de départ de Marsannay : script provisoire du banc d'essai, décision de Pascal du 2026-12-10 (étape 7d).
 - **Exception décidée par délégation**, à confirmer par Pascal au bilan : `valeurs_mises_a_zero` n'est pas invariant au découpage (bruit de FFT), alors que le motif des zéros l'est. Les tolérances sont chiffrées dans `docs/spec.md` de sylvigenese.
+
+## Étapes 8 et 9, et fin de la mission (ajout du 2026-12-11)
+
+- **Décisions de Pascal du 2026-12-11 :** plafond porté de 50 $ à 55 $ ; `sim/etat_dalles` gardé sur erreur et reprise depuis la dernière année complète ; une clé des entrées unique ; catalogue partagé par SER reporté (mission 224) ; état des arbres du massif sur disque reporté (mission 223) ; C20 tournera d'abord au niveau SER seul.
+- **Reprises 12 à 16, PR sylvigenese #44 :** mineurs de la #43 ; état gardé sur erreur et reprise ; résultat rangé avant effacement ; clé avec empreinte SHA-256 des entrées ; t0 par dalles ; estimation mémoire prudente (marge sur le total) et `memory_ceiling_gb` ; garde de lancement par dalles au niveau SER ; `verifier_disque_pour` ; test `ifn_direct` ; niveau massif par dalles en mémoire (étape 9) ; relance sous une autre clé sans mélange ; `sim/catalogue.json` par zone et contrat `simulate.catalogue`.
+- **Restes à reprendre avant de lancer C20** (relecture finale de la #44, laissés pour ne pas invalider la preuve) : le refus sous 60 Go libres (`verifier_disque`, `DISQUE_LIBRE_MINIMAL_OCTETS`) n'est pas branché au lancement, alors que la section de fin du plan l'annonce ; ligne « Reste » périmée (plan, lignes 96-97) ; `cote_de_dalle` présenté comme automatique ; empreinte calculée inutilement au niveau massif et en `ifn_direct` ; cas limite de lecture de `df`.
+- **Coût :** 49,39 $ sur 55 $.

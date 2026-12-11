@@ -28,15 +28,17 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
+- [223-sylvigenese-massif-par-dalles-sur-disque](missions/223-sylvigenese-massif-par-dalles-sur-disque.md) · sylvigenese · état des arbres du massif sur disque par dalle, reprise, mémoire · reportée de la 210 par Pascal le 2026-12-11 · attend son feu vert et un budget
+- [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · catalogue des sorties partagé par SER · reportée de la 210 par Pascal le 2026-12-11 · attend son feu vert et le choix (a) grille commune ou (b) lien massif vers SER
 
 
 ## En cours
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud
-- [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · plan (#34), étapes 1 à 6 (#35 à #37) fusionnées ; étape 7 intermédiaire fusionnée le 2026-12-09 (#38 : identités de position, convolution par dalles, ordonnanceur hors mémoire testé mais non branché) ; reste : brancher l'ordonnanceur sur la simulation, puis 7c (mesure sur zone réelle) ; 26,60 $ dépensés sur 35 $ ; étape 7b intermédiaire fusionnée le 2026-12-10 (#41, f85650f : pas annuel par dalles branché au niveau SER derrière tiling_cells, prouvé égal au seul tenant ; la clé AUGMENTE encore la mémoire) · reste : niveau massif, état sur disque, sorties par dalle, verifier_disque, 7c (Marsannay 20 m) · budget de 35 $ atteint à 32,51 $ : suite à décider par Pascal
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · terminée le 2026-12-11 : #34 à #44 fusionnées, dernière #44 (b5e6def : état gardé sur erreur et reprise, clé avec empreinte, t0 par dalles, garde mémoire par dalles, niveau massif par dalles en mémoire, sim/catalogue.json par zone) · 49,39 $ sur 55 $ · reportés : 223 et 224 ; restes avant C20 dans la fiche
 - [222-nemetonshiny-b5-sans-nuage](missions/222-nemetonshiny-b5-sans-nuage.md) · nemetonshiny · voie 2 : le rapport dit « B5 non calculable : pas de nuage de points » · fusionnée le 2026-12-10 (nemetonshiny #393), publiée en v2026.12.4
 - [143bis-nemeton-microclimat-metriques](missions/143bis-nemeton-microclimat-metriques.md) · nemeton · metrics_microclimat() · fusionnée (nemeton #747) · versée le 2026-12-10 depuis une branche cloud
 - [142bis-nemeton-microclimat-modele](missions/142bis-nemeton-microclimat-modele.md) · nemeton · modèle de Gril et al. (2023) · fusionnée (nemeton #746) · versée le 2026-12-10 depuis une branche cloud
