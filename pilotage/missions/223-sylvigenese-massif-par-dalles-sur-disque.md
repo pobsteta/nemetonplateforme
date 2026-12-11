@@ -1,6 +1,6 @@
 # Mission 223 — sylvigenese-massif-par-dalles-sur-disque
 
-> Écrite le 2026-12-11 par l'orchestrateur, sur décision de Pascal du même jour (« On reporte ») : l'état des arbres du niveau massif sur disque sort de la mission 210 et devient une mission à part. **Statut : à lancer sur feu vert de Pascal.** Dans sylvigenese, le CLAUDE.md et le `pilotage/` du projet priment.
+> Écrite le 2026-12-11 par l'orchestrateur, sur décision de Pascal du même jour (« On reporte ») : l'état des arbres du niveau massif sur disque sort de la mission 210 et devient une mission à part. **Statut : feu vert de Pascal le 2026-12-11, budget 15 $.** Dans sylvigenese, le CLAUDE.md et le `pilotage/` du projet priment.
 
 ## Mission
 
@@ -27,8 +27,14 @@ Mission 210, PR sylvigenese #44 (étape 9) : le niveau massif (`recruitment: coh
 
 ## L'Homme
 
-`dev`, opus. Budget à fixer par Pascal au lancement.
+`dev`. Budget : 15 $ (Pascal, 2026-12-11), par passes de 3 $.
 
 ## Dépend de
 
 Fusion de la PR sylvigenese #44 (mission 210).
+
+## Fin de la mission (2026-12-12)
+
+- PR sylvigenese #45 (78d2c8f) : état des arbres et des semis sur disque par dalle, reprise, indexation, estimation de mémoire ; pic du processus 604 → 403 Mo sur la grille d'essai, durée environ doublée.
+- PR sylvigenese #47 (d61a8a0) : borne des arbres par saturation (40 par cellule sur un jeu d'essai, dépendante de la mortalité) surveillée chaque année (refus code 4) ; plancher de 60 Go au seul niveau SER (décision de l'orchestrateur sous délégation de Pascal, 2026-12-11) ; procédure de lancement de C20 (`docs/plans/c20-config.yml`) vérifiée sur une SER fictive.
+- Coût : 6,09 $ sur 15 $. Restes mineurs : `--disque-libre` sans trace dans run.json, cas limite de lecture de `df`.
