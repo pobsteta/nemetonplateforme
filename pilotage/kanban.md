@@ -28,8 +28,7 @@ _Modèle de carte :_
 ## Validé
 
 ## Planifié
-- [223-sylvigenese-massif-par-dalles-sur-disque](missions/223-sylvigenese-massif-par-dalles-sur-disque.md) · sylvigenese · état des arbres du massif sur disque par dalle, reprise, mémoire · reportée de la 210 par Pascal le 2026-12-11 · attend son feu vert et un budget
-- [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · catalogue des sorties partagé par SER · reportée de la 210 par Pascal le 2026-12-11 · attend son feu vert et le choix (a) grille commune ou (b) lien massif vers SER
+- [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), après la mesure de C20 sauf P1 ; budget à demander à Pascal
 
 
 ## En cours
@@ -38,6 +37,7 @@ _Modèle de carte :_
 
 
 ## Terminé
+- [223-sylvigenese-massif-par-dalles-sur-disque](missions/223-sylvigenese-massif-par-dalles-sur-disque.md) · sylvigenese · état des arbres du massif sur disque par dalle · terminée le 2026-12-12 : #45 (78d2c8f) et #47 (d61a8a0) · 6,09 $ sur 15 $ · procédure de C20 écrite et vérifiée, plancher de 60 Go au niveau SER ; C20 attend le top départ de Pascal et de la place disque
 - [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · terminée le 2026-12-11 : #34 à #44 fusionnées, dernière #44 (b5e6def : état gardé sur erreur et reprise, clé avec empreinte, t0 par dalles, garde mémoire par dalles, niveau massif par dalles en mémoire, sim/catalogue.json par zone) · 49,39 $ sur 55 $ · reportés : 223 et 224 ; restes avant C20 dans la fiche
 - [222-nemetonshiny-b5-sans-nuage](missions/222-nemetonshiny-b5-sans-nuage.md) · nemetonshiny · voie 2 : le rapport dit « B5 non calculable : pas de nuage de points » · fusionnée le 2026-12-10 (nemetonshiny #393), publiée en v2026.12.4
 - [143bis-nemeton-microclimat-metriques](missions/143bis-nemeton-microclimat-metriques.md) · nemeton · metrics_microclimat() · fusionnée (nemeton #747) · versée le 2026-12-10 depuis une branche cloud

@@ -19,13 +19,21 @@
 - **(a) Grille commune par SER :** grille alignée sur l'origine de la SER ; deux zones calculées au niveau SER dans la même SER partagent leurs dalles (rangement `data/ser/<SER>/<clé>/`).
 - **(b) Lien massif vers SER :** le massif lit des semenciers ou des cohortes calculés par le niveau SER. C'est ce lien qui répond à l'idée de Pascal du 2026-12-11 (« ce calcul peut servir pour un autre massif »).
 
-## Attendu (selon le choix)
+## Cette session : le plan seul, sans code
+
+Rendre dans `docs/plans/catalogue-partage-par-ser.md` (PR en brouillon vers `main`, partie de `origin/main` dans un worktree neuf) :
+1. Pour (a) et pour (b) : ce qu'il faut changer (fichiers, contrats, ADR), ce que ça coûte (estimation en passes de 3 $), ce que ça rapporte (quels calculs sont évités, pour quelles zones et quels massifs ; ordre de grandeur en heures de calcul sur C20).
+2. Pour (b) : ce que le massif lirait du niveau SER (semenciers, cohortes, autre), si le modèle le permet sans inventer de valeur écologique, et ce qui reste à décider par Pascal.
+3. Une recommandation argumentée, et les questions de sens qu'elle pose à Pascal.
+Le code ne change pas dans cette session.
+
+## Attendu du code (après le choix de Pascal)
 
 Rangement par SER et par clé ; un calcul cherche d'abord les dalles déjà faites pour la même clé et ne calcule que les manquantes ; test : deux zones qui se chevauchent, la seconde réutilise les dalles de la première et égale un calcul complet ; clé différente : rien n'est réutilisé. `sim/etat_dalles` reste effacé quand le calcul aboutit.
 
 ## L'Homme
 
-`dev`, opus ; le plan d'abord. Budget à fixer par Pascal au lancement.
+`dev` ; le plan d'abord, sans code. Budget du plan : 4 $ (Pascal, 2026-12-11) ; le budget du code sera fixé après le choix de Pascal entre (a) et (b).
 
 ## Dépend de
 
