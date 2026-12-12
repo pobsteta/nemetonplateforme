@@ -3,7 +3,7 @@
 > De : session Claude de Pascal, le 2026-12-12, sur la demande de Pascal du même jour (« Le graphique me paraît très important avec la traîne et son explication. Dépose un brief dans nemeton. »).
 > Suite de : `brief-nemeton-controle-afi-psdrf.md` (indicateur « temps de rotation du capital », section 5.2) et `brief-nemetonplateforme-onglet-economique.md` (décisions 6 et 9 du 2026-12-05).
 > Rattachement proposé : spec 076 de `nemeton`, **lot 3** (risque, calage IFN) pour les parties A et B, **lot 4** (scénarios, simulation) pour les parties C et D.
-> Statut : proposé. Aucune mission n'est ouverte. Les choix laissés à Pascal sont en section 9.
+> Statut : proposé. Aucune mission n'est ouverte. Les choix laissés à Pascal sont en section 9 ; le filtre de l'accroissement est tranché (arbres sains, 2026-12-12).
 > Emplacement : ce dépôt, parce que `nemeton` n'a pas de dossier de briefs entrants et que l'espace d'échange `~/dev/briefs/vers-nemeton/` n'est pas accessible à la session qui écrit.
 
 ## 1. Objet
@@ -77,7 +77,8 @@ La valeur s'appelle temps de rotation **« de référence »** et porte sa sourc
 - Source : table `ARBRE`, colonnes `IR5`, `C13`, `ESPAR`, poids `W`, déjà lues par `R/ifn_production.R`.
 - Sortie : accroissement annuel sur le diamètre (cm/an) par essence × classe de diamètre de 5 cm × sylvoécorégion, avec le nombre d'arbres et un repli en cascade (sylvoécorégion, grande région écologique, national) quand l'effectif est faible, comme `.ifn_cascade()` le fait déjà.
 - **Piège déjà documenté dans le dépôt** (spec 054 § 3.a) : depuis 2014, l'IGN ne carotte qu'un arbre par essence et catégorie de dimension ; environ 47 % de la surface terrière n'a pas d'IR5. Reprendre l'imputation existante, ne pas en écrire une seconde.
-- **Choix du filtre** (section 9, point 2). Le paquet PPtools de Max Bruciamacchie (`IFNacctD()`) ne garde que les arbres vivants, sans accident, avec moins de 25 % de branches mortes et en pleine lumière : c'est une croissance de « bons » arbres, donc une borne haute. Tous les arbres vivants donnent une croissance moyenne, plus basse. Le résultat doit dire lequel a servi.
+- **Filtre : les arbres sains, comme Max Bruciamacchie (décision de Pascal du 2026-12-12).** Ne sont gardés que les arbres vivants, sans accident, avec moins de 25 % de branches mortes et en pleine lumière : c'est la définition du paquet PPtools (`IFNacctD()`). Deux raisons. La croissance d'un arbre sain est celle qu'une gestion suivie peut attendre des tiges qu'elle garde. Et le dépérissement n'est alors compté qu'une fois : dans les pertes (mortalité, aléas), pas en plus dans une croissance moyenne déjà freinée par les arbres malades.
+- **Conséquences à écrire dans la documentation et dans le statut.** C'est une croissance de « bons » arbres, donc une borne haute : le temps de rotation de référence qui en sort est le plus court possible, surtout dans un peuplement serré où beaucoup de tiges sont dominées. Elle ne se compare pas directement à `ifn_production_ser()`, calculée sur tous les arbres : l'écart entre les deux est attendu et se mesure (critère d'acceptation). Les colonnes de l'export IGN qui portent l'accident, les branches mortes et l'éclairement sont à vérifier dans l'export actuel.
 - Licence : PPtools est en GPL-2, `nemeton` en GPL-3. **Aucun code repris** : seule la définition du filtre est citée.
 
 ### 5.2 Mortalité de fond par essence
@@ -193,7 +194,7 @@ Vocabulaire : distinguer l'**aléa** (l'événement, sur lequel le forestier n'a
 ## 9. Choix laissés à Pascal
 
 1. **Rattachement.** Parties A et B au lot 3 de la spec 076, parties C et D au lot 4 ; ou une spec à part.
-2. **Filtre de l'accroissement de référence** (5.1) : tous les arbres vivants (croissance moyenne) ou les arbres sains et en pleine lumière à la manière de PPtools (borne haute). Proposition : la croissance moyenne par défaut, la borne haute en option, le choix affiché.
+2. **Filtre de l'accroissement de référence** (5.1) : **tranché par Pascal le 2026-12-12, les arbres sains, comme Max Bruciamacchie.** La session proposait la croissance moyenne de tous les arbres vivants ; elle n'est pas retenue.
 3. **Seuil de prudence** par défaut. Proposition : 10 % (la durée tenue neuf fois sur dix), présenté comme une convention et réglable par le propriétaire, comme son taux. Pour mémoire, sur l'illustration : 44 ans à 25 %, 54 ans à 10 %, 61 ans à 5 %, 77 ans à 1 %.
 4. **Volume, valeur, ou les deux.** Proposition : les deux, la valeur n'étant affichée que si la table 5.1 et une mercuriale par classe et qualité existent.
 5. **Dépendance entre années et entre aléas.** Rester sur l'indépendance pour une première version, ou demander dès maintenant des années groupées ; aucune source n'est proposée ici pour les corrélations.
@@ -206,7 +207,7 @@ Vocabulaire : distinguer l'**aléa** (l'événement, sur lequel le forestier n'a
 - Un aléa systémique et un aléa localisé de même probabilité et de même perte totale donnent la même moyenne et des dispersions différentes : le test le vérifie.
 - La même graine redonne les mêmes sorties.
 - Le temps de rotation de référence en volume se recalcule à la main sur une UGF du jeu de test.
-- La table d'accroissement par essence et classe redonne, sommée, une production cohérente avec `ifn_production_ser()` sur une sylvoécorégion (une vraie donnée lue une fois avant la fusion, `docs/spec.md` § 5).
+- La table d'accroissement par essence et classe, calculée sur les arbres sains, donne une production supérieure ou égale à celle de `ifn_production_ser()` sur une sylvoécorégion, et l'écart est rendu (une vraie donnée lue une fois avant la fusion, `docs/spec.md` § 5).
 - Aucun chiffre de la section 7.3 ni de la section 5.2 n'est codé en dur.
 
 ## 11. Hors périmètre
