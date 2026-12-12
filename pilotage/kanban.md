@@ -26,17 +26,21 @@ _Modèle de carte :_
 ## Bac à sable
 
 ## Validé
+- brief [rotation du capital](briefs/brief-nemeton-rotation-capital-simulation.md) · nemeton · temps de rotation du capital (référence IFN, net du risque, simulation et graphique de la traîne) · six choix tranchés par Pascal le 2026-12-12 (§ 9 bis) · parties A et B au lot 3, C et D au lot 4 de la spec 076 ; partira avec ces lots (le lot 2 n'est pas encore spécifié)
 
 ## Planifié
 - [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), après la mesure de C20 sauf P1 ; budget à demander à Pascal
 
 
 ## En cours
+- [225-sylvigenese-donnees-c20](missions/225-sylvigenese-donnees-c20.md) · sylvigenese · plan des données d'entrée de C20 · PR #48 (614ff06) relue bonne ; 8 décisions de Pascal du 2026-12-12 (voie A provisoire, passe 0 avec 3 dalles MNH, prepare par dalles, BD Forêt…) à porter au plan (reprise 2), puis budget de la préparation (estimé 23 à 30 $) à demander · 1,23 $ sur 4 $ · à suivre après la passe 0 : sylvostation et typopeuplement sur C20 entière (plans) ; source des types de végétation reportée à la mission des cohortes réelles
+- [227-sommier-lire-ugs-json-du-projet](missions/227-sommier-lire-ugs-json-du-projet.md) · sommieR · lire le `data/ugs.json` réel de nemetonshiny (défaut majeur de l'essai de bout en bout du 2026-12-12) · PR sommieR #108 relue bonne, preuve verte (e40906d) ; reprise 1 pour codecov/patch et les fixtures
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
 
 
 ## Terminé
+- [226-sylvigenese-aligner-version](missions/226-sylvigenese-aligner-version.md) · sylvigenese · manifestes alignés après l'échec de release du 12/12 · terminée le 2026-12-12 : #49 (28a8cbf), release v2026.12.10 publiée · 0,32 $
 - [223-sylvigenese-massif-par-dalles-sur-disque](missions/223-sylvigenese-massif-par-dalles-sur-disque.md) · sylvigenese · état des arbres du massif sur disque par dalle · terminée le 2026-12-12 : #45 (78d2c8f) et #47 (d61a8a0) · 6,09 $ sur 15 $ · procédure de C20 écrite et vérifiée, plancher de 60 Go au niveau SER ; C20 attend le top départ de Pascal et de la place disque
 - [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · terminée le 2026-12-11 : #34 à #44 fusionnées, dernière #44 (b5e6def : état gardé sur erreur et reprise, clé avec empreinte, t0 par dalles, garde mémoire par dalles, niveau massif par dalles en mémoire, sim/catalogue.json par zone) · 49,39 $ sur 55 $ · reportés : 223 et 224 ; restes avant C20 dans la fiche
 - [222-nemetonshiny-b5-sans-nuage](missions/222-nemetonshiny-b5-sans-nuage.md) · nemetonshiny · voie 2 : le rapport dit « B5 non calculable : pas de nuage de points » · fusionnée le 2026-12-10 (nemetonshiny #393), publiée en v2026.12.4
