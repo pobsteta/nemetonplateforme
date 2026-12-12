@@ -200,6 +200,17 @@ Vocabulaire : distinguer l'**aléa** (l'événement, sur lequel le forestier n'a
 5. **Dépendance entre années et entre aléas.** Rester sur l'indépendance pour une première version, ou demander dès maintenant des années groupées ; aucune source n'est proposée ici pour les corrélations.
 6. **Niveau.** Forêt entière seulement, ou aussi par bloc d'UGF au sens de la compensation.
 
+## 9 bis. Décisions de Pascal (2026-12-12)
+
+Posées une par une par l'orchestrateur de nemetonplateforme ; chacune est au journal du pilotage.
+
+1. **Rattachement** : parties A et B au **lot 3** de la spec 076 (risque, calage IFN), parties C et D au **lot 4** (scénarios, simulation). Pas de spec à part.
+2. **Filtre de l'accroissement** : les arbres sains (déjà tranché, voir 9.2).
+3. **Seuil de prudence** : **10 %** par défaut (durée tenue neuf fois sur dix), présenté comme une convention, réglable par le propriétaire comme son taux.
+4. **Volume et valeur** : **les deux** ; le volume toujours, la valeur seulement quand la table 5.1 (arbres sains) et une mercuriale par classe et qualité existent, sinon l'écran dit pourquoi.
+5. **Dépendance** : règle de Pascal : années groupées seulement si une source écrite permet de chiffrer l'enchaînement des aléas, sinon indépendance. Recherche de l'`acquereur` du 2026-12-12 : **aucune source ne le chiffre** (Marini et al. 2017, *Ecography* 40:1426 ; Seidl et al. 2016, *J Appl Ecol* 53:530 ; Senf & Seidl 2021, *Biogeosciences* 18:5223 ; Patacca et al. 2023, *Glob Change Biol* 29:1359 ; bilans DSF 2021-2023 : le sens est confirmé — sécheresse ou chablis, puis scolytes à 1-3 ans —, pas la valeur ; épicéa et Europe centrale seulement ; PDF de Marini 2017 non lu). Donc **aléas indépendants** en première version, limite affichée avec le résultat (7.4). Piste ultérieure : série annuelle des volumes scolytés du DSF croisée avec sécheresses et tempêtes.
+6. **Niveau** : **forêt entière** seulement en première version ; par bloc d'UGF plus tard, quand la notion de bloc sera définie dans `nemeton`.
+
 ## 10. Critères d'acceptation
 
 - Sans aléa (toutes probabilités à zéro), la simulation redonne exactement `capital / gain`.
