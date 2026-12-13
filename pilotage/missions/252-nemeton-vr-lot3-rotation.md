@@ -14,6 +14,7 @@
 - Consommer la sortie réelle de `ifn_mortalite()` (plusieurs lignes par essence, choix de la SER selon D91, codes d'essence traduits selon D90, en réutilisant les fonctions internes de `risque_valeur()`) ; `niveau` et `niveau_fond` remontés.
 - Aucune chaîne non ASCII dans le code (R CMD check) ; NAMESPACE, Rd à la main ; `_pkgdown.yml`.
 - L3-T16 à T20, T26, T29 passent ; tous les fichiers `valeur-risque` et `.claude/test-command` à 0 ; une mutation détectée.
+- **Amendement D43 du lot 2 (reporté de la mission 251, D95)** : prix de classe par qualité (mercuriale classe × qualité) dans `production_valeur()`, comme la spec du lot 3 le demande (annexe A, mission 5) ; L3-T17 en dépend.
 - NEWS sous `2026.12.11.9000 (development)`, journal du PLAN (ajout seul) ; PR vers main, ne pas fusionner.
 
 ## L'Homme

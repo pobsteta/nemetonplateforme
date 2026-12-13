@@ -90,6 +90,17 @@ Deux projets, `aigora` et `aigora-nemeton`, sont **seulement observés** (Pascal
 4. **Agir** : en série le long d'une chaîne de dépendances, en parallèle entre missions
    indépendantes. Une mission en aval ne part pas avant la release en amont dont elle
    dépend ; la fiche le dit dans « Dépend de / rouge attendu jusqu'à ».
+   **Plusieurs missions en parallèle, tant que les processeurs ne chauffent pas** (règle de
+   Pascal du 2026-12-13, après un processeur à 97 °C avec deux suites de tests R) :
+   - ce qui chauffe, ce sont les suites de tests, les preuves, R CMD check, les
+     compilations et les installations : **une seule à la fois** sur la machine, toujours
+     en priorité basse (`nice -n 15`, consigne répétée dans chaque brief d'agent) ;
+   - les missions qui ne lancent rien de lourd (études, relectures en lecture seule,
+     rédaction, attente de CI) peuvent tourner en parallèle d'une mission qui teste ;
+   - avant de lancer une nouvelle session ou une suite lourde : lire la température
+     (`sensors`) ; au-delà du seuil « high » du capteur (84 °C sur la machine actuelle), ne
+     rien lancer de plus et attendre que ça redescende ; si la machine chauffe malgré tout,
+     revenir à une seule mission à la fois et le dire à Pascal.
 5. **Dire tout de suite** : toute rupture de contrat entre deux projets, en quatre temps.
 
 ### Ce qui ne marche pas encore d'un dépôt à l'autre
