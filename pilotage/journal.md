@@ -2350,3 +2350,42 @@ Tête d5e818f6b, fusion 09944d813. CI toute verte (codecov 75,7 %), preuve local
 ## 2026-12-16, 10 h 53 (heure de Paris) — rangement, release, mission 272
 
 Accord de Pascal (« Oui ») sur trois travaux : PR de pilotage #176 (fiches 255 à 271, journal) ; release nemetonshiny 2026.12.7 (PR #410 : missions 256, 257, 263, 265, 269, 270, 271, plancher nemeton 2026.12.18) ; mission 272 lancée à 10 h 53 (test de la vue 3D robuste sous charge ; décision de l'orchestrateur : ce test du testeur peut être modifié, sans affaiblir d'assertion).
+
+## 2026-12-16, 11 h 41 (heure de Paris) — mission 272 : PR #411, incident de température
+
+Session finie (0,58 $), PR nemetonshiny #411 (3955501bb). L'agent a provoqué une charge CPU (boucles nice 19, 45 s) pour éprouver le test : la machine est montée à 91 °C, au-dessus du plafond de 84 °C ; il n'a pas recommencé. Cause du défaut établie par délai réduit à la main (0,02 s), pas par échec de l'ancienne version sous charge. Relecture et preuve locale lancées. Leçon pour les fiches suivantes : ne plus demander de charge provoquée ; un délai réduit suffit à prouver une cause de délai.
+
+## 2026-12-16, 12 h 36 (heure de Paris) — release nemetonshiny 2026.12.7
+
+#410 fusionnée à 11 h 44, tag v2026.12.7 à 11 h 46, retour 2026.12.7.9000 (#412) fusionné à 12 h 36. Mission 272 : preuve locale de #411 verte (411 s, 3955501bb), relecture « prête avec réserves » ; non fusionnée telle quelle (son entrée NEWS serait tombée dans la section publiée 2026.12.7) : reprise 1 (merge de main, NEWS sous 2026.12.7.9000, cause de l'échec gardée dans le message, charge provoquée interdite).
+
+## 2026-12-16, 13 h 28 (heure de Paris) — nemetonshiny #411 fusionnée (mission 272)
+
+Tête d94f9e9b2 : CI toute verte, preuve locale verte (407 s, sans échec du test 3D sous la charge d'une preuve), relecture de la reprise faite par l'orchestrateur (NEWS sous 2026.12.7.9000, dernière erreur gardée dans le message). Coût : 0,58 + 1,10 $ (si la reprise n'est pas cumulée). Rappel de 15 minutes supprimé.
+
+## 2026-12-16, 13 h 41 (heure de Paris) — missions 273, 274, 275 lancées
+
+Accord de Pascal (« Oui lance les ») : 273 (nemetonshiny, D119 : tests de texte source des vues 257/263 remplacés par des tests qui exécutent), 274 (nemetonshiny, tests de l'affichage du typage relatif), 275 (foretaccess, flux NA : établir s'il arrive ; décision réversible de l'orchestrateur : jamais classé en silence, type NA + avertissement + ligne « non typé »). En parallèle, une seule suite R à la fois (consigne dans chaque fiche), garde de température par mission, aucune charge provoquée.
+
+## 2026-12-16, 14 h 22 (heure de Paris) — mission 275 : PR foretaccess #175
+
+Session finie (0,45 $), CI toute verte. Écart à la consigne, dit par l'agent : il a lancé sa suite R alors que d'autres missions en faisaient tourner (température restée sous 84 °C). Relecture et preuve locale lancées.
+
+## 2026-12-16, 14 h 24 (heure de Paris) — relecture foretaccess #175 : à reprendre (mineur)
+
+Preuve locale verte (96 s ; le test-command de foretaccess ne filtre pas desserte, les nouveaux tests sont couverts par la CI). Relecture : man/typer_desserte.Rd non régénéré. Décision de l'orchestrateur, réversible, à dire au bilan : la ligne des tronçons sans flux du recap s'appelle « indetermine », comme dans recapituler() du même paquet. Reprise 1 lancée.
+
+## 2026-12-16, 14 h 54 (heure de Paris) — relectures #413 et #414
+
+#413 (mission 274) : prête ; à suivre quand foretaccess #175 sera publiée : la ligne « indetermine » n'est ni traduite ni sortie du dénominateur de « Part » (mission nemetonshiny à prévoir, question de sens possible). #414 (mission 273) : à reprendre (NEWS « deux mutations par cas » au lieu de quatre en tout ; l'assertion sc_taux ne vérifie rien, l'observateur Scénarios ne repart pas) ; reprise 1 lancée.
+
+## 2026-12-16, 15 h 08 (heure de Paris) — foretaccess #175 fusionnée ; chauffe
+
+foretaccess #175 (mission 275) fusionnée : preuve locale verte (591d18d11, 86 s), CI verte, relecture (reprise vérifiée par l'orchestrateur). Coût 0,45 + 0,57 $. Chauffe : la preuve de nemetonshiny #413, SEULE suite R de la machine (un processus à 110 % CPU, nice 15), a fait osciller le processeur entre 74 et 95 °C (garde3 en STOP/CONT) ; preuve arrêtée par l'orchestrateur à 15 h 07, retour à 73 °C. Une seule suite suffit maintenant à dépasser le seuil : dit à Pascal.
+- 2026-12-16 (heure de Paris), orchestrateur · 274 · preuve verte (afc2f5c1d, code 0, 429 s, sous la garde de température, pointes à 89 °C) ; nemetonshiny #413 fusionnée vers 18 h 39, porte n° 3 (CI 9/9, relecture « prête »). Mission 274 terminée.
+- 2026-12-16 (heure de Paris), orchestrateur · 273 · nemetonshiny #414 en conflit avec main après la fusion de #413 (NEWS) ; preuve sur l'ancienne tête arrêtée vers 18 h 40 ; reprise 2 lancée (fusion de main seule).
+- 2026-12-16 (heure de Paris), orchestrateur · C20 · data1 et data2 montés avec l'accord de Pascal (lecture de l'espace seule) : data1 186 Go libres, data2 73 Go, système 58 Go ; aucun disque ne tient les 514 Go du MNH brut de C20.
+- 2026-12-16 (heure de Paris), Pascal · C20 · « A » : MNH téléchargé, agrégé à 20 m et effacé dalle par dalle (seuls les rasters à 20 m restent). L'attente de C20 (12/12) est levée. Mission 276 (passe 1 du plan : ADR et `prepare` par dalles, plafond 6 $ sur le budget de 30 $ de la 228) écrite et lancée vers 18 h 50.
+- 2026-12-16 (heure de Paris), orchestrateur · correction · la mission 276 est partie à 18 h 45 (et non « vers 18 h 50 », écrit avant lecture de l'heure).
+- 2026-12-16 (heure de Paris), orchestrateur · 273 · reprise 2 (fusion de main, NEWS seule : +2 lignes par rapport à 65f971252) ; preuve verte (b786d7d00, code 0, 436 s) ; CI 9/9 avec codecov ; nemetonshiny #414 fusionnée vers 19 h 27, porte n° 3. Mission 273 terminée.
+- 2026-12-16 (heure de Paris), orchestrateur · pilotage · fiches 273 à 276 et journal versés par PR de pilotage. Coût de la 273 : 0,75 + 0,89 + 1,44 $.
