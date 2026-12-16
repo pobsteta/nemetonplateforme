@@ -2346,3 +2346,7 @@ Flux nuls toujours tertiaires (cas jouets avec la règle findInterval de foretac
 ## 2026-12-16, 9 h 35 (heure de Paris) — nemetonshiny #409 fusionnée (mission 271, voie B)
 
 Tête d5e818f6b, fusion 09944d813. CI toute verte (codecov 75,7 %), preuve locale verte (391 s, bibliothèque m270), deux relectures. Coût : au moins 2,56 $ (deux sessions arrêtées par l'orchestrateur sans résultat final, montants partiels 1,21 et 2,15 $ relevés dans les flux). Rappel de 15 minutes supprimé. À dire au bilan : flux nul toujours tertiaire ; classe sous-remplie si les flux positifs ne suffisent pas ; flux NA → type NA côté foretaccess (antérieur) ; affichage des seuils non testé.
+
+## 2026-12-16, 10 h 53 (heure de Paris) — rangement, release, mission 272
+
+Accord de Pascal (« Oui ») sur trois travaux : PR de pilotage #176 (fiches 255 à 271, journal) ; release nemetonshiny 2026.12.7 (PR #410 : missions 256, 257, 263, 265, 269, 270, 271, plancher nemeton 2026.12.18) ; mission 272 lancée à 10 h 53 (test de la vue 3D robuste sous charge ; décision de l'orchestrateur : ce test du testeur peut être modifié, sans affaiblir d'assertion).
