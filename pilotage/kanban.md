@@ -81,17 +81,14 @@ par Pascal au bilan du 2026-12-18 : d'abord la chauffe (hook du plugin, garde de
 puis les données de Couchey (h_pot, paramètres de croissance), avant le feuillage et le
 lointain. Une réponse de Pascal se note au journal, puis la carte quitte cette section._
 
+_Tranchées au bilan du 2026-12-18 et sorties de cette section (journal du même jour) : hook du plugin à corriger (mission de la chauffe, en premier) ; essence 54 alignée sur 52 pour la croissance ; paramètres ajustés sur les placettes IFN de la zone, le reste `provisoire`, Tichý en attente de licence ; `h_pot` sur toute la forêt de Couchey par une mission typopeuplement d'abord, repli sylvigenese seulement si impossible ; SDFGI de la 277-278 et `wood.tint_share` 0,7 validés._
+
 **1. La chauffe**
-- hook `tests_obligatoires` du plugin : corriger dans le plugin (suite en nice 15, cœurs limités) · 2026-12-18 · l. 2427 · détail en « En carte »
 - preuve locale de m4 sous garde : accepter m4 « vert en CI, rouge local par délai » ou lancer m4 sans garde (plus de 90 °C) · 2026-12-18 · l. 2429-2431 (Pascal a fusionné la #55 avec ce rouge, « Fusionne et merge »)
 
 **2. Les données de Couchey**
-- donneur de l'essence 54 (pin noir) pour `simulate` : 62 (épicéa) emprunté sous délégation dans l'extrait, contre 52 (pin sylvestre) choisi par Pascal le 2026-11-30 pour le tarif · 2026-12-18 · l. 2424, 2425, 2432
-- paramètres de croissance synthétiques (copiés de `m4_charge`) sur une zone réelle ; `indicator_values` (Tichý) absents (licence) · 2026-12-18 · l. 2424, 2432 (Tichý : hors de ce journal, voir « En carte »)
-- `h_pot` présent sur 35 % seulement de la forêt de Couchey : forêt de l'extrait coupée à cette couverture sous délégation · 2026-12-17 (22 h 36), l. 2422 ; 2026-12-18, l. 2424, 2432
 
 **3. Le rendu**
-- SDFGI : coupé partout par la 277 plutôt que détecté (« à valider au bilan »), remis en « haut » par la 278 ; `wood.tint_share` 0,7 gardé sous délégation, retour assumé sur « texture seule » du 2026-12-06, réversible en remettant 0 · 2026-12-17 · l. 2409, 2411, 2414
 - ADR 0009 de sylvigenese (grille de 20 m) : « brouillon », décision de sens de Pascal du 2026-12-08, alors que la grille de 20 m est livrée (210) · relevé du 2026-12-18, hors journal · à accepter ou à corriger
 
 **4. C20 et le catalogue partagé**
@@ -691,3 +688,4 @@ l'inscrit avec ce qu'elle nous apprend._
 - bilan du 2026-11-24 (fil ERA5, cycles 14 à 16) · nemeton 2026.11.44 et nemetonshiny 2026.11.6 en service : forçage climatique ERA5 horaire par le jeu `timeseries`, 1,8 min par année, en cache pour 2018 et 2020 sur la Colombière · Pascal dans l'onglet reGénération · au bilan du 2026-11-20, les changements descendaient jusqu'aux applications de terrain ; celui-ci est le premier à changer le calcul de régénération lui-même
 - bilan du 2026-11-24 (fil ERA5) · mauvaise nouvelle : nemeton 2026.11.42 et 2026.11.43 ont été publiées et mises en service alors que leur chemin par défaut rejetait toute vraie réponse du CDS (variables `latitude` et `longitude` scalaires, absentes des fixtures) ; tests et CI verts, l'essai réel de la Colombière l'a trouvé, corrigé le jour même en 2026.11.44 · pour Pascal et un successeur · ce qu'elle nous apprend : un vert de tests ne prouve pas un chemin d'acquisition externe ; la fixture doit avoir la forme d'une vraie réponse, et une vraie réponse est lue une fois avant la fusion (règle de `docs/spec.md` § 5, mission 045)
 - cycle 17 · nemeton 2026.11.45 · Pascal dans l'app, après réinstallation de nemetonshiny (qui tire la dernière release du cœur) · les bandes Sentinel-2 distantes se lisent par fenêtre, 3,2 s au lieu de 87 s sur la Colombière, résultat identique ; la livraison précédente (cycle 16) apportait le forçage ERA5, pas la lecture Sentinel-2
+- bilan du 2026-12-18 (missions 276 à 279) · vue massif de sylvigenese v2026.12.15 : les vrais arbres du générateur (troncs, branches, houppiers) sur un extrait de Couchey de 5,76 km², 35 542 arbres dont 4 166 génériques, lumière réglée par qualité, `prepare` par dalles · Pascal, dans la vue · la dernière ligne écrite (cycle 17) apportait la lecture Sentinel-2 par fenêtre ; celle-ci est la première vue 3D d'une forêt réelle tirée de ses données, au lieu de cônes sur une zone d'essai ; faible : croissance encore synthétique, sous-bois invisible

@@ -50,6 +50,12 @@
   réservés : une rupture déclarée, ce qui touche l'extérieur sans retour possible ; une
   montée de version de `terrain` dans l'aval est faite seulement si le brief la demande,
   et dite au bilan.
+- **Gardée au bilan du 2026-12-18 (Pascal), avec une règle en plus :** toute affirmation
+  technique d'un agent sur le rendu ou la mémoire (« visible », « tient en mémoire »…)
+  s'appuie sur une mesure ou une capture, sinon elle est renvoyée avant la relecture. Les
+  quatre décisions prises sous délégation aux missions 277 à 279 (SDFGI, `wood.tint_share`
+  0,7, seuils de la garde de température 90/78 °C, fenêtre et bord sud de l'extrait de
+  Couchey) sont validées.
 - **Inscrite au journal le :** 2026-11-16.
 - **Élargissement du 2026-11-18 inscrit au journal le :** 2026-11-18.
 
