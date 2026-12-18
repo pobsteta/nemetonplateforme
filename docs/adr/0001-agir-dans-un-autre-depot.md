@@ -415,3 +415,36 @@ pression d'E/S à 75-85 %, départs refusés pendant 1 h 20. Quatre mesures, dé
    `pid 1234 bfs : 300.0 Mo/s`. Il ne voit que les processus de l'utilisateur (les autres ont un
    `/proc/PID/io` illisible) ; si rien n'est repéré, il le dit. Variables d'essai : `PROC_RACINE`,
    `PROC_RACINE2`, `CGROUP_RACINE`. Les seuils de charge ne changent pas.
+
+**Note du 2026-12-18 (bilan des missions 276 à 279) : la garde de température, versionnée.**
+Pendant la mission 279, une seule étape R a fait monter le processeur à 95-97 °C, puis le hook
+`tests_obligatoires` du plugin a lancé la suite complète en nice 0 sur tous les cœurs (96 °C à
+2 h 01). La garde posée alors vivait dans l'espace temporaire de l'orchestrateur ; elle est
+désormais [`pilotage/outils/garde-temperature.sh`](../../pilotage/outils/garde-temperature.sh),
+essayée par `test.sh` (faux cgroup, fausse température, vrais `sleep`).
+Usage : `garde-temperature.sh mission-NNN-<secondes>.scope journal.log` (ou le dossier du
+cgroup), en tâche de fond, après `lance.sh` ou `relance.sh`. Elle relève `sensors` (« Package
+id 0 ») toutes les 5 s et ne vise que le groupe systemd de la mission : à **90 °C** elle
+suspend (`SIGSTOP`) les processus du groupe en nice 15, à **78 °C** elle les reprend ; arrêtée,
+elle reprend ce qu'elle a suspendu ; elle s'arrête seule quand le groupe disparaît. Le processus
+`claude` de la session n'est jamais touché, ni aucun processus hors du groupe (RStudio de
+Pascal). `GARDE_RENICE=1` remet d'abord en nice 15 tout processus du groupe plus prioritaire
+(parade au hook du plugin, en attendant sa correction). Réglages : `GARDE_ARRET`,
+`GARDE_REPRISE`, `GARDE_NICE`, `GARDE_INTERVALLE`, `TEMPERATURE_FICHIER` (essais). Codes : 0,
+1 (groupe introuvable), 2 (réglage invalide).
+**Les deux seuils ne se contredisent pas** : 84 °C (seuil « high » du capteur, `CLAUDE.md`,
+règle du 2026-12-13) est celui où l'on ne **lance** plus rien ; 90 °C est celui où la garde
+**suspend** ce qui tourne déjà, avec une reprise à 78 °C pour ne pas battre. Pourquoi : la garde de la 279 a déjà
+suspendu la preuve 149 fois à 90 °C ; à 84 °C, estimation non mesurée, elle l'aurait suspendue
+bien plus souvent encore. Choix de l'orchestrateur par délégation, présenté au bilan du 2026-12-18.
+**Le PATH de la preuve sylvigenese** (`$HOME/.venvs/sylvigenese/bin` et `$HOME/.cargo/bin` en
+tête, `taskset -c 0,1`, `CARGO_BUILD_JOBS=2 OMP_NUM_THREADS=2 ARROW_NUM_THREADS=2`) n'est pas
+dans `preuve.sh` : il revient au `.claude/preuve-preparation` de sylvigenese (mission de la
+chauffe), ce dépôt ne devant pas porter la configuration d'un projet.
+
+**Note du 2026-12-18 : la fusion des journaux en `union`.** `.gitattributes` (versionné) déclare
+`pilotage/journal.md merge=union` : deux branches qui ajoutent chacune des lignes en fin de
+journal se fusionnent sans conflit, dans tout clone (l'archiviste le croyait réglé en local ;
+il ne l'était pas : `.git/info/attributes` ne le portait pas). Le pilote `union` est intégré à git (rien à installer). Il ne vaut que pour
+les fusions faites par git en local (`git merge origin/main`, règle « fusionner main, pas
+rebaser ») ; le bouton de fusion de GitHub ne lit pas ce réglage.

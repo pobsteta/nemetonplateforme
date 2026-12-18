@@ -13,6 +13,12 @@
 **Dernier cycle :** 19 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
 rien lancé. Une carte est immobile quand dernier cycle − N ≥ 2.)_
 
+_Note du 2026-12-18 (archiviste) : le journal ne donne aucun numéro de cycle plus récent
+que 19 ; les missions 228 à 279 (du 2026-12-12 au 2026-12-18) ont été conduites hors
+numérotation de cycle, sous les délégations de Pascal. Leurs cartes ne portent donc pas
+de « depuis le cycle N » : la date de fusion en tient lieu. Cartes de 225 à 279 reportées
+ce jour depuis `pilotage/journal.md` (ajout seul) ; le kanban s'arrêtait à la mission 227._
+
 _Modèle de carte :_
 
 ```
@@ -25,21 +31,146 @@ _Modèle de carte :_
 
 ## Bac à sable
 
+### En carte (pas encore de fiche)
+
+_Suites annoncées au journal et non prises, relevées le 2026-12-18. Une carte = une ligne ;
+l'origine renvoie au journal (`pilotage/journal.md`, numéro de ligne au 2026-12-18) ou dit
+qu'elle vient du bilan du 2026-12-18. Ordre retenu par Pascal au bilan du 2026-12-18 : la
+chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain._
+
+**La chauffe (en premier)**
+- correction du hook `tests_obligatoires` du plugin `imperatrice` 1.2.0 · plugin · `hooks/tests_obligatoires.py` lance toute la suite de `.claude/test-command` en nice 0 sur tous les cœurs (R à 341 %), hors de la garde de température (qui ne vise que nice 15) ; probable source d'une partie des chauffes depuis le 2026-12-13 · journal l. 2427 (2026-12-18, 2 h 01) ; mémoire « Hook de tests sans nice » · dépôt du plugin : hors de ce dépôt
+- preuve locale de sylvigenese : la garde suspend le navigateur de m4 (61 393 instances, 0,19 image/s) et la capture de 2037 dépasse son délai ; m4 rouge deux fois sur #55 sans défaut de code · sylvigenese · comment prouver m4 sans dépasser 90 °C (garde, délai, nombre de cœurs) · journal l. 2426, 2429, 2431
+- le validateur Python et la compilation Rust ne sont pas des processus R : la garde de température ne les voit pas · pilotage/outils · journal l. 2400 (2026-12-16)
+
+**Les données de Couchey et de C20**
+- trees par dalles · sylvigenese · `trees` lit le MNH entier (116 M de cellules à 20 m) : mémoire insuffisante sur Couchey entière, `systemd-oomd` a tué la mission 279 et une part du bureau de Pascal le 2026-12-17 à 20 h 26 (heure de Paris) · journal l. 2419, 2420
+- écart au bord sud entre `trees` et `simulate` · sylvigenese · `simulate/src/grille.rs:145-148` exclut la borne que `R/prepare_trees.R:461-462` inclut : 8 arbres retirés au bord sud de l'extrait · journal l. 2424, 2425 (le journal cite `prepare_trees.R:461` seul)
+- script versionné de l'extrait de Couchey · sylvigenese · l'extrait n'existe que dans le worktree `~/dev/sylvigenese/.claude/worktrees/mission-279/data/couchey_20m_extrait` (verrouillé avec la raison « à garder jusqu'à son script versionné » ; copie de 485 Mo dans `~/.cache/nemetonplateforme/m279/extrait-couchey/`, avec un LISEZMOI, le 2026-12-18) ; la PR #55 ne livre que le pas à pas dans le journal du projet : « extrait non rejouable » · journal l. 2425, 2428
+- passe 2 de C20 : C20 entière par dalles · sylvigenese (mission 228) · non lancée, Pascal règle la chauffe d'abord · journal l. 2404, 2405
+- sylvostation et typopeuplement sur C20 entière (plans d'abord) · sylvostation, typopeuplement · deux missions à ouvrir une fois grille et emprise fixées (passe 0 faite) ; Pascal : « Oui » le 2026-12-12 · journal l. 1935
+- source des types de végétation de C20 (cohortes réelles, voie B) · sylvigenese · reportée à la mission des cohortes réelles ; la voie A provisoire sert à la première mesure seulement · journal l. 1933, 1932
+- indicator_values (Tichý) absents de la zone Couchey (licence) · sylvigenese · relevé du bilan du 2026-12-18 ; **ce journal-ci n'en dit rien** : à retrouver dans le journal de sylvigenese (PR #55) et à dater
+
+**Le rendu de la vue massif (mission 3 de l'étude : feuillage et lointain, après les données)**
+- mission 3 de l'étude : feuillage (atlas transparent) et lointain façon démo Godot Forest · sylvigenese · effort estimé « élevé » ; « Hors mission » de la 279 · journal l. 2410, 2417 ; rapport d'étude `~/.cache/nemetonplateforme/etude-demo/rapport.md`
+- sous-bois selon le couvert invisible dans la vue · sylvigenese · uniforme sur `m4_charge` (couvert 1 partout), invisible sous l'herbe ; même sur Couchey, dit « franchement » par l'agent de la 279 · journal l. 2415, 2428
+- teinte « moyen » délavée · sylvigenese · « moyen » encore clair en haut après la 278 (exposition automatique retirée, reste clair) · journal l. 2409, 2412, 2415
+- SDFGI : rien à l'écran quand il est coupé, libellé SDFGI de Compatibility plus testé · sylvigenese · reste de la 277, que la 278 a en partie défaite (SDFGI remis en « haut ») · journal l. 2409, 2411
+- Picea_abies mature non exporté · sylvigenese · l'exemplaire manque : l'épicéa mature reste générique (4 166 génériques sur 35 542 arbres) ; la fiche 279 dit « le dire et le laisser en carte » · fiche 279, point 2 ; journal l. 2424
+- note d'index sans l'essence 54 · sylvigenese · la note de l'index n'inclut pas l'essence 54 (pin noir) ; à compléter · relevé du bilan du 2026-12-18, hors journal
+- note « 25 m » · sylvigenese · à corriger dans le `CLAUDE.md` de sylvigenese : la grille est de 20 m (ADR 0009) ; le journal note que `m4_charge`, à 25 m, est refusée par `main` · relevé du bilan du 2026-12-18 ; journal l. 2410
+- commentaire « sud-ouest » faux · sylvigenese · `viewer-massif/tests/test_apercu_278.gd:44` · journal l. 2415
+
+**Autres suites annoncées depuis le 2026-12-12**
+- ligne « indetermine » du récapitulatif de la desserte, ni traduite ni sortie du dénominateur de « Part » · nemetonshiny · à faire quand foretaccess #175 est publiée ; question de sens possible · journal l. 2380 (2026-12-16)
+- test `test-placette_3d_page.R:68` (Chromote) encore rouge sous la charge d'une preuve entière · nemetonshiny · la 272 l'a durci, la 269 l'a vu rouge à 547 s, vert seul en 13 s · journal l. 2314 (2026-12-15)
+- valeurs terrain du lot 4 non trouvées : prix du scolyté par région, LBC de balivage et de conversion, table numérique FBF · nemeton · journal l. 2267 (2026-12-15)
+- série annuelle des volumes scolytés DSF croisée avec sécheresse et tempêtes (probabilités conditionnelles entre aléas) · nemeton · acquisition de donnée, « plus tard » · journal l. 1945 (2026-12-12)
+- temps de rotation par bloc d'UGF · nemeton · quand la notion de bloc (compensation) sera définie · journal l. 1946 (2026-12-12)
+- statut des ADR de sylvigenese lu sur `origin/main` le 2026-12-18 : **0007 acceptée** (27/11, par délégation) ; **0009 « brouillon »** (grille de 20 m, alors que le moteur à 20 m est livré par la 210 : à régulariser, voir « À décider ») ; **0010 « proposée »** (graines entrantes, voir la 224) ; 0011 acceptée par Pascal le 2026-12-16 · sylvigenese · relevé de l'archiviste, hors journal
+
 ## Validé
 - brief [rotation du capital](briefs/brief-nemeton-rotation-capital-simulation.md) · nemeton · temps de rotation du capital (référence IFN, net du risque, simulation et graphique de la traîne) · six choix tranchés par Pascal le 2026-12-12 (§ 9 bis) · parties A et B au lot 3, C et D au lot 4 de la spec 076 ; partira avec ces lots (le lot 2 n'est pas encore spécifié)
 
+### À décider par Pascal
+
+_Questions de sens encore ouvertes au journal au 2026-12-18. Chaque carte : date, ligne du
+journal d'où elle vient (`pilotage/journal.md`, numéro de ligne au 2026-12-18). Ordre retenu
+par Pascal au bilan du 2026-12-18 : d'abord la chauffe (hook du plugin, garde de température),
+puis les données de Couchey (h_pot, paramètres de croissance), avant le feuillage et le
+lointain. Une réponse de Pascal se note au journal, puis la carte quitte cette section._
+
+**1. La chauffe**
+- hook `tests_obligatoires` du plugin : corriger dans le plugin (suite en nice 15, cœurs limités) · 2026-12-18 · l. 2427 · détail en « En carte »
+- preuve locale de m4 sous garde : accepter m4 « vert en CI, rouge local par délai » ou lancer m4 sans garde (plus de 90 °C) · 2026-12-18 · l. 2429-2431 (Pascal a fusionné la #55 avec ce rouge, « Fusionne et merge »)
+
+**2. Les données de Couchey**
+- donneur de l'essence 54 (pin noir) pour `simulate` : 62 (épicéa) emprunté sous délégation dans l'extrait, contre 52 (pin sylvestre) choisi par Pascal le 2026-11-30 pour le tarif · 2026-12-18 · l. 2424, 2425, 2432
+- paramètres de croissance synthétiques (copiés de `m4_charge`) sur une zone réelle ; `indicator_values` (Tichý) absents (licence) · 2026-12-18 · l. 2424, 2432 (Tichý : hors de ce journal, voir « En carte »)
+- `h_pot` présent sur 35 % seulement de la forêt de Couchey : forêt de l'extrait coupée à cette couverture sous délégation · 2026-12-17 (22 h 36), l. 2422 ; 2026-12-18, l. 2424, 2432
+
+**3. Le rendu**
+- SDFGI : coupé partout par la 277 plutôt que détecté (« à valider au bilan »), remis en « haut » par la 278 ; `wood.tint_share` 0,7 gardé sous délégation, retour assumé sur « texture seule » du 2026-12-06, réversible en remettant 0 · 2026-12-17 · l. 2409, 2411, 2414
+- ADR 0009 de sylvigenese (grille de 20 m) : « brouillon », décision de sens de Pascal du 2026-12-08, alors que la grille de 20 m est livrée (210) · relevé du 2026-12-18, hors journal · à accepter ou à corriger
+
+**4. C20 et le catalogue partagé**
+- budget du code de la piste (b) de la mission 224 : 5 passes P1 à P5 (P1 avant la mesure de C20), ADR 0010 « proposée » · 2026-12-11 · l. 1916 · carte 224 « Planifié », sans mouvement depuis le 2026-12-11
+- lancement de la passe 2 de C20 (entière par dalles) et ordre avec les deux missions sylvostation / typopeuplement · 2026-12-16 · l. 2404, 2405
+- budget de la préparation de C20 : **tranché**, pas à décider : 30 $ accordés par Pascal le 2026-12-12 (l. 1948, mission 228) ; consommé à ce jour environ 5,57 $ (passe 0 : 1,74 $ ; passe 1, mission 276 : 3,83 $). L'ancienne carte 225 disait « budget à demander » : périmée.
+
+**5. Décisions prises sous délégation, présentées « au bilan » et sans réponse lue au journal**
+_(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas lesquelles de ces décisions Pascal a validées une à une)_
+- desserte (271, 274, 275) : défauts 10 % et 30 % non sourcés ; un tronçon à flux nul reste tertiaire ; classe sous-remplie si les flux positifs ne suffisent pas ; ligne « indetermine » du récapitulatif · 2026-12-16 · l. 2334, 2344, 2348, 2376
+- lot 4 (263 à 270) : D105 à D114 et reports (D112 : conifères génériques → `resineux_autres`, π 0,17 sourcé) ; mortalité de fond non retirée en mode `p4` (267) ; 10 campagnes à 3,30 m³/ha/an au lieu de 5 à 3,47 et garde « pas d'essence » levée en mode domaine (268) ; marqueur « hors production » des groupes sans effet (269) · 2026-12-15 · l. 2255, 2259, 2294, 2298, 2305
+- lots 2 et 3 (241, 247, 249, 251) : affouage réparti au prorata du volume de t1, essence disparue dans l'effet de volume (D78) ; D86, D88 ; D99 et D100 ; jargon imposé à l'écran (`p4_gain_valeur`, « Vc t1 », « lot 3 ») · 2026-12-12 et 2026-12-13 · l. 2055, 2094, 2102, 2137, 2139, 2116
+- budgets relevés sous délégation : 254 (4 puis 7 $, décision de Pascal), 263 (5 puis 7 $), 264 (4 puis 6 $) · 2026-12-13 à 2026-12-15 · l. 2171, 2255, 2259, 2275
+
+
 ## Planifié
-- [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), après la mesure de C20 sauf P1 ; budget à demander à Pascal
+- [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), après la mesure de C20 sauf P1 ; budget à demander à Pascal · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
 
 
 ## En cours
-- [225-sylvigenese-donnees-c20](missions/225-sylvigenese-donnees-c20.md) · sylvigenese · plan des données d'entrée de C20 · PR #48 (614ff06) relue bonne ; 8 décisions de Pascal du 2026-12-12 (voie A provisoire, passe 0 avec 3 dalles MNH, prepare par dalles, BD Forêt…) à porter au plan (reprise 2), puis budget de la préparation (estimé 23 à 30 $) à demander · 1,23 $ sur 4 $ · à suivre après la passe 0 : sylvostation et typopeuplement sur C20 entière (plans) ; source des types de végétation reportée à la mission des cohortes réelles
-- [227-sommier-lire-ugs-json-du-projet](missions/227-sommier-lire-ugs-json-du-projet.md) · sommieR · lire le `data/ugs.json` réel de nemetonshiny (défaut majeur de l'essai de bout en bout du 2026-12-12) · PR sommieR #108 relue bonne, preuve verte (e40906d) ; reprise 1 pour codecov/patch et les fixtures
-- [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud
-- [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai
+- [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
+- [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
+- [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 
 ## Terminé
+- [279-sylvigenese-vue-massif-vrais-arbres](missions/279-sylvigenese-vue-massif-vrais-arbres.md) · sylvigenese · vue massif avec les vrais arbres du générateur, sur un extrait de Couchey à 20 m · terminée le 2026-12-18 : #55 (e331511, 7 h 33, Paris), CI 14/14, preuve locale verte sauf m4 (délai de capture, machine bridée), release v2026.12.15 à 7 h 46 · 3,81 $ (reprises 1 et 2 illisibles)
+- [278-sylvigenese-vue-massif-lumiere](missions/278-sylvigenese-vue-massif-lumiere.md) · sylvigenese · lumière de la vue massif (valeurs de la démo, sous-bois selon le couvert, SDFGI remis en « haut ») · terminée le 2026-12-17 : #54 (f39cd9b, 19 h 50), release v2026.12.14 · 4,67 $ · wood.tint_share 0,7 : voir « À décider »
+- [277-sylvigenese-pr33-vue-massif-reprise](missions/277-sylvigenese-pr33-vue-massif-reprise.md) · sylvigenese · reprise de la PR #33 : cause du noir en « haut » (SDFGI coupé) · terminée le 2026-12-17 : #53 (1e7ef4b, 4 h 33), #33 fermée, release v2026.12.13 · 2,16 $
+- [276-sylvigenese-c20-passe1-prepare-par-dalles](missions/276-sylvigenese-c20-passe1-prepare-par-dalles.md) · sylvigenese · C20, passe 1 : `prepare` par dalles, ADR 0011 (sur le budget de 30 $ de la 228) · terminée le 2026-12-16 : #52 (bd778be testé, tête 6a5c4f2, 23 h 12), ADR 0011 acceptée par Pascal, release v2026.12.12 · 3,83 $ sur 6 $
+- [273-nemetonshiny-vr-tests-testserver](missions/273-nemetonshiny-vr-tests-testserver.md) · nemetonshiny · tests de texte source des vues 257 et 263 remplacés par des tests qui exécutent (D119) · terminée le 2026-12-16 : #414 (19 h 27) après deux reprises · 3,08 $
+- [274-nemetonshiny-test-affichage-seuils](missions/274-nemetonshiny-test-affichage-seuils.md) · nemetonshiny · test de l'affichage du typage relatif de la desserte · terminée le 2026-12-16 : #413 (18 h 39) · coût non relu au journal
+- [275-foretaccess-flux-na-typage](missions/275-foretaccess-flux-na-typage.md) · foretaccess · flux `NA` de `calculer_flux()` : `typer_desserte()` ne classe plus en silence · terminée le 2026-12-16 : #175 (591d18d11, 15 h 08) · 1,02 $ (0,45 + 0,57)
+- [272-nemetonshiny-test-placette3d-robuste](missions/272-nemetonshiny-test-placette3d-robuste.md) · nemetonshiny · test de la vue 3D robuste sous charge · terminée le 2026-12-16 : #411 (d94f9e9b2, 13 h 28) · 1,68 $ (0,58 + 1,10, si la reprise n'est pas cumulée) · incident à 91 °C dû à l'agent
+- [271-nemetonshiny-seuils-typage-parametres](missions/271-nemetonshiny-seuils-typage-parametres.md) · nemetonshiny · seuils de typage de la desserte réglables par projet, voie B (parts de longueur, défauts 10 % et 30 % non sourcés) · terminée le 2026-12-16 : #409 (09944d813, 9 h 35) ; release nemetonshiny 2026.12.7 (#410, tag à 11 h 46) · au moins 2,56 $
+- [270-nemetonshiny-desserte-taux-domaine](missions/270-nemetonshiny-desserte-taux-domaine.md) · nemetonshiny · onglet desserte en taux de prélèvement de domaine (plancher nemeton 2026.12.18) · terminée le 2026-12-16 : #408 (855beab82, 1 h 54) · au moins 2,14 $
+- [267-nemeton-vr-rotation-mortalite-de-fond](missions/267-nemeton-vr-rotation-mortalite-de-fond.md) · nemeton · temps de rotation net de la mortalité de fond selon D120 (décision de Pascal) · terminée le 2026-12-15 : #839 (4c25585db, 22 h 14) · 1,53 $ ; release 2026.12.18 (#843, tag v2026.12.18 à 0 h 24 le 16, retour en .9000 #844)
+- [269-nemetonshiny-ugf-type-gestion-et-aides](missions/269-nemetonshiny-ugf-type-gestion-et-aides.md) · nemetonshiny · colonnes « Type de gestion » et « Perte saisie » du tableau UGF, « i » de définition · terminée le 2026-12-15 : #407 (0c1de02a8, 21 h 16) · 1,71 $ · un test Chromote instable hors périmètre
+- [268-nemeton-taux-prelevement-domaine](missions/268-nemeton-taux-prelevement-domaine.md) · nemeton · taux de prélèvement de domaine dans `volume_mobilisable()` (ajout seul) · terminée le 2026-12-15 : #841 (9613d9854, 20 h 45) · 2,21 $
+- [265-nemetonshiny-vr-volume-et-reliquats](missions/265-nemetonshiny-vr-volume-et-reliquats.md) · nemetonshiny · volume affiché toujours, table P4 vers groupe π lue dans le cœur, reliquats · terminée le 2026-12-15 : #406 (64e957d63, 15 h 45) · 2,96 $
+- [266-nemeton-vr-volume-mortalite-de-fond](missions/266-nemeton-vr-volume-mortalite-de-fond.md) · nemeton · mortalité de fond retirée en volume comme en valeur (D120) · terminée le 2026-12-15 : #837 (a54425505, 15 h 21) · 0,65 $ ; release 2026.12.17 (#838, #842 ; tag v2026.12.17)
+- [264-nemeton-vr-volume-et-reliquats](missions/264-nemeton-vr-volume-et-reliquats.md) · nemeton · simulation toujours aussi en volume, correspondance P4 vers groupe π dans le cœur, reliquats des lots 3 et 4 · terminée le 2026-12-15 : #834 (2a60abe39, 11 h 42) · 3,46 $ ; release 2026.12.16 (#835, tag à 13 h 31)
+- [263-nemetonshiny-vr-lot4-vue](missions/263-nemetonshiny-vr-lot4-vue.md) · nemetonshiny · vue « Scénarios » du lot 4 · terminée le 2026-12-15 : #405 (412ee76a3, vers 7 h 55) · 6,08 $ sur 7 $ (plafond relevé sous délégation) · lot 4 livré
+- [262-nemeton-vr-lot4-documentation](missions/262-nemeton-vr-lot4-documentation.md) · nemeton · documentation du lot 4, D108 et D110, brief vers nemetonshiny · terminée le 2026-12-15 : #831 (0b034cecf, 3 h 21) · 2,20 $ ; release 2026.12.15 (#832) : **tag posé par erreur sous ce nom, il aurait dû être 2026.12.13** (journal, 15/12 vers 11 h 45)
+- [261-nemeton-vr-lot4-bilan-elargi](missions/261-nemeton-vr-lot4-bilan-elargi.md) · nemeton · lot 4 : bilan élargi · terminée le 2026-12-15 : #829 (305e85248, 0 h 57) · 2,61 $ à la reprise 5
+- [260-nemeton-vr-lot4-regret](missions/260-nemeton-vr-lot4-regret.md) · nemeton · lot 4 : tableau de regret · terminée le 2026-12-14 : #830 (8d5cf86df, 21 h 05) · 1,07 $
+- [259-nemeton-vr-lot4-simulation](missions/259-nemeton-vr-lot4-simulation.md) · nemeton · lot 4 : simulation des aléas · terminée le 2026-12-14 : #828 (94968cba4, 19 h 47) · 2,05 $
+- [258-nemeton-vr-lot4-climat-crise](missions/258-nemeton-vr-lot4-climat-crise.md) · nemeton · lot 4 : climat et crise · terminée le 2026-12-14 : #827 (6faaf3053, 18 h 11) · 1,95 $ en tout
+- [257-nemetonshiny-vr-lot3-vue](missions/257-nemetonshiny-vr-lot3-vue.md) · nemetonshiny · onglet « Risque » du lot 3 · terminée le 2026-12-14 : #404 (8bd0ed667, 14 h 32) · au moins 4,01 $ sur 6 $ · lot 3 livré
+- [256-nemetonshiny-placette-3d-suite](missions/256-nemetonshiny-placette-3d-suite.md) · nemetonshiny · vue 3D de placette, suite (rapport Groma copié, dérive lue seule) · terminée le 2026-12-14 : #403 (6d5259f9c, 11 h 20) · 1,52 $ au premier rendu
+- [255-nemeton-vr-lot3-documentation](missions/255-nemeton-vr-lot3-documentation.md) · nemeton · documentation du lot 3, D99, D103, D104 · terminée le 2026-12-14 : #824 (9942851c8, 9 h 20) · 1,73 $ ; release 2026.12.12 (#825, tag v2026.12.12, retour en .9000 #826)
+- [254-vue-3d-placette-giro3d](missions/254-vue-3d-placette-giro3d.md) · nemetonshiny · vue 3D de la placette P067 (Giro3D) · terminée le 2026-12-13 : #402 (65877d8e7, 23 h 20) · environ 4,20 $ sur 7 $ (dernier cumul lu)
+- [252-nemeton-vr-lot3-rotation](missions/252-nemeton-vr-lot3-rotation.md) · nemeton · lot 3 : `temps_rotation_capital()` · terminée le 2026-12-13 : #823 (19 h 14) · 2,91 $
+- [251-nemeton-vr-lot3-sinistres](missions/251-nemeton-vr-lot3-sinistres.md) · nemeton · lot 3 : lecture des sinistres (`.vr_lire_sinistres()`, calage sur le sommier) · terminée le 2026-12-13 : #822 (a0ef772, 15 h 27) · coût non relu au journal
+- [253-etude-vue-3d-placettes](missions/253-etude-vue-3d-placettes.md) · étude · vue 3D de contrôle des placettes (iTowns, Giro3D, Godot, Panoramax 3D) · terminée le 2026-12-13 : rapport `docs/etudes/2026-12-vue-3d-placettes.md` rendu, « non versé » au journal ; étude amendée par le contradicteur ; a mené à la 254
+- [250-nemeton-vr-lot3-risque-valeur](missions/250-nemeton-vr-lot3-risque-valeur.md) · nemeton · lot 3 : `risque_valeur()` · terminée le 2026-12-13 : #821 (57deb72, 9 h) · 1,15 $ au rendu
+- [248-sommier-vr-sinistres](missions/248-sommier-vr-sinistres.md) · sommieR · table des sinistres et export `sinistres.csv` (contrat des flux 1.1) · terminée le 2026-12-13 : #109 (a1b9656, squash vers 8 h 45) après validation de Pascal (type `sinistre` du registre 8) · 1,71 $ au rendu
+- [249-nemetonshiny-vr-lot2-vue](missions/249-nemetonshiny-vr-lot2-vue.md) · nemetonshiny · vue « Production de valeur » du lot 2 · terminée le 2026-12-13 : #399 (3652e3f, 8 h 15) ; release nemetonshiny 2026.12.6 (#400) · 1,53 $ au rendu
+- [247-nemeton-vr-lot3-ifn-mortalite](missions/247-nemeton-vr-lot3-ifn-mortalite.md) · nemeton · lot 3 : `ifn_mortalite()` et `ifn_accroissement_diametre()` · terminée le 2026-12-13 : #818 (5eabda6, 6 h 45) · 1,74 $, trois reprises
+- [246-nemeton-vr-lot2-documentation](missions/246-nemeton-vr-lot2-documentation.md) · nemeton · lot 2 : documentation et reliquats, brief vers nemetonshiny · terminée le 2026-12-13 : #817 (fce27e6, 3 h 45) ; release 2026.12.11 (#819, tag à 5 h 14, retour en .9000 #820) · coût non relu
+- [245-nemeton-vr-lot2-production-valeur](missions/245-nemeton-vr-lot2-production-valeur.md) · nemeton · lot 2 : `production_valeur()` · terminée le 2026-12-13 : #816 (147589f, 2 h 20) · 1,98 $ et trois agents neufs
+- [243-nemeton-vr-lot4-tests-acceptation](missions/243-nemeton-vr-lot4-tests-acceptation.md) · nemeton · lot 4 : tests d'acceptation · terminée le 2026-12-13 : #814 (719e02a, 0 h 28) · 1,61 $
+- [244-nemeton-vr-lot2-tests-avertissements](missions/244-nemeton-vr-lot2-tests-avertissements.md) · nemeton · lot 2 : tests des avertissements · terminée le 2026-12-12 : #815 (70f38f4, 23 h 50) · coût non relu
+- [241-nemeton-vr-lot2-accroissement-net](missions/241-nemeton-vr-lot2-accroissement-net.md) · nemeton · lot 2 : accroissement net · terminée le 2026-12-12 : #812 (79fc36b, 22 h 58) · 1,38 $
+- [242-nemeton-spec-lot4-sources](missions/242-nemeton-spec-lot4-sources.md) · nemeton · spec du lot 4 : sources (révision 4) · terminée le 2026-12-12 : #813 (1660214, 22 h) · coût non relu
+- [240-nemeton-vr-lot2-delta-reference](missions/240-nemeton-vr-lot2-delta-reference.md) · nemeton · lot 2 : delta de référence · terminée le 2026-12-12 : #810 (86c7720, 20 h 43) · 1,27 $
+- [239-nemeton-vr-lot3-tests-acceptation](missions/239-nemeton-vr-lot3-tests-acceptation.md) · nemeton · lot 3 : tests d'acceptation · terminée le 2026-12-12 : #809 (ed133d7) après la release nemeton 2026.12.10 · 1,64 $
+- [237-nemeton-spec-valeur-risque-lot4](missions/237-nemeton-spec-valeur-risque-lot4.md) · nemeton · spec du lot 4 « Scénarios » (révision 3, D59 à D72) · terminée le 2026-12-12 : #807 (e26ba29, 18 h 20) · environ 3,5 $
+- [236-nemeton-vr-lot2-grille-tarif](missions/236-nemeton-vr-lot2-grille-tarif.md) · nemeton · lot 2 : grille c + 5, tarif par essence et au diamètre · terminée le 2026-12-12 : #806 (247808d, 17 h 50) · environ 3 $
+- [238-nemeton-spec-lot3-sources-ifn](missions/238-nemeton-spec-lot3-sources-ifn.md) · nemeton · spec du lot 3 : sources IFN · terminée le 2026-12-12 : #808 (af2d68c, 16 h 50) · 0,92 $
+- [235-nemeton-spec-valeur-risque-lot3](missions/235-nemeton-spec-valeur-risque-lot3.md) · nemeton · spec du lot 3 « Risque » (brief du temps de rotation, parties A et B, compris) · terminée le 2026-12-12 : #804 (9783b26, 15 h 50) · environ 7,5 $
+- [233-sylvigenese-spectres-par-dalles](missions/233-sylvigenese-spectres-par-dalles.md) · sylvigenese · moteur : plus de spectres de la grille entière en mode par dalles · terminée le 2026-12-12 : #51 (f4429ea, 15 h 40), release v2026.12.11 à 15 h 51 · environ 1,9 $ (session doublon comprise)
+- [234-nemeton-vr-lot2-tests-acceptation](missions/234-nemeton-vr-lot2-tests-acceptation.md) · nemeton · lot 2 : tests d'acceptation · terminée le 2026-12-12 : #805 (dfd5861, 14 h 35) · 3,05 $ · rouge attendu jusqu'à la 245
+- [232-nemeton-vr-reevaluation-hors-identite](missions/232-nemeton-vr-reevaluation-hors-identite.md) · nemeton · lot 1 corrigé : réévaluation hors identité de croissance · terminée le 2026-12-12 : #803 (27b2b26, 13 h 10) · 0,61 $
+- [229-nemeton-spec-valeur-risque-lot2](missions/229-nemeton-spec-valeur-risque-lot2.md) · nemeton · spec du lot 2 « Production de valeur » (D1 à D21) · terminée le 2026-12-12 : #802 (9d4c235, 11 h 55) · 2,57 $ sur 4 $
+- [231-nemetonshiny-vr-textes-onglet](missions/231-nemetonshiny-vr-textes-onglet.md) · nemetonshiny · textes de l'onglet « Valeur & risque » du lot 1 · terminée le 2026-12-12 : #396 (613136688, 11 h 10) ; release nemetonshiny 2026.12.5 (#397) · 1,37 $
+- [230-nemeton-vr-avertissement-repli](missions/230-nemeton-vr-avertissement-repli.md) · nemeton · avertissement de repli seulement sur vrai repli · terminée le 2026-12-12 : #801 (a4fe619, 10 h 35) ; release nemeton 2026.12.10 le même soir · 0,87 $
+- [227-sommier-lire-ugs-json-du-projet](missions/227-sommier-lire-ugs-json-du-projet.md) · sommieR · lire le `data/ugs.json` réel de nemetonshiny (défaut majeur de l'essai de bout en bout du 2026-12-12) · terminée le 2026-12-12 : #108 (5b670f4, vers 10 h) après une reprise, preuve verte (1 058 s) · 1,19 $
+- [225-sylvigenese-donnees-c20](missions/225-sylvigenese-donnees-c20.md) · sylvigenese · plan des données d'entrée de C20 · terminée le 2026-12-12 : #48 (88786ee, vers 8 h 55) après 8 décisions de Pascal portées au plan (reprise 2) · 1,23 $ sur 4 $ · a ouvert la 228 (budget de 30 $ accordé par Pascal)
 - [226-sylvigenese-aligner-version](missions/226-sylvigenese-aligner-version.md) · sylvigenese · manifestes alignés après l'échec de release du 12/12 · terminée le 2026-12-12 : #49 (28a8cbf), release v2026.12.10 publiée · 0,32 $
 - [223-sylvigenese-massif-par-dalles-sur-disque](missions/223-sylvigenese-massif-par-dalles-sur-disque.md) · sylvigenese · état des arbres du massif sur disque par dalle · terminée le 2026-12-12 : #45 (78d2c8f) et #47 (d61a8a0) · 6,09 $ sur 15 $ · procédure de C20 écrite et vérifiée, plancher de 60 Go au niveau SER ; C20 attend le top départ de Pascal et de la place disque
 - [210-sylvigenese-grille-20m-sentinel2](missions/210-sylvigenese-grille-20m-sentinel2.md) · sylvigenese · grille de 20 m alignée sur Sentinel-2 · terminée le 2026-12-11 : #34 à #44 fusionnées, dernière #44 (b5e6def : état gardé sur erreur et reprise, clé avec empreinte, t0 par dalles, garde mémoire par dalles, niveau massif par dalles en mémoire, sim/catalogue.json par zone) · 49,39 $ sur 55 $ · reportés : 223 et 224 ; restes avant C20 dans la fiche

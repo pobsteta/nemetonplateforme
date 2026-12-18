@@ -1,0 +1,2 @@
+# Fusion des fichiers en ajout seul : les lignes des deux côtés sont gardées (ADR 0001, note du 2026-12-18).
+pilotage/journal.md merge=union
