@@ -8,7 +8,7 @@ mkdir "$T/bin"; printf '#!/bin/bash\necho "$@" >> "%s/CLAUDE_APPELE"\nexit 0\n' 
 printf '#!/bin/bash\necho "$@" >> "%s/SYSTEMD_APPELE"\n[ -e "%s/SYSTEMD_KO" ] && exit 1\nexit 0\n' "$T" "$T" > "$T/bin/systemd-run"; chmod +x "$T/bin/systemd-run"
 export PATH="$T/bin:$PATH"
 ok(){ echo "ok    $1"; }; ko(){ echo "ECHEC $1"; rc=1; }
-for s in commun lance relance preuve resultat test; do bash -n "$O/$s.sh" && ok "bash -n $s.sh" || ko "bash -n $s.sh"; done
+for s in commun lance relance preuve resultat test garde-temperature; do bash -n "$O/$s.sh" && ok "bash -n $s.sh" || ko "bash -n $s.sh"; done
 grep -v '^#' "$O/renviron.exemple" | grep -q '=' && ko "renviron.exemple ne doit lister que des noms" || ok "renviron.exemple : noms seulement"
 mkdir -p "$T/dev/projet/.claude/worktrees/mission-999" "$T/cache/m999"
 printf '{"type":"result","subtype":"success","total_cost_usd":1,"session_id":"s1","structured_output":{"a":1}}\n' > "$T/cache/m999/flux.jsonl"
@@ -259,6 +259,26 @@ if PATH=/usr/bin:/bin systemd-run --user --scope -q -p MemoryMax=200M true >/dev
   attend "$T/cache/m999/fin.log"; sleep 1
   { grep -q "(sleep)" "$T/cache/m999/fin.log" && ! pgrep -f "sleep 302" >/dev/null; } && ok "cgroup réel : le processus détaché (setsid, double fork) est vu puis arrêté" || { ko "cgroup réel : détaché non arrêté"; cat "$T/cache/m999/fin.log"; pkill -f "sleep 302"; }
 else ok "cgroup réel : systemd --user indisponible ici, essai sauté (couvert par les fausses commandes)"; fi
+# Garde de température (bilan du 2026-12-18) : faux cgroup, fausse température, vrais `sleep` à soi.
+G="$O/garde-temperature.sh"; bash -n "$G" && ok "bash -n garde-temperature.sh" || ko "bash -n garde-temperature.sh"
+# Priorités relatives à celle de l'essai (lui-même souvent en nice 15) : pb = base + 2 (« basse »), ph = base.
+base=$(nice); export GARDE_NICE=$((base + 2)); mkdir -p "$T/cg"; sleep 60 & pb=$!; renice -n "$GARDE_NICE" -p "$pb" >/dev/null; sleep 60 & ph=$!
+printf '%s\n%s\n' "$pb" "$ph" > "$T/cg/cgroup.procs"; echo 95 > "$T/temp"
+etat(){ ps -o stat= -p "$1" | cut -c1; }
+attend_etat(){ for _ in $(seq 40); do [ "$(etat "$1")" = "$2" ] && return 0; sleep 0.25; done; return 1; }
+TEMPERATURE_FICHIER=$T/temp GARDE_INTERVALLE=1 bash "$G" "$T/cg" "$T/garde.log" & pg=$!
+attend_etat "$pb" T && ok "garde : à 95 °C le processus en priorité basse du groupe est suspendu" || ko "garde : priorité basse non suspendue"
+[ "$(etat "$ph")" != T ] && ok "garde : le processus plus prioritaire n'est pas touché sans GARDE_RENICE" || ko "garde : plus prioritaire suspendu"
+echo 70 > "$T/temp"; attend_etat "$pb" S && ok "garde : à 70 °C il est repris" || ko "garde : non repris"
+echo abc > "$T/temp"; sleep 1.5; grep -q "illisible" "$T/garde.log" && [ "$(etat "$pb")" = S ] && ok "garde : température illisible, rien n'est fait" || ko "garde : température illisible"
+echo 95 > "$T/temp"; attend_etat "$pb" T; kill "$pg"; wait "$pg" 2>/dev/null
+[ "$(etat "$pb")" = S ] && ok "garde : arrêtée, elle reprend ce qu'elle avait suspendu" || { ko "garde : suspendu laissé après arrêt"; kill -CONT "$pb"; }
+echo 95 > "$T/temp"; TEMPERATURE_FICHIER=$T/temp GARDE_INTERVALLE=1 GARDE_RENICE=1 bash "$G" "$T/cg" "$T/garde2.log" & pg=$!
+attend_etat "$ph" T && [ "$(ps -o ni= -p "$ph" | tr -d ' ')" = "$GARDE_NICE" ] && ok "garde : GARDE_RENICE=1 renice le plus prioritaire en GARDE_NICE, puis le suspend" || ko "garde : renice"
+rm -rf "$T/cg"; for _ in $(seq 20); do kill -0 "$pg" 2>/dev/null || break; sleep 0.25; done
+! kill -0 "$pg" 2>/dev/null && grep -q "disparu" "$T/garde2.log" && ok "garde : s'arrête quand le groupe disparaît" || { ko "garde : survit au groupe"; kill "$pg"; }
+kill -CONT "$pb" "$ph" 2>/dev/null; kill "$pb" "$ph" 2>/dev/null; wait "$pb" "$ph" 2>/dev/null; unset GARDE_NICE
+GARDE_ARRET=70 GARDE_REPRISE=80 bash "$G" "$T" "$T/g3.log" 2>/dev/null; [ $? = 2 ] && ok "garde : reprise au-dessus de l'arrêt refusée (code 2)" || ko "garde : seuils incohérents acceptés"
 rm -f "$T/CLAUDE_APPELE"
 # Garde : aucun cas ci-dessus n'a attendu un lancement réel ; le faux claude ne doit jamais avoir été appelé.
 [ "$(command -v claude)" = "$T/bin/claude" ] && ok "garde : claude est le faux du PATH" || ko "garde : claude n'est pas le faux"
