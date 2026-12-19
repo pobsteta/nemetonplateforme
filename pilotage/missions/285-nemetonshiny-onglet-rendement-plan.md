@@ -20,7 +20,8 @@
 3. Sorties d'un onglet masqué : comme pour les autres sous-onglets (commentaire de la mission 084), elles restent suspendues jusqu'à l'affichage ; si un lien ou un message de l'application renvoie vers ces blocs (recherche, visite guidée `service_tour`, liens profonds `deep_link`, `nav_select`), le faire pointer vers le nouvel onglet. `git grep` des identifiants et des libellés avant de conclure.
 4. Tests : l'onglet existe, porte le bon titre FR/EN, contient `p4_synthese` et `p4_plan` ; l'onglet « Synthèse du projet » ne les contient plus. Contre-épreuve (le test échoue sans le déplacement).
 5. Preuve visuelle (règle du bilan 2026-12-18 : tout dire sur un rendu s'appuie sur une capture) : une capture de chacun des deux onglets (Synthèse du projet, Rendement et plan d'actions) sur un projet de démonstration, jointe au rapport (chemins).
-6. NEWS.md, journal du projet (ajout seul), kanban du projet. PR vers `main`, CI verte. Pas de fusion par l'agent. `DESCRIPTION` garde son `.9000`.
+6. **Message faux à corriger** (vu par Pascal le 2026-12-19) : `p4_av_prix_absent` (`R/utils_i18n.R:4729`) dit « à renseigner dans les paramètres du projet », alors que les prix se saisissent dans l'onglet des unités de gestion, bouton « Prix du bois sur pied (P4) » (`R/mod_ug.R:457-463`). Corriger FR et EN pour nommer l'onglet et le bouton (libellés lus dans l'i18n, pas recopiés à la main) ; même vérification pour les autres avertissements de P4 qui renvoient à un réglage (vocation : « Appliquer vocation et perte saisie », capital…). Texte seulement, aucun calcul. Test sur le texte.
+7. NEWS.md, journal du projet (ajout seul), kanban du projet. PR vers `main`, CI verte. Pas de fusion par l'agent. `DESCRIPTION` garde son `.9000`.
 
 **Hors mission :** le contenu des blocs (textes, calculs P4, plan IA), l'onglet « Ce que la gestion a produit », la mise en page des autres onglets de l'application.
 
