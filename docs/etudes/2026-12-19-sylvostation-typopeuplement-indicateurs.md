@@ -460,3 +460,16 @@ nemeton. C'est un chantier **L**, qui dépend du terrain (campagne Groma) et pas
   à partir de Couchey.
 - L'application de la règle des 10 événements par paramètre à ce cas, et le seuil de 5 UGF par
   type de gestion et par niveau : ce sont des jugements, sans source propre à ce calcul.
+
+## Décisions de Pascal du 2026-12-19 (ajoutées par l'orchestrateur)
+
+1. Une carte de station non validée peut servir de covariable de l'effet de la gestion, en ajustement seulement, avec la mention « carte non validée » et la part extrapolée visibles.
+2. Covariables retenues : les gradients continus `hydric` et `bioclim`, moyennés par UGF ; ni le type de station à 19 niveaux, ni le gradient trophique.
+3. Altitude et pente du MNT LiDAR d'abord (nemetonshiny), juste après la mission 287.
+4. Lien par fichiers : sylvostation livre des GeoTIFF avec une fiche d'identité (version, date, SER, état de validation, part extrapolée) ; nemeton fournit une moyenne générique par UGF ; nemetonshiny importe, affiche la fiche et signale une carte ancienne ou incomplète, sans jamais relancer sylvostation ni typopeuplement. ADR 0007 et lien `carte.yaml` à écrire.
+5. P2 reste en m³/ha/an (mode IFN de la SER) tant qu'aucune table publiée ne convertit une hauteur pour C20 ; P4 reste donc calculable.
+6. R3 : comparer d'abord l'Istress de sylvostation (après export de `hydrique.tif` de Marsannay) et le BILJOU de nemeton, puis décider.
+
+**Piste ajoutée (question de Pascal) : CarHab** (`Carhab_habitat:habitats_carhab`, Géoplateforme). Non utilisée par nemeton ni nemetonshiny ; sylvostation l'emploie comme comparaison (`R/carhab.R`, mission 031 : aucune concordance sur D11 / CarHab 68). À faire avant la mission des gradients : vérifier la couverture de la Côte-d'Or et comparer CarHab (acidité, humidité édaphiques) aux deux gradients sur Marsannay.
+
+**Ordre retenu :** 286 → 287 → altitude et pente → ADR 0007 + fiche d'identité des livrables sylvostation + contrôle CarHab → gradients `hydric` et `bioclim` comme covariables → comparaison R3 → F1 → (P2 en attente d'une table publiée) → typopeuplement.
