@@ -36,3 +36,10 @@ Une seule suite lourde à la fois : `nice -n 15`, `sensors` lu et **comparé** a
 ## Dépend de
 
 Après la mission 287 (même dépôt, une seule charge lourde à la fois).
+
+## Au passage (reports de la relecture de la 296, même dépôt)
+
+- Journal de nemetonshiny : consigner la contre-épreuve chiffrée de la 296 (tests `test-service_p4_prix` / `test-mod_ug_p4_prix` : nombre d'échecs sans le code, 0 avec) — l'agent de la 290 la mesure en remettant `R/service_p4_prix.R` à l'état d'avant la 296 le temps d'un essai, puis l'écrit en ajout seul.
+- Kanban de nemetonshiny : la ligne de la 296 porte « PR #422 » (fusionnée).
+- Cartes non faites ici, notées pour plus tard : export dans le cœur d'une enveloppe de `.vr_onf_categorie` et de la règle de classe de 5 cm (aujourd'hui appel interne par `get()` et règle recopiée) ; hors catégorie qui retombe sur « total » sans avertissement ; `project_family_scores()` qui recalcule P4 (carte de la 297).
+
