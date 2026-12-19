@@ -25,6 +25,8 @@
 
 7. **Décision de Pascal (2026-12-19) — pré-remplissage** : « Pré-remplir » **remplace les prix venus d'une référence** (source France Bois Forêt ou ONF : `source` = `foret_privee` / `foret_publique`) et **garde intacts ceux saisis** (`source` = saisi). Aujourd'hui `p4_prix_preremplir()` ne remplit que les cases vides (`R/service_p4_prix.R:227`, `which(is.na(table$prix))`), donc basculer de la forêt privée à l'ONF ne change rien (« 0 prix ajoutés »). Le message dit combien de prix ont été ajoutés, remplacés et gardés (« les prix saisis n'ont pas été modifiés » ne vaut que pour les saisis). Tests : bascule privée → publique remplace les prix de référence ; un prix saisi reste ; contre-épreuve.
 
+8. Cartes de la relecture de la 297 (même code P4, à faire au passage) : le bandeau de la famille P affiche « prix non saisis ou essences inconnues » même quand `p4_res()$erreur` est une autre erreur (`R/mod_family.R:697`) : afficher `i18n$t(res$erreur)` quand il est renseigné ; `project_family_scores()` recalcule P4 via `add_p4_to_indicators()` sans `res` (`R/service_synthesis.R:44`) : passer le résultat déjà calculé si simple ; un test « vocation déclarée, prix absents » → `p4_non_calcule_prix` ; kanban de la 297 « PR #421 ».
+
 **Hors mission :** l'estimation du diamètre depuis la hauteur ou l'âge ; la catégorie en forêt privée ; P4 lui-même.
 
 ## Machine
