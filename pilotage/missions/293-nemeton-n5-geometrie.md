@@ -13,6 +13,14 @@
 - N5 n'a **jamais** été calculé sur Marsannay : NA dans `indicators.parquet` ; les journaux du 2026-12-15 et du 2026-12-19 disent `indicateur_n5_distance_reference : Loop 1 is not valid: Edge 6 is degenerate (duplicate vertex)` ; les parcelles sont en EPSG:4326 (« Loaded 66 parcels (CRS: 4326) »), donc sf passe par s2.
 - `nemeton` `R/indicateur_n5_distance_reference.R:224-237` (`.n5_reference_defaut`) : `st_make_valid(st_transform(foret_ancienne, st_crs(units)))` puis `st_union()` et `st_intersection()` en coordonnées géographiques : s2 refuse l'anneau à sommet dupliqué, que `st_make_valid` en mode s2 ne répare pas.
 
+## Ajout du 2026-12-19 — même cause : « Ce que les modèles voient »
+
+Pascal (capture) : « Sonder les indicateurs » sur Marsannay → bandeau et Toast en anglais « All units fall in one 2000 m block: spatial cross-validation is impossible. Lower `taille_bloc_m` ». Vu par l'orchestrateur : l'emprise des 66 unités fait 4 251 × 3 150 m en Lambert-93, donc plusieurs blocs de 2 km ; mais `nemeton` `R/embedding_regress.R` prend `xy <- st_coordinates(st_centroid(...))` dans le SCR des unités (EPSG:4326, en degrés) puis `floor(xy / taille_bloc_m)` (`.cv_blocs_spatiaux`, l. 186-197) : toutes les unités tombent dans le bloc (0, 0). Même famille de défaut que N5 : une opération métrique sur des coordonnées géographiques.
+
+À faire en plus (points 5 et 6) :
+5. `embedding_regress` (et toute validation croisée par blocs du cœur) : centroïdes passés dans un SCR projeté métrique avant le découpage en blocs ; test en EPSG:4326 sur une emprise de quelques km qui échoue avant la correction ; même résultat qu'avant pour des unités déjà projetées. Faire l'inventaire, dans le cœur, des `st_coordinates` / `st_distance` / `st_buffer` / `st_area` / découpages en mètres appliqués à des unités possiblement en WGS84, et le donner dans la PR (corriger ce qui a la même cause et une correction triviale).
+6. nemetonshiny (temps 2, petite PR) : l'erreur des sondes s'affiche en français, sans texte brut du cœur (« Validation croisée spatiale impossible : … »), texte brut au journal ; si le cœur est corrigé, le cas ne doit plus arriver sur Marsannay.
+
 ## À faire
 
 1. Reproduire sur un jeu synthétique en EPSG:4326 (un polygone de forêt ancienne avec un sommet dupliqué consécutif) : l'erreur actuelle.
