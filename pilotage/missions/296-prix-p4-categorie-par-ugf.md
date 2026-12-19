@@ -23,6 +23,8 @@
 5. Tests : UGF à 28 cm → `30_45` (vérifier les bornes réelles de la table) ; UGF sans inventaire → `total` + avertissement ; saisie manuelle prioritaire ; contre-épreuve consignée. Aucun test ne lit un fichier source du paquet.
 6. NEWS, journal, kanban dans chaque dépôt touché ; `.9000` inchangé ; PR vers `main`, CI verte ; si le cœur change, nemetonshiny relève son minimum `nemeton`.
 
+7. **Décision de Pascal (2026-12-19) — pré-remplissage** : « Pré-remplir » **remplace les prix venus d'une référence** (source France Bois Forêt ou ONF : `source` = `foret_privee` / `foret_publique`) et **garde intacts ceux saisis** (`source` = saisi). Aujourd'hui `p4_prix_preremplir()` ne remplit que les cases vides (`R/service_p4_prix.R:227`, `which(is.na(table$prix))`), donc basculer de la forêt privée à l'ONF ne change rien (« 0 prix ajoutés »). Le message dit combien de prix ont été ajoutés, remplacés et gardés (« les prix saisis n'ont pas été modifiés » ne vaut que pour les saisis). Tests : bascule privée → publique remplace les prix de référence ; un prix saisi reste ; contre-épreuve.
+
 **Hors mission :** l'estimation du diamètre depuis la hauteur ou l'âge ; la catégorie en forêt privée ; P4 lui-même.
 
 ## Machine
