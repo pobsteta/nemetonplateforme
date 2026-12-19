@@ -31,3 +31,9 @@ Comme la mission 290 : une seule suite lourde à la fois, `nice -n 15`, `sensors
 ## Dépend de
 
 Après 287 et 290 (même dépôt ; une seule charge lourde à la fois).
+
+## Au passage (reports de la relecture de la 290, même dépôt)
+
+- Kanban de nemetonshiny : la ligne de la 290 porte « PR #423 » (fusionnée).
+- Un test moqué de `download_vector_source()` pour la source `population` (aiguillage `"insee_filosofi" = download_insee_population`, `R/service_compute.R:3039`), sans réseau : le test qui le couvrait a été retiré par la 290 parce qu'il lisait le fichier source.
+
