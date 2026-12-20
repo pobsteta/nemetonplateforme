@@ -93,7 +93,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - aléas enchaînés · nemeton puis nemetonshiny · scénario nommé « aléas enchaînés » (secheresse_sanitaire ×5 [2-10] pendant 3-4 ans après tempête ou sécheresse, épicéa, provisoire, limites affichées), défaut inchangé (Pascal, 2026-12-20 ; étude 320) · après la vague en cours
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
-  - 311 · sylvostation · contrat `station-gradients.json` et métadonnées GDAL à côté des GeoTIFF · dépend de : 310
+  - [311-sylvostation-contrat-station-gradients](missions/311-sylvostation-contrat-station-gradients.md) · sylvostation · contrat `station-gradients.json` et métadonnées GDAL à côté des GeoTIFF · dépend de : release nemeton 2026.12.23 · fiche écrite
   - 312 · sylvostation · Marsannay : vérifier la SER (D11/C20), relire le magasin `targets`, exporter gradients et `hydrique.tif` · dépend de : 311
   - 313 · nemetonshiny · import du livrable (copie découpée à 300 m, `synth_` refusés, `types.tif` en affichage, CarHab en affichage), liste blanche, UGF exclues · dépend de : release de 310, 312
   - 314 · nemetonshiny · `hydric` et `bioclim` en covariables de l'effet de la gestion · dépend de : 313
@@ -109,7 +109,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [310-nemeton-schema-station-gradients](missions/310-nemeton-schema-station-gradients.md) · nemeton · schéma station-gradients-v1, validation, moyenne par UGF · PR #861, reprise 1 en cours (noms français + origine de grille, versions inconnues refusées)
+- release nemeton 2026.12.23 · nemeton · 303c et 310 · PR #862, CI en cours
 - [321-nemetonshiny-jargon-ecran](missions/321-nemetonshiny-jargon-ecran.md) · nemetonshiny · jargon de l'écran (« lot 3 », `p4_gain_valeur`, « Vc t1 ») · lancée le 2026-12-20 au soir
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
@@ -117,6 +117,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [310-nemeton-schema-station-gradients](missions/310-nemeton-schema-station-gradients.md) · nemeton · schéma station-gradients-v1, validation, moyenne par UGF · terminée le 2026-12-21 : #861 (10bee24eb), 2,08 $
 - [301b-nemetonshiny-dg-poids-placettes](missions/301b-nemetonshiny-dg-poids-placettes.md) · nemetonshiny · Dg pondéré par le poids des placettes · terminée le 2026-12-20 : #435 (1bba9b3d8), 1,08 $
 - [303b-nemetonshiny-sans-covariable-sans-variation](missions/303b-nemetonshiny-sans-covariable-sans-variation.md) · nemetonshiny · bandeau prudent sans station, sans_variation affiché · terminée le 2026-12-20 : #434 (18ff3939d), 1,30 $
 - [308b-nemetonshiny-ifn-charge-le](missions/308b-nemetonshiny-ifn-charge-le.md) · nemetonshiny · « IFN chargé le … », confirmation · terminée le 2026-12-20 : #436 (c525aa3e0)
