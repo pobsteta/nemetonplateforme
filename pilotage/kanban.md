@@ -93,7 +93,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - temps de rotation par bloc d'UGF · nemeton puis nemetonshiny · bloc = même essence principale × même type de peuplement ; type manquant → classe CarHab, dit à l'écran (Pascal, 2026-12-20) · après les 310 à 319
-- [320-etude-dsf-enchainement-aleas](missions/320-etude-dsf-enchainement-aleas.md) · étude · série DSF des volumes scolytés × sécheresses et tempêtes, verdict de faisabilité · lancée le 2026-12-20 à 18 h 20 (heure de Paris), plafond 3 $
+- aléas enchaînés · nemeton puis nemetonshiny · scénario nommé « aléas enchaînés » (secheresse_sanitaire ×5 [2-10] pendant 3-4 ans après tempête ou sécheresse, épicéa, provisoire, limites affichées), défaut inchangé (Pascal, 2026-12-20 ; étude 320) · après la vague en cours
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
   - 310 · nemeton · schéma `station-gradients-v1`, validation du contrat, moyenne générique par UGF avec couverture · dépend de : rien
@@ -122,6 +122,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [320-etude-dsf-enchainement-aleas](missions/320-etude-dsf-enchainement-aleas.md) · étude · enchaînement des aléas : faisable en partie (×5, trois événements) · terminée le 2026-12-20 : #274, 0,68 $
 - [309-etude-carhab-marsannay](missions/309-etude-carhab-marsannay.md) · étude · CarHab sur Marsannay : affichage seulement, pas de covariable (décision de Pascal) · terminée le 2026-12-20 : #256, 0,62 $
 - [308-nemeton-ifn-cache-durable](missions/308-nemeton-ifn-cache-durable.md) · nemeton · archive IFN en cache durable, repli hors ligne, campagne exposée · terminée le 2026-12-20 : #858, 0,92 $ (308b planifiée)
 - [307-nemeton-fiche-p4](missions/307-nemeton-fiche-p4.md) · nemeton · fiche explicative de P4 · terminée le 2026-12-20 : #856 (ca1dae701), 0,99 $
