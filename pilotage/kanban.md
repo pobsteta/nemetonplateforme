@@ -105,8 +105,6 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 
 **6. Ouvertes au bilan du 2026-12-20 (une par une, journal du même jour)**
-- comparaison non ajustée : variance nulle dans les deux groupes (intervalle d'un point « calculé » ou statut à part) ; seuil de 10 unités par groupe gardé ? · 2026-12-20 · l. 2517
-- `sans_covariable` (aucune donnée de station) aussi en non ajusté ? liste des variables écartées affichée deux fois ? · 2026-12-20 · l. 2519
 - garde de température : retirée à la demande de Pascal le 2026-12-19 (l. 2508) ; à restaurer ou à laisser suspendue · 2026-12-20
 - suites de l'étude 288 : ADR 0007 (lien sylvostation → nemeton par GeoTIFF) et lien dans `docs/carte.yaml` (décision 4/6, l. 2490) ; export `hydrique.tif` de Marsannay pour R3 (décision 6/6, l. 2492)
 
