@@ -87,7 +87,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · reprise de #748 (brouillon, 377 commits de retard, conflit PLAN.md) puis fusion au vert (décision de Pascal du 2026-12-02) · après la vague en cours
-- jargon de l'écran · nemetonshiny · `utils_i18n.R:9619` (« tant que le lot 3 n'est pas là », faux), `:9651` (`p4_gain_valeur`), `:9783` (« Vc t1 ») en français courant (Pascal, 2026-12-20) · après la vague en cours
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - temps de rotation par bloc d'UGF · nemeton puis nemetonshiny · bloc = même essence principale × même type de peuplement ; type manquant → classe CarHab, dit à l'écran (Pascal, 2026-12-20) · après les 310 à 319
@@ -111,6 +110,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [310-nemeton-schema-station-gradients](missions/310-nemeton-schema-station-gradients.md) · nemeton · schéma station-gradients-v1, validation, moyenne par UGF · PR #861, reprise 1 en cours (noms français + origine de grille, versions inconnues refusées)
+- [321-nemetonshiny-jargon-ecran](missions/321-nemetonshiny-jargon-ecran.md) · nemetonshiny · jargon de l'écran (« lot 3 », `p4_gain_valeur`, « Vc t1 ») · lancée le 2026-12-20 au soir
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 
