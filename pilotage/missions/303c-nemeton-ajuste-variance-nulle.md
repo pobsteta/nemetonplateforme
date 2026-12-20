@@ -4,7 +4,7 @@
 
 ## Mission
 
-**En une phrase :** qu'une comparaison **ajustée** (AIPW) sans aucune variation ne s'affiche plus comme une certitude, avec le même statut `sans_variation` que la voie non ajustée (mission 303).
+**En une phrase :** qu'une comparaison **ajustée** (AIPW) sans aucune variation ne s'affiche plus comme une certitude, avec le même statut `sans_variation` que la voie non ajustée (mission 303), et qu'un score infini soit traité comme une valeur manquante.
 
 **Redite par l'agent :** _à compléter par l'agent avant d'agir. S'il n'y arrive pas, il s'arrête._
 
@@ -19,7 +19,8 @@
 3. Vérifier que les effets individuels / par sous-groupe éventuels (`.eg_effet`, T/X-learner) ne publient pas eux aussi un intervalle d'un point ; si oui, le dire au `PLAN.md` et le traiter de la même façon seulement si c'est le même chemin d'affichage ; sinon, le signaler dans le rapport sans le changer.
 4. Doc roxygen : la phrase « `sans_variation` only occurs in the unadjusted … » devient exacte ; `.Rd` comme l'usage du dépôt le veut (édité à la main, identique au roxygen, le dire).
 5. Tests : deux groupes constants avec covariables qui varient (≥ 10 UGF par groupe, support suffisant) → `ajustement = "aipw"`, `sans_variation`, IC `NA` ; un seul groupe constant → `calcule`, IC fini et non dégénéré ; non-régression du cas habituel (valeurs figées) ; contre-épreuve chiffrée (critère retiré → N échecs). Aucun vrai calcul long dans un test.
-6. NEWS (section `.9000`), `PLAN.md` (ajout seul). Pas de release dans la PR (l'orchestrateur la fait, avec la 303, la 304 et la 307).
+6. **Valeurs infinies** (décision de Pascal du 2026-12-20, 2e question de la relecture 303 : « traite-la comme une valeur manquante ») : dans `effet_gestion()`, un score non fini (`Inf`, `-Inf`, `NaN`) est traité exactement comme `NA`, dans les deux voies (non ajustée et AIPW) : l'unité est écartée pour cette famille, le seuil `min_par_traitement` s'applique aux unités restantes. Plus de `calcule` avec un effet infini (`.eg_welch`, branche `!is.finite(se)`). Doc roxygen ; test (un `Inf` dans un groupe → même résultat que `NA` à sa place ; contre-épreuve chiffrée).
+7. NEWS (section `.9000`), `PLAN.md` (ajout seul). Pas de release dans la PR (l'orchestrateur la fait, avec la 303, la 304 et la 307).
 
 ## Machine
 
