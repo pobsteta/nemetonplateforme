@@ -88,6 +88,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 ## Planifié
 - [303-nemeton-non-ajuste-variance-nulle](missions/303-nemeton-non-ajuste-variance-nulle.md) (Temps 2 : 303b) · nemetonshiny · bandeau prudent de la comparaison non ajustée, statut `sans_variation` · dépend de : installation du cœur 2026.12.22
 - [308-nemeton-ifn-cache-durable](missions/308-nemeton-ifn-cache-durable.md) (Temps 2 : 308b) · nemetonshiny · « IFN chargé le … », confirmation avant rechargement ; cartes de la relecture 308 (attributs `ifn_*`, table ARBRE en mémoire, `hors_ligne`) · dépend de : installation du cœur 2026.12.22
+- 301b · nemetonshiny · Dg par UGF pondéré aussi par le `poids` des placettes (Pascal, 2026-12-20) ; cartes de la relecture 301 (libellé « inventaire en plein », coquille NEWS l. 3, UGF à prix fixe dites, correspondance de codes) · après la fusion de #430
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · reprise de #748 (brouillon, 377 commits de retard, conflit PLAN.md) puis fusion au vert (décision de Pascal du 2026-12-02) · après la vague en cours
 - jargon de l'écran · nemetonshiny · `utils_i18n.R:9619` (« tant que le lot 3 n'est pas là », faux), `:9651` (`p4_gain_valeur`), `:9783` (« Vc t1 ») en français courant (Pascal, 2026-12-20) · après la vague en cours
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
