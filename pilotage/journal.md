@@ -2555,3 +2555,4 @@ net
 de
 la
 forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme (« UGF sans réponse », R/service_p4_plan.R:533), plan dégradé ; mission 306 (diagnostic mesuré des deux, correction).
+- 2026-12-20 · Pascal · 307 · demande, avec capture : « P4 - rendement net du risque n'a pas encore sa fiche explicative, il manque le petit icône à droite de son i » ; vu : pas de clé P4 dans `indicator_docs` (nemeton R/indicator-config.R:434) ; mission 307 (fiche P4 dans le cœur, à publier avec la prochaine version).
