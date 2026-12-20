@@ -442,6 +442,32 @@ tête, `taskset -c 0,1`, `CARGO_BUILD_JOBS=2 OMP_NUM_THREADS=2 ARROW_NUM_THREADS
 dans `preuve.sh` : il revient au `.claude/preuve-preparation` de sylvigenese (mission de la
 chauffe), ce dépôt ne devant pas porter la configuration d'un projet.
 
+**Note du 2026-12-20 : la garde de température suspendue, à la demande de Pascal.** Le 2026-12-19,
+Pascal a demandé « Enlève la garde », « passe outre la règle pour la preuve », « Je la veux sans garde »
+(journal du 2026-12-19). Depuis, missions et preuves partent sans `garde-temperature.sh` ni attente sous
+84 °C ; restent `nice -n 15`, une seule suite lourde à la fois, la température lue et dite à chaque
+lancement, et le retour à une seule mission quand la machine chauffe. Mesuré pendant la suspension :
+94-97 °C pendant le « Tout calculer » de Pascal dans RStudio (pas pendant nos preuves), l'orchestrateur
+a alors différé la preuve de la 292. Rétablir la garde, ou la laisser suspendue, est une question ouverte
+au kanban (« À décider par Pascal », bilan du 2026-12-20).
+
+**Note du 2026-12-20 : la release du cœur `nemeton` faite par l'orchestrateur.** Quand une mission de
+nemetonshiny dépend d'un changement du cœur, le plancher `nemeton (>= …)` ne s'installe qu'après une
+release (nemetonshiny installe `pobsteta/nemeton@*release`). Procédure suivie (CLAUDE.md de nemeton,
+« Consignes de release ») : (1) PR « chore: release AAAA.M.N » depuis `origin/main` : DESCRIPTION,
+NEWS (titre `# nemeton AAAA.M.N (AAAA-MM-JJ)` + ligne « Resume »), CITATION.cff (`version`,
+`date-released`), une ligne au journal `PLAN.md` ; (2) fusion au vert ; (3) `release.yml` pose le tag et
+la release après le R-CMD-check de `main` (tests compris, ~35 min) — ne jamais taguer à la main ;
+(4) PR « chore: cycle de dev AAAA.M.N.9000 » (DESCRIPTION + titre NEWS de développement) ; (5) installer
+la release localement avant la preuve de la mission nemetonshiny (sinon la preuve échoue en quelques
+secondes sur le plancher). Faite le 2026-12-20 pour 2026.12.19 (#846, #848) et 2026.12.20 (#849, #850).
+
+**Note du 2026-12-20 : la preuve et les fichiers de tests lents.** La suite rapide de nemetonshiny
+(`.claude/test-command`) exclut 59 fichiers lents, dont `05mod_home` : la preuve de la 298 était verte
+alors que la CI échouait (un test y lançait un vrai calcul). Tant que `preuve.sh` ne le fait pas seul
+(mission décidée au bilan du 2026-12-20), l'orchestrateur relance à la main, en `nice -n 15`, les
+fichiers de tests touchés par la PR qui sont dans la liste des lents.
+
 **Note du 2026-12-18 : la fusion des journaux en `union`.** `.gitattributes` (versionné) déclare
 `pilotage/journal.md merge=union` : deux branches qui ajoutent chacune des lignes en fin de
 journal se fusionnent sans conflit, dans tout clone (l'archiviste le croyait réglé en local ;
