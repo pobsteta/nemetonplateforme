@@ -110,13 +110,13 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - release nemeton 2026.12.23 · nemeton · 303c et 310 · PR #862, CI en cours
-- [321-nemetonshiny-jargon-ecran](missions/321-nemetonshiny-jargon-ecran.md) · nemetonshiny · jargon de l'écran (« lot 3 », `p4_gain_valeur`, « Vc t1 ») · lancée le 2026-12-20 au soir
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [321-nemetonshiny-jargon-ecran](missions/321-nemetonshiny-jargon-ecran.md) · nemetonshiny · jargon de l'écran Valeur & risque · terminée le 2026-12-21 : #437 (9a3734b65), 1,21 $
 - [310-nemeton-schema-station-gradients](missions/310-nemeton-schema-station-gradients.md) · nemeton · schéma station-gradients-v1, validation, moyenne par UGF · terminée le 2026-12-21 : #861 (10bee24eb), 2,08 $
 - [301b-nemetonshiny-dg-poids-placettes](missions/301b-nemetonshiny-dg-poids-placettes.md) · nemetonshiny · Dg pondéré par le poids des placettes · terminée le 2026-12-20 : #435 (1bba9b3d8), 1,08 $
 - [303b-nemetonshiny-sans-covariable-sans-variation](missions/303b-nemetonshiny-sans-covariable-sans-variation.md) · nemetonshiny · bandeau prudent sans station, sans_variation affiché · terminée le 2026-12-20 : #434 (18ff3939d), 1,30 $
