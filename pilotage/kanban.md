@@ -10,7 +10,7 @@
 > mission propre à un projet qui a son `pilotage/` reste dans le kanban de ce projet ;
 > ici, sa carte y renvoie par un lien, sans la recopier.
 
-**Dernier cycle :** 19 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
+**Dernier cycle :** 19 _(missions 280 à 298 hors numérotation, sous délégation ; voir le bilan du 2026-12-20) (augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
 rien lancé. Une carte est immobile quand dernier cycle − N ≥ 2.)_
 
 _Note du 2026-12-18 (archiviste) : le journal ne donne aucun numéro de cycle plus récent
@@ -104,17 +104,49 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 - budgets relevés sous délégation : 254 (4 puis 7 $, décision de Pascal), 263 (5 puis 7 $), 264 (4 puis 6 $) · 2026-12-13 à 2026-12-15 · l. 2171, 2255, 2259, 2275
 
 
+**6. Ouvertes au bilan du 2026-12-20 (une par une, journal du même jour)**
+- N5 vide sur Marsannay même réparé : référence par défaut N1 ≥ 80 (`n1_min`), N1 y va de 3,8 à 41 ⇒ 0 UGF de référence · seuil à revoir, ou référence fournie · 2026-12-20 · l. 2518
+- avertissement de l'ancienne modale (« une fois les calculs lancés, la sélection des parcelles ne peut plus être modifiée ») à remettre dans la fenêtre de « Tout calculer » ? · 2026-12-20 · l. 2516
+- diamètre de l'UGF pour le prix ONF : Dg par tige ou pondéré à l'hectare ; par UGF ou par essence dans une UGF mélangée · 2026-12-19 · l. 2510
+- comparaison non ajustée : variance nulle dans les deux groupes (intervalle d'un point « calculé » ou statut à part) ; seuil de 10 unités par groupe gardé ? · 2026-12-20 · l. 2517
+- `sans_covariable` (aucune donnée de station) aussi en non ajusté ? liste des variables écartées affichée deux fois ? · 2026-12-20 · l. 2519
+- garde de température : retirée à la demande de Pascal le 2026-12-19 (l. 2508) ; à restaurer ou à laisser suspendue · 2026-12-20
+- suites de l'étude 288 : ADR 0007 (lien sylvostation → nemeton par GeoTIFF) et lien dans `docs/carte.yaml` (décision 4/6, l. 2490) ; export `hydrique.tif` de Marsannay pour R3 (décision 6/6, l. 2492)
+
+
 ## Planifié
 - [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), après la mesure de C20 sauf P1 ; budget à demander à Pascal · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
 
 
 ## En cours
+- [293b-nemetonshiny-n5-sondes-messages](missions/293b-nemetonshiny-n5-sondes-messages.md) · nemetonshiny · statut N5 « couche inutilisable » traduit, erreur des sondes en français · PR #427, CI rouge en attente de la release nemeton v2026.12.20 (2026-12-20)
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 
 ## Terminé
+_Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [298-nemetonshiny-un-seul-bouton-calcul](missions/298-nemetonshiny-un-seul-bouton-calcul.md) · nemetonshiny · « Tout calculer » seul point d'entrée du calcul · terminée le 2026-12-20 : #425 (931a48c8c), 1,95 $
+- [297-nemetonshiny-famille-p4-bandeau](missions/297-nemetonshiny-famille-p4-bandeau.md) · nemetonshiny · P4 dans la famille Production, bandeau qui ne cache plus · terminée le 2026-12-19 : #421 (4e2871e5d), 0,79 $
+- [296-prix-p4-categorie-par-ugf](missions/296-prix-p4-categorie-par-ugf.md) · nemetonshiny · prix ONF par UGF selon son Dg, pré-remplir qui remplace les références · terminée le 2026-12-19 : #422 (3030974ad), 1,27 $
+- [295-nemetonshiny-plan-p4-capital](missions/295-nemetonshiny-plan-p4-capital.md) · nemetonshiny · plan P4 par IA réparé, avertissements P4, « i » des en-têtes · terminée le 2026-12-19 : #420 (bf5adf7db), 1,75 $
+- [294-nemetonshiny-prix-p4-genres-alignement](missions/294-nemetonshiny-prix-p4-genres-alignement.md) · nemetonshiny · noms lisibles des genres, « Catégorie (ONF) » alignée · terminée le 2026-12-19 : #419 (e6c88bbf1), 0,67 $
+- [293-nemeton-n5-geometrie](missions/293-nemeton-n5-geometrie.md) · nemeton · N5 et blocs de validation croisée en mètres sur WGS84 · terminée le 2026-12-20 : #847 (9a1c4616c), release v2026.12.20 (#849), 1,01 $
+- [292-nemetonshiny-forcer-une-etape](missions/292-nemetonshiny-forcer-une-etape.md) · nemetonshiny · « Forcer » limité aux étapes cochées, raccourci « Indicateurs seulement » · terminée le 2026-12-19 : #424 (29fb779c0), 0,99 $
+- [291b-nemetonshiny-effet-gestion-non-ajuste](missions/291b-nemetonshiny-effet-gestion-non-ajuste.md) · nemetonshiny · comparaison non ajustée affichée avec la mention · terminée le 2026-12-20 : #426 (c2c8945a2), 0,73 $
+- [291-nemeton-effet-gestion-non-ajuste](missions/291-nemeton-effet-gestion-non-ajuste.md) · nemeton · `effet_gestion()` sans covariable (Welch, IC 90 %) · terminée le 2026-12-20 : #845 (25edc1626), release v2026.12.19 (#846), 1,13 $
+- [290-nemetonshiny-s3-filosofi](missions/290-nemetonshiny-s3-filosofi.md) · nemetonshiny · S3 (Filosofi INSEE) dans « Tout calculer » · terminée le 2026-12-19 : #423 (5f1c20905), 1,01 $
+- [289-marculus-houppier-emerge](missions/289-marculus-houppier-emerge.md) · marculus · « % houppier » masqué en EMERGE · terminée le 2026-12-20 : #106 (squash cf1627132), release v2026.12.4 signée, **installation sur le téléphone à faire** (Pascal : « On verra Marculus après »), 0,47 $
+- [288-etude-sylvostation-typopeuplement-indicateurs](missions/288-etude-sylvostation-typopeuplement-indicateurs.md) · nemetonplateforme · étude : sylvostation et typopeuplement pour les indicateurs · livrée le 2026-12-19 (`docs/etudes/2026-12-19-sylvostation-typopeuplement-indicateurs.md`), décisions 1-6 de Pascal au journal
+- [287-nemetonshiny-effet-gestion-station-homogene](missions/287-nemetonshiny-effet-gestion-station-homogene.md) · nemetonshiny · covariables sans variation écartées · terminée le 2026-12-19 : #418 (316a06d67), 1,38 $
+- [286-nemetonshiny-essences-p4](missions/286-nemetonshiny-essences-p4.md) · nemetonshiny · essence et âge BD Forêt enregistrés pour P4 · terminée le 2026-12-19 : #417 (5491f7ab2), 1,33 $
+- [285-nemetonshiny-onglet-rendement-plan](missions/285-nemetonshiny-onglet-rendement-plan.md) · nemetonshiny · onglet « Rendement et plan d'actions » · terminée le 2026-12-19 : #416 (3b008ba33), 1,64 $
+- [284-marculus-nemeton-suites](missions/284-marculus-nemeton-suites.md) · marculus · suites NEMETON (sorties par arbre…) · terminée le 2026-12-19 : #105 (aa10677), release v2026.12.3, 1,30 $
+- [283-marculus-nemeton-a-l-ecran](missions/283-marculus-nemeton-a-l-ecran.md) · marculus · tarif NEMETON à l'écran · terminée le 2026-12-19 : #103 (c3331ad), release v2026.12.2, 9,90 $
+- [282-nemetonshiny-correction-lidar-a-jour](missions/282-nemetonshiny-correction-lidar-a-jour.md) · nemetonshiny · correction de la clé « LiDAR à jour » · terminée le 2026-12-18 (journal l. 2472)
+- [281-marculus-tarif-nemeton-paquet-0-5](missions/281-marculus-tarif-nemeton-paquet-0-5.md) · marculus · paquet 0.5 du tarif NEMETON · terminée le 2026-12-18 : #102, 2,1 $
+- [280-imperatrice-hook-tests-priorite-basse](missions/280-imperatrice-hook-tests-priorite-basse.md) · methode-imperatrice · hook de tests en priorité basse · terminée le 2026-12-18 : #29 (a84abfd), 0,52 $
 - [279-sylvigenese-vue-massif-vrais-arbres](missions/279-sylvigenese-vue-massif-vrais-arbres.md) · sylvigenese · vue massif avec les vrais arbres du générateur, sur un extrait de Couchey à 20 m · terminée le 2026-12-18 : #55 (e331511, 7 h 33, Paris), CI 14/14, preuve locale verte sauf m4 (délai de capture, machine bridée), release v2026.12.15 à 7 h 46 · 3,81 $ (reprises 1 et 2 illisibles)
 - [278-sylvigenese-vue-massif-lumiere](missions/278-sylvigenese-vue-massif-lumiere.md) · sylvigenese · lumière de la vue massif (valeurs de la démo, sous-bois selon le couvert, SDFGI remis en « haut ») · terminée le 2026-12-17 : #54 (f39cd9b, 19 h 50), release v2026.12.14 · 4,67 $ · wood.tint_share 0,7 : voir « À décider »
 - [277-sylvigenese-pr33-vue-massif-reprise](missions/277-sylvigenese-pr33-vue-massif-reprise.md) · sylvigenese · reprise de la PR #33 : cause du noir en « haut » (SDFGI coupé) · terminée le 2026-12-17 : #53 (1e7ef4b, 4 h 33), #33 fermée, release v2026.12.13 · 2,16 $
@@ -689,3 +721,4 @@ l'inscrit avec ce qu'elle nous apprend._
 - bilan du 2026-11-24 (fil ERA5) · mauvaise nouvelle : nemeton 2026.11.42 et 2026.11.43 ont été publiées et mises en service alors que leur chemin par défaut rejetait toute vraie réponse du CDS (variables `latitude` et `longitude` scalaires, absentes des fixtures) ; tests et CI verts, l'essai réel de la Colombière l'a trouvé, corrigé le jour même en 2026.11.44 · pour Pascal et un successeur · ce qu'elle nous apprend : un vert de tests ne prouve pas un chemin d'acquisition externe ; la fixture doit avoir la forme d'une vraie réponse, et une vraie réponse est lue une fois avant la fusion (règle de `docs/spec.md` § 5, mission 045)
 - cycle 17 · nemeton 2026.11.45 · Pascal dans l'app, après réinstallation de nemetonshiny (qui tire la dernière release du cœur) · les bandes Sentinel-2 distantes se lisent par fenêtre, 3,2 s au lieu de 87 s sur la Colombière, résultat identique ; la livraison précédente (cycle 16) apportait le forçage ERA5, pas la lecture Sentinel-2
 - bilan du 2026-12-18 (missions 276 à 279) · vue massif de sylvigenese v2026.12.15 : les vrais arbres du générateur (troncs, branches, houppiers) sur un extrait de Couchey de 5,76 km², 35 542 arbres dont 4 166 génériques, lumière réglée par qualité, `prepare` par dalles · Pascal, dans la vue · la dernière ligne écrite (cycle 17) apportait la lecture Sentinel-2 par fenêtre ; celle-ci est la première vue 3D d'une forêt réelle tirée de ses données, au lieu de cônes sur une zone d'essai ; faible : croissance encore synthétique, sous-bois invisible
+- bilan du 2026-12-20 (missions 280 à 298) · pour Pascal en gestionnaire, sur Marsannay : nemetonshiny (main après la 293b, cœur nemeton v2026.12.20) avec le rendement net P4 de bout en bout (prix ONF selon le diamètre, pré-remplir, plan d'actions par IA, P4 dans la famille Production), S3, comparaison non ajustée dans « Effet de la gestion », un seul bouton de calcul ; marculus v2026.12.4 (« % houppier » masqué en EMERGE) · de plus que le 18 décembre : une décision chiffrée (où le capital rapporte moins que le taux exigé, et le plan qui en découle) au lieu d'une vue · livraison retenue par Pascal (« oui »).
