@@ -118,7 +118,7 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 
 ## En cours
-- [293b-nemetonshiny-n5-sondes-messages](missions/293b-nemetonshiny-n5-sondes-messages.md) · nemetonshiny · statut N5 « couche inutilisable » traduit, erreur des sondes en français · PR #427, CI rouge en attente de la release nemeton v2026.12.20 (2026-12-20)
+- [299-nemeton-n5-reference-relative](missions/299-nemeton-n5-reference-relative.md) · nemeton · N5 toujours calculé (référence relative au massif) · en cours depuis le 2026-12-20
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
@@ -126,6 +126,7 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [293b-nemetonshiny-n5-sondes-messages](missions/293b-nemetonshiny-n5-sondes-messages.md) · nemetonshiny · statut N5 traduit, erreur des sondes en français · terminée le 2026-12-20 : #427, 1,08 $
 - [298-nemetonshiny-un-seul-bouton-calcul](missions/298-nemetonshiny-un-seul-bouton-calcul.md) · nemetonshiny · « Tout calculer » seul point d'entrée du calcul · terminée le 2026-12-20 : #425 (931a48c8c), 1,95 $
 - [297-nemetonshiny-famille-p4-bandeau](missions/297-nemetonshiny-famille-p4-bandeau.md) · nemetonshiny · P4 dans la famille Production, bandeau qui ne cache plus · terminée le 2026-12-19 : #421 (4e2871e5d), 0,79 $
 - [296-prix-p4-categorie-par-ugf](missions/296-prix-p4-categorie-par-ugf.md) · nemetonshiny · prix ONF par UGF selon son Dg, pré-remplir qui remplace les références · terminée le 2026-12-19 : #422 (3030974ad), 1,27 $
