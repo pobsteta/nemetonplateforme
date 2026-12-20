@@ -109,6 +109,8 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 
 ## Planifié
+- [303-nemeton-non-ajuste-variance-nulle](missions/303-nemeton-non-ajuste-variance-nulle.md) (Temps 2 : 303b) · nemetonshiny · bandeau prudent de la comparaison non ajustée, statut `sans_variation` · dépend de : installation du cœur 2026.12.22
+- [308-nemeton-ifn-cache-durable](missions/308-nemeton-ifn-cache-durable.md) (Temps 2 : 308b) · nemetonshiny · « IFN chargé le … », confirmation avant rechargement ; cartes de la relecture 308 (attributs `ifn_*`, table ARBRE en mémoire, `hors_ligne`) · dépend de : installation du cœur 2026.12.22
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
   - 310 · nemeton · schéma `station-gradients-v1`, validation du contrat, moyenne générique par UGF avec couverture · dépend de : rien
   - 311 · sylvostation · contrat `station-gradients.json` et métadonnées GDAL à côté des GeoTIFF · dépend de : 310
@@ -124,6 +126,10 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 
 ## En cours
+_Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
+- release nemeton 2026.12.22 · nemeton · PR #859 (303, 304, 307, 308) : fusion au vert, tag `v2026.12.22`, retour en `2026.12.22.9000`, installation du cœur
+- [303c-nemeton-ajuste-variance-nulle](missions/303c-nemeton-ajuste-variance-nulle.md) · nemeton · voie ajustée (AIPW) : même traitement de l'intervalle d'un point ; seuil de 10 compté dans le support (Pascal) · PR #857, reprise 1 en cours ; ira dans la release 2026.12.23
+- [301-nemetonshiny-dg-par-essence-hectare](missions/301-nemetonshiny-dg-par-essence-hectare.md) · nemetonshiny · Dg/ha et Dg par essence sur le chemin réel · PR #430 à reprendre (reprise 2 après installation du cœur 2026.12.22, qui garde `dg_mesure_cm`)
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
@@ -131,6 +137,14 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [309-etude-carhab-marsannay](missions/309-etude-carhab-marsannay.md) · étude · CarHab sur Marsannay : affichage seulement, pas de covariable (décision de Pascal) · terminée le 2026-12-20 : #256, 0,62 $
+- [308-nemeton-ifn-cache-durable](missions/308-nemeton-ifn-cache-durable.md) · nemeton · archive IFN en cache durable, repli hors ligne, campagne exposée · terminée le 2026-12-20 : #858, 0,92 $ (308b planifiée)
+- [307-nemeton-fiche-p4](missions/307-nemeton-fiche-p4.md) · nemeton · fiche explicative de P4 · terminée le 2026-12-20 : #856 (ca1dae701), 0,99 $
+- [306-nemetonshiny-plan-ia-rendement-visible](missions/306-nemetonshiny-plan-ia-rendement-visible.md) · nemetonshiny · « Rendement net » visible après le plan IA, extracteur JSON, réponse brute gardée · terminée le 2026-12-20 : #433, 3,20 $ ; cause de « UGF sans réponse » non établie
+- [305-nemetonshiny-effet-gestion-aide](missions/305-nemetonshiny-effet-gestion-aide.md) · nemetonshiny · « i » sur « Ce que la gestion a produit » · terminée le 2026-12-20 : #432 (ee2688f38), 0,64 $
+- [304-nemeton-inventaire-garde-diametre](missions/304-nemeton-inventaire-garde-diametre.md) · nemeton · `dg_mesure_cm` gardé par l'inventaire · terminée le 2026-12-20 : #855 (92adf81e1), 0,69 $
+- [303-nemeton-non-ajuste-variance-nulle](missions/303-nemeton-non-ajuste-variance-nulle.md) · nemeton · statut `sans_variation` en non ajusté · terminée le 2026-12-20 : #854 (09eee10f5) (303b, 303c à suivre)
+- [302-nemetonshiny-messages-sans-chevauchement](missions/302-nemetonshiny-messages-sans-chevauchement.md) · nemetonshiny · messages du bas à droite empilés sans recouvrement · terminée le 2026-12-20 : #431, 1,75 $
 - [300-nemetonshiny-avertissement-tout-calculer](missions/300-nemetonshiny-avertissement-tout-calculer.md) · nemetonshiny · sélection bloquée pendant tout « Tout calculer », et dit · terminée le 2026-12-20 : #429 (9f20a3ac5), 1,06 $
 - [299b-nemetonshiny-n5-reference-affichee](missions/299b-nemetonshiny-n5-reference-affichee.md) · nemetonshiny · référence relative de N5 dite sous sa carte · terminée le 2026-12-20 : #428 (7bd7b78c8), cœur v2026.12.21, 1,00 $
 - [299-nemeton-n5-reference-relative](missions/299-nemeton-n5-reference-relative.md) · nemeton · N5 toujours calculé (cascade de référence) · terminée le 2026-12-20 : #851 (7e7c084a1), 1,30 $
