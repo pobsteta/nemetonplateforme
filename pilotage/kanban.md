@@ -120,6 +120,7 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [300-nemetonshiny-avertissement-tout-calculer](missions/300-nemetonshiny-avertissement-tout-calculer.md) · nemetonshiny · sélection bloquée pendant tout « Tout calculer », et dit · terminée le 2026-12-20 : #429 (9f20a3ac5), 1,06 $
 - [299b-nemetonshiny-n5-reference-affichee](missions/299b-nemetonshiny-n5-reference-affichee.md) · nemetonshiny · référence relative de N5 dite sous sa carte · terminée le 2026-12-20 : #428 (7bd7b78c8), cœur v2026.12.21, 1,00 $
 - [299-nemeton-n5-reference-relative](missions/299-nemeton-n5-reference-relative.md) · nemeton · N5 toujours calculé (cascade de référence) · terminée le 2026-12-20 : #851 (7e7c084a1), 1,30 $
 - [293b-nemetonshiny-n5-sondes-messages](missions/293b-nemetonshiny-n5-sondes-messages.md) · nemetonshiny · statut N5 traduit, erreur des sondes en français · terminée le 2026-12-20 : #427, 1,08 $
