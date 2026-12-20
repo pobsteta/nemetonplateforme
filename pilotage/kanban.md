@@ -83,34 +83,16 @@ lointain. Une réponse de Pascal se note au journal, puis la carte quitte cette 
 
 _Tranchées au bilan du 2026-12-18 et sorties de cette section (journal du même jour) : hook du plugin à corriger (mission de la chauffe, en premier) ; essence 54 alignée sur 52 pour la croissance ; paramètres ajustés sur les placettes IFN de la zone, le reste `provisoire`, Tichý en attente de licence ; `h_pot` sur toute la forêt de Couchey par une mission typopeuplement d'abord, repli sylvigenese seulement si impossible ; SDFGI de la 277-278 et `wood.tint_share` 0,7 validés._
 
-**1. La chauffe**
-- preuve locale de m4 sous garde : accepter m4 « vert en CI, rouge local par délai » ou lancer m4 sans garde (plus de 90 °C) · 2026-12-18 · l. 2429-2431 (Pascal a fusionné la #55 avec ce rouge, « Fusionne et merge »)
-
-**2. Les données de Couchey**
-
-**3. Le rendu**
-- ADR 0009 de sylvigenese (grille de 20 m) : « brouillon », décision de sens de Pascal du 2026-12-08, alors que la grille de 20 m est livrée (210) · relevé du 2026-12-18, hors journal · à accepter ou à corriger
-
-**4. C20 et le catalogue partagé**
-- budget du code de la piste (b) de la mission 224 : 5 passes P1 à P5 (P1 avant la mesure de C20), ADR 0010 « proposée » · 2026-12-11 · l. 1916 · carte 224 « Planifié », sans mouvement depuis le 2026-12-11
-- lancement de la passe 2 de C20 (entière par dalles) et ordre avec les deux missions sylvostation / typopeuplement · 2026-12-16 · l. 2404, 2405
-- budget de la préparation de C20 : **tranché**, pas à décider : 30 $ accordés par Pascal le 2026-12-12 (l. 1948, mission 228) ; consommé à ce jour environ 5,57 $ (passe 0 : 1,74 $ ; passe 1, mission 276 : 3,83 $). L'ancienne carte 225 disait « budget à demander » : périmée.
-
-**5. Décisions prises sous délégation, présentées « au bilan » et sans réponse lue au journal**
-_(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas lesquelles de ces décisions Pascal a validées une à une)_
-- desserte (271, 274, 275) : défauts 10 % et 30 % non sourcés ; un tronçon à flux nul reste tertiaire ; classe sous-remplie si les flux positifs ne suffisent pas ; ligne « indetermine » du récapitulatif · 2026-12-16 · l. 2334, 2344, 2348, 2376
-- lot 4 (263 à 270) : D105 à D114 et reports (D112 : conifères génériques → `resineux_autres`, π 0,17 sourcé) ; mortalité de fond non retirée en mode `p4` (267) ; 10 campagnes à 3,30 m³/ha/an au lieu de 5 à 3,47 et garde « pas d'essence » levée en mode domaine (268) ; marqueur « hors production » des groupes sans effet (269) · 2026-12-15 · l. 2255, 2259, 2294, 2298, 2305
-- lots 2 et 3 (241, 247, 249, 251) : affouage réparti au prorata du volume de t1, essence disparue dans l'effet de volume (D78) ; D86, D88 ; D99 et D100 ; jargon imposé à l'écran (`p4_gain_valeur`, « Vc t1 », « lot 3 ») · 2026-12-12 et 2026-12-13 · l. 2055, 2094, 2102, 2137, 2139, 2116
-- budgets relevés sous délégation : 254 (4 puis 7 $, décision de Pascal), 263 (5 puis 7 $), 264 (4 puis 6 $) · 2026-12-13 à 2026-12-15 · l. 2171, 2255, 2259, 2275
-
-
-**6. Ouvertes au bilan du 2026-12-20 (une par une, journal du même jour)**
-- suites de l'étude 288 : ADR 0007 (lien sylvostation → nemeton par GeoTIFF) et lien dans `docs/carte.yaml` (décision 4/6, l. 2490) ; export `hydrique.tif` de Marsannay pour R3 (décision 6/6, l. 2492)
+_Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : preuve de m4 sans garde ; ordre de C20 (trees par dalles, passe 2, sylvostation et typopeuplement) ; budget de 15 $ pour le code de la 224 ; ADR 0010 et ADR 0009 de sylvigenese acceptées (statuts à passer par PR) ; desserte, lot 4, lots 2 et 3, budgets validés ; 125 rangée en attente de Pascal. Aucune question ouverte._
 
 
 ## Planifié
 - [303-nemeton-non-ajuste-variance-nulle](missions/303-nemeton-non-ajuste-variance-nulle.md) (Temps 2 : 303b) · nemetonshiny · bandeau prudent de la comparaison non ajustée, statut `sans_variation` · dépend de : installation du cœur 2026.12.22
 - [308-nemeton-ifn-cache-durable](missions/308-nemeton-ifn-cache-durable.md) (Temps 2 : 308b) · nemetonshiny · « IFN chargé le … », confirmation avant rechargement ; cartes de la relecture 308 (attributs `ifn_*`, table ARBRE en mémoire, `hors_ligne`) · dépend de : installation du cœur 2026.12.22
+- [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · reprise de #748 (brouillon, 377 commits de retard, conflit PLAN.md) puis fusion au vert (décision de Pascal du 2026-12-02) · après la vague en cours
+- jargon de l'écran · nemetonshiny · `utils_i18n.R:9619` (« tant que le lot 3 n'est pas là », faux), `:9651` (`p4_gain_valeur`), `:9783` (« Vc t1 ») en français courant (Pascal, 2026-12-20) · après la vague en cours
+- ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
+- C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
   - 310 · nemeton · schéma `station-gradients-v1`, validation du contrat, moyenne générique par UGF avec couverture · dépend de : rien
   - 311 · sylvostation · contrat `station-gradients.json` et métadonnées GDAL à côté des GeoTIFF · dépend de : 310
@@ -122,8 +104,10 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
   - 317 · nemetonshiny · bouton « Recalculer la station » (callr, nice 15, annulable) · dépend de : 315, 316
   - 318 · orchestrateur · carte : `test_contrat`, lien `Suggests` sylvostation → nemetonshiny · dépend de : 313, 317
   - 319 · étude · R3 : Istress de sylvostation contre BILJOU de nemeton sur Marsannay · dépend de : 312
-- [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), après la mesure de C20 sauf P1 ; budget à demander à Pascal · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
+- [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), 15 $ accordés par Pascal le 2026-12-20 ; P1 après la passe 2 de C20, P2 à P5 après la mesure de C20 ; ADR 0010 acceptée par Pascal le 2026-12-20 · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
 
+
+- (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
@@ -132,7 +116,6 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 - [301-nemetonshiny-dg-par-essence-hectare](missions/301-nemetonshiny-dg-par-essence-hectare.md) · nemetonshiny · Dg/ha et Dg par essence sur le chemin réel · PR #430 à reprendre (reprise 2 après installation du cœur 2026.12.22, qui garde `dg_mesure_cm`)
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
-- [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 
 ## Terminé
