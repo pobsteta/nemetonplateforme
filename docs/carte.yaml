@@ -298,6 +298,16 @@ liens:
     confirme: non
     question: "ADR 0007 acceptée ?"
     note: "ADR 0007 (proposée), décision 4/6 de Pascal du 2026-12-19. Lien décidé en principe (décisions 1/6, 2/6, 4/6), à `non` tant que l'ADR n'est pas acceptée ; pas encore écrit dans le code : le manifeste n'existe pas côté sylvostation, la fonction de nemeton et l'import de nemetonshiny ne sont pas écrits (relevé du 2026-12-20, origin/main). Pas de test_contrat : à ajouter avec la mission d'import."
+  # ADR 0007 (proposée), décision 3/12 de Pascal du 2026-12-20 : le contrat station-gradients-v1 est un
+  # schéma JSON rangé dans nemeton (inst/schemas/, modèle deperis-v1) ; nemeton le valide et moyenne le raster par UGF.
+  - aval: nemeton
+    amont: sylvostation
+    nature: donnees
+    par: "contrat station-gradients-v1 (JSON) et gradients.tif livrés par sylvostation ; schéma JSON rangé dans nemeton, qui valide le contrat et moyenne le raster par UGF (fonction générique, ne nomme pas sylvostation)"
+    source: docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md (décisions 2 et 3) ; sylvostation/R/sorties.R:143-146 ; modèle nemeton/inst/schemas/deperis-v1.schema.json
+    confirme: non
+    question: "ADR 0007 acceptée ?"
+    note: "ADR 0007 (proposée), décision 3/12 de Pascal du 2026-12-20. Ni le schéma, ni la fonction, ni le contrat n'existent encore (relevé du 2026-12-20, origin/main). Aucune dépendance de paquet entre les deux projets."
 # Liens retirés (mission 010, 2026-11-17), gardés ici pour ne pas être remis à tort.
 # Preuve : le code et la spec de l'aval disent que le lien n'existe pas en direct.
 # - surculus <- nemetonshiny (plan d'action, export_action_plan_gpkg) : surculus ne lit que la
