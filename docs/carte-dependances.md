@@ -30,7 +30,7 @@ L'état lu de chaque projet (dernier tag, commit lu sur la branche par défaut) 
 `sylvostation` est cloné dans `~/dev/sylvostation`. Depuis le 2026-11-17, sa branche par
 défaut sur GitHub est `main`, et le plugin `imperatrice` y est activé ; c'est un projet
 piloté comme les autres (décision de Pascal du 2026-11-17). Son `DESCRIPTION`
-n'importe aucun projet de la plateforme ; le seul lien relevé (note du 2026-12-20) est un lien de données vers `nemetonshiny`, par fichiers GeoTIFF, **non confirmé** tant que l'ADR 0007 (proposée) n'est pas acceptée.
+n'importe aucun projet de la plateforme ; les seuls liens relevés (note du 2026-12-20) sont deux liens de données, vers `nemetonshiny` et vers `nemeton`, par fichiers GeoTIFF et contrat JSON, **non confirmés** tant que l'ADR 0007 (proposée) n'est pas acceptée.
 
 Les six dernières lignes ont été ajoutées le 2026-11-16 à la demande de Pascal, d'après une
 première lecture du dépôt local de chaque projet ; l'état de confirmation
@@ -71,11 +71,12 @@ flowchart LR
   nemetonshiny --> groma
   nemeton --> typopeuplement
   sylvostation -.->|fichiers GeoTIFF, ADR 0007 proposée| nemetonshiny
+  sylvostation -.->|contrat JSON et schéma, ADR 0007 proposée| nemeton
 ```
 
 La flèche va de l'amont vers l'aval : un changement en amont peut casser l'aval.
 
-Les liens (21 au 2026-11-17, 23 au 2026-12-20 : amont, aval, nature, ce par quoi ils passent, source et
+Les liens (21 au 2026-11-17, 24 au 2026-12-20 : amont, aval, nature, ce par quoi ils passent, source et
 état « confirmé ou non ») sont dans **`docs/carte.yaml`**, source unique, lue par
 l'orchestrateur à chaque cycle (`docs/spec.md` § 8). Ils ne sont plus recopiés ici.
 Le dernier lien à `confirme: non`, `nemetonshiny` ← `sommieR`, est confirmé le 2026-11-19
@@ -92,7 +93,7 @@ par la même règle, le lien entre `victor` et `aigora-nemeton` a été inversé
 sommieR, qui n'est pas un projet de la carte ; preuves en pied de `docs/carte.yaml`).
 Le schéma ci-dessus dessine les liens de code et de données entre projets ; il ne dessine pas encore tous les liens du YAML (vérifier le YAML). En cas d'écart, le YAML fait foi.
 
-Note du 2026-12-20 : un lien de données `sylvostation` → `nemetonshiny` s'ajoute (23 liens dans le YAML), en pointillé ci-dessus : gradients livrés en GeoTIFF avec un manifeste, sans dépendance de paquet (ADR 0007, **proposée**, décision 4/6 de Pascal du 2026-12-19). Il n'est pas encore écrit dans le code.
+Note du 2026-12-20 : deux liens de données s'ajoutent (24 liens dans le YAML), en pointillé ci-dessus et tous deux à `confirme: non` : `sylvostation` → `nemetonshiny` (livrable lu) et `sylvostation` → `nemeton` (schéma du contrat, décision 3/12 de Pascal du 2026-12-20). Gradients livrés en GeoTIFF avec un contrat JSON `station-gradients-v1`, sans dépendance de paquet entre sylvostation et nemeton (ADR 0007, **proposée**). Rien n'est encore écrit dans le code.
 
 Lien non trouvé : `nemeton` ne déclare pas `foretaccess` dans son `DESCRIPTION`, alors
 que `nemeton/specs/` contient des briefs `brief-foretaccess-*.md`. Les deux projets
