@@ -86,9 +86,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
-- [303-nemeton-non-ajuste-variance-nulle](missions/303-nemeton-non-ajuste-variance-nulle.md) (Temps 2 : 303b) · nemetonshiny · bandeau prudent de la comparaison non ajustée, statut `sans_variation` · dépend de : installation du cœur 2026.12.22
-- [308-nemeton-ifn-cache-durable](missions/308-nemeton-ifn-cache-durable.md) (Temps 2 : 308b) · nemetonshiny · « IFN chargé le … », confirmation avant rechargement ; cartes de la relecture 308 (attributs `ifn_*`, table ARBRE en mémoire, `hors_ligne`) · dépend de : installation du cœur 2026.12.22
-- 301b · nemetonshiny · Dg par UGF pondéré aussi par le `poids` des placettes (Pascal, 2026-12-20) ; cartes de la relecture 301 (libellé « inventaire en plein », coquille NEWS l. 3, UGF à prix fixe dites, correspondance de codes) · après la fusion de #430
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · reprise de #748 (brouillon, 377 commits de retard, conflit PLAN.md) puis fusion au vert (décision de Pascal du 2026-12-02) · après la vague en cours
 - jargon de l'écran · nemetonshiny · `utils_i18n.R:9619` (« tant que le lot 3 n'est pas là », faux), `:9651` (`p4_gain_valeur`), `:9783` (« Vc t1 ») en français courant (Pascal, 2026-12-20) · après la vague en cours
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
@@ -97,7 +94,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - aléas enchaînés · nemeton puis nemetonshiny · scénario nommé « aléas enchaînés » (secheresse_sanitaire ×5 [2-10] pendant 3-4 ans après tempête ou sécheresse, épicéa, provisoire, limites affichées), défaut inchangé (Pascal, 2026-12-20 ; étude 320) · après la vague en cours
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
-  - 310 · nemeton · schéma `station-gradients-v1`, validation du contrat, moyenne générique par UGF avec couverture · dépend de : rien
   - 311 · sylvostation · contrat `station-gradients.json` et métadonnées GDAL à côté des GeoTIFF · dépend de : 310
   - 312 · sylvostation · Marsannay : vérifier la SER (D11/C20), relire le magasin `targets`, exporter gradients et `hydrique.tif` · dépend de : 311
   - 313 · nemetonshiny · import du livrable (copie découpée à 300 m, `synth_` refusés, `types.tif` en affichage, CarHab en affichage), liste blanche, UGF exclues · dépend de : release de 310, 312
@@ -114,15 +110,19 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- release nemeton 2026.12.22 · nemeton · PR #859 (303, 304, 307, 308) : fusion au vert, tag `v2026.12.22`, retour en `2026.12.22.9000`, installation du cœur
-- [303c-nemeton-ajuste-variance-nulle](missions/303c-nemeton-ajuste-variance-nulle.md) · nemeton · voie ajustée (AIPW) : même traitement de l'intervalle d'un point ; seuil de 10 compté dans le support (Pascal) · PR #857, reprise 1 en cours ; ira dans la release 2026.12.23
-- [301-nemetonshiny-dg-par-essence-hectare](missions/301-nemetonshiny-dg-par-essence-hectare.md) · nemetonshiny · Dg/ha et Dg par essence sur le chemin réel · PR #430 à reprendre (reprise 2 après installation du cœur 2026.12.22, qui garde `dg_mesure_cm`)
+- [310-nemeton-schema-station-gradients](missions/310-nemeton-schema-station-gradients.md) · nemeton · schéma station-gradients-v1, validation, moyenne par UGF · PR #861, reprise 1 en cours (noms français + origine de grille, versions inconnues refusées)
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [301b-nemetonshiny-dg-poids-placettes](missions/301b-nemetonshiny-dg-poids-placettes.md) · nemetonshiny · Dg pondéré par le poids des placettes · terminée le 2026-12-20 : #435 (1bba9b3d8), 1,08 $
+- [303b-nemetonshiny-sans-covariable-sans-variation](missions/303b-nemetonshiny-sans-covariable-sans-variation.md) · nemetonshiny · bandeau prudent sans station, sans_variation affiché · terminée le 2026-12-20 : #434 (18ff3939d), 1,30 $
+- [308b-nemetonshiny-ifn-charge-le](missions/308b-nemetonshiny-ifn-charge-le.md) · nemetonshiny · « IFN chargé le … », confirmation · terminée le 2026-12-20 : #436 (c525aa3e0)
+- [303c-nemeton-ajuste-variance-nulle](missions/303c-nemeton-ajuste-variance-nulle.md) · nemeton · AIPW sans_variation, seuil dans le support · terminée le 2026-12-20 : #857 (eb1b1c83f), 1,34 $ (release 2026.12.23 à venir)
+- [301-nemetonshiny-dg-par-essence-hectare](missions/301-nemetonshiny-dg-par-essence-hectare.md) · nemetonshiny · catégorie de prix au Dg de l'essence · terminée le 2026-12-20 : #430 (c78d31783), 2,26 $
+- release nemeton 2026.12.22 · nemeton · #859, tag v2026.12.22, retour .9000 #860, installée le 2026-12-20 à 18 h 36
 - [320-etude-dsf-enchainement-aleas](missions/320-etude-dsf-enchainement-aleas.md) · étude · enchaînement des aléas : faisable en partie (×5, trois événements) · terminée le 2026-12-20 : #274, 0,68 $
 - [309-etude-carhab-marsannay](missions/309-etude-carhab-marsannay.md) · étude · CarHab sur Marsannay : affichage seulement, pas de covariable (décision de Pascal) · terminée le 2026-12-20 : #256, 0,62 $
 - [308-nemeton-ifn-cache-durable](missions/308-nemeton-ifn-cache-durable.md) · nemeton · archive IFN en cache durable, repli hors ligne, campagne exposée · terminée le 2026-12-20 : #858, 0,92 $ (308b planifiée)
