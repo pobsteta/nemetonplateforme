@@ -30,7 +30,7 @@ L'état lu de chaque projet (dernier tag, commit lu sur la branche par défaut) 
 `sylvostation` est cloné dans `~/dev/sylvostation`. Depuis le 2026-11-17, sa branche par
 défaut sur GitHub est `main`, et le plugin `imperatrice` y est activé ; c'est un projet
 piloté comme les autres (décision de Pascal du 2026-11-17). Son `DESCRIPTION`
-n'importe aucun projet de la plateforme ; les seuls liens relevés (note du 2026-12-20) sont deux liens de données, vers `nemetonshiny` et vers `nemeton`, par fichiers GeoTIFF et contrat JSON, **non confirmés** tant que l'ADR 0007 (proposée) n'est pas acceptée.
+n'importe aucun projet de la plateforme ; les seuls liens relevés (note du 2026-12-20) sont deux liens de données, vers `nemetonshiny` et vers `nemeton`, par fichiers GeoTIFF et contrat JSON, **non confirmés** tant que l'ADR 0007 (acceptée le 2026-12-20) n'est pas acceptée.
 
 Les six dernières lignes ont été ajoutées le 2026-11-16 à la demande de Pascal, d'après une
 première lecture du dépôt local de chaque projet ; l'état de confirmation

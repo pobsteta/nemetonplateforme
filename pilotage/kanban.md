@@ -109,6 +109,17 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 
 ## Planifié
+- **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
+  - 310 · nemeton · schéma `station-gradients-v1`, validation du contrat, moyenne générique par UGF avec couverture · dépend de : rien
+  - 311 · sylvostation · contrat `station-gradients.json` et métadonnées GDAL à côté des GeoTIFF · dépend de : 310
+  - 312 · sylvostation · Marsannay : vérifier la SER (D11/C20), relire le magasin `targets`, exporter gradients et `hydrique.tif` · dépend de : 311
+  - 313 · nemetonshiny · import du livrable (copie découpée à 300 m, `synth_` refusés, `types.tif` en affichage, CarHab en affichage), liste blanche, UGF exclues · dépend de : release de 310, 312
+  - 314 · nemetonshiny · `hydric` et `bioclim` en covariables de l'effet de la gestion · dépend de : 313
+  - 315 · nemetonshiny · péremption, bandeau, comparaison avec l'ancien livrable · dépend de : 313
+  - 316 · sylvostation · point d'entrée de lancement (sortie, SER, progression) · dépend de : 311
+  - 317 · nemetonshiny · bouton « Recalculer la station » (callr, nice 15, annulable) · dépend de : 315, 316
+  - 318 · orchestrateur · carte : `test_contrat`, lien `Suggests` sylvostation → nemetonshiny · dépend de : 313, 317
+  - 319 · étude · R3 : Istress de sylvostation contre BILJOU de nemeton sur Marsannay · dépend de : 312
 - [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), après la mesure de C20 sauf P1 ; budget à demander à Pascal · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
 
 

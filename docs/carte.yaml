@@ -287,7 +287,7 @@ liens:
     source: aigora-nemeton/.claude/skills/diagnostic/SKILL.md:92-96 (contrat de sortie) ; aigora-nemeton/CLAUDE.md:76-78 ; victor/victor/server.py:1052-1060 (extraire_vue) ; victor/victor/server.py:283-285, :698 (lancement claude -p)
     confirme: oui
     note: "Sens fixé le 2026-11-17 par la règle de Pascal (un lien suit la dépendance technique) : aigora-nemeton produit le bloc que victor lit, donc un changement d'aigora-nemeton peut casser victor. Dans l'autre sens, victor ne transmet que du texte libre ; seule sa coupure à 600 s est prise en compte par aigora-nemeton (SKILL.md:95, « toujours lancer_calcul »), convention écrite et non format lu : pas de second lien. L'espace nemeton n'est nommé que dans la configuration de victor (VICTOR_ESPACES, victor/README.md:233)."
-  # ADR 0007 (proposée), décision 4/6 de Pascal du 2026-12-19 : lien par fichiers, jamais par paquet
+  # ADR 0007 (acceptée le 2026-12-20), décision 4/6 de Pascal du 2026-12-19 : lien par fichiers, jamais par paquet
   # (ni Imports ni Suggests entre sylvostation et nemeton). nemeton n'a qu'une fonction générique de
   # moyenne par UGF, qui ne nomme pas sylvostation : le lien va donc vers le consommateur du livrable.
   - aval: nemetonshiny
@@ -295,19 +295,17 @@ liens:
     nature: donnees
     par: "gradients hydric et bioclim (GeoTIFF, EPSG:2154, 20 m) livrés par sylvostation avec un manifeste, moyennés par UGF (fonction générique de nemeton) pour les covariables de l'effet de la gestion ; calcul lancé dans sylvostation, jamais par nemeton"
     source: sylvostation/R/sorties.R:133,143-146 (out_dir/<ser>/, gradients.tif, incertitude.tif) ; sylvostation/R/pipeline_reel.R:14 (bandes trophic, hydric, bioclim) ; docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md
-    confirme: non
-    question: "ADR 0007 acceptée ?"
-    note: "ADR 0007 (proposée), décision 4/6 de Pascal du 2026-12-19. Lien décidé en principe (décisions 1/6, 2/6, 4/6), à `non` tant que l'ADR n'est pas acceptée ; pas encore écrit dans le code : le manifeste n'existe pas côté sylvostation, la fonction de nemeton et l'import de nemetonshiny ne sont pas écrits (relevé du 2026-12-20, origin/main). Pas de test_contrat : à ajouter avec la mission d'import."
-  # ADR 0007 (proposée), décision 3/12 de Pascal du 2026-12-20 : le contrat station-gradients-v1 est un
+    confirme: oui   # ADR 0007 acceptée par Pascal le 2026-12-20 (précédent : nemeton <- ramulus, confirmé sur ADR acceptée avant le code)
+    note: "ADR 0007 (acceptée le 2026-12-20), décision 4/6 de Pascal du 2026-12-19. Lien décidé en principe (décisions 1/6, 2/6, 4/6), à `non` tant que l'ADR n'est pas acceptée ; pas encore écrit dans le code : le manifeste n'existe pas côté sylvostation, la fonction de nemeton et l'import de nemetonshiny ne sont pas écrits (relevé du 2026-12-20, origin/main). Pas de test_contrat : à ajouter avec la mission d'import."
+  # ADR 0007 (acceptée le 2026-12-20), décision 3/12 de Pascal du 2026-12-20 : le contrat station-gradients-v1 est un
   # schéma JSON rangé dans nemeton (inst/schemas/, modèle deperis-v1) ; nemeton le valide et moyenne le raster par UGF.
   - aval: nemeton
     amont: sylvostation
     nature: donnees
     par: "contrat station-gradients-v1 (JSON) et gradients.tif livrés par sylvostation ; schéma JSON rangé dans nemeton, qui valide le contrat et moyenne le raster par UGF (fonction générique, ne nomme pas sylvostation)"
     source: docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md (décisions 2 et 3) ; sylvostation/R/sorties.R:143-146 ; modèle nemeton/inst/schemas/deperis-v1.schema.json
-    confirme: non
-    question: "ADR 0007 acceptée ?"
-    note: "ADR 0007 (proposée), décision 3/12 de Pascal du 2026-12-20. Ni le schéma, ni la fonction, ni le contrat n'existent encore (relevé du 2026-12-20, origin/main). Aucune dépendance de paquet entre les deux projets."
+    confirme: oui   # ADR 0007 acceptée par Pascal le 2026-12-20 (précédent : nemeton <- ramulus, confirmé sur ADR acceptée avant le code)
+    note: "ADR 0007 (acceptée le 2026-12-20), décision 3/12 de Pascal du 2026-12-20. Ni le schéma, ni la fonction, ni le contrat n'existent encore (relevé du 2026-12-20, origin/main). Aucune dépendance de paquet entre les deux projets."
 # Liens retirés (mission 010, 2026-11-17), gardés ici pour ne pas être remis à tort.
 # Preuve : le code et la spec de l'aval disent que le lien n'existe pas en direct.
 # - surculus <- nemetonshiny (plan d'action, export_action_plan_gpkg) : surculus ne lit que la

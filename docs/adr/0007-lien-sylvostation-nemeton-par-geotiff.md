@@ -1,7 +1,7 @@
 # ADR 0007 — les cartes de station (sylvostation, puis d'autres) entrent dans la plateforme par un contrat de fichiers GeoTIFF, que nemetonshiny peut faire recalculer
 
 - **Date :** 2026-12-20 (amendée deux fois le même jour : contre-relecture, puis décisions de Pascal)
-- **Statut :** **proposée** (l'acceptation est la dernière question à Pascal)
+- **Statut :** **acceptée** par Pascal le 2026-12-20 (« oui, j'accepte l'ADR 0007 »), avec le mécanisme de relance (« oui, valide le mécanisme de relance ») et CarHab en affichage seulement (étude 309)
 - **Proposée par :** Claude (orchestrateur de `nemetonplateforme`), à la demande de Pascal (« rédige l'ADR 0007 et le lien carte.yaml », 2026-12-20)
 - **Tranchée par :** Pascal, pour les points listés ci-dessous (décisions 1/6, 2/6 et 4/6 du 2026-12-19, journal `pilotage/journal.md` l. 2486, 2487, 2490 ; décisions 1/12 à 11/12 du 2026-12-20, journal l. 2570-2584). **Restent à trancher : l'acceptation de l'ADR et la validation du mécanisme de relance** (section « À trancher »).
 - **Source :** `docs/etudes/2026-12-19-sylvostation-typopeuplement-indicateurs.md` (§ 3 proposition A, § 9, § 10, « Décisions de Pascal du 2026-12-19 »)
@@ -153,7 +153,7 @@ Pascal a décidé le 2026-12-20 : « fais l'export après l'acceptation de l'ADR
 
 Tout le reste est tranché (décisions 1/12 à 11/12 du 2026-12-20, ci-dessus). Il reste deux points, **dans cet ordre** :
 1. **Valider le mécanisme de relance** (décision 13) : sylvostation en `Suggests` de nemetonshiny, processus `callr` séparé en `nice -n 15`, progression et annulation, bouton « Recalculer la station » seulement, prérequis vérifiés, résultat validé puis copié et découpé. *Recommandation : oui ; en contrepartie, mission sylvostation d'un point d'entrée de lancement avant celle de nemetonshiny.*
-2. **Accepter l'ADR** (statut, aujourd'hui « proposée »). *Recommandation : l'accepter après le point 1.*
+2. ~~Accepter l'ADR~~ — **tranché le 2026-12-20 : acceptée.** Point 1 (mécanisme de relance) : **validé** le même jour. CarHab (étude 309) : **affichage seulement**, pas de covariable sur Marsannay.
 
 ## Missions qui en découlent (à écrire, pas encore écrites)
 
