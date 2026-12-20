@@ -105,7 +105,6 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 
 **6. Ouvertes au bilan du 2026-12-20 (une par une, journal du même jour)**
-- N5 vide sur Marsannay même réparé : référence par défaut N1 ≥ 80 (`n1_min`), N1 y va de 3,8 à 41 ⇒ 0 UGF de référence · seuil à revoir, ou référence fournie · 2026-12-20 · l. 2518
 - avertissement de l'ancienne modale (« une fois les calculs lancés, la sélection des parcelles ne peut plus être modifiée ») à remettre dans la fenêtre de « Tout calculer » ? · 2026-12-20 · l. 2516
 - diamètre de l'UGF pour le prix ONF : Dg par tige ou pondéré à l'hectare ; par UGF ou par essence dans une UGF mélangée · 2026-12-19 · l. 2510
 - comparaison non ajustée : variance nulle dans les deux groupes (intervalle d'un point « calculé » ou statut à part) ; seuil de 10 unités par groupe gardé ? · 2026-12-20 · l. 2517
