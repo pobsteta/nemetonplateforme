@@ -18,8 +18,8 @@
 
 ## À faire
 
-1. `write_outputs()` (ou une fonction appelée par elle) écrit le JSON avec `jsonlite` (déjà en `Imports` ? sinon le dire ; pas d'autre dépendance), et pose dans les GeoTIFF les métadonnées GDAL (statut de validation, commit, version du schéma) et les noms/descriptions de bandes.
-2. **nemeton en `Suggests` seulement** (jamais `Imports`) : les tests valident le JSON écrit avec `nemeton::valider_station_gradients()` sous `skip_if_not_installed("nemeton", "2026.12.23")`. Un test sans nemeton vérifie au moins les champs requis lus dans le schéma… non disponible : à défaut, la présence des clés de premier niveau.
+1. `write_outputs()` (ou une fonction appelée par elle) écrit le JSON avec `jsonlite` (s'il n'est pas déjà dans `DESCRIPTION`, l'ajouter en `Imports` et le dire dans la PR ; aucune autre dépendance), et pose dans les GeoTIFF les métadonnées GDAL (statut de validation, commit, version du schéma) et les noms/descriptions de bandes.
+2. **nemeton en `Suggests` seulement** (jamais `Imports`) : les tests valident le JSON écrit avec `nemeton::valider_station_gradients()` sous `skip_if_not_installed("nemeton", "2026.12.23")`. Sans nemeton installé, un test vérifie au moins la présence des clés de premier niveau.
 3. Tests : sur un petit raster fabriqué en test (pas de vraie SER, pas de réseau) : JSON valide pour nemeton ; origine/résolution/dimensions concordent avec le GeoTIFF ; métadonnées GDAL relues avec `terra::metags()` (ou `describe`) ; contre-épreuve chiffrée (origine décalée, ou bande manquante → refus de nemeton).
 4. NEWS, roxygen, `R CMD check` propre (non-ASCII échappé comme dans le paquet), journal du projet.
 
