@@ -2546,3 +2546,12 @@ foretaccess #175 (mission 275) fusionnée : preuve locale verte (591d18d11, 86 s
 - 2026-12-20 · relecteur · 301 · nemetonshiny#430 (88de59fb1) à reprendre : en mode échantillon (défaut de `.vr_placettes`), le cœur rend `diametre_cm = NA` et seulement la classe en borne basse (nemeton R/vr_inventaire_projet.R:535, :561, vérifié par l'orchestrateur) : ni Dg/ha ni Dg par essence sur le chemin réel (la 296 aussi) ; tests mockés sur une forme que le cœur ne produit jamais ; P4 du cœur = un prix par UGF (essence déclarée).
 - 2026-12-20 · Pascal · 304 · décision · « que le cœur garde le diamètre mesuré » (plutôt que le Dg depuis les classes de 5 cm) ; mission 304 (cœur : nouvelle colonne de Dg mesuré par groupe de tiges, sans changer `diametre_cm` ni aucun calcul existant), puis reprise de la 301 après la release.
 - 2026-12-20 · Pascal · 305 · demande, avec capture : « peux-tu ajouter un petit i d'explication de ce que fait cet onglet ? » (« Ce que la gestion a produit sur ce massif ») ; mission 305.
+- 2026-12-20 · Pascal · 306 · question, avec capture : « pourquoi quand je clique sur Rédiger
+le
+plan
+par
+IA, la partie Rendement
+net
+de
+la
+forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme (« UGF sans réponse », R/service_p4_plan.R:533), plan dégradé ; mission 306 (diagnostic mesuré des deux, correction).
