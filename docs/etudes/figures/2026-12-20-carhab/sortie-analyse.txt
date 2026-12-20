@@ -1,0 +1,142 @@
+Cellules valides gradients: 27168 
+n cellules de gradients: 27168 
+
+Occupation CarHab sur les cellules de gradients:
+
+    agri    foret m_ouvert     <NA> 
+      19    22526     4508      115 
+n cellules forêt des deux côtés: 22526 
+
+===== acidite_edaphique :  2 classes, 2 avec >= 30 cellules
+  trophic  eta2 = 0.008  Spearman(rang CarHab, gradient) = -0.105
+  hydric   eta2 = 0.002  Spearman(rang CarHab, gradient) = 0.052
+  bioclim  eta2 = 0.039  Spearman(rang CarHab, gradient) = -0.176
+
+===== humidite_edaphique :  4 classes, 4 avec >= 30 cellules
+  trophic  eta2 = 0.004  Spearman(rang CarHab, gradient) = 0.048
+  hydric   eta2 = 0.038  Spearman(rang CarHab, gradient) = 0.164
+  bioclim  eta2 = 0.057  Spearman(rang CarHab, gradient) = -0.034
+
+===== etage_de_vegetation :  2 classes, 2 avec >= 30 cellules
+  trophic  eta2 = 0.003  Spearman(rang CarHab, gradient) = -
+  hydric   eta2 = 0.235  Spearman(rang CarHab, gradient) = -
+  bioclim  eta2 = 0.051  Spearman(rang CarHab, gradient) = -
+
+===== code_biotope :  10 classes, 10 avec >= 30 cellules
+  trophic  eta2 = 0.051  Spearman(rang CarHab, gradient) = -
+  hydric   eta2 = 0.432  Spearman(rang CarHab, gradient) = -
+  bioclim  eta2 = 0.283  Spearman(rang CarHab, gradient) = -
+               champ gradient                    classe     n     mediane
+   acidite_edaphique  trophic                   basique 22257   5.7596178
+   acidite_edaphique  trophic                    neutre   269   5.7954688
+   acidite_edaphique   hydric                   basique 22257 -59.9649429
+   acidite_edaphique   hydric                    neutre   269 -62.5044556
+   acidite_edaphique  bioclim                   basique 22257   0.7571278
+   acidite_edaphique  bioclim                    neutre   269   1.4572895
+  humidite_edaphique  trophic                 assez sec  3881   5.7616916
+  humidite_edaphique  trophic humide à nappe circulante   118   5.7677026
+  humidite_edaphique  trophic         légèrement humide   502   5.7571692
+  humidite_edaphique  trophic                   mésique 18025   5.7597904
+  humidite_edaphique   hydric                 assez sec  3881 -62.5189438
+  humidite_edaphique   hydric humide à nappe circulante   118 -62.5591202
+  humidite_edaphique   hydric         légèrement humide   502 -62.1056557
+  humidite_edaphique   hydric                   mésique 18025 -59.6367188
+  humidite_edaphique  bioclim                 assez sec  3881   0.9004660
+  humidite_edaphique  bioclim humide à nappe circulante   118   1.3871320
+  humidite_edaphique  bioclim         légèrement humide   502   1.2471287
+  humidite_edaphique  bioclim                   mésique 18025   0.7147947
+ etage_de_vegetation  trophic                 collinéen 19247   5.7613826
+ etage_de_vegetation  trophic                montagnard  3279   5.7568798
+ etage_de_vegetation   hydric                 collinéen 19247 -60.3871536
+ etage_de_vegetation   hydric                montagnard  3279 -55.3177948
+ etage_de_vegetation  bioclim                 collinéen 19247   0.7156040
+ etage_de_vegetation  bioclim                montagnard  3279   1.0310574
+          q1         q3
+   5.6498475   5.788685
+   5.7854390   5.816181
+ -64.0091476 -57.655384
+ -64.2811508 -60.381630
+   0.5517943   1.066519
+   1.4013454   1.503473
+   5.5950842   5.779868
+   5.7573442   5.789188
+   5.6751155   5.785411
+   5.6573539   5.791472
+ -65.8818512 -59.070782
+ -64.9934387 -58.758024
+ -64.2070961 -58.543101
+ -63.4594307 -57.474037
+   0.7155933   1.060491
+   1.3617419   1.424308
+   1.1268345   1.375467
+   0.5344950   1.049988
+   5.6524534   5.793126
+   5.6365666   5.770432
+ -64.4336929 -58.336960
+ -59.0967541 -48.923904
+   0.5362587   1.030886
+   0.8599517   1.179049
+               champ gradient                         a
+   acidite_edaphique  trophic                   basique
+   acidite_edaphique   hydric                   basique
+   acidite_edaphique  bioclim                   basique
+  humidite_edaphique  trophic                 assez sec
+  humidite_edaphique  trophic                 assez sec
+  humidite_edaphique  trophic                 assez sec
+  humidite_edaphique  trophic humide à nappe circulante
+  humidite_edaphique  trophic humide à nappe circulante
+  humidite_edaphique  trophic         légèrement humide
+  humidite_edaphique   hydric                 assez sec
+  humidite_edaphique   hydric                 assez sec
+  humidite_edaphique   hydric                 assez sec
+  humidite_edaphique   hydric humide à nappe circulante
+  humidite_edaphique   hydric humide à nappe circulante
+  humidite_edaphique   hydric         légèrement humide
+  humidite_edaphique  bioclim                 assez sec
+  humidite_edaphique  bioclim                 assez sec
+  humidite_edaphique  bioclim                 assez sec
+  humidite_edaphique  bioclim humide à nappe circulante
+  humidite_edaphique  bioclim humide à nappe circulante
+  humidite_edaphique  bioclim         légèrement humide
+ etage_de_vegetation  trophic                 collinéen
+ etage_de_vegetation   hydric                 collinéen
+ etage_de_vegetation  bioclim                 collinéen
+                         b        auc
+                    neutre 0.22227926
+                    neutre 0.63844631
+                    neutre 0.03211504
+ humide à nappe circulante 0.37951843
+         légèrement humide 0.49123501
+                   mésique 0.46132224
+         légèrement humide 0.63252921
+                   mésique 0.59694139
+                   mésique 0.48358019
+ humide à nappe circulante 0.44751047
+         légèrement humide 0.42706217
+                   mésique 0.34919517
+         légèrement humide 0.47251671
+                   mésique 0.39185782
+                   mésique 0.40423576
+ humide à nappe circulante 0.01842964
+         légèrement humide 0.11043997
+                   mésique 0.60673307
+         légèrement humide 0.75472686
+                   mésique 0.93530313
+                   mésique 0.86147046
+                montagnard 0.55732987
+                montagnard 0.19488003
+                montagnard 0.28886484
+
+Tableau croisé acidité x humidité (cellules forêt):
+         
+          assez sec humide à nappe circulante légèrement humide mésique
+  basique      3881                       118               459   17799
+  neutre          0                         0                43     226
+
+Nb classes d'habitat (code_biotope) sur forêt: 10 ; avec >=30 cellules: 10 
+
+Polygones forêt qui touchent la grille: 274 
+Message d'avis :
+attribute variables are assumed to be spatially constant throughout all geometries 
+null device 
+          1 

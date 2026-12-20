@@ -1,0 +1,25 @@
+"champ","gradient","a","b","auc"
+"acidite_edaphique","trophic","basique","neutre",0.222279261208996
+"acidite_edaphique","hydric","basique","neutre",0.638446314788731
+"acidite_edaphique","bioclim","basique","neutre",0.0321150373642944
+"humidite_edaphique","trophic","assez sec","humide à nappe circulante",0.379518427454046
+"humidite_edaphique","trophic","assez sec","légèrement humide",0.491235008433157
+"humidite_edaphique","trophic","assez sec","mésique",0.461322235250434
+"humidite_edaphique","trophic","humide à nappe circulante","légèrement humide",0.632529205213046
+"humidite_edaphique","trophic","humide à nappe circulante","mésique",0.596941394955218
+"humidite_edaphique","trophic","légèrement humide","mésique",0.483580186880771
+"humidite_edaphique","hydric","assez sec","humide à nappe circulante",0.447510470392481
+"humidite_edaphique","hydric","assez sec","légèrement humide",0.427062171309608
+"humidite_edaphique","hydric","assez sec","mésique",0.349195165036393
+"humidite_edaphique","hydric","humide à nappe circulante","légèrement humide",0.472516712809778
+"humidite_edaphique","hydric","humide à nappe circulante","mésique",0.391857824584499
+"humidite_edaphique","hydric","légèrement humide","mésique",0.404235761530853
+"humidite_edaphique","bioclim","assez sec","humide à nappe circulante",0.0184296376523611
+"humidite_edaphique","bioclim","assez sec","légèrement humide",0.110439971625993
+"humidite_edaphique","bioclim","assez sec","mésique",0.606733068853881
+"humidite_edaphique","bioclim","humide à nappe circulante","légèrement humide",0.754726855290702
+"humidite_edaphique","bioclim","humide à nappe circulante","mésique",0.935303133595054
+"humidite_edaphique","bioclim","légèrement humide","mésique",0.861470456592493
+"etage_de_vegetation","trophic","collinéen","montagnard",0.557329870984437
+"etage_de_vegetation","hydric","collinéen","montagnard",0.194880028118116
+"etage_de_vegetation","bioclim","collinéen","montagnard",0.288864835468313
