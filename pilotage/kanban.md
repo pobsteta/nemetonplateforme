@@ -116,7 +116,6 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 
 ## En cours
-- [299b-nemetonshiny-n5-reference-affichee](missions/299b-nemetonshiny-n5-reference-affichee.md) · nemetonshiny · référence relative de N5 dite à l’écran · prête, attend la release nemeton v2026.12.21 (#852)
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
@@ -124,6 +123,7 @@ _(le bilan du lot 4 a eu lieu le 2026-12-15, l. 2263 ; le journal ne dit pas les
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [299b-nemetonshiny-n5-reference-affichee](missions/299b-nemetonshiny-n5-reference-affichee.md) · nemetonshiny · référence relative de N5 dite sous sa carte · terminée le 2026-12-20 : #428 (7bd7b78c8), cœur v2026.12.21, 1,00 $
 - [299-nemeton-n5-reference-relative](missions/299-nemeton-n5-reference-relative.md) · nemeton · N5 toujours calculé (cascade de référence) · terminée le 2026-12-20 : #851 (7e7c084a1), 1,30 $
 - [293b-nemetonshiny-n5-sondes-messages](missions/293b-nemetonshiny-n5-sondes-messages.md) · nemetonshiny · statut N5 traduit, erreur des sondes en français · terminée le 2026-12-20 : #427, 1,08 $
 - [298-nemetonshiny-un-seul-bouton-calcul](missions/298-nemetonshiny-un-seul-bouton-calcul.md) · nemetonshiny · « Tout calculer » seul point d'entrée du calcul · terminée le 2026-12-20 : #425 (931a48c8c), 1,95 $
