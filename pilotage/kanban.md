@@ -50,7 +50,6 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 - passe 2 de C20 : C20 entière par dalles · sylvigenese (mission 228) · non lancée, Pascal règle la chauffe d'abord · journal l. 2404, 2405
 - sylvostation et typopeuplement sur C20 entière (plans d'abord) · sylvostation, typopeuplement · deux missions à ouvrir une fois grille et emprise fixées (passe 0 faite) ; Pascal : « Oui » le 2026-12-12 · journal l. 1935
 - source des types de végétation de C20 (cohortes réelles, voie B) · sylvigenese · reportée à la mission des cohortes réelles ; la voie A provisoire sert à la première mesure seulement · journal l. 1933, 1932
-- indicator_values (Tichý) absents de la zone Couchey (licence) · sylvigenese · relevé du bilan du 2026-12-18 ; **ce journal-ci n'en dit rien** : à retrouver dans le journal de sylvigenese (PR #55) et à dater
 
 **Le rendu de la vue massif (mission 3 de l'étude : feuillage et lointain, après les données)**
 - mission 3 de l'étude : feuillage (atlas transparent) et lointain façon démo Godot Forest · sylvigenese · effort estimé « élevé » ; « Hors mission » de la 279 · journal l. 2410, 2417 ; rapport d'étude `~/.cache/nemetonplateforme/etude-demo/rapport.md`
@@ -92,6 +91,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · reprise de #748 (brouillon, 377 commits de retard, conflit PLAN.md) puis fusion au vert (décision de Pascal du 2026-12-02) · après la vague en cours
 - jargon de l'écran · nemetonshiny · `utils_i18n.R:9619` (« tant que le lot 3 n'est pas là », faux), `:9651` (`p4_gain_valeur`), `:9783` (« Vc t1 ») en français courant (Pascal, 2026-12-20) · après la vague en cours
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
+- valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
   - 310 · nemeton · schéma `station-gradients-v1`, validation du contrat, moyenne générique par UGF avec couverture · dépend de : rien
