@@ -101,9 +101,11 @@ Deux projets, `aigora` et `aigora-nemeton`, sont **seulement observés** (Pascal
      (`sensors`) ; au-delà du seuil « high » du capteur (84 °C sur la machine actuelle), ne
      rien lancer de plus et attendre que ça redescende ; si la machine chauffe malgré tout,
      revenir à une seule mission à la fois et le dire à Pascal.
-   - _Note du 2026-12-20 : la garde de température et l'attente sous 84 °C sont suspendues à la
-     demande de Pascal depuis le 2026-12-19 (ADR 0001, note du 2026-12-20) ; le reste de cette règle
-     tient. À rétablir ou non : question ouverte au kanban._
+   - _Note du 2026-12-20 : tranché par Pascal au bilan du 2026-12-20 (« je veux ce qui permet
+     d'optimiser le temps de codage ») : **ni garde ni attente sous 84 °C**, ni pour les missions ni
+     pour les preuves. Tient toujours : **une seule suite lourde à la fois** (deux suites sur une
+     machine chaude ne finissent pas plus tôt), `nice -n 15`, la température dite au lancement, et
+     jamais de signal aux calculs de Pascal (ADR 0001, note du 2026-12-20)._
 5. **Dire tout de suite** : toute rupture de contrat entre deux projets, en quatre temps.
 
 ### Ce qui ne marche pas encore d'un dépôt à l'autre

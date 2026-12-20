@@ -449,7 +449,11 @@ Pascal a demandé « Enlève la garde », « passe outre la règle pour la preuv
 lancement, et le retour à une seule mission quand la machine chauffe. Mesuré pendant la suspension :
 94-97 °C pendant le « Tout calculer » de Pascal dans RStudio (pas pendant nos preuves), l'orchestrateur
 a alors différé la preuve de la 292. Rétablir la garde, ou la laisser suspendue, est une question ouverte
-au kanban (« À décider par Pascal », bilan du 2026-12-20).
+au kanban (« À décider par Pascal », bilan du 2026-12-20). **Tranché le jour même** par Pascal : « je veux ce qui permet d'optimiser le temps de codage ».
+Lu par l'orchestrateur : ni garde (pas de suspension à 90 °C) ni seuil de lancement à 84 °C ; on garde
+la sérialisation des suites lourdes (une à la fois), parce que deux suites concurrentes sur une machine
+qui freine sous la chaleur ne finissent pas plus tôt. `garde-temperature.sh` reste dans
+`pilotage/outils/`, non utilisé.
 
 **Note du 2026-12-20 : la release du cœur `nemeton` faite par l'orchestrateur.** Quand une mission de
 nemetonshiny dépend d'un changement du cœur, le plancher `nemeton (>= …)` ne s'installe qu'après une
