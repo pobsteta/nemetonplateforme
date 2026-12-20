@@ -86,7 +86,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
-- [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · reprise de #748 (brouillon, 377 commits de retard, conflit PLAN.md) puis fusion au vert (décision de Pascal du 2026-12-02) · après la vague en cours
+- [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · reprise de #748 (brouillon, 377 commits de retard, conflit PLAN.md) puis fusion au vert (décision de Pascal du 2026-12-02) · après la vague en cours · **reprise lancée le 2026-12-21** (nouvelle PR depuis mission/144bis, remplacera #748)
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - temps de rotation par bloc d'UGF · nemeton puis nemetonshiny · bloc = même essence principale × même type de peuplement ; type manquant → classe CarHab, dit à l'écran (Pascal, 2026-12-20) · après les 310 à 319
