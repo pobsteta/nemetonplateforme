@@ -92,7 +92,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - aléas enchaînés · nemeton puis nemetonshiny · scénario nommé « aléas enchaînés » (secheresse_sanitaire ×5 [2-10] pendant 3-4 ans après tempête ou sécheresse, épicéa, provisoire, limites affichées), défaut inchangé (Pascal, 2026-12-20 ; étude 320) · après la vague en cours
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
-  - [312-sylvostation-marsannay-livrable](missions/312-sylvostation-marsannay-livrable.md) · sylvostation · Marsannay : vérifier la SER (D11/C20), relire le magasin `targets`, exporter gradients et `hydrique.tif` · dépend de : 311 · fiche écrite
   - 313 · nemetonshiny · import du livrable (copie découpée à 300 m, `synth_` refusés, `types.tif` en affichage, CarHab en affichage), liste blanche, UGF exclues · dépend de : release de 310, 312
   - 314 · nemetonshiny · `hydric` et `bioclim` en covariables de l'effet de la gestion · dépend de : 313
   - 315 · nemetonshiny · péremption, bandeau, comparaison avec l'ancien livrable · dépend de : 313
@@ -107,13 +106,14 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [311-sylvostation-contrat-station-gradients](missions/311-sylvostation-contrat-station-gradients.md) · sylvostation · contrat `station-gradients.json` et métadonnées GDAL · lancée le 2026-12-21 à 01 h 40
+- [312-sylvostation-marsannay-livrable](missions/312-sylvostation-marsannay-livrable.md) · sylvostation · premier livrable de Marsannay au format du contrat · lancée le 2026-12-21
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [311-sylvostation-contrat-station-gradients](missions/311-sylvostation-contrat-station-gradients.md) · sylvostation · contrat `station-gradients.json` et balises GDAL · terminée le 2026-12-21 : #11 (95d7c846), 1,58 $
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · terminée le 2026-12-21 : #864 (ba57080b1), remplace #748 ; cartes : plage de normalisation de A6 lue dans le jeu par défaut, contrôle d'entrée permissif (l. 218), CLAUDE.md du cœur à 47/16, comptes d'indicateurs de nemetonshiny et nemetonmcp à vérifier, échantillon terrain à nommer
 - release nemeton 2026.12.23 · nemeton · #862, tag v2026.12.23, retour .9000 #863, installée le 2026-12-21 à 01 h 39
 - [321-nemetonshiny-jargon-ecran](missions/321-nemetonshiny-jargon-ecran.md) · nemetonshiny · jargon de l'écran Valeur & risque · terminée le 2026-12-21 : #437 (9a3734b65), 1,21 $
