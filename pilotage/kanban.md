@@ -89,10 +89,8 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - temps de rotation par bloc d'UGF · nemeton puis nemetonshiny · bloc = même essence principale × même type de peuplement ; type manquant → classe CarHab, dit à l'écran (Pascal, 2026-12-20) · après les 310 à 319
-- aléas enchaînés · nemeton puis nemetonshiny · scénario nommé « aléas enchaînés » (secheresse_sanitaire ×5 [2-10] pendant 3-4 ans après tempête ou sécheresse, épicéa, provisoire, limites affichées), défaut inchangé (Pascal, 2026-12-20 ; étude 320) · après la vague en cours
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
-  - affichage de `types.tif` et de CarHab dans nemetonshiny · détaché de la 313 (affichage seulement, décisions 5 bis et 309) · après 313
 - [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), 15 $ accordés par Pascal le 2026-12-20 ; P1 après la passe 2 de C20, P2 à P5 après la mesure de C20 ; ADR 0010 acceptée par Pascal le 2026-12-20 · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
 
 
@@ -100,12 +98,14 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
+- [325-nemeton-aleas-enchaines](missions/325-nemeton-aleas-enchaines.md) · nemeton · scénario « aléas enchaînés » (défaut inchangé) · lancée le 2026-12-21 ; partie nemetonshiny ensuite
+- [326-nemetonshiny-affichage-types-carhab](missions/326-nemetonshiny-affichage-types-carhab.md) · nemetonshiny · `types.tif` et CarHab affichés, jamais en calcul · lancée le 2026-12-21
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
-- [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · A6 et B6 · terminée le 2026-12-21 : #864 (#748 fermée), release 2026.12.24
 - 318 · orchestrateur · carte : `test_contrat` des liens de sylvostation, lien `Suggests` sylvostation → nemetonshiny · terminée le 2026-12-21
 - [317-nemetonshiny-bouton-recalculer-station](missions/317-nemetonshiny-bouton-recalculer-station.md) · nemetonshiny · bouton « Recalculer la station » · terminée le 2026-12-21 : #441 ; essai réel sur Marsannay à faire ; bilan : configuration par projet
 - [324-nemeton-pas-de-50-sous-3-ugf](missions/324-nemeton-pas-de-50-sous-3-ugf.md) · nemeton · jamais de score inventé sous 3 UGF · terminée le 2026-12-21 : #866 ; bilan : 2 bornes explicites acceptées (choix de l'orchestrateur)
