@@ -148,6 +148,7 @@ for s in lance relance; do
   { ! grep -q "systemd-run --user\|MemoryMax" "$T/sortie" && grep -q "SANS limite" "$T/sortie"; } && ok "$s.sh : MEMOIRE_MISSION=0, pas de préfixe, dit sans limite" || ko "$s.sh : MEMOIRE_MISSION=0"
 done
 bash "$O/preuve.sh" 999 projet 1 2>&1 | grep -q "MemoryMax=10G --unit=preuve-999-" && ok "preuve.sh à blanc : systemd-run et MemoryMax=10G" || ko "preuve.sh à blanc : préfixe systemd-run"
+bash "$O/preuve.sh" 999 projet 1 2>&1 | grep -q "preuve-999-[0-9]* nice -n 15 bash .claude/test-command" && ok "preuve.sh à blanc : suite en nice 15" || ko "preuve.sh à blanc : nice 15 absent"
 MEMOIRE_MISSION=0 bash "$O/preuve.sh" 999 projet 1 2>&1 | grep -q "systemd-run --user" && ko "preuve.sh : MEMOIRE_MISSION=0" || ok "preuve.sh : MEMOIRE_MISSION=0, pas de préfixe"
 MEMOIRE_MISSION=abc bash "$O/lance.sh" 999 projet "$F" >"$T/sortie" 2>&1; { grep -q "invalide, valeur par défaut" "$T/sortie" && grep -q "MemoryMax=10G" "$T/sortie"; } && ok "MEMOIRE_MISSION invalide : défaut 10G avec message" || ko "MEMOIRE_MISSION invalide"
 touch "$T/SYSTEMD_KO"
