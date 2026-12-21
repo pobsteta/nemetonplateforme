@@ -294,18 +294,30 @@ liens:
     amont: sylvostation
     nature: donnees
     par: "gradients hydric et bioclim (GeoTIFF, EPSG:2154, 20 m) livrés par sylvostation avec un manifeste, moyennés par UGF (fonction générique de nemeton) pour les covariables de l'effet de la gestion ; calcul lancé dans sylvostation, jamais par nemeton"
-    source: sylvostation/R/sorties.R:133,143-146 (out_dir/<ser>/, gradients.tif, incertitude.tif) ; sylvostation/R/pipeline_reel.R:14 (bandes trophic, hydric, bioclim) ; docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md
-    confirme: oui   # ADR 0007 acceptée par Pascal le 2026-12-20 (précédent : nemeton <- ramulus, confirmé sur ADR acceptée avant le code)
-    note: "ADR 0007 (acceptée le 2026-12-20), décision 4/6 de Pascal du 2026-12-19. Lien décidé en principe (décisions 1/6, 2/6, 4/6), à `non` tant que l'ADR n'est pas acceptée ; pas encore écrit dans le code : le manifeste n'existe pas côté sylvostation, la fonction de nemeton et l'import de nemetonshiny ne sont pas écrits (relevé du 2026-12-20, origin/main). Pas de test_contrat : à ajouter avec la mission d'import."
+    source: sylvostation/R/contrat.R:143 (write_station_contract) ; sylvostation/R/sorties.R:133,143-146 (out_dir/<ser>/, gradients.tif, incertitude.tif) ; nemetonshiny/R/service_station.R:139,289 (importer_livrable_station, lire_livrable_station) ; docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md
+    confirme: oui   # ADR 0007 acceptée par Pascal le 2026-12-20 ; écrit dans le code le 2026-12-21 (missions 311, 313, 314, 315)
+    test_contrat: nemetonshiny/tests/testthat/test-service_station.R et test-effet_gestion_station_mission314.R (missions 313 à 315, PR nemetonshiny #438, #439, #440)
+    note: "Mission 318 (2026-12-21) : le lien est écrit dans le code. sylvostation écrit le contrat station-gradients-v1 (mission 311, PR sylvostation #11) ; nemetonshiny l'importe, le copie et le découpe (313, #438), en tire hydric et bioclim comme covariables de l'effet de la gestion (314, #439) et dit quand le livrable est périmé (315, #440). Premier livrable réel : Marsannay C20 (312, PR sylvostation #12), non validé (accord de clé 0,432 sur 0,7)."
   # ADR 0007 (acceptée le 2026-12-20), décision 3/12 de Pascal du 2026-12-20 : le contrat station-gradients-v1 est un
   # schéma JSON rangé dans nemeton (inst/schemas/, modèle deperis-v1) ; nemeton le valide et moyenne le raster par UGF.
   - aval: nemeton
     amont: sylvostation
     nature: donnees
     par: "contrat station-gradients-v1 (JSON) et gradients.tif livrés par sylvostation ; schéma JSON rangé dans nemeton, qui valide le contrat et moyenne le raster par UGF (fonction générique, ne nomme pas sylvostation)"
-    source: docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md (décisions 2 et 3) ; sylvostation/R/sorties.R:143-146 ; modèle nemeton/inst/schemas/deperis-v1.schema.json
-    confirme: oui   # ADR 0007 acceptée par Pascal le 2026-12-20 (précédent : nemeton <- ramulus, confirmé sur ADR acceptée avant le code)
-    note: "ADR 0007 (acceptée le 2026-12-20), décision 3/12 de Pascal du 2026-12-20. Ni le schéma, ni la fonction, ni le contrat n'existent encore (relevé du 2026-12-20, origin/main). Aucune dépendance de paquet entre les deux projets."
+    source: docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md (décisions 2 et 3) ; nemeton/inst/schemas/station-gradients-v1.schema.json ; nemeton/R/station_gradients.R:73,177 (valider_station_gradients, moyenne_station_ugf) ; sylvostation/R/contrat.R:143
+    confirme: oui   # ADR 0007 acceptée par Pascal le 2026-12-20 ; écrit dans le code le 2026-12-21 (missions 310 et 311)
+    test_contrat: nemeton/tests/testthat/test-station-gradients.R (mission 310, PR nemeton #861)
+    note: "Mission 318 (2026-12-21) : schéma et fonctions dans nemeton 2026.12.23 (mission 310, #861), contrat écrit par sylvostation (mission 311, #11). Aucune dépendance de paquet entre les deux projets (sylvostation déclare nemeton en Remotes pour ses propres tests du contrat, mission 311)."
+  # ADR 0007, décision 13 (Pascal, 2026-12-20 : « c'est nemetonshiny qui relance au besoin ») : lien de code
+  # facultatif, ajouté par la mission 318 après la mission 317 (bouton « Recalculer la station »).
+  - aval: nemetonshiny
+    amont: sylvostation
+    nature: code-r
+    par: "Suggests: sylvostation (Remotes pobsteta/sylvostation@*release) ; sylvostation::run_station(), check_station_prereqs(), station_progress(), appelées dans un processus callr séparé en nice -n 15, seulement sur le bouton « Recalculer la station »"
+    source: nemetonshiny/DESCRIPTION:25,27 ; nemetonshiny/R/service_station_relance.R:124,174,224 ; sylvostation/R/lancement.R (mission 316, PR sylvostation #13)
+    confirme: oui   # mission 317 fusionnée le 2026-12-21 (PR nemetonshiny #441)
+    test_contrat: nemetonshiny/tests/testthat/test-service_station_relance.R (mission 317, doublures de même forme que les vraies fonctions, vérifiées par la relecture)
+    note: "Facultatif : sans sylvostation installé, ou sans dépôt cloné connu (option nemetonshiny.sylvostation_depot ou SYLVOSTATION_DEPOT), le bouton est grisé et l'import d'un livrable existant marche. Le test ne lance jamais le vrai pipeline : une rupture de signature de run_station() n'est vue que par la lecture ou l'essai réel."
 # Liens retirés (mission 010, 2026-11-17), gardés ici pour ne pas être remis à tort.
 # Preuve : le code et la spec de l'aval disent que le lien n'existe pas en direct.
 # - surculus <- nemetonshiny (plan d'action, export_action_plan_gpkg) : surculus ne lit que la

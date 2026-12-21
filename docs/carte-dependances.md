@@ -70,8 +70,9 @@ flowchart LR
   nemeton --> groma
   nemetonshiny --> groma
   nemeton --> typopeuplement
-  sylvostation -.->|fichiers GeoTIFF, ADR 0007 proposée| nemetonshiny
-  sylvostation -.->|contrat JSON et schéma, ADR 0007 proposée| nemeton
+  sylvostation -->|fichiers GeoTIFF et contrat, ADR 0007| nemetonshiny
+  sylvostation -->|contrat JSON et schéma, ADR 0007| nemeton
+  sylvostation -.->|Suggests, bouton Recalculer la station| nemetonshiny
 ```
 
 La flèche va de l'amont vers l'aval : un changement en amont peut casser l'aval.
@@ -94,6 +95,8 @@ sommieR, qui n'est pas un projet de la carte ; preuves en pied de `docs/carte.ya
 Le schéma ci-dessus dessine les liens de code et de données entre projets ; il ne dessine pas encore tous les liens du YAML (vérifier le YAML). En cas d'écart, le YAML fait foi.
 
 Note du 2026-12-20 : deux liens de données s'ajoutent (24 liens dans le YAML), en pointillé ci-dessus et tous deux à `confirme: non` : `sylvostation` → `nemetonshiny` (livrable lu) et `sylvostation` → `nemeton` (schéma du contrat, décision 3/12 de Pascal du 2026-12-20). Gradients livrés en GeoTIFF avec un contrat JSON `station-gradients-v1`, sans dépendance de paquet entre sylvostation et nemeton (ADR 0007, **proposée**). Rien n'est encore écrit dans le code.
+
+Note du 2026-12-21 (mission 318) : les deux liens de `sylvostation` sont écrits dans le code (missions 310 à 317) et ont chacun leur `test_contrat` ; un troisième lien s'ajoute (25 liens dans le YAML), de code et facultatif : `nemetonshiny` déclare `sylvostation` en `Suggests` pour le bouton « Recalculer la station » (mission 317, décision 13 de l'ADR 0007), en pointillé ci-dessus. Le YAML fait foi.
 
 Lien non trouvé : `nemeton` ne déclare pas `foretaccess` dans son `DESCRIPTION`, alors
 que `nemeton/specs/` contient des briefs `brief-foretaccess-*.md`. Les deux projets
