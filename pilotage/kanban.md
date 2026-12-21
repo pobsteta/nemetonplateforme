@@ -111,7 +111,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
-- [322-etude-effet-gestion-parcelle-seule](missions/322-etude-effet-gestion-parcelle-seule.md) · étude · effet de la gestion sur une seule UGF · livrée le 2026-12-21 (#311) : verdict proposé B (avant/après) + A (repère IFN), C différée · **à trancher par Pascal**
+- [322-etude-effet-gestion-parcelle-seule](missions/322-etude-effet-gestion-parcelle-seule.md) · étude · effet de la gestion sur une seule UGF · livrée le 2026-12-21 (#311) : **B (avant/après) + repère IFN A retenus par Pascal le 2026-12-21**, C différée ; préalables : PRELEV5, deux inventaires, durée « non coupée »
 - [323-etude-indicateurs-une-seule-ugf](missions/323-etude-indicateurs-une-seule-ugf.md) · étude · indicateurs avec une seule UGF · livrée le 2026-12-21 (#312) : scores déjà absolus dans le cœur et l'app ; 50 seulement via `normalize_indicators()` ; bornes provisoires à sourcer · **à trancher par Pascal**
 - [316-sylvostation-point-entree-lancement](missions/316-sylvostation-point-entree-lancement.md) · sylvostation · point d'entrée de lancement, progression, reprise prouvée · terminée le 2026-12-21 : #13 (b941f46f)
 - [313-nemetonshiny-import-livrable-station](missions/313-nemetonshiny-import-livrable-station.md) · nemetonshiny · import d'un livrable de station · terminée le 2026-12-21 : #438 (bf8a35dfc) ; cartes : écriture avant déplacement de l'ancien, producteur figé à la relecture, « trophic non covariable » à l'écran, bloc sans projet, date à fractions ; bilan : part extrapolée par UGF, essai sur le projet réel
