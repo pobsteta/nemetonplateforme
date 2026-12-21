@@ -103,8 +103,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [322-etude-effet-gestion-parcelle-seule](missions/322-etude-effet-gestion-parcelle-seule.md) · étude · effet de la gestion sur une seule UGF (témoin IFN extérieur, avant/après, trajectoire simulée) · lancée le 2026-12-21
-- [323-etude-indicateurs-une-seule-ugf](missions/323-etude-indicateurs-une-seule-ugf.md) · étude · indicateurs à 50 avec une seule UGF : inventaire et échelles absolues · lancée le 2026-12-21
 - [315-nemetonshiny-livrable-perime](missions/315-nemetonshiny-livrable-perime.md) · nemetonshiny · livrable périmé, bandeau, comparaison avec l'ancien, cartes de la 313 · lancée le 2026-12-21
 - [314-nemetonshiny-gradients-covariables-effet-gestion](missions/314-nemetonshiny-gradients-covariables-effet-gestion.md) · nemetonshiny · hydric et bioclim en covariables de l'effet de la gestion (ajustement seulement, 3 au plus) · PR #439 rendue, en relecture
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
@@ -113,6 +111,8 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [322-etude-effet-gestion-parcelle-seule](missions/322-etude-effet-gestion-parcelle-seule.md) · étude · effet de la gestion sur une seule UGF · livrée le 2026-12-21 (#311) : verdict proposé B (avant/après) + A (repère IFN), C différée · **à trancher par Pascal**
+- [323-etude-indicateurs-une-seule-ugf](missions/323-etude-indicateurs-une-seule-ugf.md) · étude · indicateurs avec une seule UGF · livrée le 2026-12-21 (#312) : scores déjà absolus dans le cœur et l'app ; 50 seulement via `normalize_indicators()` ; bornes provisoires à sourcer · **à trancher par Pascal**
 - [316-sylvostation-point-entree-lancement](missions/316-sylvostation-point-entree-lancement.md) · sylvostation · point d'entrée de lancement, progression, reprise prouvée · terminée le 2026-12-21 : #13 (b941f46f)
 - [313-nemetonshiny-import-livrable-station](missions/313-nemetonshiny-import-livrable-station.md) · nemetonshiny · import d'un livrable de station · terminée le 2026-12-21 : #438 (bf8a35dfc) ; cartes : écriture avant déplacement de l'ancien, producteur figé à la relecture, « trophic non covariable » à l'écran, bloc sans projet, date à fractions ; bilan : part extrapolée par UGF, essai sur le projet réel
 - [312-sylvostation-marsannay-livrable](missions/312-sylvostation-marsannay-livrable.md) · sylvostation · premier livrable de Marsannay (C20, contrat validé) · terminée le 2026-12-21 : #12 (847d59e5) ; livrable dans ~/dev/sylvostation/data/sorties/C20/
