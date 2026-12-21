@@ -93,7 +93,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
   - affichage de `types.tif` et de CarHab dans nemetonshiny · détaché de la 313 (affichage seulement, décisions 5 bis et 309) · après 313
-  - 317 · nemetonshiny · bouton « Recalculer la station » (callr, nice 15, annulable) · dépend de : 315, 316
   - 318 · orchestrateur · carte : `test_contrat`, lien `Suggests` sylvostation → nemetonshiny · dépend de : 313, 317
 - [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), 15 $ accordés par Pascal le 2026-12-20 ; P1 après la passe 2 de C20, P2 à P5 après la mesure de C20 ; ADR 0010 acceptée par Pascal le 2026-12-20 · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
 
@@ -102,14 +101,15 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
+- [317-nemetonshiny-bouton-recalculer-station](missions/317-nemetonshiny-bouton-recalculer-station.md) · nemetonshiny · bouton « Recalculer la station » (callr, nice 15, annulable) · lancée le 2026-12-21
 - [324-nemeton-pas-de-50-sous-3-ugf](missions/324-nemeton-pas-de-50-sous-3-ugf.md) · nemeton · jamais de score inventé (50, 0, rang projet de N5) sous 3 UGF · lancée le 2026-12-21
-- [315-nemetonshiny-livrable-perime](missions/315-nemetonshiny-livrable-perime.md) · nemetonshiny · livrable périmé, bandeau, comparaison avec l'ancien, cartes de la 313 · lancée le 2026-12-21
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [315-nemetonshiny-livrable-perime](missions/315-nemetonshiny-livrable-perime.md) · nemetonshiny · livrable de station périmé, comparaison actif/ancien, cartes de la 313 · terminée le 2026-12-21 : #440 (6eb8c27cf)
 - [319-etude-r3-istress-biljou-marsannay](missions/319-etude-r3-istress-biljou-marsannay.md) · étude · R3 contre Istress sur Marsannay · livrée le 2026-12-21 (#318) : ne pas remplacer ; R3 sature avec ses propres bornes (95-100) · **à trancher par Pascal** (bornes de R3)
 - [314-nemetonshiny-gradients-covariables-effet-gestion](missions/314-nemetonshiny-gradients-covariables-effet-gestion.md) · nemetonshiny · hydric et bioclim en covariables d'ajustement · terminée le 2026-12-21 : #439 ; bilan : plafond floor(n/15) à confirmer, Marsannay (24 UGF) sans effet chiffré
 - [322-etude-effet-gestion-parcelle-seule](missions/322-etude-effet-gestion-parcelle-seule.md) · étude · effet de la gestion sur une seule UGF · livrée le 2026-12-21 (#311) : **B (avant/après) + repère IFN A retenus par Pascal le 2026-12-21**, C différée ; préalables : PRELEV5, deux inventaires, durée « non coupée »
