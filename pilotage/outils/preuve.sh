@@ -20,7 +20,7 @@ groupe_memoire "preuve-$n"
 cd "$DEV/$repo" || exit 1
 if [ -n "$A_BLANC" ]; then
   if depot_a_base "$repo"; then b=", base sommier_test_mpreuve$n"; else b=", sans base (dépôt hors DEPOTS_AVEC_BASE)"; fi
-  echo "À BLANC : preuve de $repo#$pr dans $P (SHA lu par gh pr view)$b, puis préparation (.claude/preuve-preparation, sinon npm ci par package-lock.json), puis ${GROUPE[*]} bash .claude/test-command > $M/preuve.log"; exit 0
+  echo "À BLANC : preuve de $repo#$pr dans $P (SHA lu par gh pr view)$b, puis préparation (.claude/preuve-preparation, sinon npm ci par package-lock.json), puis ${GROUPE[*]} nice -n 15 bash .claude/test-command > $M/preuve.log"; exit 0
 fi
 sha=$(gh pr view "$pr" --json headRefOid -q .headRefOid)
 git worktree remove -f -f "$P" 2>/dev/null; git fetch -q origin; git worktree add -q --detach "$P" "$sha" || exit 1
@@ -45,6 +45,6 @@ if [ "$c" != 0 ]; then
   echo "ÉCHEC DE LA PRÉPARATION ($quoi, code $c) : preuve de $repo#$pr abandonnée, tests non lancés ; voir $M/preparation.log" >&2
   cd "$DEV/$repo" && git worktree remove -f -f "$P"; exit 5
 fi
-s=$(date +%s); "${GROUPE[@]}" bash .claude/test-command > "$M/preuve.log" 2>&1; c=$?
+s=$(date +%s); "${GROUPE[@]}" nice -n 15 bash .claude/test-command > "$M/preuve.log" 2>&1; c=$?
 echo "$n $repo#$pr sha=$sha code=$c duree=$(( $(date +%s)-s ))s"
 cd "$DEV/$repo" && git worktree remove -f -f "$P"
