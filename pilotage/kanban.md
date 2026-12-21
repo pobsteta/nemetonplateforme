@@ -66,7 +66,6 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 - test `test-placette_3d_page.R:68` (Chromote) encore rouge sous la charge d'une preuve entière · nemetonshiny · la 272 l'a durci, la 269 l'a vu rouge à 547 s, vert seul en 13 s · journal l. 2314 (2026-12-15)
 - valeurs terrain du lot 4 non trouvées : prix du scolyté par région, LBC de balivage et de conversion, table numérique FBF · nemeton · journal l. 2267 (2026-12-15)
 - série annuelle des volumes scolytés DSF croisée avec sécheresse et tempêtes (probabilités conditionnelles entre aléas) · nemeton · acquisition de donnée, « plus tard » · journal l. 1945 (2026-12-12)
-- temps de rotation par bloc d'UGF · nemeton · quand la notion de bloc (compensation) sera définie · journal l. 1946 (2026-12-12)
 - statut des ADR de sylvigenese lu sur `origin/main` le 2026-12-18 : **0007 acceptée** (27/11, par délégation) ; **0009 « brouillon »** (grille de 20 m, alors que le moteur à 20 m est livré par la 210 : à régulariser, voir « À décider ») ; **0010 « proposée »** (graines entrantes, voir la 224) ; 0011 acceptée par Pascal le 2026-12-16 · sylvigenese · relevé de l'archiviste, hors journal
 
 ## Validé
@@ -86,6 +85,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
+- [328-nemetonshiny-rotation-par-bloc](missions/328-nemetonshiny-rotation-par-bloc.md) · nemetonshiny · blocs d'UGF à l'écran (type de gestion de l'UG, CarHab majoritaire si non renseigné, dit) · part après la release nemeton 2026.12.25
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
@@ -97,12 +97,12 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [327-nemeton-rotation-par-bloc](missions/327-nemeton-rotation-par-bloc.md) · nemeton · temps de rotation par bloc d'UGF (essence × type ; CarHab si type manquant, dit) · lancée le 2026-12-21 ; partie nemetonshiny ensuite
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [327-nemeton-rotation-par-bloc](missions/327-nemeton-rotation-par-bloc.md) · nemeton · `temps_rotation_blocs()` · terminée le 2026-12-21 : #870 (07be5b5bc), release 2026.12.25 ; bilan : moyenne des temps pondérée par la surface (seule possible sans toucher `temps_rotation_capital()`)
 - [325-nemeton-aleas-enchaines](missions/325-nemeton-aleas-enchaines.md) · nemeton · scénario « aléas enchaînés » (défaut inchangé) · terminée le 2026-12-21 : #869 (61b84872a), fenêtres t+1..t+4 / t+1..t+3 ; ira dans la prochaine release ; reste la partie nemetonshiny (choix du scénario à l'écran)
 - [326-nemetonshiny-affichage-types-carhab](missions/326-nemetonshiny-affichage-types-carhab.md) · nemetonshiny · `types.tif` et CarHab affichés, jamais en calcul · terminée le 2026-12-21 : #442 (97b6d3643) ; bilan : licence et millésime CarHab (choix de l'orchestrateur)
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · A6 et B6 · terminée le 2026-12-21 : #864 (#748 fermée), release 2026.12.24
