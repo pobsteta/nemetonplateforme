@@ -96,12 +96,12 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [329-nemetonshiny-scenario-aleas-enchaines](missions/329-nemetonshiny-scenario-aleas-enchaines.md) · nemetonshiny · choisir le scénario « aléas enchaînés » à l'écran · lancée le 2026-12-21 : #444
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [329-nemetonshiny-scenario-aleas-enchaines](missions/329-nemetonshiny-scenario-aleas-enchaines.md) · nemetonshiny · scénario « aléas enchaînés » à l'écran · terminée le 2026-12-21 : #444 (c80dcbec0) ; bilan : sinistres comptés sur l'horizon fixe (choix de l'orchestrateur)
 - [328-nemetonshiny-rotation-par-bloc](missions/328-nemetonshiny-rotation-par-bloc.md) · nemetonshiny · blocs d'UGF dans la vue Risque · terminée le 2026-12-21 : #443 (999e90f46) ; bilan : physionomie CarHab (`nom_physio`) comme type manquant, six lignes par bloc ; essai sur un projet réel avec UG non renseignées à faire
 - [327-nemeton-rotation-par-bloc](missions/327-nemeton-rotation-par-bloc.md) · nemeton · `temps_rotation_blocs()` · terminée le 2026-12-21 : #870 (07be5b5bc), release 2026.12.25 ; bilan : moyenne des temps pondérée par la surface (seule possible sans toucher `temps_rotation_capital()`)
 - [325-nemeton-aleas-enchaines](missions/325-nemeton-aleas-enchaines.md) · nemeton · scénario « aléas enchaînés » (défaut inchangé) · terminée le 2026-12-21 : #869 (61b84872a), fenêtres t+1..t+4 / t+1..t+3 ; ira dans la prochaine release ; reste la partie nemetonshiny (choix du scénario à l'écran)
