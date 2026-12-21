@@ -92,7 +92,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - aléas enchaînés · nemeton puis nemetonshiny · scénario nommé « aléas enchaînés » (secheresse_sanitaire ×5 [2-10] pendant 3-4 ans après tempête ou sécheresse, épicéa, provisoire, limites affichées), défaut inchangé (Pascal, 2026-12-20 ; étude 320) · après la vague en cours
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
-  - 312 · sylvostation · Marsannay : vérifier la SER (D11/C20), relire le magasin `targets`, exporter gradients et `hydrique.tif` · dépend de : 311
+  - [312-sylvostation-marsannay-livrable](missions/312-sylvostation-marsannay-livrable.md) · sylvostation · Marsannay : vérifier la SER (D11/C20), relire le magasin `targets`, exporter gradients et `hydrique.tif` · dépend de : 311 · fiche écrite
   - 313 · nemetonshiny · import du livrable (copie découpée à 300 m, `synth_` refusés, `types.tif` en affichage, CarHab en affichage), liste blanche, UGF exclues · dépend de : release de 310, 312
   - 314 · nemetonshiny · `hydric` et `bioclim` en covariables de l'effet de la gestion · dépend de : 313
   - 315 · nemetonshiny · péremption, bandeau, comparaison avec l'ancien livrable · dépend de : 313
