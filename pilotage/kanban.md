@@ -93,7 +93,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
   - affichage de `types.tif` et de CarHab dans nemetonshiny · détaché de la 313 (affichage seulement, décisions 5 bis et 309) · après 313
-  - 315 · nemetonshiny · péremption, bandeau, comparaison avec l'ancien livrable · dépend de : 313
   - 317 · nemetonshiny · bouton « Recalculer la station » (callr, nice 15, annulable) · dépend de : 315, 316
   - 318 · orchestrateur · carte : `test_contrat`, lien `Suggests` sylvostation → nemetonshiny · dépend de : 313, 317
   - 319 · étude · R3 : Istress de sylvostation contre BILJOU de nemeton sur Marsannay · dépend de : 312
@@ -104,7 +103,8 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [314-nemetonshiny-gradients-covariables-effet-gestion](missions/314-nemetonshiny-gradients-covariables-effet-gestion.md) · nemetonshiny · hydric et bioclim en covariables de l'effet de la gestion (ajustement seulement, 3 au plus) · lancée le 2026-12-21
+- [315-nemetonshiny-livrable-perime](missions/315-nemetonshiny-livrable-perime.md) · nemetonshiny · livrable périmé, bandeau, comparaison avec l'ancien, cartes de la 313 · lancée le 2026-12-21
+- [314-nemetonshiny-gradients-covariables-effet-gestion](missions/314-nemetonshiny-gradients-covariables-effet-gestion.md) · nemetonshiny · hydric et bioclim en covariables de l'effet de la gestion (ajustement seulement, 3 au plus) · PR #439 rendue, en relecture
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 
