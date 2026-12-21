@@ -98,13 +98,13 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [325-nemeton-aleas-enchaines](missions/325-nemeton-aleas-enchaines.md) · nemeton · scénario « aléas enchaînés » (défaut inchangé) · lancée le 2026-12-21 ; partie nemetonshiny ensuite
-- [326-nemetonshiny-affichage-types-carhab](missions/326-nemetonshiny-affichage-types-carhab.md) · nemetonshiny · `types.tif` et CarHab affichés, jamais en calcul · lancée le 2026-12-21
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [325-nemeton-aleas-enchaines](missions/325-nemeton-aleas-enchaines.md) · nemeton · scénario « aléas enchaînés » (défaut inchangé) · terminée le 2026-12-21 : #869 (61b84872a), fenêtres t+1..t+4 / t+1..t+3 ; ira dans la prochaine release ; reste la partie nemetonshiny (choix du scénario à l'écran)
+- [326-nemetonshiny-affichage-types-carhab](missions/326-nemetonshiny-affichage-types-carhab.md) · nemetonshiny · `types.tif` et CarHab affichés, jamais en calcul · terminée le 2026-12-21 : #442 (97b6d3643) ; bilan : licence et millésime CarHab (choix de l'orchestrateur)
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · A6 et B6 · terminée le 2026-12-21 : #864 (#748 fermée), release 2026.12.24
 - 318 · orchestrateur · carte : `test_contrat` des liens de sylvostation, lien `Suggests` sylvostation → nemetonshiny · terminée le 2026-12-21
 - [317-nemetonshiny-bouton-recalculer-station](missions/317-nemetonshiny-bouton-recalculer-station.md) · nemetonshiny · bouton « Recalculer la station » · terminée le 2026-12-21 : #441 ; essai réel sur Marsannay à faire ; bilan : configuration par projet
