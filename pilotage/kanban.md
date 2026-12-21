@@ -86,7 +86,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
-- [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · reprise de #748 (brouillon, 377 commits de retard, conflit PLAN.md) puis fusion au vert (décision de Pascal du 2026-12-02) · après la vague en cours · **reprise lancée le 2026-12-21** (nouvelle PR depuis mission/144bis, remplacera #748)
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - temps de rotation par bloc d'UGF · nemeton puis nemetonshiny · bloc = même essence principale × même type de peuplement ; type manquant → classe CarHab, dit à l'écran (Pascal, 2026-12-20) · après les 310 à 319
@@ -115,6 +114,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · terminée le 2026-12-21 : #864 (ba57080b1), remplace #748 ; cartes : plage de normalisation de A6 lue dans le jeu par défaut, contrôle d'entrée permissif (l. 218), CLAUDE.md du cœur à 47/16, comptes d'indicateurs de nemetonshiny et nemetonmcp à vérifier, échantillon terrain à nommer
 - release nemeton 2026.12.23 · nemeton · #862, tag v2026.12.23, retour .9000 #863, installée le 2026-12-21 à 01 h 39
 - [321-nemetonshiny-jargon-ecran](missions/321-nemetonshiny-jargon-ecran.md) · nemetonshiny · jargon de l'écran Valeur & risque · terminée le 2026-12-21 : #437 (9a3734b65), 1,21 $
 - [310-nemeton-schema-station-gradients](missions/310-nemeton-schema-station-gradients.md) · nemeton · schéma station-gradients-v1, validation, moyenne par UGF · terminée le 2026-12-21 : #861 (10bee24eb), 2,08 $
