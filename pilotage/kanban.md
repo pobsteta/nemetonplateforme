@@ -105,13 +105,13 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [314-nemetonshiny-gradients-covariables-effet-gestion](missions/314-nemetonshiny-gradients-covariables-effet-gestion.md) · nemetonshiny · hydric et bioclim en covariables de l'effet de la gestion (ajustement seulement, 3 au plus) · lancée le 2026-12-21
-- [316-sylvostation-point-entree-lancement](missions/316-sylvostation-point-entree-lancement.md) · sylvostation · point d'entrée de lancement (sortie, SER, progression, annulation) · lancée le 2026-12-21
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [316-sylvostation-point-entree-lancement](missions/316-sylvostation-point-entree-lancement.md) · sylvostation · point d'entrée de lancement, progression, reprise prouvée · terminée le 2026-12-21 : #13 (b941f46f)
 - [313-nemetonshiny-import-livrable-station](missions/313-nemetonshiny-import-livrable-station.md) · nemetonshiny · import d'un livrable de station · terminée le 2026-12-21 : #438 (bf8a35dfc) ; cartes : écriture avant déplacement de l'ancien, producteur figé à la relecture, « trophic non covariable » à l'écran, bloc sans projet, date à fractions ; bilan : part extrapolée par UGF, essai sur le projet réel
 - [312-sylvostation-marsannay-livrable](missions/312-sylvostation-marsannay-livrable.md) · sylvostation · premier livrable de Marsannay (C20, contrat validé) · terminée le 2026-12-21 : #12 (847d59e5) ; livrable dans ~/dev/sylvostation/data/sorties/C20/
 - [311-sylvostation-contrat-station-gradients](missions/311-sylvostation-contrat-station-gradients.md) · sylvostation · contrat `station-gradients.json` et balises GDAL · terminée le 2026-12-21 : #11 (95d7c846), 1,58 $
