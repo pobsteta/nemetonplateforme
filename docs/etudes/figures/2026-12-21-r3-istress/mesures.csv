@@ -1,0 +1,11 @@
+"paire","rho"
+"is_topo vs N1 istress",-0.19600758233297
+"is_topo vs N1 score R3-BILJOU",-0.19600758233297
+"is_plat vs N1 istress",-0.392015164665939
+"is_topo vs N2 istress",0.631304347826087
+"is_plat vs N2 istress",0.925217391304348
+"is_topo vs is_plat",0.674782608695652
+"is_topo vs ru_maille",-0.622608695652174
+"is_topo vs k_sv",0.681739130434783
+"N1 istress vs ru_maille",0.479129645702814
+"nj_topo vs N1 njstress",0.479129645702814
