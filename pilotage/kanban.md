@@ -102,7 +102,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [319-etude-r3-istress-biljou-marsannay](missions/319-etude-r3-istress-biljou-marsannay.md) · étude · R3 : Istress de sylvostation contre BILJOU de nemeton sur Marsannay · lancée le 2026-12-21
 - [315-nemetonshiny-livrable-perime](missions/315-nemetonshiny-livrable-perime.md) · nemetonshiny · livrable périmé, bandeau, comparaison avec l'ancien, cartes de la 313 · lancée le 2026-12-21
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
 - [144bis-nemeton-microclimat-indicateurs-a6-b6](missions/144bis-nemeton-microclimat-indicateurs-a6-b6.md) · nemeton · indicateurs A6 et B6 (microclimat) · PR nemeton #748 en brouillon depuis le 2026-12-02 (titrée « mission 144 ») · fiche versée le 2026-12-10 depuis une branche cloud · **état non relu au journal depuis le 2026-12-02** (dernière ligne : correction 17c2ca3 ; fusion demandée par Pascal « quand la CI est verte », aucune ligne de fusion)
@@ -110,6 +109,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 ## Terminé
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
+- [319-etude-r3-istress-biljou-marsannay](missions/319-etude-r3-istress-biljou-marsannay.md) · étude · R3 contre Istress sur Marsannay · livrée le 2026-12-21 (#318) : ne pas remplacer ; R3 sature avec ses propres bornes (95-100) · **à trancher par Pascal** (bornes de R3)
 - [314-nemetonshiny-gradients-covariables-effet-gestion](missions/314-nemetonshiny-gradients-covariables-effet-gestion.md) · nemetonshiny · hydric et bioclim en covariables d'ajustement · terminée le 2026-12-21 : #439 ; bilan : plafond floor(n/15) à confirmer, Marsannay (24 UGF) sans effet chiffré
 - [322-etude-effet-gestion-parcelle-seule](missions/322-etude-effet-gestion-parcelle-seule.md) · étude · effet de la gestion sur une seule UGF · livrée le 2026-12-21 (#311) : **B (avant/après) + repère IFN A retenus par Pascal le 2026-12-21**, C différée ; préalables : PRELEV5, deux inventaires, durée « non coupée »
 - [323-etude-indicateurs-une-seule-ugf](missions/323-etude-indicateurs-une-seule-ugf.md) · étude · indicateurs avec une seule UGF · livrée le 2026-12-21 (#312) : scores déjà absolus dans le cœur et l'app ; 50 seulement via `normalize_indicators()` ; bornes provisoires à sourcer · **à trancher par Pascal**
