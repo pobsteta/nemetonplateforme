@@ -144,6 +144,14 @@ projets:
     briefs: ~/dev/briefs/vers-typopeuplement
     fusion: merge   # relevé 2026-12-06 : #1, #2, #8 par commit de fusion (2 parents)
 
+  opencanopy:
+    chemin: ~/dev/opencanopy
+    depot: pobsteta/opencanopy   # vérifié par git remote le 2026-12-22 ; ajouté par Pascal le 2026-12-22
+    chaine: r+python   # paquet R ; inférence Python (conda open_canopy) par reticulate
+    methode: a_installer   # mission 334 (pilotage minimal, test-command, plugin) ; brief à écrire avec Pascal
+    briefs: ~/dev/briefs/vers-opencanopy
+    fusion: merge   # relevé 2026-12-22 : branches release/* et test/* fusionnées par commit de fusion
+
 liens:
   - aval: typopeuplement
     amont: nemeton
