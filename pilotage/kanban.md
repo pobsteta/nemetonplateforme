@@ -44,10 +44,10 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 - le validateur Python et la compilation Rust ne sont pas des processus R : la garde de température ne les voit pas · pilotage/outils · journal l. 2400 (2026-12-16)
 
 **Les données de Couchey et de C20**
-- trees par dalles · sylvigenese · `trees` lit le MNH entier (116 M de cellules à 20 m) : mémoire insuffisante sur Couchey entière, `systemd-oomd` a tué la mission 279 et une part du bureau de Pascal le 2026-12-17 à 20 h 26 (heure de Paris) · journal l. 2419, 2420
+- (fiche 332, lancée le 2026-12-22) trees par dalles · sylvigenese · `trees` lit le MNH entier (116 M de cellules à 20 m) : mémoire insuffisante sur Couchey entière, `systemd-oomd` a tué la mission 279 et une part du bureau de Pascal le 2026-12-17 à 20 h 26 (heure de Paris) · journal l. 2419, 2420
 - écart au bord sud entre `trees` et `simulate` · sylvigenese · `simulate/src/grille.rs:145-148` exclut la borne que `R/prepare_trees.R:461-462` inclut : 8 arbres retirés au bord sud de l'extrait · journal l. 2424, 2425 (le journal cite `prepare_trees.R:461` seul)
 - script versionné de l'extrait de Couchey · sylvigenese · l'extrait n'existe que dans le worktree `~/dev/sylvigenese/.claude/worktrees/mission-279/data/couchey_20m_extrait` (verrouillé avec la raison « à garder jusqu'à son script versionné » ; copie de 485 Mo dans `~/.cache/nemetonplateforme/m279/extrait-couchey/`, avec un LISEZMOI, le 2026-12-18) ; la PR #55 ne livre que le pas à pas dans le journal du projet : « extrait non rejouable » · journal l. 2425, 2428
-- passe 2 de C20 : C20 entière par dalles · sylvigenese (mission 228) · non lancée, Pascal règle la chauffe d'abord · journal l. 2404, 2405
+- passe 2 de C20 : C20 entière par dalles · sylvigenese (mission 228) · lancée le 2026-12-22 (mission 331) · journal l. 2404, 2405
 - sylvostation et typopeuplement sur C20 entière (plans d'abord) · sylvostation, typopeuplement · deux missions à ouvrir une fois grille et emprise fixées (passe 0 faite) ; Pascal : « Oui » le 2026-12-12 · journal l. 1935
 - source des types de végétation de C20 (cohortes réelles, voie B) · sylvigenese · reportée à la mission des cohortes réelles ; la voie A provisoire sert à la première mesure seulement · journal l. 1933, 1932
 
@@ -96,7 +96,10 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 (C20 entière par dalles) non lancée**, en attente de Pascal après la chauffe · restent les deux missions sylvostation et typopeuplement sur C20 entière
+- [330-nemeton-ecart-croissance-libre](missions/330-nemeton-ecart-croissance-libre.md) · nemeton · étude 322 option B : comparer la parcelle à la même parcelle en croissance libre (production biologique IFN de la SER), sans `PRELEV5` · lancée le 2026-12-22 vers 8 h 45 (heure de Paris)
+- [331-sylvigenese-c20-passe2](missions/331-sylvigenese-c20-passe2.md) · sylvigenese · passe 2 de C20 : `prepare` par dalles sur la SER entière, calcul détaché sur un cœur (~42 h estimées) · lancée le 2026-12-22 à 8 h 42 (heure de Paris)
+- [332-sylvigenese-trees-par-dalles](missions/332-sylvigenese-trees-par-dalles.md) · sylvigenese · `trees` par dalles, mémoire bornée · lancée le 2026-12-22 à 8 h 43 (heure de Paris)
+- [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
