@@ -155,7 +155,7 @@ confiée depuis ce dépôt dans un autre.
 ## Ce qui reste à dire par Pascal
 
 - La liste des projets est-elle complète ? Dépôts au nom voisin non relevés ici :
-  `opencanopy`, `maestronemeton`, `treesatnemeton`, `flairhubnemeton`,
+  ~~`opencanopy`~~ (ajouté par Pascal le 2026-12-22), `maestronemeton`, `treesatnemeton`, `flairhubnemeton`,
   `alphaearthnemeton`, `forptnemeton`, `tarif-nemeton` (hors périmètre, retenu par Pascal
   le 2026-11-16).
 - ~~Le lien d'`aigora` avec la plateforme~~ : tranché par Pascal le 2026-11-16, il passe
