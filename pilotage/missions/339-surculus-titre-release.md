@@ -11,8 +11,9 @@
 ## Règles
 
 1. Ne renomme aucune release déjà publiée (le dire dans la PR) ; ne change ni le format des tags ni la version.
-2. Badge exactement : `![Méthode](https://img.shields.io/badge/m%C3%A9thode-Imp%C3%A9ratrice-8d6e63)` ; si le README est généré, modifier la source.
-3. Test : un contrôle du workflow (lecture du YAML) qui échoue si `name:` contient « Surculus » ; contre-épreuve.
+2. Badge exactement, cliquable vers le site de la méthode (demande de Pascal du 2026-12-23) : `[![Méthode](https://img.shields.io/badge/m%C3%A9thode-Imp%C3%A9ratrice-8d6e63)](https://pobsteta.github.io/methode-imperatrice/)` ; le badge de version de la méthode déjà présent (l. 11, vers les releases) reste ; si le README est généré, modifier la source.
+3. Dans `docs/adr/0007-couches-ajoutees-au-contrat-sommier.md`, titre de l'amendement du 2026-12-23 : remplacer « à valider par Pascal avec la PR #187 » par « accepté par Pascal le 2026-12-23 (PR #187) », sans rien changer d'autre.
+4. Test : un contrôle du workflow (lecture du YAML) qui échoue si `name:` contient « Surculus » ; contre-épreuve.
 
 ## Machine
 
