@@ -85,6 +85,10 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
+- [336-nemetonshiny-marculus-format-10](missions/336-nemetonshiny-marculus-format-10.md) · nemetonshiny · CSV Marculus format 10, tarif NEMETON, vide ≠ 0 · après 335
+- [337-sylvostation-placettes-types](missions/337-sylvostation-placettes-types.md) · sylvostation · `placettes_types.csv` par la chaîne (brief de sylvigenese du 2026-11-30)
+- [338-surculus-comptages-concurrence](missions/338-surculus-comptages-concurrence.md) · surculus · contact par plant, `nb_plants_vivants` et `nb_plants_concurrences`
+- [339-surculus-titre-release](missions/339-surculus-titre-release.md) · surculus · titre des releases sans le nom, badge · après 338
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
@@ -95,6 +99,8 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 ## En cours
+- [335-nemetonshiny-eobs-fenetre-bornee](missions/335-nemetonshiny-eobs-fenetre-bornee.md) · nemetonshiny · reprise de la PR #323 (E-OBS borné sur la donnée), échéance 2027-01-01 · lancée le 2026-12-23 vers 10 h 50
+- [340-badge-methode](missions/340-badge-methode.md) · 340a nemeton, 340b groma, 340c foretaccess, 340d nemetonmcp · badge « méthode : Impératrice » · lancées le 2026-12-23 vers 10 h 50 ; restent nemetonshiny, ramulus, sommieR, terrain
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [330-nemeton-ecart-croissance-libre](missions/330-nemeton-ecart-croissance-libre.md) · nemeton · étude 322 option B : comparer la parcelle à la même parcelle en croissance libre (production biologique IFN de la SER), sans `PRELEV5` · fusionnée le 2026-12-22 à 10 h 06 (nemeton #873, 9bc19e8, 1,11 $) · release nemeton 2026.12.26
 - [331-sylvigenese-c20-passe2](missions/331-sylvigenese-c20-passe2.md) · sylvigenese · passe 2 de C20 : `prepare` par dalles sur la SER entière, calcul détaché sur un cœur · #57 fusionnée le 2026-12-22 à 12 h 50 (e0b0dc03, 2,40 $) ; BD Forêt V2 de C20 téléchargée (autorisée par Pascal) ; h0 en cours, fin estimée du 25 au 27/12 selon l'IGN ; reste `assembler`
