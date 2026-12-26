@@ -83,6 +83,14 @@ _Tranchées au bilan du 2026-12-18 et sorties de cette section (journal du même
 
 _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : preuve de m4 sans garde ; ordre de C20 (trees par dalles, passe 2, sylvostation et typopeuplement) ; budget de 15 $ pour le code de la 224 ; ADR 0010 et ADR 0009 de sylvigenese acceptées (statuts à passer par PR) ; desserte, lot 4, lots 2 et 3, budgets validés ; 125 rangée en attente de Pascal. Aucune question ouverte._
 
+- (2026-12-26) C20 : tampon de dispersion · sylvigenese · `config.yml` de C20 porte `kernel_truncation_cells: 4` (80 m à 20 m, « valeur du banc, à confirmer ») mais `prepare` par dalles ne le lit pas (`R/prepare_tiles.R:179`, message en dur) : garder 80 m et faire lire la valeur, puis refaire l'assemblage (~4 h) ? Question posée le 2026-12-26
+- (2026-12-26) C20 : h0 provisoire (P95 du MNH) · typopeuplement ne calcule pas encore h_dom (il lit `H0_lidar.tif` de l'ONF, `R/donnees_lidar.R`) ; le calcul depuis le LiDAR HD (ADR 0015 de typopeuplement) est au kanban du projet depuis le cycle 0
+- (2026-12-26) opencanopy : brief à écrire avec Pascal (`/imperatrice:brief`), puis l'étude de la scène FORDEAD mixte
+- (2026-12-26) methode-imperatrice #27 (1.2.0, trois règles hors livre) : attend la validation de Pascal ; à remettre sur main (1.2.2 depuis #29 et #31)
+- (2026-12-26) surculus #180, #182, #184 : attendent les actions de Pascal dans GitHub (environnement `release`, quatre secrets)
+- (2026-12-26) ramulus 027 (modèle d'IA embarquable) : « Ma réponse d'abord » de Pascal à remplir avant le lancement ; calcul lourd
+- (2026-12-26) groma #136 (dépendances, CI verte) et #129 (release 2026.12.1) : fusion refusée à l'orchestrateur par l'outil pour #136 ; à fusionner par Pascal ou sur son accord
+
 
 ## Planifié
 - [336-nemetonshiny-marculus-format-10](missions/336-nemetonshiny-marculus-format-10.md) · nemetonshiny · CSV Marculus format 10, tarif NEMETON, vide ≠ 0 · après 335
@@ -103,14 +111,18 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - [340-badge-methode](missions/340-badge-methode.md) · 340a nemeton, 340b groma, 340c foretaccess, 340d nemetonmcp · badge « méthode : Impératrice » · lancées le 2026-12-23 vers 10 h 50 ; restent nemetonshiny, ramulus, sommieR, terrain
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [330-nemeton-ecart-croissance-libre](missions/330-nemeton-ecart-croissance-libre.md) · nemeton · étude 322 option B : comparer la parcelle à la même parcelle en croissance libre (production biologique IFN de la SER), sans `PRELEV5` · fusionnée le 2026-12-22 à 10 h 06 (nemeton #873, 9bc19e8, 1,11 $) · release nemeton 2026.12.26
-- [331-sylvigenese-c20-passe2](missions/331-sylvigenese-c20-passe2.md) · sylvigenese · passe 2 de C20 : `prepare` par dalles sur la SER entière, calcul détaché sur un cœur · #57 fusionnée le 2026-12-22 à 12 h 50 (e0b0dc03, 2,40 $) ; BD Forêt V2 de C20 téléchargée (autorisée par Pascal) ; h0 en cours, fin estimée du 25 au 27/12 selon l'IGN ; reste `assembler`
 - [333-nemetonshiny-repere-croissance-libre](missions/333-nemetonshiny-repere-croissance-libre.md) · nemetonshiny · encart « Votre parcelle et la croissance libre » dans « Valeur & risque » · fusionnée le 2026-12-22 à 15 h 17 (nemetonshiny #445, 0f982c93), installée
 - [334-opencanopy-methode-et-mosaique](missions/334-opencanopy-methode-et-mosaique.md) · opencanopy · méthode minimale + mosaïque des ortho IGN dans le type des tuiles (échec à 4 Go sur la forêt communale de Marsannay), reprise des tuiles déjà téléchargées · fusionnée le 2026-12-22 vers 16 h 20 (opencanopy #7, 7295a44, v1.0.4), clone mis à jour et paquet installé ; brief d'opencanopy à écrire avec Pascal
-- [332-sylvigenese-trees-par-dalles](missions/332-sylvigenese-trees-par-dalles.md) · sylvigenese · `trees` par dalles, mémoire bornée · fusionnée le 2026-12-22 vers 15 h 10 (sylvigenese #58, 9b4805ee ; ADR 0012 proposée)
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [351-groma-reprendre-045-arbres-sur-images](missions/351-groma-reprendre-045-arbres-sur-images.md) · groma · #133 reprise sur main · terminée le 2026-12-26 : #142 (squash e189add, preuve code 0 en 226 s, CI 8/8), #133 fermée, 043 close · 0,37 $
+- [352-sylvigenese-adr0012-et-reprises-109b-110b](missions/352-sylvigenese-adr0012-et-reprises-109b-110b.md) · sylvigenese · ADR 0012 acceptée, 109b et 110b closes (faites sur les données) · terminée le 2026-12-26 : #61 (c496dc1, preuve code 0 en 5 151 s, CI 14/14) · 0,33 $
+- [353-sommier-reprendre-63-et-64](missions/353-sommier-reprendre-63-et-64.md) · sommieR · brief A50 et index d'Etalab en panne · terminée le 2026-12-26 : #112 (squash 7191df0, preuve code 0 en 890 s, CI verte), #63 et #64 fermées · 0,35 $
+- [354-methode-hook-orphelins-et-liste-de-controle](missions/354-methode-hook-orphelins-et-liste-de-controle.md) · methode-imperatrice · groupe de processus tué au délai, liste de contrôle pour tous · terminée le 2026-12-26 : #31 (761b975, 7 suites rejouées par l'orchestrateur, CI verte), briefs rangés · 0,67 $
+- [331-sylvigenese-c20-passe2](missions/331-sylvigenese-c20-passe2.md) · sylvigenese · passe 2 de C20 : `prepare` par dalles sur la SER entière, calcul détaché sur un cœur · #57 fusionnée le 2026-12-22 à 12 h 50 (e0b0dc03, 2,40 $) ; BD Forêt V2 de C20 téléchargée (autorisée par Pascal) ; h0 fini le 2026-12-25 à 10 h 24, assemblage fini le même jour à 15 h 16 (heure de Paris), 5 sorties conformes ; terminée
+- [332-sylvigenese-trees-par-dalles](missions/332-sylvigenese-trees-par-dalles.md) · sylvigenese · `trees` par dalles, mémoire bornée · fusionnée le 2026-12-22 vers 15 h 10 (sylvigenese #58, 9b4805ee ; ADR 0012 proposée)
 _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`._
 - [329-nemetonshiny-scenario-aleas-enchaines](missions/329-nemetonshiny-scenario-aleas-enchaines.md) · nemetonshiny · scénario « aléas enchaînés » à l'écran · terminée le 2026-12-21 : #444 (c80dcbec0) ; bilan : sinistres comptés sur l'horizon fixe (choix de l'orchestrateur)
 - [328-nemetonshiny-rotation-par-bloc](missions/328-nemetonshiny-rotation-par-bloc.md) · nemetonshiny · blocs d'UGF dans la vue Risque · terminée le 2026-12-21 : #443 (999e90f46) ; bilan : physionomie CarHab (`nom_physio`) comme type manquant, six lignes par bloc ; essai sur un projet réel avec UG non renseignées à faire
