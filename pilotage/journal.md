@@ -2747,3 +2747,7 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 355 fusionnée le 2026-12-26 à 23 h 57 (heure de Paris) : sylvigenese #62 (cf271d0) ; preuve de l'orchestrateur code 0 sur 33123bc (5 183 s), CI verte 14 sur 14 ; 1,45 $. Tampon dans trois fichiers à part (`buffer_mask`, `buffer_forest_mask`, `buffer_h0`) sur une grille élargie ; contour lu dans `inputs/zone_contour.gpkg` (nouvelle entrée facultative) ; sorties de la zone inchangées. Relecture du diff par l'orchestrateur lui-même, sans agent `relecteur`.
 - Reste pour C20 : `simulate` ne lit pas le tampon (il ne connaît que `grid.tif` et `forest_mask.tif`) et il lui faudra des cohortes pour ces cellules ; BD Forêt au-delà du contour (15 départements, 332 Mo au premier passage, voisins éventuels non vérifiés) et dalles LiDAR à télécharger. L'assemblage n'a donc pas été refait. Avenant à l'ADR 0011 « proposé ».
 - Incident : verrou `.git/index.lock` vide de 19 h 23 dans ce dépôt, antérieur au redémarrage de la machine (19 h 27) ; mis de côté, sans perte.
+
+## 2026-12-27 — tampon de C20 reporté
+
+- Pascal : « Oui » : le branchement du tampon dans `simulate` et les téléchargements au-delà du contour de C20 sont reportés à la mission des cohortes réelles de C20. Avenant à l'ADR 0011 de sylvigenese laissé « proposé » jusque-là. Carte déplacée au kanban.

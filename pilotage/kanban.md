@@ -50,6 +50,7 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 - passe 2 de C20 : C20 entière par dalles · sylvigenese (mission 228) · lancée le 2026-12-22 (mission 331) · journal l. 2404, 2405
 - sylvostation et typopeuplement sur C20 entière (plans d'abord) · sylvostation, typopeuplement · deux missions à ouvrir une fois grille et emprise fixées (passe 0 faite) ; Pascal : « Oui » le 2026-12-12 · journal l. 1935
 - source des types de végétation de C20 (cohortes réelles, voie B) · sylvigenese · reportée à la mission des cohortes réelles ; la voie A provisoire sert à la première mesure seulement · journal l. 1933, 1932
+- tampon de C20 dans `simulate` · sylvigenese · avec la mission des cohortes réelles de C20 (Pascal, 2026-12-27) : lecture des trois fichiers `buffer_*` de la 355, cohortes du tampon, BD Forêt et dalles LiDAR au-delà du contour, puis assemblage ; avenant à l'ADR 0011 « proposé » jusque-là
 
 **Le rendu de la vue massif (mission 3 de l'étude : feuillage et lointain, après les données)**
 - mission 3 de l'étude : feuillage (atlas transparent) et lointain façon démo Godot Forest · sylvigenese · effort estimé « élevé » ; « Hors mission » de la 279 · journal l. 2410, 2417 ; rapport d'étude `~/.cache/nemetonplateforme/etude-demo/rapport.md`
@@ -83,7 +84,6 @@ _Tranchées au bilan du 2026-12-18 et sorties de cette section (journal du même
 
 _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : preuve de m4 sans garde ; ordre de C20 (trees par dalles, passe 2, sylvostation et typopeuplement) ; budget de 15 $ pour le code de la 224 ; ADR 0010 et ADR 0009 de sylvigenese acceptées (statuts à passer par PR) ; desserte, lot 4, lots 2 et 3, budgets validés ; 125 rangée en attente de Pascal. Aucune question ouverte._
 
-- (2026-12-26) C20 : suite du tampon de dispersion · sylvigenese · `prepare` par dalles sait l'ajouter (355, #62), mais `simulate` ne le lit pas : y brancher le tampon maintenant, ou avec les cohortes réelles de C20 ? D'ici là, ni téléchargement ni nouvel assemblage. Avenant à l'ADR 0011 « proposé », à accepter
 - (2026-12-26) C20 : h0 provisoire (P95 du MNH) · typopeuplement ne calcule pas encore h_dom (il lit `H0_lidar.tif` de l'ONF, `R/donnees_lidar.R`) ; le calcul depuis le LiDAR HD (ADR 0015 de typopeuplement) est au kanban du projet depuis le cycle 0
 - (2026-12-26) opencanopy : brief à écrire avec Pascal (`/imperatrice:brief`), puis l'étude de la scène FORDEAD mixte
 - (2026-12-26) methode-imperatrice #27 (1.2.0, trois règles hors livre) : attend la validation de Pascal ; à remettre sur main (1.2.2 depuis #29 et #31)
