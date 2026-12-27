@@ -2751,3 +2751,7 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 ## 2026-12-27 — tampon de C20 reporté
 
 - Pascal : « Oui » : le branchement du tampon dans `simulate` et les téléchargements au-delà du contour de C20 sont reportés à la mission des cohortes réelles de C20. Avenant à l'ADR 0011 de sylvigenese laissé « proposé » jusque-là. Carte déplacée au kanban.
+- Correction : la PR groma #136 n'avait pas sa CI verte, contrairement à ce que l'orchestrateur a écrit le 2026-12-26 : `android-app` échoue depuis le 2026-12-01 (Compose 1.13.0 exige l'API 37.1, `compileSdk = 37`).
+- Pascal, « Oui » : publier groma 2026.12.1 sans la #136 (#129 fusionnée), puis mission 356 pour porter la #136 avec le SDK de compilation 37.2.
+- groma 2026.12.1 publiée (tag v2026.12.1, 0 h 48, heure de Paris ; #129, 89a735b) : APK et paquets Python en ligne, image `docker` faite, `docker-gpu` encore en construction à 1 h 05. Sans les dépendances de la #136.
+- 356 fusionnée le 2026-12-27 à 1 h 05 (heure de Paris) : groma #143 (squash 32d6b09), #136 fermée ; preuve de l'orchestrateur code 0 sur 374e358 (222 s), CI 8 sur 8, 0,50 $ ; diff relu par l'orchestrateur, sans agent `relecteur`. Reste à Pascal : essai de détection ArUco sur le S23.
