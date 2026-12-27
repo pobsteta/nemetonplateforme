@@ -117,6 +117,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 
 ## Terminé
+- [359-sylvigenese-plugin-et-tests-rapides](missions/359-sylvigenese-plugin-et-tests-rapides.md) · sylvigenese · plugin `imperatrice` activé, tests rapides pour le hook · terminée le 2026-12-27 : #63 (1854b2b, 18 h 37, heure de Paris), preuve code 0 en 5 406 s, CI 14/14, 0,66 $
 - [351-groma-reprendre-045-arbres-sur-images](missions/351-groma-reprendre-045-arbres-sur-images.md) · groma · #133 reprise sur main · terminée le 2026-12-26 : #142 (squash e189add, preuve code 0 en 226 s, CI 8/8), #133 fermée, 043 close · 0,37 $
 - [352-sylvigenese-adr0012-et-reprises-109b-110b](missions/352-sylvigenese-adr0012-et-reprises-109b-110b.md) · sylvigenese · ADR 0012 acceptée, 109b et 110b closes (faites sur les données) · terminée le 2026-12-26 : #61 (c496dc1, preuve code 0 en 5 151 s, CI 14/14) · 0,33 $
 - [353-sommier-reprendre-63-et-64](missions/353-sommier-reprendre-63-et-64.md) · sommieR · brief A50 et index d'Etalab en panne · terminée le 2026-12-26 : #112 (squash 7191df0, preuve code 0 en 890 s, CI verte), #63 et #64 fermées · 0,35 $
