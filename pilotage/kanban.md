@@ -86,7 +86,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 - (2026-12-26) C20 : h0 provisoire (P95 du MNH) · typopeuplement ne calcule pas encore h_dom (il lit `H0_lidar.tif` de l'ONF, `R/donnees_lidar.R`) ; le calcul depuis le LiDAR HD (ADR 0015 de typopeuplement) est au kanban du projet depuis le cycle 0
 - (2026-12-26) opencanopy : brief à écrire avec Pascal (`/imperatrice:brief`), puis l'étude de la scène FORDEAD mixte
-- (2026-12-26) methode-imperatrice #27 (1.2.0, trois règles hors livre) : attend la validation de Pascal ; à remettre sur main (1.2.2 depuis #29 et #31)
 - (2026-12-26) surculus #180, #182, #184 : attendent les actions de Pascal dans GitHub (environnement `release`, quatre secrets)
 - (2026-12-26) ramulus 027 (modèle d'IA embarquable) : « Ma réponse d'abord » de Pascal à remplir avant le lancement ; calcul lourd
 - (2026-12-27) groma, essai de Pascal sur le S23 · OpenCV 5.1.0 (356, #143) : une capture avec les cibles ArUco C0 à C3, toutes détectées, bon numéro, bonne place ; aucun test n'exécute OpenCV
@@ -121,6 +120,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 - [352-sylvigenese-adr0012-et-reprises-109b-110b](missions/352-sylvigenese-adr0012-et-reprises-109b-110b.md) · sylvigenese · ADR 0012 acceptée, 109b et 110b closes (faites sur les données) · terminée le 2026-12-26 : #61 (c496dc1, preuve code 0 en 5 151 s, CI 14/14) · 0,33 $
 - [353-sommier-reprendre-63-et-64](missions/353-sommier-reprendre-63-et-64.md) · sommieR · brief A50 et index d'Etalab en panne · terminée le 2026-12-26 : #112 (squash 7191df0, preuve code 0 en 890 s, CI verte), #63 et #64 fermées · 0,35 $
 - [354-methode-hook-orphelins-et-liste-de-controle](missions/354-methode-hook-orphelins-et-liste-de-controle.md) · methode-imperatrice · groupe de processus tué au délai, liste de contrôle pour tous · terminée le 2026-12-26 : #31 (761b975, 7 suites rejouées par l'orchestrateur, CI verte), briefs rangés · 0,67 $
+- [357-methode-imperatrice-homme-d-abord](missions/357-methode-imperatrice-homme-d-abord.md) · methode-imperatrice · trois règles hors livre de la #27, hook `plafond_humain` · terminée le 2026-12-27 : #32 (d31bc33, 4 h 14, heure de Paris), version 1.4.0 publiée, 0,67 $
 - [356-groma-dependances-sdk-37-2](missions/356-groma-dependances-sdk-37-2.md) · groma · dépendances de la #136 et SDK de compilation 37.2 · terminée le 2026-12-27 : #143 (32d6b09, 1 h 05, heure de Paris), #136 fermée, 0,50 $
 - [355-sylvigenese-tampon-c20](missions/355-sylvigenese-tampon-c20.md) · sylvigenese · `prepare` par dalles lit et ajoute la zone tampon (80 m) dans trois fichiers à part · terminée le 2026-12-26 : #62 (cf271d0, 23 h 57, heure de Paris), 1,45 $
 - [331-sylvigenese-c20-passe2](missions/331-sylvigenese-c20-passe2.md) · sylvigenese · passe 2 de C20 : `prepare` par dalles sur la SER entière, calcul détaché sur un cœur · #57 fusionnée le 2026-12-22 à 12 h 50 (e0b0dc03, 2,40 $) ; BD Forêt V2 de C20 téléchargée (autorisée par Pascal) ; h0 fini le 2026-12-25 à 10 h 24, assemblage fini le même jour à 15 h 16 (heure de Paris), 5 sorties conformes ; terminée
