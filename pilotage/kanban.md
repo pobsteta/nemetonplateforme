@@ -40,7 +40,6 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 
 **La chauffe (en premier)**
 - correction du hook `tests_obligatoires` du plugin `imperatrice` 1.2.0 · plugin · `hooks/tests_obligatoires.py` lance toute la suite de `.claude/test-command` en nice 0 sur tous les cœurs (R à 341 %), hors de la garde de température (qui ne vise que nice 15) ; probable source d'une partie des chauffes depuis le 2026-12-13 · journal l. 2427 (2026-12-18, 2 h 01) ; mémoire « Hook de tests sans nice » · dépôt du plugin : hors de ce dépôt
-- hook `tests_obligatoires` : fenêtre où un signal laisse une suite orpheline · methode-imperatrice · gestionnaires de signaux posés après le lancement de la suite (`lancer_tests`) ; test « hook interrompu » instable, vu le 2026-12-27 par la 358
 - preuve locale de sylvigenese : la garde suspend le navigateur de m4 (61 393 instances, 0,19 image/s) et la capture de 2037 dépasse son délai ; m4 rouge deux fois sur #55 sans défaut de code · sylvigenese · comment prouver m4 sans dépasser 90 °C (garde, délai, nombre de cœurs) · journal l. 2426, 2429, 2431
 - le validateur Python et la compilation Rust ne sont pas des processus R : la garde de température ne les voit pas · pilotage/outils · journal l. 2400 (2026-12-16)
 
@@ -117,6 +116,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 
 ## Terminé
+- [360-methode-imperatrice-hook-signal-suite-orpheline](missions/360-methode-imperatrice-hook-signal-suite-orpheline.md) · methode-imperatrice · un signal reçu au lancement de la suite ne la laisse plus orpheline · terminée le 2026-12-28 : #34 (130aed4, 1 h 37, heure de Paris), version 1.5.1 publiée, 0,61 $
 - [359-sylvigenese-plugin-et-tests-rapides](missions/359-sylvigenese-plugin-et-tests-rapides.md) · sylvigenese · plugin `imperatrice` activé, tests rapides pour le hook · terminée le 2026-12-27 : #63 (1854b2b, 18 h 37, heure de Paris), preuve code 0 en 5 406 s, CI 14/14, 0,66 $
 - [351-groma-reprendre-045-arbres-sur-images](missions/351-groma-reprendre-045-arbres-sur-images.md) · groma · #133 reprise sur main · terminée le 2026-12-26 : #142 (squash e189add, preuve code 0 en 226 s, CI 8/8), #133 fermée, 043 close · 0,37 $
 - [352-sylvigenese-adr0012-et-reprises-109b-110b](missions/352-sylvigenese-adr0012-et-reprises-109b-110b.md) · sylvigenese · ADR 0012 acceptée, 109b et 110b closes (faites sur les données) · terminée le 2026-12-26 : #61 (c496dc1, preuve code 0 en 5 151 s, CI 14/14) · 0,33 $
