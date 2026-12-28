@@ -2833,3 +2833,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-28 · Pascal · ICD · question 2 passée (pas de contrôle à l'œil) ; question 3 : « oui, l'étude peut proposer un seuil par essence ».
 - 2026-12-28 · Pascal · installation · « installe nemetonshiny une fois la 365 fusionnée ».
 - 2026-12-28 · orchestrateur · 375 · fiche écrite. Correction du brief : la BD Forêt V2 ne sépare pas sapin et épicéa ; essai limité aux régions où l'IFN donne au moins 90 % d'épicéa (cinq sylvoécorégions) et à la V3 (Isère, Haut-Rhin).
+- 2026-12-28 · relecteur · 365 · nemetonshiny #453 à corriger (panne IGN : retour muet au LiDAR ancien). Décidé par délégation : un vol de plus de 5 ans garde MNT, houppiers et grille de régénération mesurés, avec leur date ; seule la hauteur des indicateurs passe à SPOT ou FORMSpoT ; coupe signalée dès le plus petit de 1 000 m² et 25 % de la parcelle. Reprise 1.
