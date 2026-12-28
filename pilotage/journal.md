@@ -2815,3 +2815,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-28 · Pascal · 363 · « À retirer » : emplacement de Fordead non publié ; opencanopy #13 fermée, texte effacé, branche supprimée ; remplacée par #14 (90b4cea), chiffres des six forêts identiques, preuve code 0 (21 s). GitHub garde l'ancien contenu : effacement à demander au support par Pascal.
 - 2026-12-28 · orchestrateur · constat · nemetonshiny demande FORMSpoT de l'année passée (2025), inexistante : erreur 404 reproduite ; sans LiDAR, l'app calcule donc avec l'ortho IGN. Corrigé par la 364 (fiche écrite, à valider).
 - 2026-12-28 · orchestrateur · kanban · neuf cartes déjà fusionnées passées en « Terminé » (330, 333 à 340) ; ordre du reste à coder proposé dans `pilotage/reste-a-coder-2026-12-28.md`.
+- 2026-12-28 · orchestrateur · 363 · opencanopy #14 fusionnée (346820f) sur 90b4cea : CI verte, preuve code 0 (21 s) ; 1,71 $. Porte n° 3 déléguée.

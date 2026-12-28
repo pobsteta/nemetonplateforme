@@ -104,12 +104,12 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 ## En cours
-- [363-opencanopy-controle-des-hauteurs](missions/363-opencanopy-controle-des-hauteurs.md) · opencanopy · hauteurs SPOT face au LiDAR HD sur six forêts hors entraînement (lot 2 de sa spec) · lancée le 2026-12-28
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [363-opencanopy-controle-des-hauteurs](missions/363-opencanopy-controle-des-hauteurs.md) · opencanopy · hauteurs SPOT face au LiDAR HD sur six forêts hors entraînement (lot 2 de sa spec) · lancée le 2026-12-28 · fusionnée le 2026-12-28 (opencanopy #14, 346820f), 1,71 $ : seuils d'erreur et de biais tenus, égalité avec FORMSpoT
 - [336-nemetonshiny-marculus-format-10](missions/336-nemetonshiny-marculus-format-10.md) · nemetonshiny · CSV Marculus format 10, tarif NEMETON, vide ≠ 0 · après 335 · fusionnée le 2026-12-23 (nemetonshiny #447)
 - [337-sylvostation-placettes-types](missions/337-sylvostation-placettes-types.md) · sylvostation · `placettes_types.csv` par la chaîne (brief de sylvigenese du 2026-11-30) · fusionnée le 2026-12-23 (sylvostation #14)
 - [338-surculus-comptages-concurrence](missions/338-surculus-comptages-concurrence.md) · surculus · contact par plant, `nb_plants_vivants` et `nb_plants_concurrences` · fusionnée le 2026-12-23 (surculus #187)
