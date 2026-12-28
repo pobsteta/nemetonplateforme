@@ -63,15 +63,22 @@ Une décision validée ne s'efface pas : une correction est une nouvelle décisi
 l'ancienne. Elle propose ensuite des actions au plan existant, que la personne confirme.
 
 ### 3. La main selon le geste
-Plus un geste est difficile à défaire, plus la décision demande de preuves :
+Critère : **si on s'est trompé, combien de temps pour réparer ?** Plus c'est long, plus la
+décision demande de preuves.
 
-| Engagement | Exemples | Exigence proposée |
-|---|---|---|
-| Léger | observation, entretien | validation simple |
-| Moyen | éclaircie, dépressage, cloisonnement | raison écrite |
-| Fort | coupe rase, plantation, changement d'essence, desserte | constat de terrain daté, sacrifice écrit, validation nommée |
+| Engagement | Si on s'est trompé | Gestes (types du plan d'actions) | Exigence |
+|---|---|---|---|
+| Léger | une saison ou deux | observation, entretien | rien de plus qu'aujourd'hui |
+| Moyen | quelques années ou décennies | dépressage, éclaircie, cloisonnement, protection | raison écrite |
+| Fort | une génération ou plus | coupe rase, plantation, régénération, desserte | fiche complète : constat de terrain daté, sacrifice écrit, validation nommée |
 
-Ce classement est une proposition de Claude, sans source publiée : à trancher par Pascal.
+- « Autre » compte comme fort tant que personne ne l'a classé.
+- Le forestier peut monter un geste d'un cran ; il ne le baisse pas sans l'écrire.
+- Urgence sanitaire ou de sécurité : on agit, et la fiche se remplit dans les 30 jours.
+
+_Classement et délai proposés par Claude, sans source publiée, validés par Pascal le 28 décembre
+2026. À soumettre au contradicteur, en particulier le cloisonnement (tassement du sol) et la
+régénération naturelle._
 
 ## Les limites
 
@@ -135,7 +142,7 @@ avec Pascal :
    fait foi pour les travaux. Conduite dit pourquoi, le plan dit quoi, quand et combien ; chaque
    action née d'une décision garde un lien vers elle. Le plan rédigé par l'IA redevient des
    suggestions, montrées après l'avis du forestier. Un geste léger reste possible sans décision.
-3. Le classement des engagements (léger, moyen, fort).
+3. **Tranché** (Pascal, 28 décembre 2026, « Je valide ») : le classement des engagements, plus haut.
 4. Le nom de l'onglet : « Conduite ».
 5. Qui, à Marsannay, relit l'essai.
 
