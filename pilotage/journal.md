@@ -2829,3 +2829,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-28 · relecteur · 364 · troisième relecture de nemetonshiny #452 (09b46748c) : fusionnable dès CI verte ; « Tout calculer » ne garde plus aucune hauteur de l'ortho. Cinq suites non bloquantes portées en tête de la fiche 365.
 - 2026-12-28 · Pascal · ICD · « non, pas besoin de préparer le courrier au DSF » : étude sans les placettes du DSF ; brief mis à jour (hêtre et chêne contrôlés par région seulement).
 - 2026-12-28 · orchestrateur · 364 · preuve locale code 0 (437 s) sur 09b46748c.
+- 2026-12-28 · orchestrateur · 364 · nemetonshiny #452 fusionnée (6f6295715) sur 09b46748c : CI verte, preuve code 0, relecture bonne ; 3,02 $. 365 lancée.
