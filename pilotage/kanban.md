@@ -116,6 +116,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 
 ## Terminé
+- 361-telechargement-spot-sans-python · opencanopy · images SPOT téléchargées sans Python, avec la clé THEIA (lot 1 de sa spec) · terminée le 2026-12-28 : #12 (607a9bb), preuve code 0, essai réel, une reprise ; 1,11 $
 - [360-methode-imperatrice-hook-signal-suite-orpheline](missions/360-methode-imperatrice-hook-signal-suite-orpheline.md) · methode-imperatrice · un signal reçu au lancement de la suite ne la laisse plus orpheline · terminée le 2026-12-28 : #34 (130aed4, 1 h 37, heure de Paris), version 1.5.1 publiée, 0,61 $
 - [359-sylvigenese-plugin-et-tests-rapides](missions/359-sylvigenese-plugin-et-tests-rapides.md) · sylvigenese · plugin `imperatrice` activé, tests rapides pour le hook · terminée le 2026-12-27 : #63 (1854b2b, 18 h 37, heure de Paris), preuve code 0 en 5 406 s, CI 14/14, 0,66 $
 - [351-groma-reprendre-045-arbres-sur-images](missions/351-groma-reprendre-045-arbres-sur-images.md) · groma · #133 reprise sur main · terminée le 2026-12-26 : #142 (squash e189add, preuve code 0 en 226 s, CI 8/8), #133 fermée, 043 close · 0,37 $
