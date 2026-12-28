@@ -26,6 +26,9 @@
   Dans le premier cas, on simplifie. Dans les deux autres, on ne code pas. »
   _(Proposition de Claude, retenue par Pascal le 28 décembre 2026 : « Je valide ». Les dix minutes
   sont une estimation de Claude, sans source.)_
+- **Quatrième motif d'arrêt**, ajouté après la critique du contradicteur : si l'aménagement, l'état
+  d'assiette ou une délibération donnait déjà la réponse, on ne code pas.
+  _(Proposition de Claude, retenue par Pascal le 28 décembre 2026 : « Oui ».)_
 
 ## Ce que Pascal a demandé (28 décembre 2026)
 
@@ -51,6 +54,10 @@ par parcelle, à une décision signée, motivée et datée, que le successeur po
 ### 1. Cap — une page par forêt
 Destinataires et usages de la forêt ; objectifs, dans l'ordre ; ce qu'on refuse ; horizon ; risque
 accepté ; budget ; qui décide. Le Cap propose le profil utilisé par défaut dans les autres écrans.
+
+**Le Cap ne réécrit pas l'aménagement** (ou le document de gestion en vigueur) : il renvoie à ses
+pages et n'écrit que ce qui manque ou s'en écarte. _(Arbitrage de Pascal, 28 décembre 2026,
+« Oui », après la critique du contradicteur.)_
 
 Le Cap sert aussi de **document de passation** à une nouvelle équipe : ce que la précédente
 voulait, ce qu'elle a refusé, ce qui est engagé pour longtemps. La nouvelle équipe peut changer de
@@ -137,7 +144,8 @@ avec Pascal :
 - **Trois endroits pour planifier** : le plan d'actions, le plan rédigé par l'IA dans la Synthèse
   et Conduite. Tranché au point 2 : le plan d'actions fait foi.
 - **Doublon avec les documents de gestion** (aménagement, PSG), qui fixent déjà des objectifs et un
-  programme : à examiner par le contradicteur.
+  programme. L'essai commence par lire l'aménagement et marquer, champ par champ, « déjà écrit » ou
+  « absent ».
 - **Catalogue régional** : hors Bourgogne-Franche-Comté, les options manqueront.
 
 ## Les cinq points tranchés par Pascal
