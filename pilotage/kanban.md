@@ -72,8 +72,6 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 ## Validé
 - brief [rotation du capital](briefs/brief-nemeton-rotation-capital-simulation.md) · nemeton · temps de rotation du capital (référence IFN, net du risque, simulation et graphique de la traîne) · six choix tranchés par Pascal le 2026-12-12 (§ 9 bis) · parties A et B au lot 3, C et D au lot 4 de la spec 076 ; partira avec ces lots (le lot 2 n'est pas encore spécifié)
 
-- brief [caler les poids de l'ICD](briefs/brief-nemeton-calage-poids-icd.md) · nemeton · **proposé, à valider par Pascal** · partir des coupes et de témoins, contrôle IFN et DISFOR ; épicéa, hêtre, chêne d'abord
-
 ### À décider par Pascal
 
 _Questions de sens encore ouvertes au journal au 2026-12-18. Chaque carte : date, ligne du
@@ -96,6 +94,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
 - [365-nemetonshiny-age-du-lidar](missions/365-nemetonshiny-age-du-lidar.md) · nemetonshiny · LiDAR de plus de 5 ans, parcelles coupées depuis la mesure · validée ; après 364
+- 375, essai sur l'épicéa · nemeton · [caler les poids de l'ICD](briefs/brief-nemeton-calage-poids-icd.md) · brief validé par Pascal le 2026-12-28, 4 $ au plus · après la vague 1 ; fiche à écrire
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR

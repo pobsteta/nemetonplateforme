@@ -1,6 +1,6 @@
 # Brief — nemeton : caler les poids de l'ICD sur des observations
 
-> **Statut : proposé le 2026-12-28, à valider par Pascal.** Aucun calcul avant. Écrit par l'orchestrateur à la demande de Pascal (« oui, écris le brief pour les poids de l'ICD »).
+> **Statut : validé par Pascal le 2026-12-28 (« Je valide »).** Premier essai sur l'épicéa seul, 4 $ au plus, après la vague 1. Écrit par l'orchestrateur à la demande de Pascal (« oui, écris le brief pour les poids de l'ICD »).
 > **Idée de départ, de Pascal (2026-12-28), mot pour mot :** « pourrait-on ajouter les mêmes 21 essences de prédiction de alphaearthnemeton et calculer les coefficients en utilisant DISFOR, les images sentinel 1 et 2 sur plusieurs jours en supposant qu'un pixel qui est en alerte et qui n'a pas été en alerte avant et qui subit une coupe à n, n+1, n+2 était bien un pixel malade ? »
 
 ## Le problème, et pour qui
