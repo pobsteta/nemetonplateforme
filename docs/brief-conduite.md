@@ -56,7 +56,7 @@ par parcelle, à une décision motivée, datée et rattachée à son acte offici
 Destinataires et usages de la forêt ; objectifs, dans l'ordre ; ce qu'on refuse ; horizon ; risque
 accepté ; budget ; qui propose, qui décide, qui approuve. Le Cap propose le profil utilisé par défaut dans les autres écrans.
 
-**Le Cap ne réécrit pas l'aménagement** (ou le document de gestion en vigueur) : il renvoie à ses
+**Le Cap ne réécrit pas le document de gestion**, quand il existe : il renvoie à ses
 pages et n'écrit que ce qui manque ou s'en écarte. _(Arbitrage de Pascal, 28 décembre 2026,
 « Oui », après la critique du contradicteur.)_
 
@@ -76,13 +76,17 @@ Dans cet ordre, que l'écran propose (les classements restent visibles ailleurs 
    (délibération, état d'assiette, arrêté) avec sa date ; puis la date de révision.
 
 Trois règles _(arbitrage de Pascal, 28 décembre 2026, « Oui », après la critique du contradicteur)_ :
-- chaque fiche dit si le choix est **conforme à l'aménagement : oui, non, non prévu** ;
+- chaque fiche dit si le choix est **conforme au document de gestion : oui, non, non prévu, pas de
+  document** ;
 - la fiche **ne remplace aucun acte officiel**, et le dit : elle garde la raison, l'acte engage ;
 - on écrit **la fonction, jamais le nom** (« conseil municipal », « agent ONF ») dans le registre
   qui n'efface rien.
 
-En forêt privée, le propriétaire décide ; l'acte de référence est en général son document de
-gestion (variante à vérifier, textes sur le PSG non lus).
+**Le document de gestion** : l'aménagement en forêt domaniale et communale ; en forêt privée, le PSG
+ou un autre document, ou **aucun**. « dans 90% des cas on est en privé donc avec ou sans PSG »
+(Pascal, 28 décembre 2026). Le propriétaire privé décide ; l'acte de référence peut donc manquer, et
+la fiche le dit. Les règles propres à la forêt privée (PSG, autorisations de coupe) restent à lire
+à la source.
 
 Une décision validée ne s'efface pas : une correction est une nouvelle décision, qui renvoie à
 l'ancienne. Elle propose ensuite des actions au plan existant, que la personne confirme.
