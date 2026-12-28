@@ -148,11 +148,25 @@ projets:
     chemin: ~/dev/opencanopy
     depot: pobsteta/opencanopy   # vérifié par git remote le 2026-12-22 ; ajouté par Pascal le 2026-12-22
     chaine: r+python   # paquet R ; inférence Python (conda open_canopy) par reticulate
-    methode: a_installer   # mission 334 (pilotage minimal, test-command, plugin) ; brief à écrire avec Pascal
+    methode: plugin+pilotage   # mission 334 ; brief et spec validés par Pascal le 2026-12-28
     briefs: ~/dev/briefs/vers-opencanopy
     fusion: merge   # relevé 2026-12-22 : branches release/* et test/* fusionnées par commit de fusion
 
 liens:
+  - aval: nemetonshiny
+    amont: opencanopy
+    nature: code-r
+    par: "opencanopy::pipeline_aoi_to_chm(), appelée par nom si le paquet est installé (absent de DESCRIPTION) ; rend la carte de hauteur chm_1_5m"
+    source: nemetonshiny/R/service_compute.R:2803,2818
+    confirme: oui
+    note: "lien oublié le 2026-12-22, relevé dans le code le 2026-12-28 (brief d'opencanopy)"
+  - aval: nemeton
+    amont: opencanopy
+    nature: donnees
+    par: "carte de hauteur dont l'attribut chm_source vaut 'opencanopy' (drapeau height_ml)"
+    source: nemeton/R/ndp.R:229,352 ; nemeton/R/indicators-microclimate.R:321
+    confirme: oui
+    note: "relevé dans le code le 2026-12-28 ; aucun appel de code vers opencanopy"
   - aval: typopeuplement
     amont: nemeton
     nature: code-r
