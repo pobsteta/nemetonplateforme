@@ -1,6 +1,6 @@
 # Mission 364 — nemetonshiny : remplacer l'ortho IGN par SPOT pour la hauteur des arbres
 
-> **Proposée le 2026-12-28, à valider par Pascal avant tout lancement.** Écrite par l'orchestrateur à la demande de Pascal (« Prépare la mission pour brancher SPOT dans nemetonshiny »). Lot 5 de `docs/spec.md` d'**opencanopy** (§ 1 et critères 2, 6 et 7 ; à lire en entier). Dépôt : **nemetonshiny** (son `CLAUDE.md` prime). Porte n° 3 déléguée à l'orchestrateur.
+> **Validée par Pascal le 2026-12-28 (« oui fais le »).** Écrite par l'orchestrateur à la demande de Pascal (« Prépare la mission pour brancher SPOT dans nemetonshiny »). Lot 5 de `docs/spec.md` d'**opencanopy** (§ 1 et critères 2, 6 et 7 ; à lire en entier). Dépôt : **nemetonshiny** (son `CLAUDE.md` prime). Porte n° 3 déléguée à l'orchestrateur.
 > **Dépend de** : la release opencanopy 1.1.0 (la 1.0.4 publiée demande encore un lien à ouvrir pour télécharger SPOT, et `main` porte le même numéro : impossible de les distinguer).
 
 ## Mission
