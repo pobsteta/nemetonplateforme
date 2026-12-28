@@ -42,3 +42,7 @@ L'âge du LiDAR et les coupes depuis le vol (365) ; AlphaEarth (366) ; l'image d
 ## L'Homme
 
 `dev`, donner la main. Plafond 4 $. Relecture par le `relecteur`.
+
+## Note de l'orchestrateur (2026-12-28, au lancement)
+
+opencanopy **1.1.0 est publiée** (v1.1.0, 3e6a958) et installée dans une bibliothèque réservée à cette mission, déjà en tête de `R_LIBS` (`~/.cache/nemetonplateforme/bib-364`). La bibliothèque de Pascal garde la 1.0.4 : **n'y installe rien**, une session RStudio est ouverte. Vérifie que tes processus isolés (`run_with_python`, `callr`) voient bien la 1.1.0 dans l'essai réel.
