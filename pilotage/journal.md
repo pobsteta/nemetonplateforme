@@ -2827,3 +2827,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-28 · relecteur, dev · 364 · deuxième relecture (houppiers LiDAR perdus, calcul partiel, tests trop faibles), reprise 2 : 09b46748c, coût réel cumulé 3,02 $.
 - 2026-12-28 · Pascal · ICD · « Je valide » : brief du calage des poids ; premier essai sur l'épicéa seul, 4 $ au plus, une fois la vague 1 terminée (mission 375).
 - 2026-12-28 · relecteur · 364 · troisième relecture de nemetonshiny #452 (09b46748c) : fusionnable dès CI verte ; « Tout calculer » ne garde plus aucune hauteur de l'ortho. Cinq suites non bloquantes portées en tête de la fiche 365.
+- 2026-12-28 · Pascal · ICD · « non, pas besoin de préparer le courrier au DSF » : étude sans les placettes du DSF ; brief mis à jour (hêtre et chêne contrôlés par région seulement).
+- 2026-12-28 · orchestrateur · 364 · preuve locale code 0 (437 s) sur 09b46748c.
