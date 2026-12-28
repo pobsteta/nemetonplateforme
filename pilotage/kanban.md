@@ -105,12 +105,12 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 - [364-nemetonshiny-brancher-spot](missions/364-nemetonshiny-brancher-spot.md) · nemetonshiny · SPOT et FORMSpoT à la place de l'ortho IGN · lancée le 2026-12-28 avec opencanopy 1.1.0
-- [366-opencanopy-controle-alphaearth](missions/366-opencanopy-controle-alphaearth.md) · opencanopy · hauteur par hectare tirée d'AlphaEarth, seuil 3 m · lancée le 2026-12-28
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [366-opencanopy-controle-alphaearth](missions/366-opencanopy-controle-alphaearth.md) · opencanopy · hauteur par hectare tirée d'AlphaEarth, seuil 3 m · lancée le 2026-12-28 · fusionnée le 2026-12-28 (opencanopy #16, 069d198), 1,05 $ : 3,12 m, seuil non tenu, AlphaEarth non proposé sans LiDAR à proximité
 - [363-opencanopy-controle-des-hauteurs](missions/363-opencanopy-controle-des-hauteurs.md) · opencanopy · hauteurs SPOT face au LiDAR HD sur six forêts hors entraînement (lot 2 de sa spec) · lancée le 2026-12-28 · fusionnée le 2026-12-28 (opencanopy #14, 346820f), 1,71 $ : seuils d'erreur et de biais tenus, égalité avec FORMSpoT
 - [336-nemetonshiny-marculus-format-10](missions/336-nemetonshiny-marculus-format-10.md) · nemetonshiny · CSV Marculus format 10, tarif NEMETON, vide ≠ 0 · après 335 · fusionnée le 2026-12-23 (nemetonshiny #447)
 - [337-sylvostation-placettes-types](missions/337-sylvostation-placettes-types.md) · sylvostation · `placettes_types.csv` par la chaîne (brief de sylvigenese du 2026-11-30) · fusionnée le 2026-12-23 (sylvostation #14)
