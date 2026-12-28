@@ -127,8 +127,10 @@ avec Pascal :
 
 ## À trancher par Pascal
 
-1. Où vit une décision : dans `nemetonshiny` avec copie dans `sommieR`, ou d'abord dans `sommieR`,
-   dont les registres font preuve ? _Proposition : saisie dans l'application, mémoire dans `sommieR`._
+1. **Tranché** (Pascal, 28 décembre 2026, « Oui ») : une décision se saisit dans l'application ;
+   validée, elle part dans `sommieR`, qui fait foi et n'efface rien. Il faut y créer un emplacement
+   pour les décisions de gestion. Sans `sommieR`, les fiches restent dans l'application, signalées
+   « sans valeur de preuve ».
 2. Le plan d'actions existant fait-il seul foi pour les travaux ? _Proposition : oui._
 3. Le classement des engagements (léger, moyen, fort).
 4. Le nom de l'onglet : « Conduite ».
