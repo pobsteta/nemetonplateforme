@@ -38,7 +38,8 @@
   actions. Mais elle ne garde ni ce que le propriétaire veut, ni pourquoi une voie a été choisie
   pour une parcelle. Dans vingt ans, le successeur verra ce qui a été fait, pas la raison.
 - **Pour qui** : d'abord le gestionnaire qui prépare la décision et le propriétaire, public ou
-  privé, qui la prend ; ensuite leur successeur.
+  privé, qui la prend ; ensuite leur successeur, d'abord **une nouvelle équipe
+  municipale**, qui hérite de la forêt sans être forestière.
 - **Coût complet aujourd'hui** : inconnu.
 
 ## Ce que fait Conduite
@@ -117,7 +118,7 @@ Essai sur **trois parcelles contrastées de la forêt communale de Marsannay-la-
 avec Pascal :
 1. le Cap est rempli en une page, et relu par une personne qui connaît la forêt ;
 2. chaque fiche se comprend sans explication ; la situation est lisible en dix secondes ;
-3. **test du successeur** : une personne qui n'a pas pris la décision retrouve en moins d'une
+3. **test du successeur** : un élu qui n'a pas pris la décision, et qui n'est pas forestier, retrouve en moins d'une
    minute ce qui a été choisi, pourquoi, et ce qui a été sacrifié ;
 4. au moins une option proposée par la machine peut être refusée, avec sa raison ;
 5. un forestier dit ce qui manque ou ce qui est faux sur le terrain.
@@ -132,7 +133,7 @@ avec Pascal :
   et Conduite. Il faut dire lequel fait foi.
 - **Catalogue régional** : hors Bourgogne-Franche-Comté, les options manqueront.
 
-## À trancher par Pascal
+## Les cinq points tranchés par Pascal
 
 1. **Tranché** (Pascal, 28 décembre 2026, « Oui ») : une décision se saisit dans l'application ;
    validée, elle part dans `sommieR`, qui fait foi et n'efface rien. Il faut y créer un emplacement
@@ -145,7 +146,9 @@ avec Pascal :
 3. **Tranché** (Pascal, 28 décembre 2026, « Je valide ») : le classement des engagements, plus haut.
 4. **Tranché** (Pascal, 28 décembre 2026, « Oui ») : l'onglet s'appelle « Conduite », sous-titre
    « ce que l'on veut, ce que l'on décide ».
-5. Qui, à Marsannay, relit l'essai.
+5. **Tranché** (Pascal, 28 décembre 2026) : le successeur est « Une nouvelle équipe communale lors
+   des élections municipales ». Pour l'essai, sans attendre un scrutin : un élu qui n'a participé
+   ni au Cap ni aux fiches _(proposition de Claude)_.
 
 ## Découpage proposé, après validation
 
