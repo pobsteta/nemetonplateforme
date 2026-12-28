@@ -49,11 +49,11 @@
 ## Ce que fait Conduite
 
 **En une phrase :** Conduite part de ce que le propriétaire veut pour sa forêt et mène, parcelle
-par parcelle, à une décision signée, motivée et datée, que le successeur pourra comprendre.
+par parcelle, à une décision motivée, datée et rattachée à son acte officiel, que le successeur pourra comprendre.
 
 ### 1. Cap — une page par forêt
 Destinataires et usages de la forêt ; objectifs, dans l'ordre ; ce qu'on refuse ; horizon ; risque
-accepté ; budget ; qui décide. Le Cap propose le profil utilisé par défaut dans les autres écrans.
+accepté ; budget ; qui propose, qui décide, qui approuve. Le Cap propose le profil utilisé par défaut dans les autres écrans.
 
 **Le Cap ne réécrit pas l'aménagement** (ou le document de gestion en vigueur) : il renvoie à ses
 pages et n'écrit que ce qui manque ou s'en écarte. _(Arbitrage de Pascal, 28 décembre 2026,
@@ -70,7 +70,17 @@ Dans cet ordre, que l'écran impose :
 3. **les options** : itinéraires possibles, exclus avec leur raison, et ne rien faire ;
 4. **les scénarios** déjà calculés : climat, crise, regret ;
 5. **le choix** : option retenue, options écartées, raison, sacrifice accepté et qui le paie ;
-6. **qui tranche**, la date, et la date de révision.
+6. **qui propose, qui décide, qui approuve** (s'il y a lieu) et **l'acte de référence**
+   (délibération, état d'assiette, arrêté) avec sa date ; puis la date de révision.
+
+Trois règles _(arbitrage de Pascal, 28 décembre 2026, « Oui », après la critique du contradicteur)_ :
+- chaque fiche dit si le choix est **conforme à l'aménagement : oui, non, non prévu** ;
+- la fiche **ne remplace aucun acte officiel**, et le dit : elle garde la raison, l'acte engage ;
+- on écrit **la fonction, jamais le nom** (« conseil municipal », « agent ONF ») dans le registre
+  qui n'efface rien.
+
+En forêt privée, le propriétaire décide ; l'acte de référence est en général son document de
+gestion (variante à vérifier, textes sur le PSG non lus).
 
 Une décision validée ne s'efface pas : une correction est une nouvelle décision, qui renvoie à
 l'ancienne. Elle propose ensuite des actions au plan existant, que la personne confirme.
@@ -83,7 +93,7 @@ décision demande de preuves.
 |---|---|---|---|
 | Léger | une saison ou deux | observation, entretien | rien de plus qu'aujourd'hui |
 | Moyen | quelques années ou décennies | dépressage, éclaircie, cloisonnement, protection | raison écrite |
-| Fort | une génération ou plus | coupe rase, plantation, régénération, desserte | fiche complète : constat de terrain daté, sacrifice écrit, validation nommée |
+| Fort | une génération ou plus | coupe rase, plantation, régénération, desserte | fiche complète : constat de terrain daté, sacrifice écrit, acte de référence |
 
 - « Autre » compte comme fort tant que personne ne l'a classé.
 - Le forestier peut monter un geste d'un cran ; il ne le baisse pas sans l'écrire.
