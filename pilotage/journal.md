@@ -2817,3 +2817,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-28 · orchestrateur · kanban · neuf cartes déjà fusionnées passées en « Terminé » (330, 333 à 340) ; ordre du reste à coder proposé dans `pilotage/reste-a-coder-2026-12-28.md`.
 - 2026-12-28 · orchestrateur · 363 · opencanopy #14 fusionnée (346820f) sur 90b4cea : CI verte, preuve code 0 (21 s) ; 1,71 $. Porte n° 3 déléguée.
 - 2026-12-28 · Pascal · vague 1 · « oui fais le » : release opencanopy 1.1.0, puis 364 et 365 (nemetonshiny) et 366 (opencanopy), 12 $ au plus, fusion de chaque PR quand tout est vert.
+- 2026-12-28 · orchestrateur · vague 1 · fiches 365 et 366 écrites ; 366 lancée (ne dépend pas de la release) ; release opencanopy 1.1.0 en PR #15, preuve locale code 0 (21 s) sur 38f275a.
