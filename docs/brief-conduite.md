@@ -1,0 +1,132 @@
+# Brief — « Conduite », de l'objectif du propriétaire à la décision par parcelle
+
+> **Statut : brouillon du 28 décembre 2026, non validé.** Rédigé par Claude (orchestrateur) à la
+> demande de Pascal (« Écrit le brief pour Conduite »). Ce que Pascal a dit est cité ; tout le
+> reste est une **proposition**, à retenir, corriger ou rejeter. Rien ne se développe avant la
+> validation de Pascal et la critique du `contradicteur`.
+> Projets touchés : `nemetonshiny` (l'onglet), `nemeton` (règles et contrôles), `sommieR`
+> (mémoire des décisions).
+
+## Ma réponse d'abord
+
+- **Qu'attends-tu de Conduite, et pourquoi ?** _à écrire par Pascal_
+- **Qu'est-ce qui te ferait changer d'avis ?** _à écrire par Pascal_
+
+## Ce que Pascal a demandé (28 décembre 2026)
+
+- « Quel processus mettrais-tu en place pour gérer une forêt et orienter la meilleure des gestions ? »
+- « peut-on les rapprocher de la méthode de l'impératrice adaptée à la gestion forestière ? »
+- « C'est pour l'adaptation de la méthode. Quelles sont les choses qui manquent actuellement dans l'App pour arriver à ça ? Faut-il un nouvel onglet ? »
+
+## Le problème, et pour qui
+
+- **Problème** : l'application décrit bien une forêt, compare des itinéraires et planifie des
+  actions. Mais elle ne garde ni ce que le propriétaire veut, ni pourquoi une voie a été choisie
+  pour une parcelle. Dans vingt ans, le successeur verra ce qui a été fait, pas la raison.
+- **Pour qui** : d'abord le gestionnaire qui prépare la décision et le propriétaire, public ou
+  privé, qui la prend ; ensuite leur successeur.
+- **Coût complet aujourd'hui** : inconnu.
+
+## Ce que fait Conduite
+
+**En une phrase :** Conduite part de ce que le propriétaire veut pour sa forêt et mène, parcelle
+par parcelle, à une décision signée, motivée et datée, que le successeur pourra comprendre.
+
+### 1. Cap — une page par forêt
+Destinataires et usages de la forêt ; objectifs, dans l'ordre ; ce qu'on refuse ; horizon ; risque
+accepté ; budget ; qui décide. Le Cap propose le profil utilisé par défaut dans les autres écrans.
+
+### 2. Décision — une fiche par parcelle (UGF)
+Dans cet ordre, que l'écran impose :
+1. **l'avis du forestier**, écrit avant d'afficher les propositions de la machine ;
+2. **les faits** utiles à la décision, avec leur date et leur précision ;
+3. **les options** : itinéraires possibles, exclus avec leur raison, et ne rien faire ;
+4. **les scénarios** déjà calculés : climat, crise, regret ;
+5. **le choix** : option retenue, options écartées, raison, sacrifice accepté et qui le paie ;
+6. **qui tranche**, la date, et la date de révision.
+
+Une décision validée ne s'efface pas : une correction est une nouvelle décision, qui renvoie à
+l'ancienne. Elle propose ensuite des actions au plan existant, que la personne confirme.
+
+### 3. La main selon le geste
+Plus un geste est difficile à défaire, plus la décision demande de preuves :
+
+| Engagement | Exemples | Exigence proposée |
+|---|---|---|
+| Léger | observation, entretien | validation simple |
+| Moyen | éclaircie, dépressage, cloisonnement | raison écrite |
+| Fort | coupe rase, plantation, changement d'essence, desserte | constat de terrain daté, sacrifice écrit, validation nommée |
+
+Ce classement est une proposition de Claude, sans source publiée : à trancher par Pascal.
+
+## Les limites
+
+**Conduite ne fait pas :**
+- de calcul nouveau : elle lit ce que les autres écrans et `nemeton` produisent ;
+- de note unique, ni de « meilleure gestion » choisie par la machine ;
+- le **Retour** (prévu, réalisé, observé), prévu dans une deuxième version, quand des décisions
+  auront été enregistrées. La date de révision est gardée dès maintenant pour le préparer ;
+- de document réglementaire (aménagement, PSG) ni de remplacement du sommier.
+
+## Ce qui existe déjà
+
+Lu dans le code de `main` le 28 décembre 2026, non essayé à l'écran.
+
+| Brique | Où | Limite à connaître |
+|---|---|---|
+| Itinéraires possibles et exclus, avec la raison | `itineraires_admissibles()`, `comparer_itineraires()` | expérimental ; **12 itinéraires, tous de Bourgogne-Franche-Comté**, dont 10 sourcés |
+| Quinze profils d'acteurs | `profils_poids()`, `inst/experts/` | poids **provisoires** |
+| Climat, crises, regret, bilan élargi | onglet « Valeur & risque » | certaines données peuvent manquer ; l'écran le dit |
+| Actions, statuts, historique | `service_action_plan.R` | dit qui a changé quoi, pas pourquoi la voie a été choisie |
+| Travaux réalisés | CSV de `sommieR` | revient dans le plan d'actions |
+| Registres permanents | `sommieR` | neuf registres ; aucun n'est décrit comme celui des décisions de gestion |
+
+## Les contraintes
+
+- L'IA propose, une personne tranche. Un texte rédigé par l'IA est signalé, comme ailleurs.
+- Une donnée absente s'affiche « non disponible » avec sa raison, jamais 0.
+- Les règles vont dans `nemeton` ; `nemetonshiny` affiche et enregistre. Français et anglais.
+- Données personnelles (nom du propriétaire, du décideur) : au minimum, jamais envoyées à l'IA.
+- Un projet ancien, sans Cap ni décision, s'ouvre et fonctionne comme avant.
+- Le Cap et la fiche se lisent hors de l'application : format ouvert et export.
+
+## Comment on saura que c'est réussi
+
+Essai sur **trois parcelles contrastées de la forêt communale de Marsannay-la-Côte**, à choisir
+avec Pascal :
+1. le Cap est rempli en une page, et relu par une personne qui connaît la forêt ;
+2. chaque fiche se comprend sans explication ; la situation est lisible en dix secondes ;
+3. **test du successeur** : une personne qui n'a pas pris la décision retrouve en moins d'une
+   minute ce qui a été choisi, pourquoi, et ce qui a été sacrifié ;
+4. au moins une option proposée par la machine peut être refusée, avec sa raison ;
+5. un forestier dit ce qui manque ou ce qui est faux sur le terrain.
+
+## Les risques
+
+- **Remplir pour remplir** : si la fiche demande plus de dix minutes, elle ne sera pas tenue.
+  Durée à mesurer pendant l'essai.
+- **Fausse autorité** : une fiche propre peut cacher des données faibles. La précision et la date
+  restent visibles à côté de chaque fait.
+- **Trois endroits pour planifier** : le plan d'actions, le plan rédigé par l'IA dans la Synthèse
+  et Conduite. Il faut dire lequel fait foi.
+- **Catalogue régional** : hors Bourgogne-Franche-Comté, les options manqueront.
+
+## À trancher par Pascal
+
+1. Où vit une décision : dans `nemetonshiny` avec copie dans `sommieR`, ou d'abord dans `sommieR`,
+   dont les registres font preuve ? _Proposition : saisie dans l'application, mémoire dans `sommieR`._
+2. Le plan d'actions existant fait-il seul foi pour les travaux ? _Proposition : oui._
+3. Le classement des engagements (léger, moyen, fort).
+4. Le nom de l'onglet : « Conduite ».
+5. Qui, à Marsannay, relit l'essai.
+
+## Découpage proposé, après validation
+
+| Lot | Contenu | Projet |
+|---|---|---|
+| 0 | maquette papier du Cap et d'une fiche, remplie pour une parcelle de Marsannay | aucun code |
+| 1 | format du Cap et de la décision, avec leurs contrôles | `nemeton` |
+| 2 | l'écran Cap | `nemetonshiny` |
+| 3 | l'écran Décision et le lien vers le plan d'actions | `nemetonshiny` |
+| 4 | la mémoire des décisions | `sommieR` |
+| 5 | l'essai sur trois parcelles, puis le bilan | Marsannay |
