@@ -2826,3 +2826,15 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-28 · Pascal · ICD · « oui, écris le brief pour les poids de l'ICD » : écrit, à valider (`pilotage/briefs/brief-nemeton-calage-poids-icd.md`). Trouvé en l'écrivant : placettes DEPERIS du DSF (plus de 2 700 en chêne), non publiques d'après les pages lues ; indices utiles différents pour le sapin, l'épicéa et le pin sylvestre (Carletti et al. 2025, résumé).
 - 2026-12-28 · relecteur, dev · 364 · deuxième relecture (houppiers LiDAR perdus, calcul partiel, tests trop faibles), reprise 2 : 09b46748c, coût réel cumulé 3,02 $.
 - 2026-12-28 · Pascal · ICD · « Je valide » : brief du calage des poids ; premier essai sur l'épicéa seul, 4 $ au plus, une fois la vague 1 terminée (mission 375).
+- 2026-12-28 · relecteur · 364 · troisième relecture de nemetonshiny #452 (09b46748c) : fusionnable dès CI verte ; « Tout calculer » ne garde plus aucune hauteur de l'ortho. Cinq suites non bloquantes portées en tête de la fiche 365.
+- 2026-12-28 · Pascal · ICD · « non, pas besoin de préparer le courrier au DSF » : étude sans les placettes du DSF ; brief mis à jour (hêtre et chêne contrôlés par région seulement).
+- 2026-12-28 · orchestrateur · 364 · preuve locale code 0 (437 s) sur 09b46748c.
+- 2026-12-28 · orchestrateur · 364 · nemetonshiny #452 fusionnée (6f6295715) sur 09b46748c : CI verte, preuve code 0, relecture bonne ; 3,02 $. 365 lancée.
+- 2026-12-28 · Pascal · ICD · question 2 passée (pas de contrôle à l'œil) ; question 3 : « oui, l'étude peut proposer un seuil par essence ».
+- 2026-12-28 · Pascal · installation · « installe nemetonshiny une fois la 365 fusionnée ».
+- 2026-12-28 · orchestrateur · 375 · fiche écrite. Correction du brief : la BD Forêt V2 ne sépare pas sapin et épicéa ; essai limité aux régions où l'IFN donne au moins 90 % d'épicéa (cinq sylvoécorégions) et à la V3 (Isère, Haut-Rhin).
+- 2026-12-28 · relecteur · 365 · nemetonshiny #453 à corriger (panne IGN : retour muet au LiDAR ancien). Décidé par délégation : un vol de plus de 5 ans garde MNT, houppiers et grille de régénération mesurés, avec leur date ; seule la hauteur des indicateurs passe à SPOT ou FORMSpoT ; coupe signalée dès le plus petit de 1 000 m² et 25 % de la parcelle. Reprise 1.
+- 2026-12-28 · relecteur · 365 · deuxième relecture : panne IGN et mesures LiDAR réglées ; à corriger : raster SUFOSAT vide = aucune coupe (consigne de l'orchestrateur fausse), date IGN affichée sur des houppiers de drone. Preuve locale code 0 (455 s) sur a3f1ee588. Reprise 2.
+- 2026-12-28 · orchestrateur · 365 · 03e178900 : relecture 3 bonne, preuve locale code 0 (448 s), mais CI rouge (test-deep_link.R:203, appel direct à later::later). La preuve rapide saute ce fichier. Reprise 3.
+- 2026-12-28 · orchestrateur · 365 · nemetonshiny #453 fusionnée (a14bffd07) sur 9e814040b : CI verte, preuve code 0 (431 s) ; 3,29 $. Vague 1 finie : 7,36 $ sur 12 $ (366 : 1,05 ; 364 : 3,02 ; 365 : 3,29).
+- 2026-12-28 · orchestrateur · 375 · lancée après la vague 1 (accord de Pascal du 2026-12-28).

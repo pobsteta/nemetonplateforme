@@ -26,7 +26,7 @@ L'ICD signale au gestionnaire les peuplements qui se décolorent. Ses poids par 
 
 ## La méthode
 
-1. **Demander les placettes du DSF.** C'est la meilleure donnée : si elle arrive, elle devient l'apprentissage et les coupes ne servent plus que de complément. La suite n'attend pas la réponse.
+1. **Sans les placettes du DSF** (Pascal, 2026-12-28 : « non, pas besoin de préparer le courrier au DSF »). L'apprentissage repose donc sur les coupes seules, et le contrôle sur DISFOR et l'IFN.
 2. **Partir des coupes, sans regarder l'ICD.** Coupes rases de 2020 à 2025 trouvées par nemetonsar et confirmées par Sentinel-2 ; feux et tempêtes connus écartés. SUFOSAT ne sert pas : sa licence interdit l'usage commercial.
 3. **Regarder les trois années avant chaque coupe** (l'idée n, n+1, n+2 de Pascal, prise à l'envers) : mêmes composites mensuels et mêmes écarts à la normale que l'ICD, l'année de la coupe s'arrêtant deux mois avant sa date.
 4. **Comparer chaque pixel coupé à des témoins** : même essence, même massif, mêmes mois, non coupés depuis. Les poids sont ceux qui séparent le mieux les deux, sans jamais être négatifs.
@@ -42,12 +42,16 @@ Beaucoup de coupes sont ordinaires, surtout chez le chêne. Elles **affaiblissen
 
 ## Première étape : trois essences
 
-Épicéa, hêtre, chêne (sessile et pédonculé ensemble), en peuplements purs de la BD Forêt. L'épicéa d'abord : c'est là que coupe et maladie se suivent le plus nettement. **Si l'épicéa échoue, on s'arrête.**
+Épicéa, hêtre, chêne (sessile et pédonculé ensemble), en peuplements purs de la BD Forêt.
+
+**Correction du 2026-12-28 :** la BD Forêt V2 et la carte d'alphaearthnemeton ne séparent pas le sapin de l'épicéa. L'essai prend donc l'épicéa là où il est sûr : les sylvoécorégions où il fait au moins 90 % du couple sapin-épicéa d'après l'IFN (C11, C41, B10, C12, B51, calcul du 2026-12-28), et la BD Forêt V3 (codes 61 et 62 distincts) en Isère et dans le Haut-Rhin. Ailleurs, l'application ne saura pas laquelle des deux elle regarde : le rapport dit ce que cela coûte.
+
+L'épicéa d'abord : c'est là que coupe et maladie se suivent le plus nettement. **Si l'épicéa échoue, on s'arrête.**
 
 **Contrôle, sur des régions entières gardées à part :**
 - épicéa : aussi les dépérissements de DISFOR ;
 - les trois essences : rang des régions selon l'ICD et selon l'IFN ;
-- chêne : placettes du DSF si elles arrivent.
+- hêtre et chêne : aucun contrôle au pixel, seulement ce rang par région ; le rapport le dit en tête.
 
 **Règle de décision, fixée avant le calcul :** les nouveaux poids remplacent ceux de la note pour une essence si, sur les régions gardées à part, ils séparent mieux que **la note** et que **des poids tous égaux**, et si l'intervalle à 95 % du gain exclut zéro. Sinon, on garde la note. Le rapport publie aussi la part de malades manqués et de fausses alertes aux seuils actuels.
 
@@ -62,7 +66,7 @@ La carte ne retrouve que 34 % du bouleau, 16 % du frêne, 13 % du charme et 7 % 
 - Aucun changement dans nemeton ni dans l'application avant le rapport et l'accord de Pascal.
 - Ne dit pas la cause (scolytes, sécheresse, chalarose).
 - Ne remplace pas la visite : la dernière preuve reste une tournée DEPERIS avec Ramulus.
-- Ne touche pas aux seuils (−1,5, −2, −3). Si des poids nouveaux changent le nombre d'alertes, le rapport le dit et Pascal tranche.
+- Ne change pas les seuils (−1,5, −2, −3) : l'étude mesure la part de témoins sains mis en alerte, par essence, et **peut proposer** un seuil par essence qui l'égalise. Pascal tranche.
 
 ## Moyens et contraintes
 
@@ -74,6 +78,6 @@ La carte ne retrouve que 34 % du bouleau, 16 % du frêne, 13 % du charme et 7 % 
 
 ## Questions pour Pascal, une par une, après validation
 
-1. Le courrier au DSF : qui l'envoie, et à quel titre ? (Je prépare le texte.)
-2. Quelles régions connaît-il assez pour juger une carte à l'œil ?
-3. Les seuils doivent-ils pouvoir changer par essence ?
+1. Le courrier au DSF : **répondu le 2026-12-28, pas de courrier**.
+2. Quelles régions connaît-il assez pour juger une carte à l'œil ? **Passée le 2026-12-28 : pas de contrôle à l'œil pour l'essai.**
+3. Les seuils : **répondu le 2026-12-28, « oui, l'étude peut proposer un seuil par essence »**, que Pascal valide ou non au vu des chiffres.
