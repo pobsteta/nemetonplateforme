@@ -136,14 +136,21 @@ Lu dans le code de `main` le 28 décembre 2026, non essayé à l'écran.
 
 ## Comment on saura que c'est réussi
 
-Essai sur **trois parcelles contrastées de la forêt communale de Marsannay-la-Côte**, à choisir
-avec Pascal :
-1. le Cap est rempli en une page, et relu par une personne qui connaît la forêt ;
-2. chaque fiche se comprend sans explication ; la situation est lisible en dix secondes ;
-3. **test du successeur** : un élu qui n'a pas pris la décision, et qui n'est pas forestier, retrouve en moins d'une
-   minute ce qui a été choisi, pourquoi, et ce qui a été sacrifié ;
-4. au moins une option proposée par la machine peut être refusée, avec sa raison ;
-5. un forestier dit ce qui manque ou ce qui est faux sur le terrain.
+**Essai papier**, avant tout code : deux personnes, environ une demi-journée (estimation de Claude).
+1. Pascal lit l'aménagement de la forêt communale de Marsannay-la-Côte et remplit trois fiches,
+   dont une pour une parcelle où l'on reporte ou ne fait rien. Il note le temps passé et ce qui
+   était déjà écrit ailleurs.
+2. Un élu qui n'est pas forestier cherche « qu'a-t-on choisi, et pourquoi ? » : une fois dans
+   l'aménagement, une fois dans une fiche, sur deux parcelles différentes.
+3. Pascal décide : si l'élu ne trouve pas mieux avec la fiche, ou si l'aménagement disait déjà
+   tout, on ne code pas.
+
+**Limite** : Pascal remplit et juge, et un seul élu lit. L'essai peut arrêter une mauvaise idée,
+pas prouver qu'elle est bonne. S'il est concluant, on ne code d'abord que le plus petit morceau
+utile.
+
+_(Arbitrage de Pascal, 28 décembre 2026 : « Pas aussi compliqué » sur une version en sept points,
+puis « Oui » sur celle-ci.)_
 
 ## Les risques
 
