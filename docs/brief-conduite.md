@@ -1,7 +1,8 @@
 # Brief — « Conduite », de l'objectif du propriétaire à la décision par parcelle
 
-> **Statut : relu et confirmé par Pascal le 28 décembre 2026 (« Je valide »), avant la critique du
-> contradicteur ; pas encore validé pour développer.** Rédigé par Claude (orchestrateur) à la
+> **Statut** : relu et confirmé par Pascal le 28 décembre 2026 (« Je valide »), critiqué par le
+> contradicteur, puis amendé selon ses arbitrages. Prêt pour l'essai papier ; **pas validé pour
+> développer**. Rédigé par Claude (orchestrateur) à la
 > demande de Pascal (« Écrit le brief pour Conduite »). Ce que Pascal a dit est cité ; tout le
 > reste est une **proposition**, à retenir, corriger ou rejeter. Rien ne se développe avant la
 > validation de Pascal et la critique du `contradicteur`.
@@ -64,8 +65,9 @@ voulait, ce qu'elle a refusé, ce qui est engagé pour longtemps. La nouvelle é
 cap, en sachant ce que cela coûte ; l'ancien Cap reste lisible.
 
 ### 2. Décision — une fiche par parcelle (UGF)
-Dans cet ordre, que l'écran impose :
-1. **l'avis du forestier**, écrit avant d'afficher les propositions de la machine ;
+Dans cet ordre, que l'écran propose (les classements restent visibles ailleurs dans l'application) :
+1. **l'avis du forestier**, écrit avant de lire les propositions de la machine : cela réduit
+   l'influence de l'IA, sans garantir une meilleure décision ;
 2. **les faits** utiles à la décision, avec leur date et leur précision ;
 3. **les options** : itinéraires possibles, exclus avec leur raison, et ne rien faire ;
 4. **les scénarios** déjà calculés : climat, crise, regret ;
@@ -92,16 +94,21 @@ décision demande de preuves.
 | Engagement | Si on s'est trompé | Gestes (types du plan d'actions) | Exigence |
 |---|---|---|---|
 | Léger | une saison ou deux | observation, entretien | rien de plus qu'aujourd'hui |
-| Moyen | quelques années ou décennies | dépressage, éclaircie, cloisonnement, protection | raison écrite |
-| Fort | une génération ou plus | coupe rase, plantation, régénération, desserte | fiche complète : constat de terrain daté, sacrifice écrit, acte de référence |
+| Moyen | quelques années ou décennies | dépressage, éclaircie, cloisonnement sylvicole ou réemploi d'un réseau existant, soins aux semis, protection, **reporter ou ne rien faire** | raison écrite et date de révision |
+| Fort | une génération ou plus | coupe rase, plantation, régénération, desserte, **ouverture d'un cloisonnement d'exploitation**, éclaircie tardive et forte, report qui fait sortir une coupe prévue de ses délais | fiche complète : constat de terrain daté, sacrifice écrit, acte de référence |
 
 - « Autre » compte comme fort tant que personne ne l'a classé.
 - Le forestier peut monter un geste d'un cran ; il ne le baisse pas sans l'écrire.
-- Urgence sanitaire ou de sécurité : on agit, et la fiche se remplit dans les 30 jours.
+- Urgence sanitaire ou de sécurité : on agit, et la fiche se remplit dans les 30 jours (délai
+  estimé, sans source).
+- **Geste fort sans fiche** : le plan d'actions affiche un avertissement bien visible, sans bloquer ;
+  bloquer pousserait à remplir la fiche pour la forme.
 
-_Classement et délai proposés par Claude, sans source publiée, validés par Pascal le 28 décembre
-2026. À soumettre au contradicteur, en particulier le cloisonnement (tassement du sol) et la
-régénération naturelle._
+_Classement d'expert proposé par Claude, corrigé après la critique du contradicteur et validé par
+Pascal le 28 décembre 2026. Une seule partie est sourcée : le tassement des sols, dommage
+« irréversible même à long terme » (guide PRATIC'SOLS, ONF-FNEDT, p. 28), d'où l'ouverture d'un
+cloisonnement d'exploitation en « fort ». Le guide recommande pourtant ces cloisonnements : c'est
+leur tracé qui engage._
 
 ## Les limites
 
@@ -168,8 +175,9 @@ puis « Oui » sur celle-ci.)_
 ## Les cinq points tranchés par Pascal
 
 1. **Tranché** (Pascal, 28 décembre 2026, « Oui ») : une décision se saisit dans l'application ;
-   validée, elle part dans `sommieR`, qui fait foi et n'efface rien. Il faut y créer un emplacement
-   pour les décisions de gestion. Sans `sommieR`, les fiches restent dans l'application, signalées
+   validée, elle part dans `sommieR`, qui n'efface rien et fait foi **dans la plateforme** ; le
+   sommier officiel d'une commune est tenu par l'ONF. On étend le registre des délibérations avant
+   d'en créer un nouveau. Sans `sommieR`, les fiches restent dans l'application, signalées
    « sans valeur de preuve ».
 2. **Tranché** (Pascal, 28 décembre 2026, « Oui ») : le plan d'actions existant est le seul qui
    fait foi pour les travaux. Conduite dit pourquoi, le plan dit quoi, quand et combien ; chaque
@@ -186,9 +194,9 @@ puis « Oui » sur celle-ci.)_
 
 | Lot | Contenu | Projet |
 |---|---|---|
-| 0 | maquette papier du Cap et de la fiche, remplie pour trois parcelles de Marsannay ; elle décide de la suite (« Qu'est-ce qui te ferait changer d'avis ? ») | aucun code |
+| 0 | essai papier : le Cap et trois fiches de Marsannay ; elle décide de la suite (« Qu'est-ce qui te ferait changer d'avis ? ») | aucun code |
 | 1 | format du Cap et de la décision, avec leurs contrôles | `nemeton` |
 | 2 | l'écran Cap | `nemetonshiny` |
 | 3 | l'écran Décision et le lien vers le plan d'actions | `nemetonshiny` |
 | 4 | la mémoire des décisions | `sommieR` |
-| 5 | l'essai sur trois parcelles, puis le bilan | Marsannay |
+| 5 | l'essai à l'écran, puis le bilan | Marsannay |
