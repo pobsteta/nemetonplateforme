@@ -143,7 +143,8 @@ avec Pascal :
    action née d'une décision garde un lien vers elle. Le plan rédigé par l'IA redevient des
    suggestions, montrées après l'avis du forestier. Un geste léger reste possible sans décision.
 3. **Tranché** (Pascal, 28 décembre 2026, « Je valide ») : le classement des engagements, plus haut.
-4. Le nom de l'onglet : « Conduite ».
+4. **Tranché** (Pascal, 28 décembre 2026, « Oui ») : l'onglet s'appelle « Conduite », sous-titre
+   « ce que l'on veut, ce que l'on décide ».
 5. Qui, à Marsannay, relit l'essai.
 
 ## Découpage proposé, après validation

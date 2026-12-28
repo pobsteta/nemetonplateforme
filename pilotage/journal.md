@@ -2798,3 +2798,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-28 · orchestrateur · 361 · CI de `main` d'opencanopy verte après la fusion (607a9bb) ; rappel de 15 minutes supprimé ; ni tag ni release.
 - 2026-12-28 · Pascal · Conduite, point 2 sur 5 · « Oui » : le plan d'actions existant fait seul foi pour les travaux, avec un lien vers la décision ; le plan de l'IA devient des suggestions, après l'avis du forestier.
 - 2026-12-28 · Pascal · Conduite, point 3 sur 5 · « Je valide » : engagement léger, moyen ou fort selon le temps de réparation ; fiche complète pour coupe rase, plantation, régénération et desserte ; urgence : fiche dans les 30 jours. Classement proposé par Claude, sans source publiée, à soumettre au contradicteur.
+- 2026-12-28 · Pascal · Conduite, point 4 sur 5 · « Oui » : nom « Conduite », sous-titre « ce que l'on veut, ce que l'on décide ».
