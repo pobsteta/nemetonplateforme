@@ -40,7 +40,6 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 
 **La chauffe (en premier)**
 - correction du hook `tests_obligatoires` du plugin `imperatrice` 1.2.0 · plugin · `hooks/tests_obligatoires.py` lance toute la suite de `.claude/test-command` en nice 0 sur tous les cœurs (R à 341 %), hors de la garde de température (qui ne vise que nice 15) ; probable source d'une partie des chauffes depuis le 2026-12-13 · journal l. 2427 (2026-12-18, 2 h 01) ; mémoire « Hook de tests sans nice » · dépôt du plugin : hors de ce dépôt
-- hook `tests_obligatoires` : fenêtre où un signal laisse une suite orpheline · methode-imperatrice · gestionnaires de signaux posés après le lancement de la suite (`lancer_tests`) ; test « hook interrompu » instable, vu le 2026-12-27 par la 358
 - preuve locale de sylvigenese : la garde suspend le navigateur de m4 (61 393 instances, 0,19 image/s) et la capture de 2037 dépasse son délai ; m4 rouge deux fois sur #55 sans défaut de code · sylvigenese · comment prouver m4 sans dépasser 90 °C (garde, délai, nombre de cœurs) · journal l. 2426, 2429, 2431
 - le validateur Python et la compilation Rust ne sont pas des processus R : la garde de température ne les voit pas · pilotage/outils · journal l. 2400 (2026-12-16)
 
@@ -107,6 +106,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 ## En cours
+- [360-methode-imperatrice-hook-signal-suite-orpheline](missions/360-methode-imperatrice-hook-signal-suite-orpheline.md) · methode-imperatrice · un signal reçu au lancement de la suite ne la laisse plus orpheline, version 1.5.1 · lancée le 2026-12-28
 - [335-nemetonshiny-eobs-fenetre-bornee](missions/335-nemetonshiny-eobs-fenetre-bornee.md) · nemetonshiny · reprise de la PR #323 (E-OBS borné sur la donnée), échéance 2027-01-01 · lancée le 2026-12-23 vers 10 h 50
 - [340-badge-methode](missions/340-badge-methode.md) · 340a nemeton, 340b groma, 340c foretaccess, 340d nemetonmcp · badge « méthode : Impératrice » · lancées le 2026-12-23 vers 10 h 50 ; restent nemetonshiny, ramulus, sommieR, terrain
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
