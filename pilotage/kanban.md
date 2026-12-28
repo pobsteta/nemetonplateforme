@@ -106,8 +106,8 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 ## En cours
-
-- 361-telechargement-spot-sans-python · opencanopy · télécharger les images SPOT sans Python, avec la clé THEIA (lot 1 de sa spec) · lancée le 2026-12-28 à 11 h 43, heure de Paris ; fiche dans le pilotage d'opencanopy- [335-nemetonshiny-eobs-fenetre-bornee](missions/335-nemetonshiny-eobs-fenetre-bornee.md) · nemetonshiny · reprise de la PR #323 (E-OBS borné sur la donnée), échéance 2027-01-01 · lancée le 2026-12-23 vers 10 h 50
+- 361-telechargement-spot-sans-python · opencanopy · télécharger les images SPOT sans Python, avec la clé THEIA (lot 1 de sa spec) · lancée le 2026-12-28 à 11 h 43, heure de Paris ; fiche dans le pilotage d'opencanopy
+- [335-nemetonshiny-eobs-fenetre-bornee](missions/335-nemetonshiny-eobs-fenetre-bornee.md) · nemetonshiny · reprise de la PR #323 (E-OBS borné sur la donnée), échéance 2027-01-01 · lancée le 2026-12-23 vers 10 h 50
 - [340-badge-methode](missions/340-badge-methode.md) · 340a nemeton, 340b groma, 340c foretaccess, 340d nemetonmcp · badge « méthode : Impératrice » · lancées le 2026-12-23 vers 10 h 50 ; restent nemetonshiny, ramulus, sommieR, terrain
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [330-nemeton-ecart-croissance-libre](missions/330-nemeton-ecart-croissance-libre.md) · nemeton · étude 322 option B : comparer la parcelle à la même parcelle en croissance libre (production biologique IFN de la SER), sans `PRELEV5` · fusionnée le 2026-12-22 à 10 h 06 (nemeton #873, 9bc19e8, 1,11 $) · release nemeton 2026.12.26
