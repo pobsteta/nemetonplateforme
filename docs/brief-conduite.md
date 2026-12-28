@@ -26,7 +26,7 @@
 
   Dans le premier cas, on simplifie. Dans les deux autres, on ne code pas. »
   _(Proposition de Claude, retenue par Pascal le 28 décembre 2026 : « Je valide ». Les dix minutes
-  sont une estimation de Claude, sans source.)_
+  sont une estimation de Claude, sans source. L'essai a depuis été déplacé en forêt privée.)_
 - **Quatrième motif d'arrêt**, ajouté après la critique du contradicteur : si l'aménagement, l'état
   d'assiette ou une délibération donnait déjà la réponse, on ne code pas.
   _(Proposition de Claude, retenue par Pascal le 28 décembre 2026 : « Oui ».)_
@@ -43,8 +43,9 @@
   actions. Mais elle ne garde ni ce que le propriétaire veut, ni pourquoi une voie a été choisie
   pour une parcelle. Dans vingt ans, le successeur verra ce qui a été fait, pas la raison.
 - **Pour qui** : d'abord le gestionnaire qui prépare la décision et le propriétaire, public ou
-  privé, qui la prend ; ensuite leur successeur, d'abord **une nouvelle équipe
-  municipale**, qui hérite de la forêt sans être forestière.
+  privé, qui la prend ; ensuite leur successeur : en forêt privée, un
+  héritier ou un acheteur ; en forêt communale, une nouvelle équipe municipale. Il n'est pas
+  forcément forestier.
 - **Coût complet aujourd'hui** : inconnu.
 
 ## Ce que fait Conduite
@@ -148,20 +149,23 @@ Lu dans le code de `main` le 28 décembre 2026, non essayé à l'écran.
 ## Comment on saura que c'est réussi
 
 **Essai papier**, avant tout code : deux personnes, environ une demi-journée (estimation de Claude).
-1. Pascal lit l'aménagement de la forêt communale de Marsannay-la-Côte et remplit trois fiches,
-   dont une pour une parcelle où l'on reporte ou ne fait rien. Il note le temps passé et ce qui
-   était déjà écrit ailleurs.
-2. Un élu qui n'est pas forestier cherche « qu'a-t-on choisi, et pourquoi ? » : une fois dans
-   l'aménagement, une fois dans une fiche, sur deux parcelles différentes.
-3. Pascal décide : si l'élu ne trouve pas mieux avec la fiche, ou si l'aménagement disait déjà
+1. Dans **une forêt privée**, si possible sans PSG, Pascal lit les papiers existants et remplit
+   trois fiches, dont une pour une parcelle où l'on reporte ou ne fait rien. Il note le temps passé
+   et ce qui était déjà écrit ailleurs.
+2. Un proche du propriétaire, qui n'est pas forestier, cherche « qu'a-t-on choisi, et pourquoi ? » :
+   une fois dans les papiers existants, une fois dans une fiche, sur deux parcelles différentes.
+3. Pascal décide : si le lecteur ne trouve pas mieux avec la fiche, ou si un document disait déjà
    tout, on ne code pas.
 
-**Limite** : Pascal remplit et juge, et un seul élu lit. L'essai peut arrêter une mauvaise idée,
+Marsannay-la-Côte vient ensuite, pour vérifier que la fiche tient aussi en forêt communale.
+
+**Limite** : Pascal remplit et juge, et une seule personne lit. L'essai peut arrêter une mauvaise idée,
 pas prouver qu'elle est bonne. S'il est concluant, on ne code d'abord que le plus petit morceau
 utile.
 
 _(Arbitrage de Pascal, 28 décembre 2026 : « Pas aussi compliqué » sur une version en sept points,
-puis « Oui » sur celle-ci.)_
+puis « Oui » sur la version courte. Forêt privée à la place de Marsannay : « Oui », le
+même jour, car la plupart des cas sont en privé.)_
 
 ## Les risques
 
@@ -172,7 +176,7 @@ puis « Oui » sur celle-ci.)_
 - **Trois endroits pour planifier** : le plan d'actions, le plan rédigé par l'IA dans la Synthèse
   et Conduite. Tranché au point 2 : le plan d'actions fait foi.
 - **Doublon avec les documents de gestion** (aménagement, PSG), qui fixent déjà des objectifs et un
-  programme. L'essai commence par lire l'aménagement et marquer, champ par champ, « déjà écrit » ou
+  programme. L'essai commence par lire les papiers existants et marquer, champ par champ, « déjà écrit » ou
   « absent ».
 - **Catalogue régional** : hors Bourgogne-Franche-Comté, les options manqueront.
 
@@ -190,17 +194,17 @@ puis « Oui » sur celle-ci.)_
 3. **Tranché** (Pascal, 28 décembre 2026, « Je valide ») : le classement des engagements, plus haut.
 4. **Tranché** (Pascal, 28 décembre 2026, « Oui ») : l'onglet s'appelle « Conduite », sous-titre
    « ce que l'on veut, ce que l'on décide ».
-5. **Tranché** (Pascal, 28 décembre 2026) : le successeur est « Une nouvelle équipe communale lors
-   des élections municipales ». Pour l'essai, sans attendre un scrutin : un élu qui n'a participé
-   ni au Cap ni aux fiches _(proposition de Claude)_.
+5. **Tranché** (Pascal, 28 décembre 2026) : en forêt communale, le successeur est « Une nouvelle
+   équipe communale lors des élections municipales ». Le même jour, Pascal a précisé que 90 % des
+   cas sont en forêt privée : l'essai se fait donc d'abord là, avec un proche du propriétaire.
 
 ## Découpage proposé, après validation
 
 | Lot | Contenu | Projet |
 |---|---|---|
-| 0 | essai papier : le Cap et trois fiches de Marsannay ; elle décide de la suite (« Qu'est-ce qui te ferait changer d'avis ? ») | aucun code |
+| 0 | essai papier : le Cap et trois fiches d'une forêt privée ; elle décide de la suite (« Qu'est-ce qui te ferait changer d'avis ? ») | aucun code |
 | 1 | format du Cap et de la décision, avec leurs contrôles | `nemeton` |
 | 2 | l'écran Cap | `nemetonshiny` |
 | 3 | l'écran Décision et le lien vers le plan d'actions | `nemetonshiny` |
 | 4 | la mémoire des décisions | `sommieR` |
-| 5 | l'essai à l'écran, puis le bilan | Marsannay |
+| 5 | l'essai à l'écran, puis le bilan | une forêt privée, puis Marsannay |
