@@ -106,6 +106,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 ## En cours
+- [363-opencanopy-controle-des-hauteurs](missions/363-opencanopy-controle-des-hauteurs.md) · opencanopy · hauteurs SPOT face au LiDAR HD sur six forêts hors entraînement (lot 2 de sa spec) · lancée le 2026-12-28
 - [335-nemetonshiny-eobs-fenetre-bornee](missions/335-nemetonshiny-eobs-fenetre-bornee.md) · nemetonshiny · reprise de la PR #323 (E-OBS borné sur la donnée), échéance 2027-01-01 · lancée le 2026-12-23 vers 10 h 50
 - [340-badge-methode](missions/340-badge-methode.md) · 340a nemeton, 340b groma, 340c foretaccess, 340d nemetonmcp · badge « méthode : Impératrice » · lancées le 2026-12-23 vers 10 h 50 ; restent nemetonshiny, ramulus, sommieR, terrain
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._

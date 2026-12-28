@@ -1,6 +1,6 @@
 # Mission 363 — opencanopy : contrôler les hauteurs tirées des images SPOT
 
-> **Proposée le 2026-12-28, à valider par Pascal avant tout lancement.** Écrite par l'orchestrateur de nemetonplateforme sur l'accord de Pascal du même jour pour préparer la fiche. Lot 2 de `docs/spec.md` (critère d'acceptation n° 3). Dépôt : **opencanopy** (son `CLAUDE.md` prime : tout en français ; jamais `devtools::document()`). Porte n° 3 déléguée à l'orchestrateur.
+> **Validée par Pascal le 2026-12-28 (« Oui »), avec ses deux écarts à la spec.** Écrite par l'orchestrateur de nemetonplateforme sur l'accord de Pascal du même jour pour préparer la fiche. Lot 2 de `docs/spec.md` (critère d'acceptation n° 3). Dépôt : **opencanopy** (son `CLAUDE.md` prime : tout en français ; jamais `devtools::document()`). Porte n° 3 déléguée à l'orchestrateur.
 
 ## Mission
 
@@ -38,13 +38,14 @@ Un carré de 2 km de côté par forêt (Lambert-93, coin sud-ouest). Choisies su
 
 SPOT est accepté si, à 10 m : erreur moyenne ≤ 3 m sur l'ensemble **et** ≤ 4 m sur chaque forêt ; biais ≤ 2 m en valeur absolue (publié à part au-dessus de 20 m) ; erreur ≤ celle de FORMSpoT sur les mêmes forêts. Le rapport répond « tenu » ou « non tenu » ligne par ligne. **Un « non tenu » est un résultat, pas un échec de la mission** : ne régler aucun paramètre pour le corriger.
 
-**Écart à la spec, à valider par Pascal :** elle demande FORMSpoT 2024. Quatre LiDAR sur six datent de 2021 à 2023 ; comparer la même année évite de compter la croissance et les coupes comme des erreurs.
+**Écart à la spec, validé par Pascal :** elle demande FORMSpoT 2024. Quatre LiDAR sur six datent de 2021 à 2023 ; comparer la même année évite de compter la croissance et les coupes comme des erreurs.
 
 ## Livrables
 
 - `inst/scripts/controle_hauteurs.R` : rejouable, reprend où il s'est arrêté, une forêt à la fois.
 - `docs/etudes/363-controle-des-hauteurs.md` : réponse en tête, tableaux, une planche par forêt (légère), limites ; tableau des résultats en CSV à côté. Cartes et images restent hors du dépôt (`~/.cache/nemetonplateforme/m363/`).
 - Tests du calcul d'erreur, sans réseau ni modèle. Aucune fonction publique changée. Ni tag ni release.
+- `docs/spec.md` : reporter les deux écarts validés par Pascal le 2026-12-28 (FORMSpoT de l'année de l'image ; AlphaEarth contrôlé dans une mission suivante), sans toucher aux seuils.
 
 ## Limites à écrire dans le rapport
 
@@ -58,7 +59,7 @@ AlphaEarth (demande un calage à part : mission suivante) ; UNet ; ortho IGN ; l
 
 Clé THEIA lue par R dans `~/.Renviron`. **Interdit** : ouvrir, afficher, copier ou modifier un `.Renviron` ; afficher `Sys.getenv()` sans `nzchar()` ; écrire la clé ou une adresse signée dans un fichier, un journal, une PR ou un commit. Le dépôt est public.
 
-`nice -n 15`, un seul calcul lourd à la fois. **Chronométrer d'abord une forêt**, annoncer la durée des autres, puis continuer. **Interdit** : signal à un processus non lancé par toi ; `pkill -f`, `pgrep -f` ; recherche de fichiers sur `/` ou `~` ; écrire dans un autre dépôt ; modifier `outputs/` ou `data/`. Fusionner `origin/main` au besoin (pas de rebase ni de push forcé).
+`nice -n 15`, un seul calcul lourd à la fois. **Chronométrer d'abord une forêt**, annoncer la durée des autres, puis continuer. La session est coupée après 2 heures : si le calcul complet n'y tient pas, livrer le script, les tests et les forêts finies, et dire ce qui manque. **Interdit** : signal à un processus non lancé par toi ; `pkill -f`, `pgrep -f` ; recherche de fichiers sur `/` ou `~` ; écrire dans un autre dépôt ; modifier `outputs/` ou `data/`. Fusionner `origin/main` au besoin (pas de rebase ni de push forcé).
 
 ## L'Homme
 
