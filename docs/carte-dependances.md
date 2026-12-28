@@ -23,6 +23,7 @@
 | `sylvostation` | paquet R et pipeline `targets` : catalogue de stations forestières par sylvoécorégion | plugin activé, `CLAUDE.md` de la méthode et `pilotage/` ; délégation totale de Pascal depuis le 2026-11-16 (son `CLAUDE.md`) |
 | `sommieR` | paquet R : sommier forestier unifié à valeur probante (tournée de travaux, réalisé) | plugin activé, `CLAUDE.md` de la méthode et `pilotage/` (brief et ADR dans `pilotage/`, `docs/` étant le site pkgdown) ; mission 011 |
 | `typopeuplement` | paquet R, pipeline `targets` et Python : carte du type de peuplement des forêts de France hexagonale, clé de stations SRGS | plugin activé et `pilotage/` (ajouté par Pascal le 2026-12-06) |
+| `opencanopy` | paquet R et Python : carte de hauteur des arbres à 1,5 m, depuis une image SPOT 6-7 ou l'ortho IGN | plugin activé et `pilotage/` (ajouté par Pascal le 2026-12-22) |
 
 L'état lu de chaque projet (dernier tag, commit lu sur la branche par défaut) est dans
 `pilotage/etat-cycle.yaml`, réécrit à chaque cycle.
@@ -70,6 +71,8 @@ flowchart LR
   nemeton --> groma
   nemetonshiny --> groma
   nemeton --> typopeuplement
+  opencanopy --> nemetonshiny
+  opencanopy --> nemeton
   sylvostation -->|fichiers GeoTIFF et contrat, ADR 0007| nemetonshiny
   sylvostation -->|contrat JSON et schéma, ADR 0007| nemeton
   sylvostation -.->|Suggests, bouton Recalculer la station| nemetonshiny
