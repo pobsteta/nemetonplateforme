@@ -131,7 +131,10 @@ avec Pascal :
    validée, elle part dans `sommieR`, qui fait foi et n'efface rien. Il faut y créer un emplacement
    pour les décisions de gestion. Sans `sommieR`, les fiches restent dans l'application, signalées
    « sans valeur de preuve ».
-2. Le plan d'actions existant fait-il seul foi pour les travaux ? _Proposition : oui._
+2. **Tranché** (Pascal, 28 décembre 2026, « Oui ») : le plan d'actions existant est le seul qui
+   fait foi pour les travaux. Conduite dit pourquoi, le plan dit quoi, quand et combien ; chaque
+   action née d'une décision garde un lien vers elle. Le plan rédigé par l'IA redevient des
+   suggestions, montrées après l'avis du forestier. Un geste léger reste possible sans décision.
 3. Le classement des engagements (léger, moyen, fort).
 4. Le nom de l'onglet : « Conduite ».
 5. Qui, à Marsannay, relit l'essai.
