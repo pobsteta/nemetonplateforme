@@ -106,7 +106,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 ## En cours
-- 361-telechargement-spot-sans-python · opencanopy · télécharger les images SPOT sans Python, avec la clé THEIA (lot 1 de sa spec) · lancée le 2026-12-28 à 11 h 43, heure de Paris ; fiche dans le pilotage d'opencanopy
 - [335-nemetonshiny-eobs-fenetre-bornee](missions/335-nemetonshiny-eobs-fenetre-bornee.md) · nemetonshiny · reprise de la PR #323 (E-OBS borné sur la donnée), échéance 2027-01-01 · lancée le 2026-12-23 vers 10 h 50
 - [340-badge-methode](missions/340-badge-methode.md) · 340a nemeton, 340b groma, 340c foretaccess, 340d nemetonmcp · badge « méthode : Impératrice » · lancées le 2026-12-23 vers 10 h 50 ; restent nemetonshiny, ramulus, sommieR, terrain
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
@@ -117,6 +116,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 
 ## Terminé
+- 361-telechargement-spot-sans-python · opencanopy · images SPOT téléchargées sans Python, avec la clé THEIA (lot 1 de sa spec) · terminée le 2026-12-28 : #12 (607a9bb), preuve code 0, essai réel, une reprise ; 1,11 $
 - [360-methode-imperatrice-hook-signal-suite-orpheline](missions/360-methode-imperatrice-hook-signal-suite-orpheline.md) · methode-imperatrice · un signal reçu au lancement de la suite ne la laisse plus orpheline · terminée le 2026-12-28 : #34 (130aed4, 1 h 37, heure de Paris), version 1.5.1 publiée, 0,61 $
 - [359-sylvigenese-plugin-et-tests-rapides](missions/359-sylvigenese-plugin-et-tests-rapides.md) · sylvigenese · plugin `imperatrice` activé, tests rapides pour le hook · terminée le 2026-12-27 : #63 (1854b2b, 18 h 37, heure de Paris), preuve code 0 en 5 406 s, CI 14/14, 0,66 $
 - [351-groma-reprendre-045-arbres-sur-images](missions/351-groma-reprendre-045-arbres-sur-images.md) · groma · #133 reprise sur main · terminée le 2026-12-26 : #142 (squash e189add, preuve code 0 en 226 s, CI 8/8), #133 fermée, 043 close · 0,37 $
