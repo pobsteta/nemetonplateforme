@@ -15,7 +15,16 @@
   forestier décide pour un temps qu'il ne verra pas : celui qui lui succède doit comprendre ce qui
   a été choisi, pourquoi, et ce qu'on a accepté de perdre. »
   _(Proposition de Claude, retenue par Pascal le 28 décembre 2026 : « Je valide ».)_
-- **Qu'est-ce qui te ferait changer d'avis ?** _à écrire par Pascal_
+- **Qu'est-ce qui te ferait changer d'avis ?** « Je changerais d'avis si, après l'essai papier sur
+  trois parcelles de Marsannay, l'une de ces trois choses arrivait :
+  1. le forestier met plus de dix minutes à remplir une fiche, ou la remplit après coup, pour la forme ;
+  2. aucune des trois fiches n'a changé ni mieux fondé une décision : on aurait fait pareil sans elle ;
+  3. une personne qui n'a pas pris la décision ne retrouve pas, en moins d'une minute, ce qui a été
+     choisi et pourquoi.
+
+  Dans le premier cas, on simplifie. Dans les deux autres, on ne code pas. »
+  _(Proposition de Claude, retenue par Pascal le 28 décembre 2026 : « Je valide ». Les dix minutes
+  sont une estimation de Claude, sans source.)_
 
 ## Ce que Pascal a demandé (28 décembre 2026)
 
@@ -129,7 +138,7 @@ avec Pascal :
 
 | Lot | Contenu | Projet |
 |---|---|---|
-| 0 | maquette papier du Cap et d'une fiche, remplie pour une parcelle de Marsannay | aucun code |
+| 0 | maquette papier du Cap et de la fiche, remplie pour trois parcelles de Marsannay ; elle décide de la suite (« Qu'est-ce qui te ferait changer d'avis ? ») | aucun code |
 | 1 | format du Cap et de la décision, avec leurs contrôles | `nemeton` |
 | 2 | l'écran Cap | `nemetonshiny` |
 | 3 | l'écran Décision et le lien vers le plan d'actions | `nemetonshiny` |
