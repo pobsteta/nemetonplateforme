@@ -1,6 +1,6 @@
 # Mission 362 — nemetonshiny : onglet « Événements » (feux, coupes, dépérissement par essence)
 
-> Écrite le 2026-12-28 à la demande de Pascal (même jour), depuis la session d'`alphaearthnemeton`. **Proposée : ni lancée, ni inscrite au kanban ; Pascal décide du départ.** Dépôt : **nemetonshiny** (son `CLAUDE.md` prime). Le numéro 361 est laissé à la branche `pilotage/2026-12-28-mission-361`.
+> Écrite le 2026-12-28 à la demande de Pascal (même jour), depuis la session d'`alphaearthnemeton`. **Agent et plafond confirmés par Pascal le 2026-12-28 ; ni lancée, ni inscrite au kanban : Pascal décide du départ.** Dépôt : **nemetonshiny** (son `CLAUDE.md` prime). Le numéro 361 est laissé à la branche `pilotage/2026-12-28-mission-361`.
 
 ## Mission
 
@@ -64,6 +64,6 @@ Un petit raster fabriqué dans le test (tous les codes, un code inconnu, les dat
 
 ## L'Homme
 
-_Proposé, à confirmer par Pascal :_ `dev`, puis relecture séparée. Plafond à fixer.
+`dev`, puis relecture par un autre agent, qui n'a pas écrit le code. Plafond 5 $. (Confirmé par Pascal le 2026-12-28.)
 
 **Dépend de :** rien.
