@@ -72,6 +72,8 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 ## Validé
 - brief [rotation du capital](briefs/brief-nemeton-rotation-capital-simulation.md) · nemeton · temps de rotation du capital (référence IFN, net du risque, simulation et graphique de la traîne) · six choix tranchés par Pascal le 2026-12-12 (§ 9 bis) · parties A et B au lot 3, C et D au lot 4 de la spec 076 ; partira avec ces lots (le lot 2 n'est pas encore spécifié)
 
+- brief [caler les poids de l'ICD](briefs/brief-nemeton-calage-poids-icd.md) · nemeton · **proposé, à valider par Pascal** · partir des coupes et de témoins, contrôle IFN et DISFOR ; épicéa, hêtre, chêne d'abord
+
 ### À décider par Pascal
 
 _Questions de sens encore ouvertes au journal au 2026-12-18. Chaque carte : date, ligne du
