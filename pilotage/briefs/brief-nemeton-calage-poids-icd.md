@@ -42,7 +42,11 @@ Beaucoup de coupes sont ordinaires, surtout chez le chêne. Elles **affaiblissen
 
 ## Première étape : trois essences
 
-Épicéa, hêtre, chêne (sessile et pédonculé ensemble), en peuplements purs de la BD Forêt. L'épicéa d'abord : c'est là que coupe et maladie se suivent le plus nettement. **Si l'épicéa échoue, on s'arrête.**
+Épicéa, hêtre, chêne (sessile et pédonculé ensemble), en peuplements purs de la BD Forêt.
+
+**Correction du 2026-12-28 :** la BD Forêt V2 et la carte d'alphaearthnemeton ne séparent pas le sapin de l'épicéa. L'essai prend donc l'épicéa là où il est sûr : les sylvoécorégions où il fait au moins 90 % du couple sapin-épicéa d'après l'IFN (C11, C41, B10, C12, B51, calcul du 2026-12-28), et la BD Forêt V3 (codes 61 et 62 distincts) en Isère et dans le Haut-Rhin. Ailleurs, l'application ne saura pas laquelle des deux elle regarde : le rapport dit ce que cela coûte.
+
+L'épicéa d'abord : c'est là que coupe et maladie se suivent le plus nettement. **Si l'épicéa échoue, on s'arrête.**
 
 **Contrôle, sur des régions entières gardées à part :**
 - épicéa : aussi les dépérissements de DISFOR ;
@@ -62,7 +66,7 @@ La carte ne retrouve que 34 % du bouleau, 16 % du frêne, 13 % du charme et 7 % 
 - Aucun changement dans nemeton ni dans l'application avant le rapport et l'accord de Pascal.
 - Ne dit pas la cause (scolytes, sécheresse, chalarose).
 - Ne remplace pas la visite : la dernière preuve reste une tournée DEPERIS avec Ramulus.
-- Ne touche pas aux seuils (−1,5, −2, −3). Si des poids nouveaux changent le nombre d'alertes, le rapport le dit et Pascal tranche.
+- Ne change pas les seuils (−1,5, −2, −3) : l'étude mesure la part de témoins sains mis en alerte, par essence, et **peut proposer** un seuil par essence qui l'égalise. Pascal tranche.
 
 ## Moyens et contraintes
 
@@ -75,5 +79,5 @@ La carte ne retrouve que 34 % du bouleau, 16 % du frêne, 13 % du charme et 7 % 
 ## Questions pour Pascal, une par une, après validation
 
 1. Le courrier au DSF : **répondu le 2026-12-28, pas de courrier**.
-2. Quelles régions connaît-il assez pour juger une carte à l'œil ?
-3. Les seuils doivent-ils pouvoir changer par essence ?
+2. Quelles régions connaît-il assez pour juger une carte à l'œil ? **Passée le 2026-12-28 : pas de contrôle à l'œil pour l'essai.**
+3. Les seuils : **répondu le 2026-12-28, « oui, l'étude peut proposer un seuil par essence »**, que Pascal valide ou non au vu des chiffres.

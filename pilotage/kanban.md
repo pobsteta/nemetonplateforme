@@ -93,7 +93,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
-- 375, essai sur l'épicéa · nemeton · [caler les poids de l'ICD](briefs/brief-nemeton-calage-poids-icd.md) · brief validé par Pascal le 2026-12-28, 4 $ au plus · après la vague 1 ; fiche à écrire
+- [375-nemeton-poids-icd-essai-epicea](missions/375-nemeton-poids-icd-essai-epicea.md) · nemeton · [caler les poids de l'ICD](briefs/brief-nemeton-calage-poids-icd.md) · brief validé par Pascal le 2026-12-28, 4 $ au plus · après la vague 1
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
