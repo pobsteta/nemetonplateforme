@@ -9,7 +9,12 @@
 
 ## Ma réponse d'abord
 
-- **Qu'attends-tu de Conduite, et pourquoi ?** _à écrire par Pascal_
+- **Qu'attends-tu de Conduite, et pourquoi ?** « J'attends de Conduite qu'elle fasse entrer la
+  méthode de l'Impératrice en forêt : partir de ce que le propriétaire veut, pas de ce que les
+  données permettent, et arriver à une décision qu'une personne assume. Je le veux parce que le
+  forestier décide pour un temps qu'il ne verra pas : celui qui lui succède doit comprendre ce qui
+  a été choisi, pourquoi, et ce qu'on a accepté de perdre. »
+  _(Proposition de Claude, retenue par Pascal le 28 décembre 2026 : « Je valide ».)_
 - **Qu'est-ce qui te ferait changer d'avis ?** _à écrire par Pascal_
 
 ## Ce que Pascal a demandé (28 décembre 2026)
