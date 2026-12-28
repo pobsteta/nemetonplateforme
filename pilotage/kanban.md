@@ -93,7 +93,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
-- [364-nemetonshiny-brancher-spot](missions/364-nemetonshiny-brancher-spot.md) · nemetonshiny · SPOT et FORMSpoT à la place de l'ortho IGN · validée ; dépend de la release opencanopy 1.1.0
 - [365-nemetonshiny-age-du-lidar](missions/365-nemetonshiny-age-du-lidar.md) · nemetonshiny · LiDAR de plus de 5 ans, parcelles coupées depuis la mesure · validée ; après 364
 - ligne « Indéterminé » de la desserte · nemetonshiny · libellé traduit, ligne sortie du dénominateur de « Part » (Pascal, 2026-12-20) · dépend de : publication de foretaccess avec #175
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
@@ -105,6 +104,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 ## En cours
+- [364-nemetonshiny-brancher-spot](missions/364-nemetonshiny-brancher-spot.md) · nemetonshiny · SPOT et FORMSpoT à la place de l'ortho IGN · lancée le 2026-12-28 avec opencanopy 1.1.0
 - [366-opencanopy-controle-alphaearth](missions/366-opencanopy-controle-alphaearth.md) · opencanopy · hauteur par hectare tirée d'AlphaEarth, seuil 3 m · lancée le 2026-12-28
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
