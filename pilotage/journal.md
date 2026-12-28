@@ -2800,3 +2800,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-28 · Pascal · Conduite, point 3 sur 5 · « Je valide » : engagement léger, moyen ou fort selon le temps de réparation ; fiche complète pour coupe rase, plantation, régénération et desserte ; urgence : fiche dans les 30 jours. Classement proposé par Claude, sans source publiée, à soumettre au contradicteur.
 - 2026-12-28 · Pascal · Conduite, point 4 sur 5 · « Oui » : nom « Conduite », sous-titre « ce que l'on veut, ce que l'on décide ».
 - 2026-12-28 · Pascal · Conduite, point 5 sur 5 · « Une nouvelle équipe communale lors des élections municipales » : c'est le successeur visé ; la fiche doit donc se lire sans être forestier. Essai proposé avec un élu étranger au Cap et aux fiches.
+- 2026-12-28 · Pascal · Conduite · « Je valide » : brief relu et confirmé, le Cap sert aussi de passation à une nouvelle équipe municipale ; contradicteur lancé.

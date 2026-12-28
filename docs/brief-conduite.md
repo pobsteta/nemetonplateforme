@@ -1,6 +1,7 @@
 # Brief — « Conduite », de l'objectif du propriétaire à la décision par parcelle
 
-> **Statut : brouillon du 28 décembre 2026, non validé.** Rédigé par Claude (orchestrateur) à la
+> **Statut : relu et confirmé par Pascal le 28 décembre 2026 (« Je valide »), avant la critique du
+> contradicteur ; pas encore validé pour développer.** Rédigé par Claude (orchestrateur) à la
 > demande de Pascal (« Écrit le brief pour Conduite »). Ce que Pascal a dit est cité ; tout le
 > reste est une **proposition**, à retenir, corriger ou rejeter. Rien ne se développe avant la
 > validation de Pascal et la critique du `contradicteur`.
@@ -50,6 +51,10 @@ par parcelle, à une décision signée, motivée et datée, que le successeur po
 ### 1. Cap — une page par forêt
 Destinataires et usages de la forêt ; objectifs, dans l'ordre ; ce qu'on refuse ; horizon ; risque
 accepté ; budget ; qui décide. Le Cap propose le profil utilisé par défaut dans les autres écrans.
+
+Le Cap sert aussi de **document de passation** à une nouvelle équipe : ce que la précédente
+voulait, ce qu'elle a refusé, ce qui est engagé pour longtemps. La nouvelle équipe peut changer de
+cap, en sachant ce que cela coûte ; l'ancien Cap reste lisible.
 
 ### 2. Décision — une fiche par parcelle (UGF)
 Dans cet ordre, que l'écran impose :
@@ -130,7 +135,9 @@ avec Pascal :
 - **Fausse autorité** : une fiche propre peut cacher des données faibles. La précision et la date
   restent visibles à côté de chaque fait.
 - **Trois endroits pour planifier** : le plan d'actions, le plan rédigé par l'IA dans la Synthèse
-  et Conduite. Il faut dire lequel fait foi.
+  et Conduite. Tranché au point 2 : le plan d'actions fait foi.
+- **Doublon avec les documents de gestion** (aménagement, PSG), qui fixent déjà des objectifs et un
+  programme : à examiner par le contradicteur.
 - **Catalogue régional** : hors Bourgogne-Franche-Comté, les options manqueront.
 
 ## Les cinq points tranchés par Pascal
