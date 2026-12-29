@@ -3005,3 +3005,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 405 · lancée à 19 h 07, heure de Paris.
 - 2026-12-29 · dev · 387 · reprise 4 rendue (nemetonshiny #458, 45f8138e8, suite code 0 en 505 s, 382 fusionnée dans la branche), 5,08 $ sur 5,50 ; quatrième relecture et preuve lancées.
 - 2026-12-29 · orchestrateur · 377 · fusionnée (nemeton #890, preuve code 0 en 399 s, CI verte), 3,03 $ ; aucun seuil changé dans le paquet, choix à Pascal. 379 mise dans la file après la 406 (arrêt à 1 $ avec estimation).
+- 2026-12-29 · orchestrateur · 406 · lancée à 19 h 11, heure de Paris.
