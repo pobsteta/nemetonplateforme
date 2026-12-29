@@ -2879,3 +2879,6 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · kanban · brief écrit à la demande de Pascal (« Oui, écris le brief du kanban dans la méthode ») : `pilotage/briefs/brief-methode-imperatrice-page-kanban.md`, à valider. Erreur corrigée : j'avais dit à Pascal que le gabarit de la méthode a une colonne « En cours » ; il n'en a pas.
 - 2026-12-29 · Pascal · 385 · décision · « Oui, je valide le brief et la mission 385 » : page du kanban dans la méthode, mise à jour automatique, cinq colonnes du livre inchangées, 3 $ au plus. Fiche écrite, mission lancée ; ni tag ni installation sans accord.
 - 2026-12-29 · Pascal · 382 · décision · « lance la 382 dès que la 380 et la 381 sont fusionnées » ; fiche écrite, 2 $ au plus.
+- 2026-12-29 · orchestrateur · 362 · nemetonshiny #454 fusionnée (a7332d1c) : relecture « fusionnable », preuve code 0, CI verte ; 2,28 $. Installée chez Pascal à 10 h 19 (heure de Paris), RStudio fermé, chargement vérifié. Brief CarHab minuit rangé.
+- 2026-12-29 · orchestrateur · 368 · lancée à 10 h 19 (heure de Paris), sur la demande de Pascal, depuis a7332d1c.
+- 2026-12-29 · orchestrateur · victor · service démarré à la demande de Pascal. Aucun de ses trois projets ne porte les deux cas à essayer (jamais calculé ; seules les UGF modifiées) : deux projets fictifs proposés.
