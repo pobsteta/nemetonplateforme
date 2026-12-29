@@ -2943,3 +2943,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · Pascal · 393 · « Oui vas-y » : réparer les cartes de Marsannay dans nemetonmcp, 1 $ au plus ; part à la prochaine PR fusionnée, avant la 388 (plafond de 5).
 - 2026-12-29 · orchestrateur · 384 · relue : à reprendre (marche à suivre targets sans le magasin, rapport effacé avant une erreur illisible, règles de version incomplètes). Reprise 1 lancée, 1,50 $ au plus en tout au lieu de 1 $ (règle des 4 $ par mission) ; preuve de l'ancien commit arrêtée, sans valeur.
 - 2026-12-29 · Pascal · 394 · « Oui, lance la mission groupée pour ramulus » : 021, 023 et 024 ensemble, 3 $ au plus, après la 392. Trouvé : la 021 était écrite depuis le 2026-10-30 (cinq commits locaux, jamais poussés) ; la mission la reprend.
+- 2026-12-29 · orchestrateur · 384 · reprise 1 contrôlée (837e49c, 1,10 $) : tous les points de la relecture sont traités ; preuve et CI puis fusion.
