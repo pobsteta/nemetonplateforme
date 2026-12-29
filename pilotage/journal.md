@@ -2851,3 +2851,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · relecteur · 376 · nemeton #887 fusionnable si CI verte ; badge de nemetonshiny à corriger pour FORMSpoT, brief déposé et joint à la 368.
 - 2026-12-29 · orchestrateur · nemeton · à la demande de Pascal (« Oui ecris le brief »), brief de comparaison des sources Sentinel-2 de l'ICD ; à valider, rien de lancé. Essai d'embedding mensuel (Presto) remis après.
 - 2026-12-29 · relecteur · 371 · victor #2 fusionnable, quatre remarques mineures ; reprise 1 pour les corriger avant la fusion.
+- 2026-12-29 · orchestrateur · alphaearthnemeton · à la demande de Pascal (« Oui vas-y »), brief d'un essai d'embedding mensuel, pour plusieurs indicateurs ; à valider, rien de lancé.
