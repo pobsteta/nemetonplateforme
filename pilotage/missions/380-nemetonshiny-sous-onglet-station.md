@@ -29,6 +29,7 @@ Aucun calcul lancé tout seul ; mêmes moyennes par UGF, même effet de la gesti
 - Projet sans livrable, sans UGF, en lecture seule, hors ligne ; changement de projet et de langue onglet caché ; chaque règle vue rouge.
 - Captures dans `pilotage/captures/` sur Marsannay, avec une **copie** du contenu de `~/Téléchargements/marsannay-sylvostation-C20-2026-12-07.zip` ou du livrable de `~/dev/sylvostation/data/sorties/C20` dans un dossier temporaire ; ces sources ne sont jamais modifiées.
 - `flock ~/.cache/nemetonplateforme/suite.lock nice -n 15` pour toute suite : `.claude/test-command`, puis les fichiers lents touchés.
+- nemetonshiny demande foretaccess 2.6.4 depuis la 368, et la machine a la 2.6.3 : `export R_LIBS=$HOME/.cache/nemetonplateforme/m368/lib` (déjà compilé, lecture seule, ne le supprime pas) pour toute suite et tout essai.
 - Interdits : `pkill -f` / `pgrep -f`, recherche de fichiers sur `/` ou `~`, ouvrir un `.Renviron`, lire ou écrire `~/.local/share/nemeton`, installer dans la bibliothèque R, écrire dans un autre dépôt, dépendance nouvelle. Pas de rebase ni de push forcé.
 - Textes FR et EN, NEWS sous `.9000`. PR ouverte, CI non attendue.
 
