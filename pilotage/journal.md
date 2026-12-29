@@ -2991,3 +2991,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 382 · nemetonshiny #457 fusionnée à 18 h 22, heure de Paris (d700e5df ; preuve code 0 en 564 s, CI verte), 3,25 $. Reprise 4 de la 387 lancée.
 - 2026-12-29 · Pascal · 404 · « oui ça reste sur une seulle bulle » : ajouté à la fiche, même plafond.
 - 2026-12-29 · orchestrateur · 393 · reprise 1 rendue (12ba5da, suite code 0 en 184 s), 1,61 $ en tout : Marsannay passe de 10 à 16 couches, les six cartes FAST sortent ; seule absente, fordead. Seconde relecture et preuve lancées. 377 : reprise 2 rendue (2f3a903a), 3,03 $, fusion si la preuve et la CI sont vertes. nemetonshiny d700e5df installé chez Pascal à 18 h 24, heure de Paris.
+- 2026-12-29 · Pascal · 406 · « je valide la mission 406 » : captures et fichiers dans la conversation de victor, 3 $ au plus, fusion et redémarrage de victor si tout est vert ; part après la 404.
+- 2026-12-29 · orchestrateur · nemetonshiny · service de Pascal redémarré à 18 h 29, heure de Paris, à sa demande ; page rendue, Station avant Synthèse.
