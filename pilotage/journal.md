@@ -3024,3 +3024,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 407 · lancée à 21 h 15, heure de Paris.
 - 2026-12-29 · dev · 388 · rendue (nemetonshiny #459, 4fa968848, suite code 0, CI verte), 2,36 $ ; relecture et preuve lancées.
 - 2026-12-29 · orchestrateur · 407 · preuve à la main (methode-imperatrice #36, 17266d8) : neuf fichiers de tests et contrôle de version au vert ; `preuve.sh` rend le code 127 sur ce dépôt, sans `.claude/test-command`.
+- 2026-12-29 · relecteur · 407 · methode-imperatrice #36 (17266d8) prête : trois cartes entières et ascenseur vérifiés dans Chrome sur le vrai kanban et à 0, 3, 4 et 20 cartes ; autres blocs identiques à la 1.6.0. Mineurs portés à la 403.
+- 2026-12-29 · orchestrateur · 407 · fusionnée, 0,64 $ ; version 1.7.0 à installer sur le PC de Pascal (accord donné).

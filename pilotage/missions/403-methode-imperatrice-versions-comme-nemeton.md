@@ -29,3 +29,9 @@ Le script de décision testé (stable, 9000, tag existant, mois avec zéro, jour
 ## L'Homme
 
 `dev`, appuyer. Porte n° 3 déléguée : fusion si preuve, CI et relecture sont vertes. Plafond **1 $**.
+
+## Restes de la 407 (relecteur, 2026-12-29), si le budget le permet
+
+- `skills/kanban/gabarit.html` : à l'impression, lever `max-height` et `overflow` (une colonne de plus de trois cartes s'imprime coupée) ; ne plus laisser voir 1 px de la quatrième carte.
+- `tests/test_kanban.py` : attendre la fin du chargement plutôt que 700 ms.
+- Donner au dépôt un `.claude/test-command` (la suite `tests/test_*.py` et `scripts/verifier_version.py`) : sans lui, la preuve de l'orchestrateur ne teste rien.
