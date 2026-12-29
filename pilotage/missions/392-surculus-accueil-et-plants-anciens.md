@@ -46,3 +46,11 @@ Modèles déjà écrits et relus, à reprendre plutôt que réinventer : sylvost
 
 - La PR **184** (mission 108, brouillon du 2026-11-11) écrit déjà la version calendaire : lis-la et reprends ce qui sert. Ne la ferme pas ; dis dans ta PR si elle est entièrement reprise, l'orchestrateur la fermera.
 - Kanban de surculus : quatre cartes « Pascal » anciennes (essais des versions 0.7.62, 0.7.67 et 0.7.82, terrain du bilan du 2026-10-21). L'essai en forêt du 2026-11-11, réussi (« Oui c'est fait », « Oui ça marche »), est plus récent : range au terminé celles qu'il couvre, en le citant ; laisse celles qu'il ne couvre pas et nomme ce qui manque.
+
+## Le coffre est abandonné (Pascal, 2026-12-29 : « oui, abandonne le coffre et ferme la #182 »)
+
+Prime sur ce qui précède.
+- La #182 est fermée : pas d'environnement `release`. Les secrets `RELEASE_*` restent dans les secrets du dépôt, comme pour groma et marculus. Ne les touche pas.
+- La branche de la #184 part de celle de la #182 : reprends-en le calcul de version et ses tests, **pas** le découpage en environnement. `release.yml` se modifie seulement pour la numérotation et la publication sur décision.
+- ADR 0010 (#180) : reprends son texte dans ta PR sans le coffre, avec la décision et sa raison (même réglage que les deux autres applications, Pascal seul sur le projet, risque restant dit), statut toujours « proposée ». Garde les copies de la clé et la marche à suivre en cas de perte. N'écris pas dans la #180 ; l'orchestrateur la fermera.
+- Range au kanban et au journal de surculus la mission 107 comme abandonnée.

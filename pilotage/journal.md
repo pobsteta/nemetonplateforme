@@ -2976,3 +2976,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · Pascal · 382 · « installe nemetonshiny une fois la 382 fusionnée ».
 - 2026-12-29 · Pascal · 393 · « publie une nouvelle version de nemetonmcp une fois la 393 fusionnée ».
 - 2026-12-29 · relecteur · 382 · nemetonshiny #457 (4c861a718) : prête sous réserve de CI et de preuve vertes ; UGF au contour croisé lues (50 à Marsannay, 63 à Couchey), empreintes des UGF saines inchangées, 8 mutations sur 9 détectées. Mineurs portés à la 388.
+- 2026-12-29 · Pascal · surculus · « oui, abandonne le coffre et ferme la #182 » : #182 fermée, branche gardée ; #180 et #184 reprises sans le coffre par la 392.

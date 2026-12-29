@@ -89,7 +89,6 @@ _Tranchées au bilan du 2026-12-18 et sorties de cette section (journal du même
 _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : preuve de m4 sans garde ; ordre de C20 (trees par dalles, passe 2, sylvostation et typopeuplement) ; budget de 15 $ pour le code de la 224 ; ADR 0010 et ADR 0009 de sylvigenese acceptées (statuts à passer par PR) ; desserte, lot 4, lots 2 et 3, budgets validés ; 125 rangée en attente de Pascal. Aucune question ouverte._
 
 - (2026-12-29) essayer l'âge du LiDAR à l'écran · nemetonshiny · « Tout calculer » : une UGF sans coupe, puis une UGF coupée après le vol LiDAR (mission 365)
-- (2026-12-26) surculus #180, #182, #184 : attendent les actions de Pascal dans GitHub (environnement `release`, quatre secrets)
 - (2026-12-27) essayer la détection des cibles sur le téléphone · groma · OpenCV 5.1.0 (356, #143) : une capture avec les cibles ArUco C0 à C3, toutes détectées, bon numéro, bonne place ; aucun test n'exécute OpenCV
 
 
@@ -765,6 +764,7 @@ _Cartes 280 à 298 reportées le 2026-12-20 (bilan) depuis `pilotage/journal.md`
   - Dépend de : rien
 
 ## Abandonné
+- (2026-12-29) coffre GitHub pour la clé de signature de surculus (#182, mission 107 de surculus) · surculus · abandonné par Pascal : même réglage que groma et marculus ; #180 et #184 reprises par la 392
 - [049quater-nemeton-p4-rendement-net](missions/049quater-nemeton-p4-rendement-net.md) et [050quater-nemetonshiny-p4-exposition](missions/050quater-nemetonshiny-p4-exposition.md) · P4 · propositions du 2026-11-28 remplacées par les missions 101, 104 et 121 · versées le 2026-12-10
 
 _Avec la raison, en une ligne._
