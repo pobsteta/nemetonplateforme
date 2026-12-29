@@ -2852,3 +2852,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · nemeton · à la demande de Pascal (« Oui ecris le brief »), brief de comparaison des sources Sentinel-2 de l'ICD ; à valider, rien de lancé. Essai d'embedding mensuel (Presto) remis après.
 - 2026-12-29 · relecteur · 371 · victor #2 fusionnable, quatre remarques mineures ; reprise 1 pour les corriger avant la fusion.
 - 2026-12-29 · orchestrateur · alphaearthnemeton · à la demande de Pascal (« Oui vas-y »), brief d'un essai d'embedding mensuel, pour plusieurs indicateurs ; à valider, rien de lancé.
+- 2026-12-29 · orchestrateur · deadtrees.earth lu à la demande de Pascal : 14 222 jeux publics, environ 8 % en France (32 sur 400 tirés au sort), datés, CC BY pour 99 % ; ajouté aux deux briefs (embedding mensuel, source de l'ICD).

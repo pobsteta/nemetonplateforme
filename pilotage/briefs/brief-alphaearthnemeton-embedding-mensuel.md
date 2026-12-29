@@ -27,15 +27,26 @@ Un indicateur n'y passera que s'il est **jugé sur du terrain ou du LiDAR**, un 
 
 Le même petit modèle de lecture est posé sur les trois, pour comparer les entrées et non le modèle.
 
-## Trois cibles, dont on a une vérité
+## Quatre cibles, dont on a une vérité
 
 | Cible | Vérité | Réserve |
 |---|---|---|
 | **Essence** | BD Forêt V3, peuplements purs | version de test, Isère et Haut-Rhin seulement ; BD Forêt V2 ailleurs, qui ne sépare pas sapin et épicéa |
 | **Hauteur** | LiDAR HD, vol et image de la même année à un an près | Presto n'est pas attendu ici : cible de contrôle |
+| **Arbres morts debout** | [deadtrees.earth](https://deadtrees.earth/dataset), images de drone ou d'avion datées, en France d'abord | essence non donnée ; morts surtout repérés par un modèle, à contrôler à l'œil ; dit la mort, pas les premiers signes |
 | **Coupe et dépérissement** | DISFOR | surtout en Allemagne, aucun dépérissement en France, essence non donnée |
 
 Pour le dépérissement, on juge aussi **le mois** où le signal apparaît. AlphaEarth, annuel, ne peut pas répondre à cette question : il est jugé sur l'année.
+
+### Ce qu'on sait de deadtrees.earth (lu à la source le 2026-12-29)
+
+- 14 222 jeux publics. Sur 400 tirés au sort, 32 sont en France, soit **8 %, environ 1 100 jeux** (de 800 à 1 600). Beaucoup viennent de l'agglomération de Bordeaux en septembre 2023 : ce ne sont pas autant de forêts différentes.
+- Dates indiquées, surtout de 2022 à 2026. Licence **CC BY** pour 396 jeux sur 400, CC BY-NC pour les autres, écartés ici.
+- L'essence n'est pas donnée : elle viendrait de la BD Forêt, en peuplement pur.
+- Le modèle qui dessine les morts se trompe encore : d'après [ses auteurs](https://arxiv.org/abs/2605.19605), F1 de 0,58 en forêt boréale et de montagne. **Seuls des morts relus à l'œil servent de vérité.**
+- Une carte annuelle du bois mort debout en Europe, par Sentinel-2, est aussi publiée (2017 à 2025). Tirée de Sentinel-2, elle ne peut pas servir de vérité ici ; sa licence reste à lire.
+
+**Premier pas de la mission :** compter les jeux français utilisables (forêt, mort debout assez groupée pour remplir un pixel de 10 m, essence connue, images Sentinel-2 de l'année d'avant). Moins de 30 foyers dans 10 forêts : cette cible est abandonnée, et le rapport le dit.
 
 ## Les pièges
 
@@ -67,4 +78,4 @@ Entraîner un modèle pour la forêt française ne se discute qu'après un succ�
 - Pixels tirés au sort, petites fenêtres, 5 Go au plus ; une seule suite lourde à la fois, `nice -n 15`, 4 cœurs.
 - Sentinel-2 par Sen2Cor pour l'essai. Si la comparaison des sources de l'ICD en choisit une autre, elle servira à la suite.
 - **Calcul : inconnu**, mesuré sur un premier massif avant le reste.
-- **Coût d'agent : 5 $ au plus**, en deux temps : essence et hauteur d'abord (3 $), puis coupe et dépérissement.
+- **Coût d'agent : 5 $ au plus**, en deux temps : essence et hauteur d'abord (3 $), puis arbres morts, coupe et dépérissement.
