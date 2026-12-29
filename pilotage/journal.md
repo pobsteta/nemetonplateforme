@@ -3003,3 +3003,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · relecteur · 404 · victor #6 (3ef1835) prête, aucun bloquant : amplitude 0 pendant toute la coupure et voix maintenue (Chrome, faux micro), phrase reprise en une bulle, vue refaite une seule fois. Mineurs portés à la 406.
 - 2026-12-29 · orchestrateur · 404 · fusionnée (preuve code 0 en 15 s, CI verte), 0,77 $ ; 405 remise en tête de la file.
 - 2026-12-29 · orchestrateur · 405 · lancée à 19 h 07, heure de Paris.
+- 2026-12-29 · dev · 387 · reprise 4 rendue (nemetonshiny #458, 45f8138e8, suite code 0 en 505 s, 382 fusionnée dans la branche), 5,08 $ sur 5,50 ; quatrième relecture et preuve lancées.
