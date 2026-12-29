@@ -3017,3 +3017,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 387 · fusionnée à 19 h 54 (heure de Paris ; preuve code 0 en 507 s, CI verte), 5,08 $ ; installation à proposer à Pascal avec nemetonsar et alphaearthnemeton.
 - 2026-12-29 · Pascal · 377 · « oui, on garde −2 pour toutes les essences » : aucun changement dans nemeton.
 - 2026-12-29 · Pascal · 379 · « Oui » : étude réduite aux fausses alertes de Theia contre Sen2Cor sur des forêts françaises saines, dans les 4 $ validés ; part après le calcul de la 389. nemetonshiny (8cd2a781), nemetonsar et alphaearthnemeton 2026.12.1 installés chez Pascal, application redémarrée à 20 h 17.
+- 2026-12-29 · dev · 405 · rendue, 1,91 $ : nemetonmcp #45 (81cfbb1, preuve code 0 en 127 s) et victor #8 (b053c8b, preuve code 0 en 28 s), CI vertes.
+- 2026-12-29 · relecteur · 405 · à reprendre : fiche et classement ICD par parcelle restent sur 2026 et comptent le niveau normal ; le bandeau de victor cache l'attribution des fonds à 1360 px. Projection (0,56 px au plus), pixels ICD (99,8 % au moins) et vie privée bons.
