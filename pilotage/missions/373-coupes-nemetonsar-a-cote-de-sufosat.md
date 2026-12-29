@@ -58,3 +58,11 @@ La licence de SUFOSAT : le produit lu par l'application (Theia, v3.0.1, doi 10.7
 ## Copies seulement (incident de la 382)
 
 Avant toute écriture, le script de preuve contrôle que le chemin rendu par `get_project_path()` est celui de la copie, sous le dossier temporaire ; sinon il s'arrête.
+
+## Restes de la 388 (relecteur, 2026-12-29), pour la partie nemetonshiny, s'ils sont courts
+
+- `R/mod_monitoring_reconfort_map.R:488` : ne pas dire « Emprise introuvable » tant que la zone n'est pas choisie ; retirer l'avis quand l'emprise arrive.
+- `R/service_evenements_calcul.R:125` : masquer aussi `access_token`, `password` et les guillemets simples.
+- `tests/testthat/test-mission388.R`, « sans inventaire de terrain » : il passe aussi sans la correction ; le rendre probant.
+- `R/mod_search.R:501` : commentaire « after 30 seconds » faux ; choisir une autre commune peut rester sans effet jusqu'à 10 min si tous les calculateurs sont pris.
+- « 3/3 fournie » au pluriel.

@@ -3029,3 +3029,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 395 · lancée à 21 h 34, heure de Paris.
 - 2026-12-29 · orchestrateur · 407 · plugin 1.7.0 installé sur le PC de Pascal (portée utilisateur et onze projets, dépôts inchangés) ; `pilotage/outils/page-kanban.py` retiré, la page vient du plugin.
 - 2026-12-29 · relecteur · 395 · prêt, sans bloquant (nemetonsar #8, 747c1fc) : `.9000` ne publie rien, version stable taguée une fois sur le bon commit (dépôt fabriqué). À corriger : CI de main annulable (version perdue sans alerte), reprise si tag sans release, écart de numéro des tags jusqu'à v2026.12.2. Leçons portées aux fiches 396 à 403.
+- 2026-12-29 · relecteur · 388 · nemetonshiny #459 (4fa968848) prête, aucun bloquant : application complète essayée sur des copies de Couchey et de Marsannay ; itinéraires (15 profils) et P4 identiques à main. Restes portés à la 373 b.
+- 2026-12-29 · orchestrateur · 388 · fusionnée (preuve code 0 en 546 s, CI verte), 2,36 $ ; installation à proposer. nemetonmcp 2026.12.5 installé chez Pascal, victor redémarré, cartes refaites : 14 à Couchey, 17 à Marsannay.
