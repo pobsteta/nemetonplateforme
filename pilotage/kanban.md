@@ -95,7 +95,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
-- [382-nemetonshiny-station-groupe-peuplement](missions/382-nemetonshiny-station-groupe-peuplement.md) · nemetonshiny · groupe « Peuplement » dans le sous-onglet Station · hauteur potentielle et types de peuplement de typopeuplement ; à lancer dès les deux fusions (Pascal, 2026-12-29) · dépend de : 380, 381 · 2 $ au plus
 - [388-nemetonshiny-boutons-a-droite-et-itineraires](missions/388-nemetonshiny-boutons-a-droite-et-itineraires.md) · nemetonshiny · boutons de Synthèse dans un panneau à droite, sous-onglets rendement et plan P4, « Itinéraires » lisible · validée par Pascal le 2026-12-29 · dépend de : 380 · 3 $ au plus
 - [384-sylvostation-nom-et-versions](missions/384-sylvostation-nom-et-versions.md) · sylvostation · `type_station.tif`, versions comme nemeton · dépend de : 380 · 1 $ au plus
 - [387-nemetonshiny-evenements-tout-calculer](missions/387-nemetonshiny-evenements-tout-calculer.md) · nemetonshiny · étape « Événements » dans « Tout calculer », fin de l'import · validée par Pascal le 2026-12-29 · dépend de : 386 publiée, 380 · 4 $ au plus
@@ -112,15 +111,16 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · [un seuil ICD par essence](briefs/brief-nemeton-seuils-icd-par-essence.md), réglé sur des arbres sains · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 376 · lancée le 2026-12-29
-- [380-nemetonshiny-sous-onglet-station](missions/380-nemetonshiny-sous-onglet-station.md) · nemetonshiny · tout ce qui touche à la station au même endroit · 3 $ au plus · lancée le 2026-12-29
 - [386-alphaearthnemeton-evenements-prets-a-l-emploi](missions/386-alphaearthnemeton-evenements-prets-a-l-emploi.md) · alphaearthnemeton · [événements calculés](briefs/brief-nemetonshiny-evenements-tout-calculer.md) : modèle livré, une seule fonction · validée par Pascal le 2026-12-29, lancée le 2026-12-29 · 3 $ au plus
 - [389-signature-mensuelle-second-temps](missions/389-signature-mensuelle-second-temps.md) · nemeton · [signature mensuelle](briefs/brief-alphaearthnemeton-embedding-mensuel.md), second temps : arbres morts, coupes et dépérissement · validée par Pascal le 2026-12-29, lancée le 2026-12-29, calcul en attente de la 377 · 2,83 $ au plus
+- [382-nemetonshiny-station-groupe-peuplement](missions/382-nemetonshiny-station-groupe-peuplement.md) · nemetonshiny · groupe « Peuplement » dans le sous-onglet Station · hauteur potentielle et types de peuplement de typopeuplement ; à lancer dès les deux fusions (Pascal, 2026-12-29) · dépend de : 380, 381 · 2 $ au plus · lancée le 2026-12-29
 - [391-victor-vues-locales](missions/391-victor-vues-locales.md) · victor · les vues Atlas, plan d'actions et cartes fabriquées et ouvertes depuis le PC, sans publier · validée par Pascal le 2026-12-29 · lancée le 2026-12-29 · 3 $ au plus
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
 - essai de victor, lecture des fiches de projet · victor · fait à l'écrit par l'orchestrateur le 2026-12-29, à la demande de Pascal : projet jamais calculé juste 7 fois sur 7, unités de gestion modifiées toujours signalées, un calcul inutile parfois proposé
+- [380-nemetonshiny-sous-onglet-station](missions/380-nemetonshiny-sous-onglet-station.md) · nemetonshiny · sous-onglet Station : CarHab et station forestière en cartes, `types.tif` n'est plus lu · fusionnée le 2026-12-29 (nemetonshiny #456)
 - [390-nemetonsar-avertissement-bascule](missions/390-nemetonsar-avertissement-bascule.md) · nemetonsar · mission 032 du dépôt : avertissement après le changement de satellite radar, aide sur FF0, FO0 et 2018 · fusionnée le 2026-12-29 (nemetonsar #7), 0,98 $
 - [378-embedding-mensuel-essai](missions/378-embedding-mensuel-essai.md) · nemeton · signature mensuelle (Presto), premier temps : ne fait pas mieux qu'AlphaEarth pour l'essence et la hauteur · fusionnée le 2026-12-29 (nemeton #889), 2,17 $
 - [381-typopeuplement-contrat-et-noms](missions/381-typopeuplement-contrat-et-noms.md) · typopeuplement · contrat de livrable, `type_peuplement.tif`, versions comme nemeton · fusionnée le 2026-12-29 (typopeuplement #24), 1,23 $
