@@ -88,7 +88,6 @@ _Tranchées au bilan du 2026-12-18 et sorties de cette section (journal du même
 
 _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : preuve de m4 sans garde ; ordre de C20 (trees par dalles, passe 2, sylvostation et typopeuplement) ; budget de 15 $ pour le code de la 224 ; ADR 0010 et ADR 0009 de sylvigenese acceptées (statuts à passer par PR) ; desserte, lot 4, lots 2 et 3, budgets validés ; 125 rangée en attente de Pascal. Aucune question ouverte._
 
-- (2026-12-29) choisir les seuils d'alerte de l'ICD · nemeton · étude 377 : chêne −2,45, hêtre −1,05, sapin-épicéa et Douglas −2 selon la règle ; avis : garder −2 partout
 - (2026-12-29) essayer l'âge du LiDAR à l'écran · nemetonshiny · « Tout calculer » : une UGF sans coupe, puis une UGF coupée après le vol LiDAR (mission 365)
 - (2026-12-27) essayer la détection des cibles sur le téléphone · groma · OpenCV 5.1.0 (356, #143) : une capture avec les cibles ArUco C0 à C3, toutes détectées, bon numéro, bonne place ; aucun test n'exécute OpenCV
 
@@ -129,7 +128,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 ## Terminé
 - [387-nemetonshiny-evenements-tout-calculer](missions/387-nemetonshiny-evenements-tout-calculer.md) · nemetonshiny · la carte des événements calculée par l'application, dans « Tout calculer » et par un bouton · fusionnée le 2026-12-29 (nemetonshiny #458), 5,08 $
 - [406-victor-pieces-jointes](missions/406-victor-pieces-jointes.md) · victor · captures d'écran et fichiers dans la conversation · fusionnée le 2026-12-29 (victor #7), 1,35 $
-- [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · un seuil ICD par essence, réglé sur des arbres sains · fusionnée le 2026-12-29 (nemeton #890), 3,03 $ ; choix des seuils à trancher par Pascal
+- [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · un seuil ICD par essence, réglé sur des arbres sains · fusionnée le 2026-12-29 (nemeton #890), 3,03 $ ; −2 gardé pour toutes les essences (Pascal, 2026-12-29)
 - [404-victor-couper-le-micro](missions/404-victor-couper-le-micro.md) · victor · bouton qui coupe le micro et laisse le son, phrase dictée dans une seule bulle, vues refaites quand nemetonmcp change · fusionnée le 2026-12-29 (victor #6), 0,77 $
 - [393-nemetonmcp-cartes-en-echec](missions/393-nemetonmcp-cartes-en-echec.md) · nemetonmcp · FAST, FORDEAD et RECONFORT lus au nouveau rangement, une carte en défaut ne fait plus perdre les autres · fusionnée le 2026-12-29 (nemetonmcp #44), 1,61 $
 - [382-nemetonshiny-station-groupe-peuplement](missions/382-nemetonshiny-station-groupe-peuplement.md) · nemetonshiny · groupe « Peuplement » dans Station, UGF au contour croisé lues, Station avant Synthèse · fusionnée le 2026-12-29 (nemetonshiny #457, d700e5df), 3,25 $
