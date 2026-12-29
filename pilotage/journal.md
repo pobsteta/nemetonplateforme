@@ -2988,3 +2988,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · Pascal · 387 et 393 · « oui, j'accepte les deux rallonges » : 5,50 $ en tout pour la 387, 2 $ en tout pour la 393. Reprise 1 de la 393 lancée ; reprise 4 de la 387 à la fusion de la 382.
 - 2026-12-29 · Pascal · 405 · « oui, je valide la mission 405 » : fonds OSM, photo aérienne IGN et Plan IGN dans les vues ouvertes par victor, 2 $ au plus, fusion si tout est vert ; part après la 393 et la 404.
 - 2026-12-29 · Pascal · 405 · « met standard+opentopo pour OSM » : OpenTopoMap ajouté aux fonds.
+- 2026-12-29 · orchestrateur · 382 · nemetonshiny #457 fusionnée à 18 h 22, heure de Paris (d700e5df ; preuve code 0 en 564 s, CI verte), 3,25 $. Reprise 4 de la 387 lancée.
+- 2026-12-29 · Pascal · 404 · « oui ça reste sur une seulle bulle » : ajouté à la fiche, même plafond.

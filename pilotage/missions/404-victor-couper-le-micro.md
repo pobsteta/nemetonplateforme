@@ -24,3 +24,12 @@ Tests d'abord, vus rouges, dans la manière de `tests/test_interface.py`. Puis l
 ## L'Homme
 
 `dev`, donner la main ; relecture par le `relecteur`. Ensuite, Pascal clique pendant que victor parle, puis parle : victor continue et ne réagit pas.
+
+## Ajout de Pascal (2026-12-29) : une phrase dictée avec une pause reste dans une seule bulle
+
+« oui ça reste sur une seulle bulle ». Vu : « Tu peux ouvrir l'atlas de » puis « Marsanet », en deux bulles. La pause déclenche `end_of_turn`, le premier tour est annulé par la suite, et l'historique réunit déjà les deux morceaux (`_add_user`).
+- **Affichage** : si victor n'a encore rien répondu (ni texte affiché, ni tâche, ni outil lancé) quand la suite arrive, elle s'ajoute à la même bulle, en direct comme à la relecture d'une conversation (`conversations.py`, vue gardée) et dans son titre. S'il a commencé à répondre : bulle à part, comme aujourd'hui.
+- Un texte **tapé** reste toujours un message à part.
+- Limite de temps courte (proposition : 5 s, à dire dans la PR), pour ne pas coller deux demandes distinctes.
+- Ce que reçoit Claude ne change pas. Ne modifie pas les réglages de fin de phrase.
+- Tests : reprise après pause, réponse commencée, outil lancé, texte tapé, délai dépassé, relecture.
