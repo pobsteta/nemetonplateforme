@@ -3071,3 +3071,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · orchestrateur · 399 · lancée à 0 h 32, heure de Paris.
 - 2026-12-30 · relecteur · 399 (nemetonmcp #46) relue sur a2fa993 : prête, aucun bloquant ; `poser`, `decider`, `developper` et l'étape de release éprouvés sur dépôt jetable, aucune publication à la fusion ; à savoir : le numéro fixe entre deux versions ne périme plus les cartes de victor ni le plugin installé.
 - 2026-12-30 · orchestrateur · 399 · reprise 1 relue (47f9206) ; nemetonmcp #46 fusionnée (6207d57), preuve code 0 en 73 s, CI verte.
+- 2026-12-30 · orchestrateur · 400 · lancée à 0 h 59, heure de Paris.
