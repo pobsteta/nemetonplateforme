@@ -1,6 +1,6 @@
 # Brief — méthode de l'Impératrice : la page du kanban
 
-> **Écrit** le 2026-12-29 par l'orchestrateur, à la demande de Pascal. **Statut : à valider par Pascal.**
+> **Écrit** le 2026-12-29 par l'orchestrateur, à la demande de Pascal. **Statut : validé par Pascal le 2026-12-29 (« Oui, je valide le brief et la mission 385 »), mise à jour automatique comprise, cinq colonnes inchangées.**
 > Modèle : la page de nemetonplateforme (`pilotage/outils/tableau.py` et `tableau.html`), faite le même
 > jour. Dépôt visé : `methode-imperatrice` (plugin `imperatrice`, 1.5.1 aujourd'hui).
 
@@ -29,7 +29,7 @@ n'existe que là, et sa mise à jour repose sur la mémoire d'une session.
 4. **Sans l'outil de pages en ligne**, la commande écrit la page dans un dossier local et dit où l'ouvrir.
    La méthode ne dépend donc d'aucun service.
 5. **Quatre blocs** : ce qui attend une décision ou un essai, en cours, ensuite avec les dépendances,
-   puis les missions terminées et les idées. Filtres par projet et par mot.
+   puis les missions terminées, les idées et les abandonnées repliées. Filtres par projet et par mot.
 
 ## Ce que montre la lecture des autres kanbans
 
