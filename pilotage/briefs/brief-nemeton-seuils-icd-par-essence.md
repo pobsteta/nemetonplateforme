@@ -1,6 +1,6 @@
 # Brief — nemeton : un seuil d'alerte ICD par essence, réglé sur des arbres sains
 
-> **Statut : proposé, à valider par Pascal.** Écrit par l'orchestrateur le 2026-12-29 à sa demande (« Oui écris le »), suite de sa question : « Comment améliorer les coefficients de l'icd pour toutes les essences ? » Rien n'est lancé.
+> **Statut : validé par Pascal le 2026-12-29 (« Je valide »), avec 5 % de fausses alertes et 4 $ au plus ; mission 377, après la 376.** Écrit par l'orchestrateur le 2026-12-29 à sa demande (« Oui écris le »), suite de sa question : « Comment améliorer les coefficients de l'icd pour toutes les essences ? »
 
 ## Le problème, et pour qui
 

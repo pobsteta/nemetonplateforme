@@ -2847,3 +2847,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · Pascal · vague 2 · « Oui » : 362, 376, 368, 369 et 371, 14 $ au plus, et release de foretaccess. Calage de l'ICD arrêté là. Retirées : 370 (surculus n'utilise pas `terrain-gnss` et envoie déjà son nom), 372 (reportée avec C20, vrai fichier non refait).
 - 2026-12-29 · orchestrateur · vague 2 · 362, 376, 371 et 369 lancées à 8 h 22, heure de Paris ; foretaccess 2.6.4 en PR (#178). La 368 attend la 362 et cette release.
 - 2026-12-29 · orchestrateur · nemeton · à la demande de Pascal (« Oui écris le »), brief d'un seuil d'alerte ICD par essence, réglé sur des arbres sains ; à valider, rien de lancé.
+- 2026-12-29 · Pascal · 377 · « Je valide » : brief des seuils de l'ICD par essence, 5 % de fausses alertes, 4 $ au plus, après la 376.
