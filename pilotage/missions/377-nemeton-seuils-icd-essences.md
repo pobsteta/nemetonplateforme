@@ -29,7 +29,7 @@ Le calcul de la part en alerte et du seuil, sur des séries fabriquées dont on 
 
 ## Règles
 
-4 cœurs, `nice -n 15`, 5 Go au plus dans `~/.cache/nemetonplateforme/m377/`. Toute suite de tests se lance par `flock ~/.cache/nemetonplateforme/suite.lock nice -n 15 <commande>`. **Interdit** : `pkill -f`, `pgrep -f`, signal à un processus que tu n'as pas lancé ; recherche de fichiers sur `/` ou `~` ; ouvrir, afficher ou copier un `.Renviron`, une clé ou une adresse signée ; écrire dans un autre dépôt ; pousser sur `main` ; tag ou release ; installer dans la bibliothèque R de Pascal. Pas de rebase ni de push forcé.
+4 cœurs, `nice -n 15`, 5 Go au plus dans `~/.cache/nemetonplateforme/m377/`. Tout calcul long se lance par `flock ~/.cache/nemetonplateforme/calcul.lock nice -n 15 <commande>` (une autre étude peut tourner). Toute suite de tests se lance par `flock ~/.cache/nemetonplateforme/suite.lock nice -n 15 <commande>`. **Interdit** : `pkill -f`, `pgrep -f`, signal à un processus que tu n'as pas lancé ; recherche de fichiers sur `/` ou `~` ; ouvrir, afficher ou copier un `.Renviron`, une clé ou une adresse signée ; écrire dans un autre dépôt ; pousser sur `main` ; tag ou release ; installer dans la bibliothèque R de Pascal. Pas de rebase ni de push forcé.
 
 **N'attends pas la CI** (cette fiche remplace la consigne générale) : l'orchestrateur la surveille.
 

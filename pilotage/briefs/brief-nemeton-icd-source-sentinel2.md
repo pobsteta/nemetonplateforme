@@ -1,6 +1,6 @@
 # Brief — nemeton : quelle source Sentinel-2 pour l'ICD ?
 
-> **Statut : proposé, à valider par Pascal.** Écrit par l'orchestrateur le 2026-12-29 à sa demande (« Oui ecris le brief »), suite de ses questions : « Il existe des images sentinel 2 de niveau 3 […] avec un pixel propre ? » et « Pourquoi l'icd est sur sen2cor et pas THEIA ? » **Dépend de la mission 377** (mêmes forêts, mêmes scripts). Rien n'est lancé.
+> **Statut : validé par Pascal le 2026-12-29 (« Oui je valide tout »).** Écrit par l'orchestrateur le 2026-12-29 à sa demande (« Oui ecris le brief »), suite de ses questions : « Il existe des images sentinel 2 de niveau 3 […] avec un pixel propre ? » et « Pourquoi l'icd est sur sen2cor et pas THEIA ? » **Dépend de la mission 377** (mêmes forêts, mêmes scripts).
 
 ## Le problème, et pour qui
 

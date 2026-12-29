@@ -1,6 +1,6 @@
 # Brief — un embedding mensuel de la forêt : est-ce que ça vaut la peine ?
 
-> **Statut : proposé, à valider par Pascal.** Écrit par l'orchestrateur le 2026-12-29 à sa demande (« Oui vas-y »), suite de ses questions : « serait-il intéressant de se construire un embendings comme alphaearth en mensuel ? » puis « Il serait utilisé pour d'autres indicateurs, que proposes tu ? » Rien n'est lancé.
+> **Statut : validé par Pascal le 2026-12-29 (« Oui je valide tout »).** Écrit par l'orchestrateur le 2026-12-29 à sa demande (« Oui vas-y »), suite de ses questions : « serait-il intéressant de se construire un embendings comme alphaearth en mensuel ? » puis « Il serait utilisé pour d'autres indicateurs, que proposes tu ? »
 
 ## Le problème, et pour qui
 

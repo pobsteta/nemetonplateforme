@@ -2853,3 +2853,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · relecteur · 371 · victor #2 fusionnable, quatre remarques mineures ; reprise 1 pour les corriger avant la fusion.
 - 2026-12-29 · orchestrateur · alphaearthnemeton · à la demande de Pascal (« Oui vas-y »), brief d'un essai d'embedding mensuel, pour plusieurs indicateurs ; à valider, rien de lancé.
 - 2026-12-29 · orchestrateur · deadtrees.earth lu à la demande de Pascal : 14 222 jeux publics, environ 8 % en France (32 sur 400 tirés au sort), datés, CC BY pour 99 % ; ajouté aux deux briefs (embedding mensuel, source de l'ICD).
+- 2026-12-29 · Pascal · 378, 379 · « Oui je valide tout » : embedding mensuel (5 $) et source Sentinel-2 de l'ICD (4 $, après la 377).
+- 2026-12-29 · orchestrateur · 378 · alphaearthnemeton n'a pas la méthode (ni `CLAUDE.md`, ni commande de tests) et n'est pas sur la carte : lancement retenu, dépôt à confirmer par Pascal (nemeton proposé). Écart de l'orchestrateur : non vérifié avant d'écrire le brief.
