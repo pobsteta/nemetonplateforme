@@ -34,7 +34,7 @@ Même module, à faire **en premier**, chacune avec son test :
 4. **Noms bruts** `trophic`, `hydric`, `bioclim` dans le tableau : mêmes mots que le sélecteur. En anglais, la légende ne garde pas la phrase française du contrat.
 5. **Incertitude** : la couche porte sur le gradient trophique, qui n'est pas proposé en carte ; la légende le dit clairement.
 6. **Test manquant** : import complet d'un livrable qui n'a que `types.tif` (drapeau levé, reste importé).
-7. Captures `m380-station-carhab.png` et `m380-station-retour-en.png` à refaire (texte périmé) ; `station_tic` créé deux fois ; commentaires périmés dans `service_events.R`, `mod_monitoring_events.R` et `service_station.R:448`.
+7. `station_tic` créé deux fois ; commentaires périmés dans `service_events.R`, `mod_monitoring_events.R` et `service_station.R:448`.
 
 ## Tests, preuve, machine
 
