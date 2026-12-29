@@ -44,3 +44,5 @@ Modèles déjà écrits et relus, à reprendre plutôt que réinventer : sylvost
 ## Ajout du 2026-12-29 : saisons SA1 tranchées par Pascal
 
 « oui, je confirme les deux saisons mais ajoute avril et octobre a été » : **été d'avril à octobre, hiver de novembre à mars**. Tous les mois sont couverts. Corrige le code (avertissement sans blocage, inchangé), `docs/referentiels/saison-deperis.yaml` (valeur tranchée, datée, signée Pascal ; elle n'est plus provisoire) et la spec ; test sur les douze mois, avec les bornes du 31 mars, 1er avril, 31 octobre et 1er novembre. Range au terminé la carte « confirmer le calendrier SA1 ». Petit commit à part, avant la partie 023.
+
+Range aussi au terminé la carte « Pascal : ouvrir l'issue vers Surculus (citation de Purfürst…) » : déjà fait dans Surculus depuis le 2026-10-28 (ADR 0003, ajout daté, PR 120), et `INSERT OR REPLACE` y est couvert par `JournalDurableTest.kt`.
