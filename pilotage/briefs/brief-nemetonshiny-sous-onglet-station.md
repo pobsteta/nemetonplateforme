@@ -78,6 +78,23 @@ les montre dans deux groupes séparés et ne les mélange pas.
 - Pas de calcul des types de peuplement de Marsannay : environ 61 dalles LiDAR HD d'après l'étude 288
   (estimation) ; ce serait une mission à part.
 
+## Renommage des cartes de types (décision de Pascal, 2026-12-29)
+
+> « Oui, ajoute la mission 384 et le renommage, par contre je ne veux plus types.tif, il faudra renommer
+> sur mon PC ces fichiers ! »
+
+| Écrit par | Avant | Après |
+|---|---|---|
+| sylvostation (mission 384) | `types.tif` | `type_station.tif` |
+| typopeuplement (mission 381) | `types.tif`, `types_srgs.tif` | `type_peuplement.tif`, `type_peuplement_srgs.tif` |
+
+- nemetonshiny (380 et 382) ne lit que les nouveaux noms ; un import qui ne porte que `types.tif` dit quel nom est attendu.
+- Les fichiers du PC de Pascal sont renommés **au moment où la 380 est installée chez lui**, pas avant : la
+  version installée ne connaît que l'ancien nom. Liste montrée à Pascal d'abord ; dans une archive, le
+  contenu est vérifié octet par octet avant de remplacer l'original.
+- La 384 passe après la 380. sylvigenese lit `types.tif` (`tools/zones/assembler_zone_nemeton.R`,
+  `R/zones_outils.R`) : brief à y déposer.
+
 ## Critères d'acceptation
 
 1. Un projet qui a déjà un livrable et CarHab en cache s'ouvre sans rien réimporter.
@@ -95,6 +112,7 @@ les montre dans deux groupes séparés et ne les mélange pas.
 | 380 : sous-onglet Station (premier temps) | nemetonshiny | fusion de la 368 | 3 $ |
 | 381 : contrat de typopeuplement | typopeuplement | rien | 1,5 $ |
 | 383 : contrat sans accord de clé (validée le 2026-12-29) | nemeton | rien ; avant la 381 | 1 $ |
+| 384 : `type_station.tif` | sylvostation | 380 | 1 $ |
 | 382 : groupe « Peuplement » (second temps) | nemetonshiny | 380 et 381 | 2 $ |
 
 ## À trancher par Pascal
