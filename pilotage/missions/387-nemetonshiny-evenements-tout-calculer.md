@@ -1,6 +1,6 @@
 # Mission 387 — nemetonshiny : « Événements » calculés par « Tout calculer »
 
-> Écrite le 2026-12-29 par l'orchestrateur. Validée par Pascal le même jour (« Oui, je valide les missions 386 et 387 »). Brief : `pilotage/briefs/brief-nemetonshiny-evenements-tout-calculer.md` de nemetonplateforme ; **le lire en entier, il fait foi**. Porte n° 3 déléguée. Dépôt : **nemetonshiny** (son `CLAUDE.md` prime). **Dépend de** la 386 publiée, et des 380, 382 et 388 fusionnées. Plafond **4 $**.
+> Écrite le 2026-12-29 par l'orchestrateur. Validée par Pascal le même jour (« Oui, je valide les missions 386 et 387 »). Brief : `pilotage/briefs/brief-nemetonshiny-evenements-tout-calculer.md` de nemetonplateforme ; **le lire en entier, il fait foi**. Porte n° 3 déléguée. Dépôt : **nemetonshiny** (son `CLAUDE.md` prime). **Dépend de** la 386 publiée (Pascal, 2026-12-29 : « lance la 387 dès que la 386 est publiée ») ; la 380 touche le même onglet et doit être fusionnée avant ; les 382 et 388 ne sont plus attendues, fusionner `origin/main` si elles passent entre-temps. Plafond **4 $**.
 
 **En une phrase :** que l'onglet « Événements » se remplisse tout seul avec « Tout calculer », et que l'import disparaisse.
 

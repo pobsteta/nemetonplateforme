@@ -2909,3 +2909,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 381 · reprise 1 contrôlée (3e1272b5, 1,23 $ sur 1,5) : trois corrections justes, rien d'autre de changé ; preuve et CI en cours, fusion ensuite.
 - 2026-12-29 · orchestrateur · 386 · méthode installée dans alphaearthnemeton (PR #15 fusionnée, preuve code 0, CI verte, rien de publié) ; 386 lancée. PR nemetonsar #6 lue : fusion recommandée à Pascal (dates plus justes et stables, surface −1,3 % ; ne corrige pas le décalage Sentinel-1C et 1D) ; elle publie une version, accord demandé.
 - 2026-12-29 · Pascal · nemetonsar #6 · accord de fusion et de publication (« oui fusonne et merge »), si les tests sont verts.
+- 2026-12-29 · Pascal · 387 · « lance la 387 dès que la 386 est publiée » : les 382 et 388 ne sont plus attendues ; reste la 380, qui corrige le même onglet.
