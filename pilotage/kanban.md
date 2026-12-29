@@ -121,7 +121,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [393-nemetonmcp-cartes-en-echec](missions/393-nemetonmcp-cartes-en-echec.md) · nemetonmcp · les cartes de Marsannay rendues, et une carte en défaut ne fait plus perdre les autres · validée par Pascal le 2026-12-29 · part à la prochaine PR fusionnée · 1 $ au plus · **lancée à 16 h 58**
 - [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · [un seuil ICD par essence](briefs/brief-nemeton-seuils-icd-par-essence.md), réglé sur des arbres sains · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 376 · lancée le 2026-12-29
 - [389-signature-mensuelle-second-temps](missions/389-signature-mensuelle-second-temps.md) · nemeton · [signature mensuelle](briefs/brief-alphaearthnemeton-embedding-mensuel.md), second temps : arbres morts, coupes et dépérissement · validée par Pascal le 2026-12-29, lancée le 2026-12-29, calcul en attente de la 377 · 2,83 $ au plus
 - [387-nemetonshiny-evenements-tout-calculer](missions/387-nemetonshiny-evenements-tout-calculer.md) · nemetonshiny · étape « Événements » dans « Tout calculer », fin de l'import · validée par Pascal le 2026-12-29 · dépend de : 386 publiée, 380 · 4 $ au plus · lancée le 2026-12-29
@@ -129,6 +128,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 
 ## Terminé
+- [393-nemetonmcp-cartes-en-echec](missions/393-nemetonmcp-cartes-en-echec.md) · nemetonmcp · FAST, FORDEAD et RECONFORT lus au nouveau rangement, une carte en défaut ne fait plus perdre les autres · fusionnée le 2026-12-29 (nemetonmcp #44), 1,61 $
 - [382-nemetonshiny-station-groupe-peuplement](missions/382-nemetonshiny-station-groupe-peuplement.md) · nemetonshiny · groupe « Peuplement » dans Station, UGF au contour croisé lues, Station avant Synthèse · fusionnée le 2026-12-29 (nemetonshiny #457, d700e5df), 3,25 $
 - essai de victor, lecture des fiches de projet · victor · fait à l'écrit par l'orchestrateur le 2026-12-29, à la demande de Pascal : projet jamais calculé juste 7 fois sur 7, unités de gestion modifiées toujours signalées, un calcul inutile parfois proposé
 - [384-sylvostation-nom-et-versions](missions/384-sylvostation-nom-et-versions.md) · sylvostation · `type_station.tif`, versions comme nemeton · dépend de : 380 · 1 $ au plus · lancée le 2026-12-29 · **fusionnée le 2026-12-29 à 16 h 58** (sylvostation #17, a612d4e ; preuve code 0, 1014 s ; CI verte), 1,10 $

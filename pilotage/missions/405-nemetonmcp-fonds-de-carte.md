@@ -40,3 +40,9 @@ Tests d'abord, vus rouges, **sans réseau** : adresses des fonds, attributions, 
 - **IGN** : **Photo aérienne** et **Plan IGN**.
 
 OpenTopoMap : lis ses conditions et son zoom maximal à la source, étire les images au-delà, et affiche l'attribution complète qu'il demande (données OpenStreetMap, relief SRTM, style OpenTopoMap CC-BY-SA). Même réserve que pour OSM à la vente.
+
+## Restes de la 393 (relecteur, 2026-12-29), si le budget le permet
+
+- `r/R/rasters.R`, accessibilité : lire `r <- terra::rast(f)` avant `.legende_niveaux(r, tx)`, pour un message utile sans caractères abîmés.
+- `.raison` : nettoyer le texte (`iconv(..., sub = "?")`) avant l'expression régulière ; un message en UTF-8 invalide ferait perdre tout le projet.
+- Page des cartes : afficher les raisons des couches absentes.
