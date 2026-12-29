@@ -2914,3 +2914,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 378 · nemeton #889 fusionnée (preuve code 0, CI verte, relue), 2,17 $ ; second temps à proposer à Pascal, 2,83 $ restants sur 5.
 - 2026-12-29 · Pascal · 389 · second temps de la signature mensuelle accordé (« oui lance la »), 2,83 $ au plus ; fiche écrite, `lance.sh` accepte un plafond plus bas (`PLAFOND_LANCE`).
 - 2026-12-29 · orchestrateur · nemetonsar #6 · fusionnée (04a92be, preuve code 0 en 315 s, CI verte) ; version 2026.12.1 publiée par le dépôt ; la 387 la demande au moins. Reste la mission 032 de nemetonsar (avertissement après la bascule des satellites, textes sur FF0 et FO0), proposée à Pascal.
+- 2026-12-29 · Pascal · 390 · accord : lancer la 032 de nemetonsar et la fusionner si tout est vert (la fusion publie) ; numéro 390 ici, 1,50 $ au plus. Attend 8 Go de mémoire libre.
