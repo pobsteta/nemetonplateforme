@@ -3009,3 +3009,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · relecteur · 387 · quatrième relecture (45f8138e8) : prête, aucun bloquant ; verrou libéré après arrêt page fermée, archive et messages corrigés, 382 intacte. Reporté à la 388 : verrou avec propriétaire, deux formes de secret.
 - 2026-12-29 · relecteur · 406 · victor #7 (55fb578) : aucun bloquant ; 312 tests verts, dépôt et origine éprouvés. À corriger avant fusion : envoi pendant le dépôt d'une grosse image, effacement à l'arrêt avec `VICTOR_CONVERSATIONS=0`, erreurs 400 attribuées à la pièce. Question à Pascal : contrôle du « oui » par le serveur (défaut antérieur à la PR).
 - 2026-12-29 · orchestrateur · 387 · preuve code 0 en 507 s (45f8138e8) ; CI attendue.
+- 2026-12-29 · relecteur · 406 · reprise 1 (c26e0031) : prête, aucun bloquant ; envoi pendant un dépôt rejoué dans la vraie page, ménage vérifié après SIGTERM et `os.execv`, conversations gardées intactes. Deux restes mineurs au bac à sable.
+- 2026-12-29 · orchestrateur · 406 · fusionnée (preuve code 0 en 15 s, CI verte), 1,35 $ ; victor redémarré sur le PC de Pascal (accord donné).

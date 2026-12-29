@@ -39,6 +39,7 @@ qu'elle vient du bilan du 2026-12-18. Ordre retenu par Pascal au bilan du 2026-1
 chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain._
 
 **La chauffe (en premier)**
+- victor, petite suite de la 406 · victor · le serveur contrôle lui-même le « oui » avant une écriture Néméton (à proposer à Pascal) ; pièce collée pendant la connexion perdue sans le dire (`c.attente` ne retire que les pièces envoyées) ; erreur 400 au texte imprévu qui bloque le fil
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · mettre le connecteur en ligne chez un hébergeur, au moment de la vente (décision de Pascal du 2026-12-29) · le code est prêt (PR nemetonmcp #40)
 - victor : à « publie la vue… », afficher tout de suite la commande à copier et proposer la vue du PC ; aujourd'hui il annonce un aperçu, puis refuse (constaté par Pascal le 2026-12-29) · victor
 - victor : quand seules les unités de gestion ont changé, il propose parfois un nouveau calcul au lieu de refaire la fiche (3 réponses sur 7) · victor · donner la phrase toute faite dans le résultat de l'outil plutôt que dans la consigne
@@ -120,7 +121,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [406-victor-pieces-jointes](missions/406-victor-pieces-jointes.md) · victor · captures d'écran et fichiers dans la conversation · validée par Pascal le 2026-12-29 · dépend de : 404 · 3 $ au plus · lancée le 2026-12-29
 - [405-nemetonmcp-fonds-de-carte](missions/405-nemetonmcp-fonds-de-carte.md) · nemetonmcp · OSM Standard, OpenTopoMap, photo aérienne IGN et Plan IGN et carte ICD par année, au choix dans les vues du PC · validée par Pascal le 2026-12-29 · dépend de : 393, 404 · 3 $ au plus · lancée le 2026-12-29
 - [389-signature-mensuelle-second-temps](missions/389-signature-mensuelle-second-temps.md) · nemeton · [signature mensuelle](briefs/brief-alphaearthnemeton-embedding-mensuel.md), second temps : arbres morts, coupes et dépérissement · validée par Pascal le 2026-12-29, lancée le 2026-12-29, calcul en attente de la 377 · 2,83 $ au plus
 - [387-nemetonshiny-evenements-tout-calculer](missions/387-nemetonshiny-evenements-tout-calculer.md) · nemetonshiny · étape « Événements » dans « Tout calculer », fin de l'import · validée par Pascal le 2026-12-29 · dépend de : 386 publiée, 380 · 4 $ au plus · lancée le 2026-12-29
@@ -128,6 +128,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 
 ## Terminé
+- [406-victor-pieces-jointes](missions/406-victor-pieces-jointes.md) · victor · captures d'écran et fichiers dans la conversation · fusionnée le 2026-12-29 (victor #7), 1,35 $
 - [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · un seuil ICD par essence, réglé sur des arbres sains · fusionnée le 2026-12-29 (nemeton #890), 3,03 $ ; choix des seuils à trancher par Pascal
 - [404-victor-couper-le-micro](missions/404-victor-couper-le-micro.md) · victor · bouton qui coupe le micro et laisse le son, phrase dictée dans une seule bulle, vues refaites quand nemetonmcp change · fusionnée le 2026-12-29 (victor #6), 0,77 $
 - [393-nemetonmcp-cartes-en-echec](missions/393-nemetonmcp-cartes-en-echec.md) · nemetonmcp · FAST, FORDEAD et RECONFORT lus au nouveau rangement, une carte en défaut ne fait plus perdre les autres · fusionnée le 2026-12-29 (nemetonmcp #44), 1,61 $
