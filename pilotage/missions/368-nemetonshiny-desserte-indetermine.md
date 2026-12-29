@@ -21,6 +21,8 @@
 4. Sans tronçon indéterminé, rien ne change à l'écran. Un ancien `typage.rds` se relit sans erreur.
 5. `DESCRIPTION` : `foretaccess (>= 2.6.4)`. Si la version installée sur la machine est plus ancienne et bloque la suite, ne l'installe pas dans la bibliothèque de Pascal : utilise une bibliothèque temporaire de ton worktree. `NEWS.md`, français et anglais.
 
+6. **En plus** : le badge de `~/dev/briefs/vers-nemetonshiny/2026-12-29-badge-hauteur-formspot.md` (libellé faux pour FORMSpoT), dans un commit à part.
+
 ## Tests
 
 `recap` avec et sans la ligne ; parts exactes ; tout indéterminé ; ancien résultat relu. **Contre-épreuve** : la longueur indéterminée comptée dans le total, le test échoue.

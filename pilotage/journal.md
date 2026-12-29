@@ -2848,3 +2848,6 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · vague 2 · 362, 376, 371 et 369 lancées à 8 h 22, heure de Paris ; foretaccess 2.6.4 en PR (#178). La 368 attend la 362 et cette release.
 - 2026-12-29 · orchestrateur · nemeton · à la demande de Pascal (« Oui écris le »), brief d'un seuil d'alerte ICD par essence, réglé sur des arbres sains ; à valider, rien de lancé.
 - 2026-12-29 · Pascal · 377 · « Je valide » : brief des seuils de l'ICD par essence, 5 % de fausses alertes, 4 $ au plus, après la 376.
+- 2026-12-29 · relecteur · 376 · nemeton #887 fusionnable si CI verte ; badge de nemetonshiny à corriger pour FORMSpoT, brief déposé et joint à la 368.
+- 2026-12-29 · orchestrateur · nemeton · à la demande de Pascal (« Oui ecris le brief »), brief de comparaison des sources Sentinel-2 de l'ICD ; à valider, rien de lancé. Essai d'embedding mensuel (Presto) remis après.
+- 2026-12-29 · relecteur · 371 · victor #2 fusionnable, quatre remarques mineures ; reprise 1 pour les corriger avant la fusion.
