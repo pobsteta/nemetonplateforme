@@ -96,7 +96,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
 - [380-nemetonshiny-sous-onglet-station](missions/380-nemetonshiny-sous-onglet-station.md) · nemetonshiny · tout ce qui touche à la station au même endroit · dépend de : 368 · 3 $ au plus
-- [381-typopeuplement-contrat-et-noms](missions/381-typopeuplement-contrat-et-noms.md) · typopeuplement · contrat, `type_peuplement.tif`, versions comme nemeton · dépend de : 383 · 1,5 $ au plus
 - [382-nemetonshiny-station-groupe-peuplement](missions/382-nemetonshiny-station-groupe-peuplement.md) · nemetonshiny · groupe « Peuplement » dans le sous-onglet Station · hauteur potentielle et types de peuplement de typopeuplement ; à lancer dès les deux fusions (Pascal, 2026-12-29) · dépend de : 380, 381 · 2 $ au plus
 - [384-sylvostation-nom-et-versions](missions/384-sylvostation-nom-et-versions.md) · sylvostation · `type_station.tif`, versions comme nemeton · dépend de : 380 · 1 $ au plus
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
@@ -113,12 +112,13 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 - [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · [un seuil ICD par essence](briefs/brief-nemeton-seuils-icd-par-essence.md), réglé sur des arbres sains · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 376 · lancée le 2026-12-29
 - [378-embedding-mensuel-essai](missions/378-embedding-mensuel-essai.md) · nemeton · [signature tirée des images mensuelles](briefs/brief-alphaearthnemeton-embedding-mensuel.md), premier temps : essence et hauteur · validée par Pascal le 2026-12-29, 5 $ au plus en tout · lancée le 2026-12-29
 - [368-nemetonshiny-desserte-indetermine](missions/368-nemetonshiny-desserte-indetermine.md) · nemetonshiny · ligne « Indéterminé » de la desserte, sortie de « Part » (Pascal, 2026-12-20 ; vague 2, 2026-12-29) · 2 $ au plus · lancée le 2026-12-29
-- [383-nemeton-contrat-sans-accord-de-cle](missions/383-nemeton-contrat-sans-accord-de-cle.md) · nemeton · accepter une couche de station sans accord de clé, avec sa raison · avant 381 et 382 · 1 $ au plus · lancée le 2026-12-29
+- [381-typopeuplement-contrat-et-noms](missions/381-typopeuplement-contrat-et-noms.md) · typopeuplement · contrat, `type_peuplement.tif`, versions comme nemeton · 1,5 $ au plus · lancée le 2026-12-29
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
 - essai de victor, lecture des fiches de projet · victor · fait à l'écrit par l'orchestrateur le 2026-12-29, à la demande de Pascal : projet jamais calculé juste 7 fois sur 7, unités de gestion modifiées toujours signalées, un calcul inutile parfois proposé
+- [383-nemeton-contrat-sans-accord-de-cle](missions/383-nemeton-contrat-sans-accord-de-cle.md) · nemeton · accepter une couche de station sans accord de clé, avec sa raison · fusionnée le 2026-12-29 (nemeton #888), 0,68 $
 - [385-methode-imperatrice-page-kanban](missions/385-methode-imperatrice-page-kanban.md) · methode-imperatrice · la page du kanban pour tous les projets de la méthode · fusionnée le 2026-12-29 (methode-imperatrice #35, 441333a7), 1,95 $, deux reprises ; version 1.6.0 installée chez Pascal
 - [362-nemetonshiny-onglet-evenements](missions/362-nemetonshiny-onglet-evenements.md) · nemetonshiny · onglet « Événements » et test de minuit · fusionnée le 2026-12-29 (nemetonshiny #454, a7332d1c), 2,28 $, une reprise ; installée chez Pascal
 - [376-nemeton-hauteur-predite-spot](missions/376-nemeton-hauteur-predite-spot.md) · nemeton · hauteur SPOT ou FORMSpoT signalée comme prédite · lancée le 2026-12-29 · fusionnée le 2026-12-29 (nemeton #887, 7e10ff7), 0,54 $
