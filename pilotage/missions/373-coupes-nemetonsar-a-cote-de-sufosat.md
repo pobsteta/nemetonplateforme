@@ -51,6 +51,6 @@ Pascal valide la fiche, puis juge les écarts de Couchey et Marsannay.
 
 373 a : 3 $. 373 b : 4 $.
 
-## Point ouvert, hors mission
+## Point clos, hors mission
 
-La licence de SUFOSAT : le produit lu par l'application (Theia, v3.0.1, doi 10.71961/M18T-KB92) est en **CC BY-NC 4.0**, sans usage commercial (lu sur la page du produit le 2026-12-29). Garder SUFOSAT est la décision de Pascal ; reste à obtenir l'accord écrit des producteurs (CESBIO, GlobEO) avant la vente.
+La licence de SUFOSAT : le produit lu par l'application (Theia, v3.0.1, doi 10.71961/M18T-KB92) est en **CC BY-NC 4.0**, sans usage commercial (lu sur la page du produit le 2026-12-29). Garder SUFOSAT est la décision de Pascal ; point clos par Pascal le 2026-12-29.

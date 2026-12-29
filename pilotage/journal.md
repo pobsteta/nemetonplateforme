@@ -2970,3 +2970,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 373 · licence tranchée par la page du produit (doi 10.71961/M18T-KB92) : CC BY-NC 4.0 pour la carte que lit l'application ; fiche corrigée.
 - 2026-12-29 · Pascal · 373 · validée (« oui je valide pour 373 ») : nemeton 3 $, puis nemetonshiny 4 $, fusion si tout est vert. 373 a part après la 377, la 389 et la 379.
 - 2026-12-29 · relecteur · 387 · seconde relecture (f29b38734) : à reprendre ; expurgation des journaux incomplète, double lancement possible juste après le clic, règle SUFOSAT non gardée par un test ; marqueur mort, clé et ICD sans SUFOSAT vérifiés par l'essai. Reprise 3 écrite, à lancer à la fin de la reprise 2.
+- 2026-12-29 · Pascal · 373 · question de la licence de SUFOSAT close ; SUFOSAT reste. Prévenir Pascal quand la 373 est fusionnée.
+- 2026-12-29 · Pascal · ramulus 027 · l'usage des photos du WSL n'est plus un obstacle ; restent les photos et leurs notes à recevoir.
