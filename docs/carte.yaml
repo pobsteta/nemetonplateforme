@@ -152,7 +152,44 @@ projets:
     briefs: ~/dev/briefs/vers-opencanopy
     fusion: merge   # relevé 2026-12-22 : branches release/* et test/* fusionnées par commit de fusion
 
+  alphaearthnemeton:
+    chemin: ~/dev/alphaearthnemeton
+    depot: pobsteta/alphaearthnemeton   # vérifié par gh le 2026-12-29 ; ajouté par Pascal le 2026-12-29
+    chaine: r
+    methode: plugin+pilotage   # installée le 2026-12-29 ; docs/brief.md reste à écrire
+    briefs: ~/dev/briefs/vers-alphaearthnemeton
+    fusion: merge   # relevé 2026-12-29 : #13 et #14 par commit de fusion
+
+  nemetonsar:
+    chemin: ~/dev/nemetonsar
+    depot: pobsteta/nemetonsar   # vérifié par gh le 2026-12-29 ; ajouté par Pascal le 2026-12-29
+    chaine: r
+    methode: plugin+pilotage   # relevé .claude/ et pilotage/ du 2026-12-29
+    briefs: ~/dev/briefs/vers-nemetonsar
+    fusion: squash   # son README.md, « Notation des commits et des pull requests »
+
 liens:
+  - aval: nemetonshiny
+    amont: alphaearthnemeton
+    nature: code-r
+    par: "Suggests: alphaearthnemeton (Remotes @*release) ; alphaearthnemeton::aef_fetch(), appelée par nom si le paquet est installé"
+    source: nemetonshiny/DESCRIPTION:25,27 ; nemetonshiny/R/service_aef.R:22,84
+    confirme: oui
+    note: "relevé dans le code le 2026-12-29 ; la mission 387 ajoutera la carte des événements"
+  - aval: alphaearthnemeton
+    amont: nemetonsar
+    nature: donnees
+    par: "aef_events(radar = ) lit objets.tif et dates.tif, sortie de nemetonsar_detecter() ; paquet non requis"
+    source: alphaearthnemeton/R/events.R:192,197
+    confirme: oui
+    note: "relevé dans le code le 2026-12-29"
+  - aval: alphaearthnemeton
+    amont: nemeton
+    nature: donnees
+    par: "aef_events() lit le cache Sentinel-2 (B8A, B12, SCL) et l'ICD annuel (niveau, mois_alerte) de nemeton ; paquet non requis"
+    source: alphaearthnemeton/R/events.R:17,24,447
+    confirme: oui
+    note: "relevé dans le code le 2026-12-29"
   - aval: nemetonshiny
     amont: opencanopy
     nature: code-r
