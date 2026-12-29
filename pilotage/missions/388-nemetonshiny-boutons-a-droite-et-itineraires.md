@@ -64,3 +64,7 @@ Pascal, à l'ouverture de Marsannay : « Pourquoi tous ces avis dans la console 
 2. **`Cannot open data source …/field_data.gpkg`** : projet sans inventaire de terrain. `sf` est appelé sans vérifier que le fichier existe (`.vr_gpkg_avec_ugf`, `R/service_valeur_risque.R`, et peut-être ailleurs). Tester `file.exists()` d'abord. Test.
 3. **`Restore safety timeout`** (`R/mod_search.R:502`) : la garde des 30 s se déclenche alors que la restauration est seulement lente et aboutit ensuite. Message d'information et non avis ; vérifier que rien n'est remis à zéro à tort.
 4. **`No method asJSON S3 class: formula`** (trois fois) : vient de `plotly` quand un graphe à formules passe par `event_register()` (reproduit : trois avis exactement). Passer des colonnes au lieu de formules dans ces graphes si c'est simple, sinon taire **ce seul** avis à cet endroit.
+
+## Copies seulement (incident de la 382)
+
+Avant toute écriture, le script de preuve contrôle que le chemin rendu par `get_project_path()` est celui de la copie, sous le dossier temporaire ; sinon il s'arrête.

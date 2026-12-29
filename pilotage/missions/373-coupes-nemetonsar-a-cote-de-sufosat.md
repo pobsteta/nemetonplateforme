@@ -54,3 +54,7 @@ Pascal valide la fiche, puis juge les écarts de Couchey et Marsannay.
 ## Point clos, hors mission
 
 La licence de SUFOSAT : le produit lu par l'application (Theia, v3.0.1, doi 10.71961/M18T-KB92) est en **CC BY-NC 4.0**, sans usage commercial (lu sur la page du produit le 2026-12-29). Garder SUFOSAT est la décision de Pascal ; point clos par Pascal le 2026-12-29.
+
+## Copies seulement (incident de la 382)
+
+Avant toute écriture, le script de preuve contrôle que le chemin rendu par `get_project_path()` est celui de la copie, sous le dossier temporaire ; sinon il s'arrête.
