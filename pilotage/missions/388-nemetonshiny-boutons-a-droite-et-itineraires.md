@@ -75,3 +75,8 @@ Avant toute écriture, le script de preuve contrôle que le chemin rendu par `ge
 - `tenements.gpkg` présent mais `ugs.json` perdu : l'écran dit encore « pas d'UGF » (`R/service_station.R`, vers la l. 457) ; nommer le fichier manquant, après avoir vérifié qu'aucun projet normal n'a qu'un des deux.
 - Station avec un livrable importé : l'erreur de lecture s'affiche deux fois, une seule suffit.
 - `vignettes/guide-application_fr.Rmd` (l. 53) et le commentaire de `R/service_navigation.R` (l. 1) ignorent l'onglet Station.
+
+## Restes de la 387 (relecteur, 2026-12-29), en dernier, si le budget le permet
+
+- `R/service_evenements_calcul.R` (l. 136, 349, 458) et `R/mod_monitoring_events.R` (l. 272) : écrire un identifiant de calcul dans le verrou et ne libérer que le sien ; aujourd'hui la libération tardive d'un calcul fini peut retirer le verrou du suivant.
+- `.evt_expurger` : masquer aussi `{"token":"…"}` et `https://moi:…@hôte`.
