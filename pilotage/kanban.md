@@ -86,7 +86,6 @@ _Tranchées au bilan du 2026-12-18 et sorties de cette section (journal du même
 _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : preuve de m4 sans garde ; ordre de C20 (trees par dalles, passe 2, sylvostation et typopeuplement) ; budget de 15 $ pour le code de la 224 ; ADR 0010 et ADR 0009 de sylvigenese acceptées (statuts à passer par PR) ; desserte, lot 4, lots 2 et 3, budgets validés ; 125 rangée en attente de Pascal. Aucune question ouverte._
 
 - (2026-12-29) essayer l'onglet « Événements » à l'écran · nemetonshiny · Suivi sanitaire, importer une carte d'événements par « Parcourir »
-- (2026-12-29) essayer la lecture des fiches à l'oreille · victor · lui demander où en est un projet jamais calculé, puis un projet aux unités de gestion modifiées
 - (2026-12-29) essayer l'âge du LiDAR à l'écran · nemetonshiny · « Tout calculer » : une UGF sans coupe, puis une UGF coupée après le vol LiDAR (mission 365)
 - (2026-12-26) surculus #180, #182, #184 : attendent les actions de Pascal dans GitHub (environnement `release`, quatre secrets)
 - (2026-12-26) ramulus 027 (modèle d'IA embarquable) : « Ma réponse d'abord » de Pascal à remplir avant le lancement ; calcul lourd
@@ -118,6 +117,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 
 ## Terminé
+- essai de victor à l'oreille · victor · lecture des fiches de projet · fait par Pascal le 2026-12-29 (« c'est fait »)
 - [385-methode-imperatrice-page-kanban](missions/385-methode-imperatrice-page-kanban.md) · methode-imperatrice · la page du kanban pour tous les projets de la méthode · fusionnée le 2026-12-29 (methode-imperatrice #35, 441333a7), 1,95 $, deux reprises ; version 1.6.0 installée chez Pascal
 - [362-nemetonshiny-onglet-evenements](missions/362-nemetonshiny-onglet-evenements.md) · nemetonshiny · onglet « Événements » et test de minuit · fusionnée le 2026-12-29 (nemetonshiny #454, a7332d1c), 2,28 $, une reprise ; installée chez Pascal
 - [376-nemeton-hauteur-predite-spot](missions/376-nemeton-hauteur-predite-spot.md) · nemeton · hauteur SPOT ou FORMSpoT signalée comme prédite · lancée le 2026-12-29 · fusionnée le 2026-12-29 (nemeton #887, 7e10ff7), 0,54 $
