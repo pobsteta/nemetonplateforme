@@ -41,3 +41,7 @@ Le script de décision testé (stable, 9000, tag existant, mois avec zéro, jour
 - La CI de `main` ne doit pas être annulable : `cancel-in-progress` pour les PR seulement. Sinon, fusionner le retour en `9000` pendant la CI d'une version stable la perd sans alerte.
 - Tag posé mais release manquante sur le même commit : la relance crée la release, elle ne conclut pas « déjà publiée ».
 - `9001` et un mois avec zéro sont dans les tests. Les anciens tags dont le numéro diffère du fichier sont dits dans le journal des versions.
+
+## Leçon de la 396 (relecteur, 2026-12-29)
+
+- Chercher dans `CLAUDE.md`, `README` et les ADR tout reste de l'ancienne règle (« semver », « bump », « minor », « patch ») : une seule phrase oubliée contredit la nouvelle. Ne pas perdre au passage une consigne qui ne parle pas de versions.

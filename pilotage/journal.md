@@ -3034,3 +3034,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 395 · reprise 1 relue (4733228), fusionnée en squash (preuve code 0 en 281 s, CI verte), 0,57 $ ; aucune publication attendue.
 - 2026-12-29 · orchestrateur · 392 · lancée à 22 h 11, heure de Paris.
 - 2026-12-29 · orchestrateur · 396 · lancée à 22 h 12, heure de Paris.
+- 2026-12-29 · Pascal · 388 · avis · accord (« Oui ») pour installer nemetonshiny 4a527cc et redémarrer l'application.
+- 2026-12-29 · relecteur · 396 · à reprendre (foretaccess #180, 6461981) : un bloquant, reste de semver dans `CLAUDE.md:73-75` ; décision et étape de release éprouvées sur dépôt fabriqué, aucune publication à la fusion. Leçon portée aux fiches 397 à 403.
