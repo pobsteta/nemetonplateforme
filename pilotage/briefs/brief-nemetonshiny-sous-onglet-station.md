@@ -118,3 +118,10 @@ les montre dans deux groupes séparés et ne les mélange pas.
 ## À trancher par Pascal
 
 1. Faire aussi le second temps (typopeuplement), ou s'arrêter au premier ? *Proposé : les deux, dans cet ordre.*
+
+## À corriger au passage dans la 380 (relecture de la 362, onglet « Événements »)
+
+1. « ha non couverts par cette carte » compte aussi les pixels hors forêt : le dire, ou ne compter que le hors emprise.
+2. Seuil d'alerte fixe de 0,05 ha : le rapporter à la surface (0,04 ha de bruit mesuré sur 583 ha).
+3. `events_reduire` réduit l'affichage dès 500 000 pixels alors que 4 millions passaient.
+4. `R/mod_monitoring_events.R:225` : une réaffectation du projet sans changement recadre la carte.
