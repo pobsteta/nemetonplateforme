@@ -3033,3 +3033,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 388 · fusionnée (preuve code 0 en 546 s, CI verte), 2,36 $ ; installation à proposer. nemetonmcp 2026.12.5 installé chez Pascal, victor redémarré, cartes refaites : 14 à Couchey, 17 à Marsannay.
 - 2026-12-29 · orchestrateur · 395 · reprise 1 relue (4733228), fusionnée en squash (preuve code 0 en 281 s, CI verte), 0,57 $ ; aucune publication attendue.
 - 2026-12-29 · orchestrateur · 392 · lancée à 22 h 11, heure de Paris.
+- 2026-12-29 · orchestrateur · 396 · lancée à 22 h 12, heure de Paris.
