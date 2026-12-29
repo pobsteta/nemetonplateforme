@@ -113,7 +113,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [394-ramulus-echange-photos-confirmation](missions/394-ramulus-echange-photos-confirmation.md) · ramulus · réserves de l'échange, saisons (été d'avril à octobre), photos rangées dans un dossier visible, confirmation avant d'abandonner un arbre · validée par Pascal le 2026-12-29 · part après la 392 · 3 $ au plus · lancée le 2026-12-29
 - [396-foretaccess-versions-comme-nemeton](missions/396-foretaccess-versions-comme-nemeton.md) · foretaccess · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · validée par Pascal le 2026-12-29 · 1 $ au plus · lancée le 2026-12-29
 - [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377 · lancée le 2026-12-29 · réduite par Pascal le 2026-12-29 : fausses alertes de Theia contre Sen2Cor en France ; reprise 1 après le calcul de la 389
 - [389-signature-mensuelle-second-temps](missions/389-signature-mensuelle-second-temps.md) · nemeton · [signature mensuelle](briefs/brief-alphaearthnemeton-embedding-mensuel.md), second temps : arbres morts, coupes et dépérissement · validée par Pascal le 2026-12-29, lancée le 2026-12-29, calcul en attente de la 377 · 2,83 $ au plus
@@ -121,6 +120,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 
 ## Terminé
+- [394-ramulus-echange-photos-confirmation](missions/394-ramulus-echange-photos-confirmation.md) · ramulus · réserves de l'échange, saisons, photos dans un dossier visible, confirmation avant d'abandonner un arbre · terminée le 2026-12-29 : #35 (6173b66), preuve code 0 en 127 s, CI verte, relue deux fois · 1,78 $ · reste : phrase fausse sur `plot_ids` dans `fixtures/echange/README.md`
 - [392-surculus-accueil-et-plants-anciens](missions/392-surculus-accueil-et-plants-anciens.md) · surculus · la liste des tournées retrouvée comme on l'a laissée, les plants des passages précédents dessinés sur le plan de la placette, versions calendaires · fusionnée le 2026-12-29 (surculus #189), 2,03 $
 - [395-nemetonsar-versions-comme-nemeton](missions/395-nemetonsar-versions-comme-nemeton.md) · nemetonsar · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · fusionnée le 2026-12-29 (nemetonsar #8), 0,57 $
 - [388-nemetonshiny-boutons-a-droite-et-itineraires](missions/388-nemetonshiny-boutons-a-droite-et-itineraires.md) · nemetonshiny · boutons de Synthèse dans un panneau à droite, rendement et plan P4 séparés, « Itinéraires » lisible · fusionnée le 2026-12-29 (nemetonshiny #459), 2,36 $
