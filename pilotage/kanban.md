@@ -94,6 +94,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
+- [404-victor-couper-le-micro](missions/404-victor-couper-le-micro.md) · victor · bouton qui coupe le micro et laisse le son · validée par Pascal le 2026-12-29 · part à la prochaine place libre · 1 $ au plus
 - [388-nemetonshiny-boutons-a-droite-et-itineraires](missions/388-nemetonshiny-boutons-a-droite-et-itineraires.md) · nemetonshiny · boutons de Synthèse dans un panneau à droite, sous-onglets rendement et plan P4, « Itinéraires » lisible · validée par Pascal le 2026-12-29 · dépend de : 380 · 3 $ au plus
 - [392-surculus-accueil-et-plants-anciens](missions/392-surculus-accueil-et-plants-anciens.md) · surculus · la liste des tournées retrouvée comme on l'a laissée, les plants des passages précédents dessinés sur le plan de la placette · validée par Pascal le 2026-12-29 · part après 382, 384, 387 et 388 · 3 $ au plus
 - [394-ramulus-echange-photos-confirmation](missions/394-ramulus-echange-photos-confirmation.md) · ramulus · réserves de l'échange, saisons (été d'avril à octobre), photos rangées dans un dossier visible, confirmation avant d'abandonner un arbre · validée par Pascal le 2026-12-29 · part après la 392 · 3 $ au plus
