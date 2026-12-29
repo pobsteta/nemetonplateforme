@@ -67,3 +67,14 @@ Un petit raster fabriqué dans le test (tous les codes, un code inconnu, les dat
 `dev`, puis relecture par un autre agent, qui n'a pas écrit le code. Plafond 5 $. (Confirmé par Pascal le 2026-12-28.)
 
 **Dépend de :** rien.
+
+## Note au lancement (2026-12-29, vague 2 validée par Pascal)
+
+Cette note prime sur le texte ci-dessus.
+
+- **Corrige aussi** le test de `~/dev/briefs/vers-nemetonshiny/2026-12-29-test-carhab-minuit.md` (test seul, l'application est juste).
+- **N'attends pas la CI** : elle dure plus d'une heure, l'orchestrateur la surveille. `.claude/test-command` vert, push, PR ouverte, puis rends le résultat.
+- `.claude/test-command` saute les fichiers lents : passe en plus ceux qui touchent ce que tu changes (dont `deep_link` si la navigation bouge).
+- **Une seule suite lourde à la fois sur la machine** : toute suite se lance par `flock ~/.cache/nemetonplateforme/suite.lock nice -n 15 <commande>`, en arrière-plan si l'attente peut dépasser dix minutes.
+- **N'installe rien** dans la bibliothèque R de Pascal. Ne lis ni n'affiche aucun `.Renviron`.
+- Si les captures ne sont pas possibles sans installer un outil, dis-le : rends les surfaces calculées sur les deux cartes réelles à la place.
