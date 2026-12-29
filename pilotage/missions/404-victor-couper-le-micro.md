@@ -33,3 +33,7 @@ Tests d'abord, vus rouges, dans la manière de `tests/test_interface.py`. Puis l
 - Limite de temps courte (proposition : 5 s, à dire dans la PR), pour ne pas coller deux demandes distinctes.
 - Ce que reçoit Claude ne change pas. Ne modifie pas les réglages de fin de phrase.
 - Tests : reprise après pause, réponse commencée, outil lancé, texte tapé, délai dépassé, relecture.
+
+## Petit ajout : une vue refaite quand nemetonmcp change
+
+`vues.py` : la clé d'une vue ne contient pas la version de nemetonmcp installée. Après une mise à jour, une vue fabriquée par l'ancienne version passe donc pour « à jour » (vu le 2026-12-29 : cartes sans FAST, FORDEAD ni RECONFORT). Ajoute cette version à la clé, lue sans lancer R à chaque ouverture (fichier `DESCRIPTION` du paquet, chemin trouvé une fois), avec un test.
