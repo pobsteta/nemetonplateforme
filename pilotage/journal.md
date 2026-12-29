@@ -2911,3 +2911,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · Pascal · nemetonsar #6 · accord de fusion et de publication (« oui fusonne et merge »), si les tests sont verts.
 - 2026-12-29 · Pascal · 387 · « lance la 387 dès que la 386 est publiée » : les 382 et 388 ne sont plus attendues ; reste la 380, qui corrige le même onglet.
 - 2026-12-29 · orchestrateur · 381 · typopeuplement #24 fusionnée (preuve code 0, CI verte, relue) ; la 382 attend la 380. victor mis à jour et relancé à 12 h 42 (heure de Paris) sur la demande de Pascal (dfe9e4f, PR #3) ; deux tests de victor lisent le `.env` du poste, à corriger un jour.
+- 2026-12-29 · orchestrateur · 378 · nemeton #889 fusionnée (preuve code 0, CI verte, relue), 2,17 $ ; second temps à proposer à Pascal, 2,83 $ restants sur 5.
