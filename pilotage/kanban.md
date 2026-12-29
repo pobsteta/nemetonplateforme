@@ -39,6 +39,7 @@ qu'elle vient du bilan du 2026-12-18. Ordre retenu par Pascal au bilan du 2026-1
 chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain._
 
 **La chauffe (en premier)**
+- victor : à « publie la vue… », afficher tout de suite la commande à copier et proposer la vue du PC ; aujourd'hui il annonce un aperçu, puis refuse (constaté par Pascal le 2026-12-29) · victor
 - victor : quand seules les unités de gestion ont changé, il propose parfois un nouveau calcul au lieu de refaire la fiche (3 réponses sur 7) · victor · donner la phrase toute faite dans le résultat de l'outil plutôt que dans la consigne
 - correction du hook `tests_obligatoires` du plugin `imperatrice` 1.2.0 · plugin · `hooks/tests_obligatoires.py` lance toute la suite de `.claude/test-command` en nice 0 sur tous les cœurs (R à 341 %), hors de la garde de température (qui ne vise que nice 15) ; probable source d'une partie des chauffes depuis le 2026-12-13 · journal l. 2427 (2026-12-18, 2 h 01) ; mémoire « Hook de tests sans nice » · dépôt du plugin : hors de ce dépôt
 - preuve locale de sylvigenese : la garde suspend le navigateur de m4 (61 393 instances, 0,19 image/s) et la capture de 2037 dépasse son délai ; m4 rouge deux fois sur #55 sans défaut de code · sylvigenese · comment prouver m4 sans dépasser 90 °C (garde, délai, nombre de cœurs) · journal l. 2426, 2429, 2431
