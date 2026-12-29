@@ -2962,3 +2962,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · Pascal · ramulus 027 · « Ma réponse d'abord » : « une efficacité dans le classement ».
 - 2026-12-29 · orchestrateur · ramulus 027 · recherche de photos de houppier notées, prises du sol, demandée par Pascal : aucun jeu libre et utilisable trouvé (Zenodo, Hugging Face, EnviDat, web ; DataCite illisible). Meilleure piste : photos suisses du WSL (Kälin et al. 2019, 2 108 photos au jeu principal, défoliation notée, erreur moyenne 7,6 points), non publiées, à demander. Espagne (arXiv 2605.28151, chênes vert et liège) : 310 arbres environ, pas d'accès indiqué.
 - 2026-12-29 · orchestrateur · ramulus 027 · correction de la ligne précédente : 2 108 est le total des trois jeux suisses, dont 18 photos seulement entre 80 et 100 % de défoliation.
+- 2026-12-29 · Pascal · ramulus 027 · « oui, mets la 027 en attente de la réponse du WSL ». Message au WSL écrit, pas encore envoyé.

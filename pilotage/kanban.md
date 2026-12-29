@@ -90,7 +90,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 - (2026-12-29) essayer l'âge du LiDAR à l'écran · nemetonshiny · « Tout calculer » : une UGF sans coupe, puis une UGF coupée après le vol LiDAR (mission 365)
 - (2026-12-26) surculus #180, #182, #184 : attendent les actions de Pascal dans GitHub (environnement `release`, quatre secrets)
-- (2026-12-29) ramulus 027 (modèle d'IA embarquable) : attend ta décision de lancement · ramulus · réponse d'abord donnée le 2026-12-29 (« une efficacité dans le classement ») ; droits sur les photos du DSF à vérifier avant la vente
 - (2026-12-27) essayer la détection des cibles sur le téléphone · groma · OpenCV 5.1.0 (356, #143) : une capture avec les cibles ArUco C0 à C3, toutes détectées, bon numéro, bonne place ; aucun test n'exécute OpenCV
 
 
@@ -99,6 +98,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - [388-nemetonshiny-boutons-a-droite-et-itineraires](missions/388-nemetonshiny-boutons-a-droite-et-itineraires.md) · nemetonshiny · boutons de Synthèse dans un panneau à droite, sous-onglets rendement et plan P4, « Itinéraires » lisible · validée par Pascal le 2026-12-29 · dépend de : 380 · 3 $ au plus
 - [392-surculus-accueil-et-plants-anciens](missions/392-surculus-accueil-et-plants-anciens.md) · surculus · la liste des tournées retrouvée comme on l'a laissée, les plants des passages précédents dessinés sur le plan de la placette · validée par Pascal le 2026-12-29 · part après 382, 384, 387 et 388 · 3 $ au plus
 - [394-ramulus-echange-photos-confirmation](missions/394-ramulus-echange-photos-confirmation.md) · ramulus · réserves de l'échange, saisons (été d'avril à octobre), photos rangées dans un dossier visible, confirmation avant d'abandonner un arbre · validée par Pascal le 2026-12-29 · part après la 392 · 3 $ au plus
+- ramulus 027, modèle d'IA sur photo · ramulus · mise en pause le 2026-12-29 par Pascal jusqu'à la réponse du WSL (photos suisses notées) ; ramulus réunit aussi des photos de terrain
 - [395-nemetonsar-versions-comme-nemeton](missions/395-nemetonsar-versions-comme-nemeton.md) · nemetonsar · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · validée par Pascal le 2026-12-29 · 1 $ au plus
 - [396-foretaccess-versions-comme-nemeton](missions/396-foretaccess-versions-comme-nemeton.md) · foretaccess · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · validée par Pascal le 2026-12-29 · 1 $ au plus
 - [397-opencanopy-versions-comme-nemeton](missions/397-opencanopy-versions-comme-nemeton.md) · opencanopy · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · validée par Pascal le 2026-12-29 · 1 $ au plus

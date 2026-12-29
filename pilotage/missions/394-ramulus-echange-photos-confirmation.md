@@ -50,3 +50,5 @@ Range aussi au terminé la carte « Pascal : ouvrir l'issue vers Surculus (citat
 Range enfin au terminé la carte « Pascal : signaler au DSF les quatre incohérences des fiches » : « le DSF a été prévenu » (Pascal, 2026-12-29). Réponse du DSF non connue : les fiches restent citées telles quelles, avec l'écart déjà écrit.
 
 Inscris enfin dans `pilotage/missions/027-meilleur-modele-ia.md`, rubrique « Ma réponse d'abord », mot pour mot : « une efficacité dans le classement » (Pascal, 2026-12-29), et rien d'autre dans cette fiche.
+
+Kanban de ramulus : la 027 est **en pause** (Pascal, 2026-12-29) jusqu'à la réponse du WSL sur ses photos notées (Kälin et al., 2019, doi 10.1016/j.rse.2018.12.021).
