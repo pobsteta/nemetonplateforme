@@ -38,3 +38,14 @@ Aucun calcul lancé tout seul, aucun indicateur nouveau. Les bandes de typopeupl
 ## L'Homme
 
 `dev`, donner.
+
+## Ajouts du 2026-12-29 (relecture de la 381, essai réel sur des copies de Marsannay et Couchey)
+
+L'import et les moyennes par UGF marchent déjà. Il manque :
+1. `station_mentions()` (`R/service_station.R`, vers 346) **et** `R/service_station_affichage.R` (vers 235) plantent quand `accord_cle` est `null` : afficher la raison.
+2. `type_peuplement.tif` n'est pas copié dans le projet ; compléter aussi `.STATION_FICHIERS_ACTIFS`.
+3. Ce raster a **quatre bandes, dont une appartenance décimale** : le recopier en `INT4S`, comme la carte des stations, la tronquerait.
+4. La légende de typopeuplement est `correspondance_types.csv` (virgule ; `valeur`, `code`, `libelle`), pas `legende_types.csv` (point-virgule ; `id`, `type`).
+5. L'incertitude est la bande `h_pot_sd` de `variables.tif`, pas un `incertitude.tif`.
+
+Marsannay et Couchey n'ont pas encore de vrai contrat (part extrapolée non mesurée ; Couchey couvre deux SER, C20 et C51, pour un contrat qui n'en porte qu'une). Les essais se font avec des valeurs fictives, **annoncées comme telles** dans la PR et sur les captures.
