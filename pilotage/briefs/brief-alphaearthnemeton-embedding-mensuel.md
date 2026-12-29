@@ -74,7 +74,7 @@ Entraîner un modèle pour la forêt française ne se discute qu'après un succ�
 
 ## Moyens et contraintes
 
-- Dépôt **alphaearthnemeton**, dossier `data-raw/etude_embedding_mensuel/`. Presto demande Python : il reste dans l'étude, dans un environnement à part, et n'entre pas dans le paquet. S'il est retenu, la question de s'en passer se posera, comme pour opencanopy.
+- Dépôt **nemeton** (corrigé le 2026-12-29, accord de Pascal : alphaearthnemeton n'a pas la méthode), dossier `data-raw/etude_embedding_mensuel/`. Presto demande Python : il reste dans l'étude, dans un environnement à part, et n'entre pas dans le paquet. S'il est retenu, la question de s'en passer se posera, comme pour opencanopy.
 - Pixels tirés au sort, petites fenêtres, 5 Go au plus ; une seule suite lourde à la fois, `nice -n 15`, 4 cœurs.
 - Sentinel-2 par Sen2Cor pour l'essai. Si la comparaison des sources de l'ICD en choisit une autre, elle servira à la suite.
 - **Calcul : inconnu**, mesuré sur un premier massif avant le reste.

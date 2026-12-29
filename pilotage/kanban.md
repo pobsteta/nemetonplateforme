@@ -97,7 +97,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · [un seuil ICD par essence](briefs/brief-nemeton-seuils-icd-par-essence.md), réglé sur des arbres sains · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 376
 - [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377
-- [378-embedding-mensuel-essai](missions/378-embedding-mensuel-essai.md) · dépôt à confirmer (nemeton proposé) · [embedding mensuel](briefs/brief-alphaearthnemeton-embedding-mensuel.md), premier temps : essence et hauteur · validée par Pascal le 2026-12-29, 5 $ au plus en tout
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
 - [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), 15 $ accordés par Pascal le 2026-12-20 ; P1 après la passe 2 de C20, P2 à P5 après la mesure de C20 ; ADR 0010 acceptée par Pascal le 2026-12-20 · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
@@ -107,6 +106,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
+- [378-embedding-mensuel-essai](missions/378-embedding-mensuel-essai.md) · nemeton · [embedding mensuel](briefs/brief-alphaearthnemeton-embedding-mensuel.md), premier temps : essence et hauteur · validée par Pascal le 2026-12-29, 5 $ au plus en tout · lancée le 2026-12-29
 - [362-nemetonshiny-onglet-evenements](missions/362-nemetonshiny-onglet-evenements.md) · nemetonshiny · onglet « Événements » et test de minuit · lancée le 2026-12-29
 - [376-nemeton-hauteur-predite-spot](missions/376-nemeton-hauteur-predite-spot.md) · nemeton · hauteur SPOT ou FORMSpoT signalée comme prédite · lancée le 2026-12-29
 - [369-marculus-montee-terrain](missions/369-marculus-montee-terrain.md) · marculus · `terrain` 2026.11.2, `agent` NTRIP · lancée le 2026-12-29

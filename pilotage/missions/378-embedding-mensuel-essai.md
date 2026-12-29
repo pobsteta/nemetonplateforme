@@ -1,6 +1,6 @@
 # Mission 378 — un embedding mensuel de la forêt : premier temps, essence et hauteur
 
-> **Validée par Pascal le 2026-12-29 (« Oui je valide tout »).** Dépôt : **à confirmer par Pascal** (nemeton proposé, voir le brief).
+> **Validée par Pascal le 2026-12-29 (« Oui je valide tout »).** Dépôt : **nemeton** (son `CLAUDE.md` prime ; accord de Pascal, 2026-12-29) : le brief disait alphaearthnemeton, cette fiche prime. Étude à part : ne change rien dans `R/`.
 
 ## Mission
 
