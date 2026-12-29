@@ -11,6 +11,8 @@ Constaté par Pascal le 2026-12-29 dans son application (version 5291a845) : ban
 2. **Une erreur de lecture n'est jamais « pas d'UGF »** : message distinct, FR et EN (« Les UGF du projet n'ont pas pu être lues : … »), dans tous les appelants. Test.
 3. Cherche le même motif (union en 4326 et erreur avalée) dans les autres modules de l'onglet Station et de l'onglet Événements ; corrige ce qui est dans ta branche, signale le reste.
 
+4. **Ordre des onglets de l'Atlas : Sélection, Station, Synthèse** (Pascal, 2026-12-29 : « Oui Station avant Synthèse »), dans `R/app_ui.R`. « Voir les résultats » et tout saut par programme ouvrent toujours la Synthèse, par sa valeur et non par sa place ; l'onglet ouvert au démarrage reste Sélection. Test.
+
 ## Preuve
 
 Essai sur des **copies** des deux projets (`~/.local/share/nemeton/projects/20261015_194200_yzoh` et `20261008_212542_uywc`, lecture seule, copie des seuls fichiers utiles dans un dossier temporaire) : la carte se cadre sur la forêt et montre les UGF ; une capture. `.claude/test-command` code 0 (`R_LIBS=~/.cache/nemetonplateforme/m368/lib`, `flock ~/.cache/nemetonplateforme/suite.lock`, `nice -n 15`). NEWS sous `.9000`, PR à jour, pousse et rends la main **sans attendre la CI**. Interdits de la fiche inchangés.
