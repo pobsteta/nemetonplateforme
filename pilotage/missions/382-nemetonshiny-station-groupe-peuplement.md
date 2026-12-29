@@ -24,6 +24,18 @@ L'application ne connaît qu'un livrable actif, le dernier importé (`.station_p
 
 Aucun calcul lancé tout seul, aucun indicateur nouveau. Les bandes de typopeuplement et les types de peuplement ne deviennent **jamais** des covariables de l'effet de la gestion : la liste blanche `hydric`, `bioclim` et le refus de `avant_traitement: non` restent. Un projet qui n'a que sylvostation donne exactement le même écran et les mêmes nombres.
 
+## Retouches laissées par la 380 (relecture de la PR n° 456)
+
+Même module, à faire **en premier**, chacune avec son test :
+
+1. **UGF créées après l'ouverture** (`R/mod_station.R:40-47`) : l'observateur ne lit pas `app_state$current_project` quand le projet n'a pas d'UGF au départ ; l'onglet dit alors « pas encore d'UGF » pour toujours. Le lire en tête de l'observateur.
+2. **Rien ne se calcule onglet caché** (`R/mod_station.R:40-49`, `R/mod_monitoring_events.R:106-119`) : UGF, rasters et CarHab sont lus à chaque ouverture de projet, alors que `R/mod_home.R` reporte exprès `ug_build_sf`. Ne les lire qu'à la première ouverture de l'onglet. Mesure l'ouverture d'un projet avant et après.
+3. **CarHab** (`R/service_station_carte.R:172`) : la légende ne montre que des codes ; dire l'habitat, et rendre au clic ce que donnait l'ancienne bulle (`code_physio`).
+4. **Noms bruts** `trophic`, `hydric`, `bioclim` dans le tableau : mêmes mots que le sélecteur. En anglais, la légende ne garde pas la phrase française du contrat.
+5. **Incertitude** : la couche porte sur le gradient trophique, qui n'est pas proposé en carte ; la légende le dit clairement.
+6. **Test manquant** : import complet d'un livrable qui n'a que `types.tif` (drapeau levé, reste importé).
+7. Captures `m380-station-carhab.png` et `m380-station-retour-en.png` à refaire (texte périmé) ; `station_tic` créé deux fois ; commentaires périmés dans `service_events.R`, `mod_monitoring_events.R` et `service_station.R:448`.
+
 ## Tests, preuve, machine
 
 - sylvostation puis typopeuplement, et l'inverse : même effet de la gestion, mêmes blocs de rotation, au nombre près ; contre-épreuve : le test rougit si on revient au « dernier importé ».
