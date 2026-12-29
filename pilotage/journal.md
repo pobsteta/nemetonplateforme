@@ -2856,3 +2856,7 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · Pascal · 378, 379 · « Oui je valide tout » : embedding mensuel (5 $) et source Sentinel-2 de l'ICD (4 $, après la 377).
 - 2026-12-29 · orchestrateur · 378 · alphaearthnemeton n'a pas la méthode (ni `CLAUDE.md`, ni commande de tests) et n'est pas sur la carte : lancement retenu, dépôt à confirmer par Pascal (nemeton proposé). Écart de l'orchestrateur : non vérifié avant d'écrire le brief.
 - 2026-12-29 · Pascal · 378 · « Oui je suis d'accord » : l'essai se fait dans nemeton ; lancée.
+- 2026-12-29 · orchestrateur · foretaccess 2.6.4 publiée à 8 h 57, heure de Paris (#178, d81dda0) : CI verte, preuve code 0 (100 s).
+- 2026-12-29 · orchestrateur · nemetonshiny installé chez Pascal à 8 h 57 (a14bffd07, RStudio fermé) : chargement vérifié, autres paquets inchangés.
+- 2026-12-29 · relecteur · 369 · marculus #107 à reprendre : erreurs du modèle vocal à traduire, `reprendre()` ne doit pas bloquer un modèle intact ; reprise 1.
+- 2026-12-29 · orchestrateur · 371 · reprise 1 rendue (3594e94), diff relu, CI verte ; reste la preuve. 0,70 $.
