@@ -2964,3 +2964,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · ramulus 027 · correction de la ligne précédente : 2 108 est le total des trois jeux suisses, dont 18 photos seulement entre 80 et 100 % de défoliation.
 - 2026-12-29 · Pascal · ramulus 027 · « oui, mets la 027 en attente de la réponse du WSL ». Message au WSL écrit, pas encore envoyé.
 - 2026-12-29 · orchestrateur · ramulus 027 · message envoyé au WSL depuis le Gmail de Pascal, à sa demande ; réponse attendue dans sa boîte.
+- 2026-12-29 · orchestrateur · 387 · reprise 1 rendue (3,35 $) : un seul calcul par projet, attributions, écarts expliqués (zone de 0,96 ha : la règle d'alphaearthnemeton a changé ; dépérissement non suivi : l'ICD du projet ne couvre que les essences de la BD Forêt). L'ICD nettoyé par SUFOSAT est écarté : Marsannay et Couchey n'auront pas le dépérissement sur cette carte tant que l'ICD dépend de SUFOSAT. Reprise 2 : libellé honnête.
