@@ -40,7 +40,7 @@ Pour le dépérissement, on juge aussi **le mois** où le signal apparaît. Alph
 
 ### Ce qu'on sait de deadtrees.earth (lu à la source le 2026-12-29)
 
-- 14 222 jeux publics. Sur 400 tirés au sort, 32 sont en France, soit **8 %, environ 1 100 jeux** (de 800 à 1 600). Beaucoup viennent de l'agglomération de Bordeaux en septembre 2023 : ce ne sont pas autant de forêts différentes.
+- 14 222 jeux publics. Sur 400 tirés au sort, 32 sont en France, soit **8 %, environ 1 100 jeux** (de 800 à 1 600). **28 de ces 32 viennent des environs de Bordeaux, en 2023** : hors de Bordeaux, il resterait de l'ordre de 140 jeux en France. L'Espagne, l'Italie, l'Allemagne et la Suisse en ont aussi.
 - Dates indiquées, surtout de 2022 à 2026. Licence **CC BY** pour 396 jeux sur 400, CC BY-NC pour les autres, écartés ici.
 - L'essence n'est pas donnée : elle viendrait de la BD Forêt, en peuplement pur.
 - Le modèle qui dessine les morts se trompe encore : d'après [ses auteurs](https://arxiv.org/abs/2605.19605), F1 de 0,58 en forêt boréale et de montagne. **Seuls des morts relus à l'œil servent de vérité.**

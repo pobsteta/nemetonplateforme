@@ -35,7 +35,7 @@ Les trois sont compatibles avec la vente (données Copernicus ; THEIA sous licen
 
 **Les malades.** DISFOR en compte 266, dont 227 en Allemagne et aucun en France. Les synthèses de THEIA n'y sont pas forcément disponibles ; le centre allemand DLR en publie [de semblables](https://geoservice.dlr.de/web/datasets/s2_l3a_wasp), dont la licence est à vérifier. Si C ne peut pas être jugée sur des malades, elle ne peut pas être choisie pour l'alerte : seulement signalée comme prometteuse.
 
-**Une piste en France :** [deadtrees.earth](https://deadtrees.earth/dataset) a environ 1 100 jeux d'images datées en France, presque tous en CC BY (estimation sur 400 jeux tirés au sort, 2026-12-29). S'il s'y trouve assez de morts groupés et relus à l'œil, ils servent de malades pour les trois sources ; ils disent la mort, pas les premiers signes.
+**Une piste en France :** [deadtrees.earth](https://deadtrees.earth/dataset) a environ 1 100 jeux d'images datées en France, la plupart près de Bordeaux, presque tous en CC BY (estimation sur 400 jeux tirés au sort, 2026-12-29). S'il s'y trouve assez de morts groupés et relus à l'œil, ils servent de malades pour les trois sources ; ils disent la mort, pas les premiers signes.
 
 ## Règle de décision, fixée avant le calcul
 
