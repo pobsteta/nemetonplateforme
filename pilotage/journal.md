@@ -3052,3 +3052,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 392 · reprise 1 rendue (surculus #189, ea6ce29, 2,03 $ sur 3 $) : publication après CI et import verts sur le même commit, tag revérifié deux fois, plancher de versionCode ; seconde relecture et preuve lancées.
 - 2026-12-29 · relecteur · 392 · reprise 1 prête (surculus #189, ea6ce29) : blocs de publication joués avec un faux `gh`, compteur de versionCode continu, secrets hors d'atteinte des PR ; #184 et #180 reprises. Non essayé : `release.yml` sur GitHub, mise à jour sur téléphone.
 - 2026-12-29 · orchestrateur · 392 · fusionnée (preuve code 0, CI verte), 2,03 $ ; v2026.12.1 attendue seule, puis petite PR de retour en `.9000`.
+- 2026-12-29 · orchestrateur · 394 · lancée à 23 h 04, heure de Paris.
