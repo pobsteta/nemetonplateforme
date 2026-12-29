@@ -3060,3 +3060,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 392 · surculus v2026.12.1 publiée à 23 h 35 (382f792, versionCode 162, même certificat que v0.9.1, un seul APK) après relance du test instable ; PR de retour en `.9000` ouverte.
 - 2026-12-29 · relecteur · 394 reprise 1 · écart d2e3bfa..4216e4a : bon pour fusion, aucun bloquant ; mineurs : README de l'échange faux sur `plot_ids` dans `fusion.ecartes`, rendu refusé une fois si l'application est rouverte pendant une copie qui échoue, avertissements trop nombreux si `Documents/` est inaccessible, KDoc déplacée ; téléphone non essayé.
 - 2026-12-29 · orchestrateur · 394 · ramulus #35 fusionnée (6173b66), preuve code 0 en 127 s, CI verte.
+- 2026-12-29 · orchestrateur · 389 · nemeton #891 fusionnée à 23 h 48, heure de Paris (e8b1141), preuve code 0 en 295 s, CI verte : ne pas ajouter Presto, garder AlphaEarth et les indices mensuels.
