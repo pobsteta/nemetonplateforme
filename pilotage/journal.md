@@ -3053,3 +3053,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · relecteur · 392 · reprise 1 prête (surculus #189, ea6ce29) : blocs de publication joués avec un faux `gh`, compteur de versionCode continu, secrets hors d'atteinte des PR ; #184 et #180 reprises. Non essayé : `release.yml` sur GitHub, mise à jour sur téléphone.
 - 2026-12-29 · orchestrateur · 392 · fusionnée (preuve code 0, CI verte), 2,03 $ ; v2026.12.1 attendue seule, puis petite PR de retour en `.9000`.
 - 2026-12-29 · orchestrateur · 394 · lancée à 23 h 04, heure de Paris.
+- 2026-12-29 · orchestrateur · 379 · reprise 1 rendue (nemeton #892, bf7df53, 1,68 $ sur 4 $) : protocole écrit, 37 forêts tirées (5 par essence et par moitié) ; calcul `calcul-379` lancé à 23 h 03, fin estimée le 30/12 vers 10-11 h ; aucun résultat encore. La 373 a attend ce résultat.
