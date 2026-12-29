@@ -109,11 +109,11 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 - [378-embedding-mensuel-essai](missions/378-embedding-mensuel-essai.md) · nemeton · [embedding mensuel](briefs/brief-alphaearthnemeton-embedding-mensuel.md), premier temps : essence et hauteur · validée par Pascal le 2026-12-29, 5 $ au plus en tout · lancée le 2026-12-29
 - [362-nemetonshiny-onglet-evenements](missions/362-nemetonshiny-onglet-evenements.md) · nemetonshiny · onglet « Événements » et test de minuit · lancée le 2026-12-29
 - [376-nemeton-hauteur-predite-spot](missions/376-nemeton-hauteur-predite-spot.md) · nemeton · hauteur SPOT ou FORMSpoT signalée comme prédite · lancée le 2026-12-29
-- [369-marculus-montee-terrain](missions/369-marculus-montee-terrain.md) · marculus · `terrain` 2026.11.2, `agent` NTRIP · lancée le 2026-12-29
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [369-marculus-montee-terrain](missions/369-marculus-montee-terrain.md) · marculus · `terrain` 2026.11.2, `agent` NTRIP · lancée le 2026-12-29 · fusionnée le 2026-12-29 (marculus #107, 7fc5369), 1,18 $, une reprise ; essai de Pascal sur le téléphone à faire
 - [371-victor-badge-et-lecture-nemetonmcp](missions/371-victor-badge-et-lecture-nemetonmcp.md) · victor · badge de la méthode, lecture de nemetonmcp vérifiée · lancée le 2026-12-29 · fusionnée le 2026-12-29 (victor #2, 6881357), 0,70 $, une reprise
 - [375-nemeton-poids-icd-essai-epicea](missions/375-nemeton-poids-icd-essai-epicea.md) · nemeton · [caler les poids de l'ICD](briefs/brief-nemeton-calage-poids-icd.md) · brief validé par Pascal le 2026-12-28, 4 $ au plus · lancée le 2026-12-28 · fusionnée le 2026-12-29 (nemeton #886, 5cf18d2e5), 3,80 $ : on ne peut pas conclure, poids de la note gardés
 - [365-nemetonshiny-age-du-lidar](missions/365-nemetonshiny-age-du-lidar.md) · nemetonshiny · LiDAR de plus de 5 ans, parcelles coupées depuis la mesure · lancée le 2026-12-28 · fusionnée le 2026-12-28 (nemetonshiny #453, a14bffd07), 3,29 $, trois reprises

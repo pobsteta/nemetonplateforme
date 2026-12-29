@@ -2862,3 +2862,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 371 · reprise 1 rendue (3594e94), diff relu, CI verte ; reste la preuve. 0,70 $.
 - 2026-12-29 · orchestrateur · 371 · victor #2 fusionnée (6881357) sur 3594e94 : CI verte, preuve code 0 ; commit de fusion au lieu du « squash » noté sur la carte, sans conséquence. Deux briefs rangés.
 - 2026-12-29 · relecteur · 362 · nemetonshiny #454 à reprendre : carte vide au retour sur l'onglet, légende non échappée, projection non contrôlée ; surfaces exactes. Reprise 1.
+- 2026-12-29 · orchestrateur · 369 · marculus #107 fusionnée (7fc5369) sur 1a0ab0c : diff de la reprise relu, CI verte, preuve code 0. Non vérifié, à essayer par Pascal sur le téléphone : dictée hors réseau après mise à jour, NTRIP Centipede. Briefs de marculus et de surculus rangés.
