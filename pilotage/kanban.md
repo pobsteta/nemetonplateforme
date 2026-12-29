@@ -93,7 +93,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
-- [407-methode-imperatrice-ascenseurs-kanban](missions/407-methode-imperatrice-ascenseurs-kanban.md) · methode-imperatrice · trois cartes visibles et un ascenseur dans la page du kanban, pour tous les projets · validée par Pascal le 2026-12-29 · 1 $ au plus
 - [392-surculus-accueil-et-plants-anciens](missions/392-surculus-accueil-et-plants-anciens.md) · surculus · la liste des tournées retrouvée comme on l'a laissée, les plants des passages précédents dessinés sur le plan de la placette · validée par Pascal le 2026-12-29 · part après 382, 384, 387 et 388 · 3 $ au plus
 - [394-ramulus-echange-photos-confirmation](missions/394-ramulus-echange-photos-confirmation.md) · ramulus · réserves de l'échange, saisons (été d'avril à octobre), photos rangées dans un dossier visible, confirmation avant d'abandonner un arbre · validée par Pascal le 2026-12-29 · part après la 392 · 3 $ au plus
 - [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus
@@ -118,6 +117,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
+- [407-methode-imperatrice-ascenseurs-kanban](missions/407-methode-imperatrice-ascenseurs-kanban.md) · methode-imperatrice · trois cartes visibles et un ascenseur dans la page du kanban, pour tous les projets · validée par Pascal le 2026-12-29 · 1 $ au plus · lancée le 2026-12-29
 - [388-nemetonshiny-boutons-a-droite-et-itineraires](missions/388-nemetonshiny-boutons-a-droite-et-itineraires.md) · nemetonshiny · boutons de Synthèse dans un panneau à droite, sous-onglets rendement et plan P4, « Itinéraires » lisible · validée par Pascal le 2026-12-29 · dépend de : 380 · 3 $ au plus · lancée le 2026-12-29
 - [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377 · lancée le 2026-12-29 · réduite par Pascal le 2026-12-29 : fausses alertes de Theia contre Sen2Cor en France ; reprise 1 après le calcul de la 389
 - [389-signature-mensuelle-second-temps](missions/389-signature-mensuelle-second-temps.md) · nemeton · [signature mensuelle](briefs/brief-alphaearthnemeton-embedding-mensuel.md), second temps : arbres morts, coupes et dépérissement · validée par Pascal le 2026-12-29, lancée le 2026-12-29, calcul en attente de la 377 · 2,83 $ au plus

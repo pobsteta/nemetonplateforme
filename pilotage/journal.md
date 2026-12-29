@@ -3021,3 +3021,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · relecteur · 405 · à reprendre : fiche et classement ICD par parcelle restent sur 2026 et comptent le niveau normal ; le bandeau de victor cache l'attribution des fonds à 1360 px. Projection (0,56 px au plus), pixels ICD (99,8 % au moins) et vie privée bons.
 - 2026-12-29 · relecteur · 405 · reprise 1 : nemetonmcp #45 (7dbe719) et victor #8 (dd4c9d6) prêtes ; parts ICD par année recalculées depuis les tifs (0,005 point d'écart au plus), attributions entières sur les trois vues. Restes : la fiche FORDEAD ne dit pas sa date ; « aucune unité en alerte » à écrire.
 - 2026-12-29 · orchestrateur · 405 · fusionnées (preuves code 0 en 100 s et 16 s, CI vertes), 2,73 $ ; la fusion publie nemetonmcp 2026.12.5.
+- 2026-12-29 · orchestrateur · 407 · lancée à 21 h 15, heure de Paris.
