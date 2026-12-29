@@ -3013,3 +3013,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 406 · fusionnée (preuve code 0 en 15 s, CI verte), 1,35 $ ; victor redémarré sur le PC de Pascal (accord donné).
 - 2026-12-29 · orchestrateur · 379 · lancée à 19 h 37, heure de Paris.
 - 2026-12-29 · orchestrateur · 388 · lancée à 19 h 50, heure de Paris.
+- 2026-12-29 · dev · 379 · première partie rendue (nemeton #892, 78002325, suite code 0 en 276 s), 0,70 $ : synthèses 3A illisibles pour 2018-2024 ; THEIA 2A en France seulement, où DISFOR n'a aucun malade ; protocole écrit, aucune comparaison calculée. Suite estimée à 2 $ environ. À décider par Pascal : se limiter aux fausses alertes de THEIA contre Sen2Cor en France, ou attendre des arbres morts relus en France (389).
