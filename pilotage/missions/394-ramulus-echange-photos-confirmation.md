@@ -40,3 +40,7 @@ Dernière étape de la mission. Jamais publié : version de développement `2026
 5. La CI échoue si une version stable diffère de l'entrée en tête du journal des versions (`NEWS.md` ou `CHANGELOG.md`).
 
 Modèles déjà écrits et relus, à reprendre plutôt que réinventer : sylvostation (PR 17 : `.github/scripts/version-stable.sh` et son test, construire **avant** de poser le tag, avertissement sur la branche par défaut) et typopeuplement.
+
+## Ajout du 2026-12-29 : saisons SA1 tranchées par Pascal
+
+« oui, je confirme les deux saisons mais ajoute avril et octobre a été » : **été d'avril à octobre, hiver de novembre à mars**. Tous les mois sont couverts. Corrige le code (avertissement sans blocage, inchangé), `docs/referentiels/saison-deperis.yaml` (valeur tranchée, datée, signée Pascal ; elle n'est plus provisoire) et la spec ; test sur les douze mois, avec les bornes du 31 mars, 1er avril, 31 octobre et 1er novembre. Range au terminé la carte « confirmer le calendrier SA1 ». Petit commit à part, avant la partie 023.
