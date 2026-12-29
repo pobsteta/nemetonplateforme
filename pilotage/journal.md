@@ -3037,3 +3037,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · Pascal · 388 · avis · accord (« Oui ») pour installer nemetonshiny 4a527cc et redémarrer l'application.
 - 2026-12-29 · relecteur · 396 · à reprendre (foretaccess #180, 6461981) : un bloquant, reste de semver dans `CLAUDE.md:73-75` ; décision et étape de release éprouvées sur dépôt fabriqué, aucune publication à la fusion. Leçon portée aux fiches 397 à 403.
 - 2026-12-29 · orchestrateur · 388 · nemetonshiny 4a527cc installé chez Pascal et application redémarrée (page 200) ; nemetonsar : aucune publication après la fusion de la 395, vérifié.
+- 2026-12-29 · Pascal · 387 · retour terrain : les coupes d'août-septembre 2022 trouvées à Couchey par la carte des événements (coupe rase 0,96 ha, parcelles 62 et 16 ; coupe probable 3,32 ha, parcelle 62) ont bien eu lieu (« Oui pour les coupes de Couchey »). Surfaces et dates exactes non mesurées.
+- 2026-12-29 · orchestrateur · 396 · reprise 1 relue (2bb6bea), preuve code 0 en 115 s ; CI rouge sur trois contrôles faute de télécharger nanonext, fs et mirai (réseau, avant tout test) : relancée.
