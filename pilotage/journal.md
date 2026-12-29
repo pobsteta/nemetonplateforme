@@ -3066,3 +3066,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · relecteur · 397 (opencanopy #17) relue sur a527599 : prête, aucun bloquant ; décision et étapes de release éprouvées sur dépôt jetable, aucune publication à la fusion ; à reprendre avant la première version calendaire : notes de release tirées de `NEWS.md`.
 - 2026-12-30 · orchestrateur · 397 · opencanopy #17 fusionnée (b76088b), preuve code 0 en 24 s, CI verte ; leçon ajoutée aux fiches 398 à 403.
 - 2026-12-30 · orchestrateur · 398 · lancée à 0 h 21, heure de Paris.
+- 2026-12-30 · relecteur · 398 (marculus #108) relue sur f6e6b42 : prête, aucun bloquant ; aucune publication à la fusion, `versionCode` 213 lu dans l'APK v2026.12.5 et compteur conservé, signature et secrets inchangés.
+- 2026-12-30 · orchestrateur · 398 · reprise 1 relue (72e35da) ; marculus #108 fusionnée (39883ee), preuve code 0 en 18 s, CI verte. Le mois sans zéro remplace la décision du 2026-11-27 (mois sur deux chiffres) : à redire à Pascal.
