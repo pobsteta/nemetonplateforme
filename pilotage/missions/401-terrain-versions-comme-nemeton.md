@@ -39,3 +39,7 @@ Le script de décision testé (stable, 9000, tag existant, mois avec zéro, jour
 ## Leçon de la 396 (relecteur, 2026-12-29)
 
 - Chercher dans `CLAUDE.md`, `README` et les ADR tout reste de l'ancienne règle (« semver », « bump », « minor », « patch ») : une seule phrase oubliée contredit la nouvelle. Ne pas perdre au passage une consigne qui ne parle pas de versions.
+
+## Leçon de la 392 (relecteur, 2026-12-29)
+
+- Revérifier que le tag n'existe pas juste avant de publier : si la construction est longue, une autre fusion peut décider de publier la même version entre-temps. Plusieurs workflows de CI : tous doivent être verts. Avec `workflow_run`, utiliser `head_sha`, pas `github.sha`.
