@@ -3065,3 +3065,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · orchestrateur · 397 · lancée à 0 h 10, heure de Paris.
 - 2026-12-30 · relecteur · 397 (opencanopy #17) relue sur a527599 : prête, aucun bloquant ; décision et étapes de release éprouvées sur dépôt jetable, aucune publication à la fusion ; à reprendre avant la première version calendaire : notes de release tirées de `NEWS.md`.
 - 2026-12-30 · orchestrateur · 397 · opencanopy #17 fusionnée (b76088b), preuve code 0 en 24 s, CI verte ; leçon ajoutée aux fiches 398 à 403.
+- 2026-12-30 · orchestrateur · 398 · lancée à 0 h 21, heure de Paris.
