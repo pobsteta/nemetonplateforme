@@ -27,3 +27,17 @@ Tests d'abord, vus rouges, dont un export identique avant et après sur une tour
 ## L'Homme
 
 `dev`, donner la main. Relecture par le `relecteur`. Terrain : Pascal rouvre une placette déjà contrôlée et regarde le plan. **Ensuite** : photos de placette et de plant, après les mesures sur téléphone.
+
+## Ajout du 2026-12-29 : versions comme nemeton (« oui, ajoute la règle », Pascal)
+
+Dernière étape de la mission. `v0.9.1` était le dernier numéro classique. Application Android : source de vérité dans un fichier versionné, `versionCode` strictement croissant (test), signature inchangée. **La nouvelle version demandée par Pascal pour cette mission est la première calendaire** : la PR pose la version stable et l'entrée du journal, et la fusion la publie ; repasse ensuite en `.9000` par une seconde petite PR, que l'orchestrateur ouvre si tu n'en as pas le budget.
+
+### La règle, celle de nemeton (`~/dev/nemeton/CLAUDE.md`, « Consignes de release », et son `.github/workflows/release.yml`)
+
+1. Numéro **`AAAA.M.N`** : mois sans zéro, N repart à 1 chaque mois (dernier tag du mois + 1).
+2. **Une seule source de vérité**, un fichier du dépôt. La version écrite dans le commit tagué est **la même que le tag**.
+3. Entre deux versions, ce fichier porte **`AAAA.M.N.9000`**, N étant la dernière version publiée ; jamais `.9001`. Si l'outil refuse quatre nombres (npm, manifeste de plugin), écrire `AAAA.M.N-9000` et le dire.
+4. **Une fusion ne publie rien** tant que la version porte 9000. Publier, c'est fusionner une PR qui pose la version stable et l'entrée du journal des versions ; le tag et la release partent alors seuls, **après une CI verte**, une seule fois.
+5. La CI échoue si une version stable diffère de l'entrée en tête du journal des versions (`NEWS.md` ou `CHANGELOG.md`).
+
+Modèles déjà écrits et relus, à reprendre plutôt que réinventer : sylvostation (PR 17 : `.github/scripts/version-stable.sh` et son test, construire **avant** de poser le tag, avertissement sur la branche par défaut) et typopeuplement.
