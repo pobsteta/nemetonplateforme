@@ -1,6 +1,6 @@
 # Mission 373 — les coupes de nemetonsar, à côté de SUFOSAT
 
-> Écrite le 2026-12-29 par l'orchestrateur, à la demande de Pascal : « oui, écris la fiche de la mission 373. Par contre laisse SUFOSAT en place même si on vend l'application ». **À valider par Pascal ; rien n'est lancé.**
+> Écrite le 2026-12-29 par l'orchestrateur, à la demande de Pascal : « oui, écris la fiche de la mission 373. Par contre laisse SUFOSAT en place même si on vend l'application ». **Validée par Pascal le 2026-12-29 (« oui je valide pour 373 »), en deux temps, 3 $ puis 4 $, fusion si tout est vert.**
 > Deux dépôts, donc deux sessions l'une après l'autre : **373 a** dans nemeton, puis **373 b** dans nemetonshiny. Porte n° 3 déléguée.
 
 **En une phrase :** l'indice de dépérissement (ICD) et l'indicateur des coupes (T3) savent aussi lire les coupes calculées par nemetonsar, SUFOSAT restant en place et par défaut, et le dépérissement revient sur la carte « Événements ».
