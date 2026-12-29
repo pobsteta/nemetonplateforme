@@ -30,3 +30,9 @@ Tests d'abord, vus rouges, sans réseau (faux client Anthropic). Puis la vraie p
 ## L'Homme
 
 `dev`, donner la main ; relecture par le `relecteur`, sécurité comprise. Ensuite, Pascal colle une capture et demande « qu'est-ce que tu vois ? ».
+
+## Restes de la 404 (relecteur, 2026-12-29), à faire d'abord s'ils tiennent en quelques lignes
+
+- `index.html` : micro coupé, la ligne sous le fil dit encore « À l'écoute ». Écrire « Micro coupé » dans `#status` (`role="status"`), aussi quand on coupe avec la touche M.
+- `server.py`, `suite_de` : Échap sépare deux demandes (`self.dictee = None` à l'interruption) ; aujourd'hui « Lance le calcul », Échap, « Quelle heure est-il » finissent dans une seule bulle.
+- `vues.py`, `_construire` : `cle_sources` appelé hors de la boucle du serveur (`to_thread`).
