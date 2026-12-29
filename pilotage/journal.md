@@ -3011,3 +3011,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 387 · preuve code 0 en 507 s (45f8138e8) ; CI attendue.
 - 2026-12-29 · relecteur · 406 · reprise 1 (c26e0031) : prête, aucun bloquant ; envoi pendant un dépôt rejoué dans la vraie page, ménage vérifié après SIGTERM et `os.execv`, conversations gardées intactes. Deux restes mineurs au bac à sable.
 - 2026-12-29 · orchestrateur · 406 · fusionnée (preuve code 0 en 15 s, CI verte), 1,35 $ ; victor redémarré sur le PC de Pascal (accord donné).
+- 2026-12-29 · orchestrateur · 379 · lancée à 19 h 37, heure de Paris.
