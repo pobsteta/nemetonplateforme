@@ -12,3 +12,5 @@ En passant, si c'est l'affaire de quelques lignes :
 - PR : 2,39 et 5,19 ha de feu dans le tableau, 2,47 et 5,26 plus bas : accorder ou expliquer.
 
 Rien d'autre. Tests ciblés pendant le travail, puis une seule fois `.claude/test-command` (même commande qu'avant), pousse, rends la main sans attendre la CI. Si `origin/main` a bougé, fusionne-la (jamais de rebase).
+
+**Attention, incident du jour sur la 382 :** un script de preuve a écrit dans les vrais projets de Pascal, parce que `get_project_path()` n'était pas redirigé. Ne travaille que sur des copies, et contrôle que le chemin rendu par `get_project_path()` est bien celui de la copie **avant** toute écriture.
