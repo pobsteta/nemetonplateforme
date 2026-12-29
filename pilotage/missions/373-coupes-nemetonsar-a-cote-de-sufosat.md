@@ -18,7 +18,7 @@
 2. **ICD** : `run_icd_decoloration()` accepte ces coupes en raster (aujourd'hui : SUFOSAT en raster, ou `coupes` en polygones). Le résultat **écrit quelle source a retiré les coupes** (`aucune`, `sufosat`, `nemetonsar`, `autre`), relisible après coup : aujourd'hui, seul un oui/non est gardé.
 3. Sans nouvel argument : sorties identiques au pixel près (test de non-régression). Contrat stable (spec 057) : ajouts seulement.
 4. Limites écrites dans l'aide : nemetonsar commence en **2019** (SUFOSAT en 2018) ; ses dates sont celles de la détection ; depuis le 2026-06-30, plus de fausses détections possibles.
-5. `inst/datasources/FR.json` annonce pour SUFOSAT une « Licence Ouverte 2.0 (à confirmer) » : écrire la licence réellement affichée par le diffuseur, avec le lien et la date de lecture.
+5. `inst/datasources/FR.json` annonce pour SUFOSAT une « Licence Ouverte 2.0 (à confirmer) » : c'est faux, écrire **CC BY-NC 4.0** avec le lien doi 10.71961/M18T-KB92 et la date de lecture.
 
 ## 373 b — nemetonshiny, après la 373 a et la 387
 
@@ -53,4 +53,4 @@ Pascal valide la fiche, puis juge les écarts de Couchey et Marsannay.
 
 ## Point ouvert, hors mission
 
-La licence de SUFOSAT : la carte déposée sur Zenodo est en CC BY-NC 4.0 (pas d'usage commercial) ; Theia, où l'application la lit, affiche « autre » sans préciser. Garder SUFOSAT est la décision de Pascal ; reste à obtenir l'accord écrit des producteurs (CESBIO, GlobEO) avant la vente.
+La licence de SUFOSAT : le produit lu par l'application (Theia, v3.0.1, doi 10.71961/M18T-KB92) est en **CC BY-NC 4.0**, sans usage commercial (lu sur la page du produit le 2026-12-29). Garder SUFOSAT est la décision de Pascal ; reste à obtenir l'accord écrit des producteurs (CESBIO, GlobEO) avant la vente.
