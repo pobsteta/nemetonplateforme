@@ -2957,3 +2957,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · Pascal · victor · « victor me dit qu'il ne peut pas publier les vues non encore publiées ? » : comportement voulu (une tâche de fond ne peut pas publier), mais mal dit ; amélioration notée au bac à sable.
 - 2026-12-29 · Pascal · ramulus SA1 · « oui, je confirme les deux saisons mais ajoute avril et octobre a été » : été d'avril à octobre, hiver de novembre à mars. Porté par la 394.
 - 2026-12-29 · orchestrateur · ramulus · carte « issue vers Surculus » sans objet : citation corrigée dans Surculus le 2026-10-28 (PR 120), INSERT OR REPLACE testé. À ranger par la 394.
+- 2026-12-29 · Pascal · ramulus · « le DSF a été prévenu » (quatre incohérences des fiches DEPERIS). Carte à ranger par la 394 ; réponse du DSF attendue.
