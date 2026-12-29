@@ -2998,3 +2998,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 404 · lancée à 18 h 41, heure de Paris.
 - 2026-12-29 · orchestrateur · kanban · page : trois cartes visibles puis un ascenseur dans « Attend Pascal », « En cours » et « Ensuite » (demande de Pascal) ; `pilotage/outils/page-kanban.py` l'ajoute à la page du plugin. « Ensuite » remis dans l'ordre de départ.
 - 2026-12-29 · orchestrateur · 407 · fiche écrite à la demande de Pascal (ascenseurs du kanban dans le plugin), à valider. nemetonmcp 2026.12.4 installé sur le PC de Pascal à sa demande.
+- 2026-12-29 · Pascal · 407 · « Je valide » : fusion si tout est vert, version du plugin et mise à jour sur le PC. Placée après la 388 dans la file.

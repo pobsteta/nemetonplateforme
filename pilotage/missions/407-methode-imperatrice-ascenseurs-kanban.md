@@ -1,6 +1,6 @@
 # Mission 407 — méthode de l'Impératrice : trois cartes visibles par colonne dans la page du kanban
 
-> Écrite le 2026-12-29 par l'orchestrateur, à la demande de Pascal (« Oui » à la préparation de la mission). **À valider par Pascal avant le lancement.** Dépôt : **methode-imperatrice**. Plafond **1 $**.
+> Écrite le 2026-12-29 par l'orchestrateur, à la demande de Pascal (« Oui » à la préparation de la mission). **Validée par Pascal le même jour (« Je valide »)**, avec la fusion si tout est vert, la version du plugin qui en sort et sa mise à jour sur son PC. Dépôt : **methode-imperatrice**. Plafond **1 $**.
 
 **En une phrase :** que la page de `/imperatrice:kanban` montre trois cartes dans chacune des trois premières colonnes, et le reste avec un ascenseur, dans tous les projets.
 
@@ -16,7 +16,7 @@
 2. La hauteur suit : filtre, recherche, « Détail » ouvert, largeur de fenêtre. Un filtre remet l'ascenseur en haut.
 3. L'ascenseur se voit et se manie au clavier ; la colonne garde son nom pour un lecteur d'écran.
 4. `SKILL.md` : une phrase sur les trois cartes, et le conseil de tenir « Planifié » dans l'ordre de départ, puisque seules les premières cartes se voient.
-5. Version du plugin montée partout où la CI la compare. **La fusion publie** : le dire dans la PR, ne pas fusionner.
+5. Version du plugin montée partout où la CI la compare. **La fusion publie** : le dire dans la PR ; ne fusionne pas toi-même, l'orchestrateur le fait après relecture.
 
 ## Tests
 
