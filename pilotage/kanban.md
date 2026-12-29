@@ -74,7 +74,6 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 - statut des ADR de sylvigenese lu sur `origin/main` le 2026-12-18 : **0007 acceptée** (27/11, par délégation) ; **0009 « brouillon »** (grille de 20 m, alors que le moteur à 20 m est livré par la 210 : à régulariser, voir « À décider ») ; **0010 « proposée »** (graines entrantes, voir la 224) ; 0011 acceptée par Pascal le 2026-12-16 · sylvigenese · relevé de l'archiviste, hors journal
 
 ## Validé
-- brief [rotation du capital](briefs/brief-nemeton-rotation-capital-simulation.md) · nemeton · temps de rotation du capital (référence IFN, net du risque, simulation et graphique de la traîne) · six choix tranchés par Pascal le 2026-12-12 (§ 9 bis) · parties A et B au lot 3, C et D au lot 4 de la spec 076 ; partira avec ces lots (le lot 2 n'est pas encore spécifié)
 
 ### À décider par Pascal
 
@@ -93,10 +92,10 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
-- **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
-- [405-nemetonmcp-fonds-de-carte](missions/405-nemetonmcp-fonds-de-carte.md) · nemetonmcp, victor · OSM Standard, OpenTopoMap, photo aérienne IGN et Plan IGN au choix dans les vues du PC · validée par Pascal le 2026-12-29 · dépend de : 393, 404 · 2 $ au plus
-- [406-victor-pieces-jointes](missions/406-victor-pieces-jointes.md) · victor · captures d'écran et fichiers dans la conversation · validée par Pascal le 2026-12-29 · dépend de : 404 · 3 $ au plus
 - [388-nemetonshiny-boutons-a-droite-et-itineraires](missions/388-nemetonshiny-boutons-a-droite-et-itineraires.md) · nemetonshiny · boutons de Synthèse dans un panneau à droite, sous-onglets rendement et plan P4, « Itinéraires » lisible · validée par Pascal le 2026-12-29 · dépend de : 380 · 3 $ au plus
+- [406-victor-pieces-jointes](missions/406-victor-pieces-jointes.md) · victor · captures d'écran et fichiers dans la conversation · validée par Pascal le 2026-12-29 · dépend de : 404 · 3 $ au plus
+- [405-nemetonmcp-fonds-de-carte](missions/405-nemetonmcp-fonds-de-carte.md) · nemetonmcp · OSM Standard, OpenTopoMap, photo aérienne IGN et Plan IGN au choix dans les vues du PC · validée par Pascal le 2026-12-29 · dépend de : 393, 404 · 2 $ au plus
+- [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377
 - [392-surculus-accueil-et-plants-anciens](missions/392-surculus-accueil-et-plants-anciens.md) · surculus · la liste des tournées retrouvée comme on l'a laissée, les plants des passages précédents dessinés sur le plan de la placette · validée par Pascal le 2026-12-29 · part après 382, 384, 387 et 388 · 3 $ au plus
 - [394-ramulus-echange-photos-confirmation](missions/394-ramulus-echange-photos-confirmation.md) · ramulus · réserves de l'échange, saisons (été d'avril à octobre), photos rangées dans un dossier visible, confirmation avant d'abandonner un arbre · validée par Pascal le 2026-12-29 · part après la 392 · 3 $ au plus
 - [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus
@@ -111,10 +110,11 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - [402-victor-versions-comme-nemeton](missions/402-victor-versions-comme-nemeton.md) · victor · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · validée par Pascal le 2026-12-29 · 1 $ au plus
 - [403-methode-imperatrice-versions-comme-nemeton](missions/403-methode-imperatrice-versions-comme-nemeton.md) · methode-imperatrice · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · validée par Pascal le 2026-12-29 · 1 $ au plus
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
-- [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
 - [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), 15 $ accordés par Pascal le 2026-12-20 ; P1 après la passe 2 de C20, P2 à P5 après la mesure de C20 ; ADR 0010 acceptée par Pascal le 2026-12-20 · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
+- brief [rotation du capital](briefs/brief-nemeton-rotation-capital-simulation.md) · nemeton · temps de rotation du capital (référence IFN, net du risque, simulation et graphique de la traîne) · six choix tranchés par Pascal le 2026-12-12 (§ 9 bis) · parties A et B au lot 3, C et D au lot 4 de la spec 076 ; partira avec ces lots (le lot 2 n'est pas encore spécifié)
+- **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
 
 
 
