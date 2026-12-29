@@ -2901,3 +2901,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 383 · nemeton #888 fusionnée (preuve code 0, CI verte, relue) ; 381 lancée à la suite, sur la demande de Pascal.
 - 2026-12-29 · relecteur · 368 · nemetonshiny #455 (c7e51ab2) relue une seconde fois : fusionnable, légende vue juste dans Chrome en français et en anglais, sans boucle. Suite possible : badge SPOT ou FORMSpoT sur un projet rouvert, après la prochaine version de nemeton.
 - 2026-12-29 · Pascal · 362 · retour d'essai : l'onglet « Événements » demande des fichiers, il veut que la carte soit calculée par « Tout calculer ». Brief écrit par l'orchestrateur (brief-nemetonshiny-evenements-tout-calculer.md), missions 386 et 387 proposées, à valider.
+- 2026-12-29 · Pascal · 388 · mission validée (boutons à droite dans Synthèse, sous-onglets rendement et plan P4, onglet « Itinéraires »), 3 $ au plus, lancée dès la 380 fusionnée.
