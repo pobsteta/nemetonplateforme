@@ -3062,3 +3062,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 394 · ramulus #35 fusionnée (6173b66), preuve code 0 en 127 s, CI verte.
 - 2026-12-29 · orchestrateur · 389 · nemeton #891 fusionnée à 23 h 48, heure de Paris (e8b1141), preuve code 0 en 295 s, CI verte : ne pas ajouter Presto, garder AlphaEarth et les indices mensuels.
 - 2026-12-30 · orchestrateur · 396 · foretaccess #180 fusionnée à 0 h 09, heure de Paris (6a258b7), preuve code 0 en 115 s, CI verte à la deuxième relance (téléchargements CRAN en panne côté GitHub) ; aucune publication partie à la fusion.
+- 2026-12-30 · orchestrateur · 397 · lancée à 0 h 10, heure de Paris.
