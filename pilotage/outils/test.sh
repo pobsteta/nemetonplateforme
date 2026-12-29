@@ -36,6 +36,7 @@ io p1/123 0 0; io p2/123 314572800 0; io p1/456 0 0; io p2/456 0 2097152; io p1/
 export PROC_RACINE=$T/p0 PROC_RACINE2=$T/p0
 bash "$O/lance.sh" 999 projet "$F" 2>&1 | grep -q "claude -p" && ok "lance.sh à blanc" || ko "lance.sh à blanc"
 bash "$O/preuve.sh" 999 projet 1 2>&1 | grep -q "À BLANC" && ok "preuve.sh à blanc" || ko "preuve.sh à blanc"
+for c in ":3" "2.83:2.83" "9:3" "abc:3"; do env PLAFOND_LANCE="${c%%:*}" bash "$O/lance.sh" 999 projet "$F" 2>&1 | grep -q "plafond ${c##*:} \$)" && ok "PLAFOND_LANCE « ${c%%:*} » : ${c##*:}" || ko "PLAFOND_LANCE « ${c%%:*} »"; done
 bash "$O/relance.sh" 999 projet 2 "$T/msg.md" 2>&1 | grep -q "resume" && ok "relance.sh à blanc" || ko "relance.sh à blanc"
 unset A_BLANC
 bash "$O/resultat.sh" 999 2>&1 | grep -q "coût cumulé 1" && ok "resultat.sh" || ko "resultat.sh"
