@@ -3063,3 +3063,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 389 · nemeton #891 fusionnée à 23 h 48, heure de Paris (e8b1141), preuve code 0 en 295 s, CI verte : ne pas ajouter Presto, garder AlphaEarth et les indices mensuels.
 - 2026-12-30 · orchestrateur · 396 · foretaccess #180 fusionnée à 0 h 09, heure de Paris (6a258b7), preuve code 0 en 115 s, CI verte à la deuxième relance (téléchargements CRAN en panne côté GitHub) ; aucune publication partie à la fusion.
 - 2026-12-30 · orchestrateur · 397 · lancée à 0 h 10, heure de Paris.
+- 2026-12-30 · relecteur · 397 (opencanopy #17) relue sur a527599 : prête, aucun bloquant ; décision et étapes de release éprouvées sur dépôt jetable, aucune publication à la fusion ; à reprendre avant la première version calendaire : notes de release tirées de `NEWS.md`.
+- 2026-12-30 · orchestrateur · 397 · opencanopy #17 fusionnée (b76088b), preuve code 0 en 24 s, CI verte ; leçon ajoutée aux fiches 398 à 403.

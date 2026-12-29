@@ -43,3 +43,8 @@ Le script de décision testé (stable, 9000, tag existant, mois avec zéro, jour
 ## Leçon de la 392 (relecteur, 2026-12-29)
 
 - Revérifier que le tag n'existe pas juste avant de publier : si la construction est longue, une autre fusion peut décider de publier la même version entre-temps. Plusieurs workflows de CI : tous doivent être verts. Avec `workflow_run`, utiliser `head_sha`, pas `github.sha`.
+
+## Leçon de la 397 (relecteur, 2026-12-30)
+
+- Si les notes de release viennent aujourd'hui du journal des versions (`NEWS.md`, `CHANGELOG.md`), les garder : ne pas les remplacer par `--generate-notes`, qui ne donne que des titres de PR.
+- Tag posé sur un autre commit et release absente : le dire par un avertissement, pas « déjà publiée ».
