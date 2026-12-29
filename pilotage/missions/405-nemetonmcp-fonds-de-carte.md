@@ -1,0 +1,33 @@
+# Mission 405 — nemetonmcp et victor : OSM, photo aérienne et Plan IGN dans les vues du PC
+
+> Écrite le 2026-12-29 par l'orchestrateur, à la demande de Pascal (« peut-on ajouter les fonds de carte OSM et une vue satellite google ? »). **Validée par Pascal le même jour (« oui, je valide la mission 405 »)**, fusion comprise si tout est vert. Photo IGN à la place de Google : Google demande une clé et refuse ses tuiles satellite aux nouveaux projets européens. Dépôt : **nemetonmcp** (public), puis victor seulement si nécessaire. Porte n° 3 déléguée. Plafond **2 $** pour le tout.
+
+**En une phrase :** dans l'Atlas, le plan et les cartes ouverts par victor sur le PC, Pascal choisit le fond (simple, OSM, photo aérienne IGN, Plan IGN) et règle la transparence des parcelles.
+
+## Ce qu'on attend
+
+1. **Un sélecteur de fond** dans le moteur commun (`clients/claude/vues/moteur/nemeton-view.js`, `NV.carte`), donc une seule fois pour les trois vues :
+   - **Simple** : le fond vectoriel actuel, par défaut, sans réseau ;
+   - **OSM** : `tile.openstreetmap.org`, zoom 19 au plus, « © OpenStreetMap contributors » avec son lien ;
+   - **Photo aérienne** : `ORTHOIMAGERY.ORTHOPHOTOS` (JPEG) et **Plan IGN** : `GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2` (PNG), WMTS `https://data.geopf.fr/wmts`, style `normal`, matrice `PM`, sans clé (essayé : 200) ; attribution IGN, Licence Ouverte 2.0. Lis dans les capacités du service les zooms permis.
+2. **Seulement là où c'est possible** : sur claude.ai, les images extérieures sont bloquées. Le sélecteur n'y apparaît pas et aucune requête n'y part. Décide-le par un signal explicite de victor, pas en devinant ; dis lequel dans la PR.
+3. **Transparence** : un curseur pour le remplissage des parcelles et des cartes ; les contours restent visibles sur la photo, en clair comme en sombre. Hachures « manquant » toujours lisibles.
+4. **Choix gardé** d'une vue à l'autre sur ce PC, sans erreur si le stockage est refusé. Sans internet, ou si les images ne viennent pas : retour au fond simple, dit en une phrase.
+5. **Référent** : OSM refuse les pages sans `Referer`. Vérifie ce qu'envoie la page servie par victor, sans affaiblir sa CSP (`connect-src`, pas d'accès à `/api`) ni son `Cross-Origin-Opener-Policy`. Aucun identifiant de projet dans les requêtes.
+6. FR et EN ; clavier et lecteur d'écran ; `SKILL.md` et README à jour. Aucun préchargement de tuiles.
+
+## Preuve
+
+Tests d'abord, vus rouges, **sans réseau** : adresses des fonds, attributions, absence sur claude.ai, repli, transparence. Vues existantes identiques avec le fond simple. Puis vraies pages de Couchey et de Marsannay dans Chromium, servies comme par victor sur un **autre port que 8788** : une capture par fond, regardée, pas ajoutée au dépôt ; quelques tuiles seulement.
+
+## Règles
+
+`nice -n 15` ; tests par `flock ~/.cache/nemetonplateforme/suite.lock`. Si victor doit changer, une PR à part dans un worktree à toi : ne touche ni à `~/dev/victor`, ni au service du port 8788. **Interdit** : écrire dans `~/.local/share/nemeton`, dans la bibliothèque R de Pascal ; ouvrir un `.env`, un `.Renviron` ou une clé ; `pkill -f`, `pgrep -f` ; recherche de fichiers sur `/` ou `~` ; version, tag, release, rebase, push forcé. Dépôts publics : aucun chemin personnel. N'attends pas la CI.
+
+## Dépend de
+
+393 fusionnée (même dépôt) et 404 fusionnée (victor).
+
+## L'Homme
+
+`dev`, donner la main ; relecture par le `relecteur`. Ensuite, Pascal ouvre l'Atlas de Marsannay sur la photo aérienne et juge si les parcelles restent lisibles. À la vente : OSM à remplacer par le Plan IGN, ses serveurs n'étant pas prévus pour une application distribuée à grande échelle.
