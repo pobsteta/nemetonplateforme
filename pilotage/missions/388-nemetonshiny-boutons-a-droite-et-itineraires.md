@@ -68,3 +68,10 @@ Pascal, à l'ouverture de Marsannay : « Pourquoi tous ces avis dans la console 
 ## Copies seulement (incident de la 382)
 
 Avant toute écriture, le script de preuve contrôle que le chemin rendu par `get_project_path()` est celui de la copie, sous le dossier temporaire ; sinon il s'arrête.
+
+## Petits restes de la 382 (relecteur, 2026-12-29), si le budget le permet
+
+- Test manquant : l'erreur de lecture des UGF au clic sur « Charger CarHab » (`R/mod_station.R`, vers la l. 177).
+- `tenements.gpkg` présent mais `ugs.json` perdu : l'écran dit encore « pas d'UGF » (`R/service_station.R`, vers la l. 457) ; nommer le fichier manquant, après avoir vérifié qu'aucun projet normal n'a qu'un des deux.
+- Station avec un livrable importé : l'erreur de lecture s'affiche deux fois, une seule suffit.
+- `vignettes/guide-application_fr.Rmd` (l. 53) et le commentaire de `R/service_navigation.R` (l. 1) ignorent l'onglet Station.

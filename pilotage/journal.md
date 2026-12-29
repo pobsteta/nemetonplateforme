@@ -2975,3 +2975,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 382 · incident : le script de preuve de l'agent a importé un livrable fictif dans les vrais projets de Marsannay et de Couchey à 17 h 12 (heure de Paris), retiré à 17 h 13. Vérifié par l'orchestrateur en lecture seule : aucun autre fichier modifié à ce moment, projets lisibles. Règle pour les prochaines preuves : chemins en dur sous /tmp, contrôlés avant toute écriture.
 - 2026-12-29 · Pascal · 382 · « installe nemetonshiny une fois la 382 fusionnée ».
 - 2026-12-29 · Pascal · 393 · « publie une nouvelle version de nemetonmcp une fois la 393 fusionnée ».
+- 2026-12-29 · relecteur · 382 · nemetonshiny #457 (4c861a718) : prête sous réserve de CI et de preuve vertes ; UGF au contour croisé lues (50 à Marsannay, 63 à Couchey), empreintes des UGF saines inchangées, 8 mutations sur 9 détectées. Mineurs portés à la 388.
