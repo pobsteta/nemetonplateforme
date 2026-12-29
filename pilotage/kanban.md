@@ -108,6 +108,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [378-embedding-mensuel-essai](missions/378-embedding-mensuel-essai.md) · nemeton · [embedding mensuel](briefs/brief-alphaearthnemeton-embedding-mensuel.md), premier temps : essence et hauteur · validée par Pascal le 2026-12-29, 5 $ au plus en tout · lancée le 2026-12-29
 - [383-nemeton-contrat-sans-accord-de-cle](missions/383-nemeton-contrat-sans-accord-de-cle.md) · dev, donner · accepter une couche de station sans accord de clé, avec sa raison · avant 381 et 382 · 1 $
+- [380-nemetonshiny-sous-onglet-station](missions/380-nemetonshiny-sous-onglet-station.md) · dev, donner · tout ce qui touche à la station au même endroit · dès la 368 fusionnée · 3 $
 - [381-typopeuplement-contrat-et-noms](missions/381-typopeuplement-contrat-et-noms.md) · dev, donner · contrat, `type_peuplement.tif`, versions comme nemeton · dès la 383 fusionnée · 1,5 $
 - [384-sylvostation-nom-et-versions](missions/384-sylvostation-nom-et-versions.md) · dev, donner · `type_station.tif`, versions comme nemeton · après la 380 · 1 $
 - [362-nemetonshiny-onglet-evenements](missions/362-nemetonshiny-onglet-evenements.md) · nemetonshiny · onglet « Événements » et test de minuit · lancée le 2026-12-29

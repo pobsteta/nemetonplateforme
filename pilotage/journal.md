@@ -2874,3 +2874,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 376 · nemeton #887 fusionnée (7e10ff7) sur c1216ce : relue, preuve code 0, CI verte. Reste une question de sens à poser un jour : une hauteur prédite par `aef_regression` ne lève pas `height_ml`. Brief rangé. 377 lancée.
 - 2026-12-29 · relecteur · 362 · reprise fusionnable ; quatre mineurs remis à la 380 (libellé « non couverts » hors forêt, seuil fixe de 0,05 ha, réduction dès 500 000 pixels, recadrage à la réaffectation du projet).
 - 2026-12-29 · Pascal · vocabulaire · décision · dire « signature » au lieu d'« embedding » (« ça parle très bien pour un forestier ») : messages, briefs, fiches, rapports et écrans à venir ; les noms de code et de fichiers existants ne changent pas.
+- 2026-12-29 · Pascal · 380 · « lance la 380 dès que la 368 est fusionnée ». Fiche écrite.
