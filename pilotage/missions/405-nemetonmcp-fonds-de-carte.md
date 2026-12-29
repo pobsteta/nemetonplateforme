@@ -31,3 +31,12 @@ Tests d'abord, vus rouges, **sans réseau** : adresses des fonds, attributions, 
 ## L'Homme
 
 `dev`, donner la main ; relecture par le `relecteur`. Ensuite, Pascal ouvre l'Atlas de Marsannay sur la photo aérienne et juge si les parcelles restent lisibles. À la vente : OSM à remplacer par le Plan IGN, ses serveurs n'étant pas prévus pour une application distribuée à grande échelle.
+
+## Ajout de Pascal (2026-12-29) : deux fonds OpenStreetMap
+
+« si tu mets comme fond satellite + plan IGN, met standard+opentopo pour OSM ». Prime sur ce qui précède : le sélecteur a **cinq** fonds, rangés par famille :
+- **Simple** (par défaut) ;
+- **OpenStreetMap** : **Standard** et **OpenTopoMap** (relief et courbes de niveau, `{a,b,c}.tile.opentopomap.org`) ;
+- **IGN** : **Photo aérienne** et **Plan IGN**.
+
+OpenTopoMap : lis ses conditions et son zoom maximal à la source, étire les images au-delà, et affiche l'attribution complète qu'il demande (données OpenStreetMap, relief SRTM, style OpenTopoMap CC-BY-SA). Même réserve que pour OSM à la vente.

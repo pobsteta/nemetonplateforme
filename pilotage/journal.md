@@ -2987,3 +2987,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · relecteur · 377 · nemeton #890 : chiffres refaits et retrouvés, DISFOR compris ; à reprendre pour un doublon de forêts dans le contrôle du hêtre (10 distinctes, non 11 ; 1,2 % à −2 et 4,7 % à −1,05), décisions inchangées. Reprise 2 lancée.
 - 2026-12-29 · Pascal · 387 et 393 · « oui, j'accepte les deux rallonges » : 5,50 $ en tout pour la 387, 2 $ en tout pour la 393. Reprise 1 de la 393 lancée ; reprise 4 de la 387 à la fusion de la 382.
 - 2026-12-29 · Pascal · 405 · « oui, je valide la mission 405 » : fonds OSM, photo aérienne IGN et Plan IGN dans les vues ouvertes par victor, 2 $ au plus, fusion si tout est vert ; part après la 393 et la 404.
+- 2026-12-29 · Pascal · 405 · « met standard+opentopo pour OSM » : OpenTopoMap ajouté aux fonds.
