@@ -90,7 +90,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 - (2026-12-29) essayer l'âge du LiDAR à l'écran · nemetonshiny · « Tout calculer » : une UGF sans coupe, puis une UGF coupée après le vol LiDAR (mission 365)
 - (2026-12-26) surculus #180, #182, #184 : attendent les actions de Pascal dans GitHub (environnement `release`, quatre secrets)
-- (2026-12-26) ramulus 027 (modèle d'IA embarquable) : « Ma réponse d'abord » de Pascal à remplir avant le lancement ; calcul lourd
+- (2026-12-29) ramulus 027 (modèle d'IA embarquable) : attend ta décision de lancement · ramulus · réponse d'abord donnée le 2026-12-29 (« une efficacité dans le classement ») ; droits sur les photos du DSF à vérifier avant la vente
 - (2026-12-27) essayer la détection des cibles sur le téléphone · groma · OpenCV 5.1.0 (356, #143) : une capture avec les cibles ArUco C0 à C3, toutes détectées, bon numéro, bonne place ; aucun test n'exécute OpenCV
 
 

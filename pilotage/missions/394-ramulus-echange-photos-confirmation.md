@@ -48,3 +48,5 @@ Modèles déjà écrits et relus, à reprendre plutôt que réinventer : sylvost
 Range aussi au terminé la carte « Pascal : ouvrir l'issue vers Surculus (citation de Purfürst…) » : déjà fait dans Surculus depuis le 2026-10-28 (ADR 0003, ajout daté, PR 120), et `INSERT OR REPLACE` y est couvert par `JournalDurableTest.kt`.
 
 Range enfin au terminé la carte « Pascal : signaler au DSF les quatre incohérences des fiches » : « le DSF a été prévenu » (Pascal, 2026-12-29). Réponse du DSF non connue : les fiches restent citées telles quelles, avec l'écart déjà écrit.
+
+Inscris enfin dans `pilotage/missions/027-meilleur-modele-ia.md`, rubrique « Ma réponse d'abord », mot pour mot : « une efficacité dans le classement » (Pascal, 2026-12-29), et rien d'autre dans cette fiche.
