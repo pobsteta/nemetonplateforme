@@ -35,7 +35,7 @@ Deux obstacles pour typopeuplement :
    `.eg_ajouter_station()`) ; c'est le choix d'un seul livrable qui gêne.
 3. _(vu après la validation)_ le contrat exige un « accord de clé » chiffré (`validation.accord_cle`,
    schéma de nemeton). La hauteur potentielle n'a pas de clé de types : le remplir serait inventer un
-   chiffre. Il faut que nemeton accepte son absence, dite en clair (mission 383, à valider).
+   chiffre. Il faut que nemeton accepte son absence, dite en clair (mission 383, validée le 2026-12-29).
 
 ## Ce qu'on fait
 
@@ -94,7 +94,7 @@ les montre dans deux groupes séparés et ne les mélange pas.
 |---|---|---|---|
 | 380 : sous-onglet Station (premier temps) | nemetonshiny | fusion de la 368 | 3 $ |
 | 381 : contrat de typopeuplement | typopeuplement | rien | 1,5 $ |
-| 383 : contrat sans accord de clé (à valider) | nemeton | rien ; avant la 381 | 1 $ |
+| 383 : contrat sans accord de clé (validée le 2026-12-29) | nemeton | rien ; avant la 381 | 1 $ |
 | 382 : groupe « Peuplement » (second temps) | nemetonshiny | 380 et 381 | 2 $ |
 
 ## À trancher par Pascal

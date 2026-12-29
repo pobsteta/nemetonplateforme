@@ -2867,3 +2867,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · foretaccess · #179 fusionnée (retour en 2.6.4.9000 après la release 2.6.4), CI verte et preuve code 0. Brief du sous-onglet « Station » de nemetonshiny écrit, à valider par Pascal.
 - 2026-12-29 · Pascal · 380 à 382 · décision · « Oui je valide les deux temps » (sous-onglet Station, 6,50 $ au plus ; la 380 après la 368).
 - 2026-12-29 · orchestrateur · 381 · obstacle vu après la validation : le schéma `station-gradients-v1` exige un accord de clé chiffré, que la hauteur potentielle de typopeuplement n'a pas. Mission 383 proposée dans nemeton (1 $), à trancher par Pascal avant la 381.
+- 2026-12-29 · Pascal · 383 · décision · « Oui, ajoute la mission 383 » (nemeton, contrat de station sans accord de clé, 1 $). Fiche écrite, mission lancée.
