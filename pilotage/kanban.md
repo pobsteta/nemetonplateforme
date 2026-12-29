@@ -39,6 +39,7 @@ qu'elle vient du bilan du 2026-12-18. Ordre retenu par Pascal au bilan du 2026-1
 chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain._
 
 **La chauffe (en premier)**
+- victor : quand seules les unités de gestion ont changé, il propose parfois un nouveau calcul au lieu de refaire la fiche (3 réponses sur 7) · victor · donner la phrase toute faite dans le résultat de l'outil plutôt que dans la consigne
 - correction du hook `tests_obligatoires` du plugin `imperatrice` 1.2.0 · plugin · `hooks/tests_obligatoires.py` lance toute la suite de `.claude/test-command` en nice 0 sur tous les cœurs (R à 341 %), hors de la garde de température (qui ne vise que nice 15) ; probable source d'une partie des chauffes depuis le 2026-12-13 · journal l. 2427 (2026-12-18, 2 h 01) ; mémoire « Hook de tests sans nice » · dépôt du plugin : hors de ce dépôt
 - preuve locale de sylvigenese : la garde suspend le navigateur de m4 (61 393 instances, 0,19 image/s) et la capture de 2037 dépasse son délai ; m4 rouge deux fois sur #55 sans défaut de code · sylvigenese · comment prouver m4 sans dépasser 90 °C (garde, délai, nombre de cœurs) · journal l. 2426, 2429, 2431
 - le validateur Python et la compilation Rust ne sont pas des processus R : la garde de température ne les voit pas · pilotage/outils · journal l. 2400 (2026-12-16)
@@ -117,7 +118,7 @@ _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de 
 
 
 ## Terminé
-- essai de victor à l'oreille · victor · lecture des fiches de projet · fait par Pascal le 2026-12-29 (« c'est fait »)
+- essai de victor, lecture des fiches de projet · victor · fait à l'écrit par l'orchestrateur le 2026-12-29, à la demande de Pascal : projet jamais calculé juste 7 fois sur 7, unités de gestion modifiées toujours signalées, un calcul inutile parfois proposé
 - [385-methode-imperatrice-page-kanban](missions/385-methode-imperatrice-page-kanban.md) · methode-imperatrice · la page du kanban pour tous les projets de la méthode · fusionnée le 2026-12-29 (methode-imperatrice #35, 441333a7), 1,95 $, deux reprises ; version 1.6.0 installée chez Pascal
 - [362-nemetonshiny-onglet-evenements](missions/362-nemetonshiny-onglet-evenements.md) · nemetonshiny · onglet « Événements » et test de minuit · fusionnée le 2026-12-29 (nemetonshiny #454, a7332d1c), 2,28 $, une reprise ; installée chez Pascal
 - [376-nemeton-hauteur-predite-spot](missions/376-nemeton-hauteur-predite-spot.md) · nemeton · hauteur SPOT ou FORMSpoT signalée comme prédite · lancée le 2026-12-29 · fusionnée le 2026-12-29 (nemeton #887, 7e10ff7), 0,54 $
