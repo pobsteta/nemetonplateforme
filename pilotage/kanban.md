@@ -95,6 +95,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
+- (en attente de Pascal) [brief « Événements » dans « Tout calculer »](briefs/brief-nemetonshiny-evenements-tout-calculer.md) · alphaearthnemeton puis nemetonshiny · calculer la carte au lieu de l'importer · missions 386 (3 $ au plus) et 387 (4 $ au plus), à valider
 - [380-nemetonshiny-sous-onglet-station](missions/380-nemetonshiny-sous-onglet-station.md) · nemetonshiny · tout ce qui touche à la station au même endroit · dépend de : 368 · 3 $ au plus
 - [382-nemetonshiny-station-groupe-peuplement](missions/382-nemetonshiny-station-groupe-peuplement.md) · nemetonshiny · groupe « Peuplement » dans le sous-onglet Station · hauteur potentielle et types de peuplement de typopeuplement ; à lancer dès les deux fusions (Pascal, 2026-12-29) · dépend de : 380, 381 · 2 $ au plus
 - [384-sylvostation-nom-et-versions](missions/384-sylvostation-nom-et-versions.md) · sylvostation · `type_station.tif`, versions comme nemeton · dépend de : 380 · 1 $ au plus
