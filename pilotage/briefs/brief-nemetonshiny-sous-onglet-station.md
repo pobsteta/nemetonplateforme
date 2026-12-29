@@ -1,0 +1,96 @@
+# Brief — nemetonshiny : un sous-onglet « Station » dans Atlas
+
+> **Écrit** le 2026-12-29 par l'orchestrateur, à la demande de Pascal. **Statut : à valider par Pascal.**
+> Vu dans le code (`nemetonshiny` et `typopeuplement`, `origin/main` du 2026-12-29) et dans les
+> archives de Marsannay, Couchey et Léoncel. Cadre : ADR 0007.
+
+## Ma réponse d'abord (Pascal, 2026-12-29)
+
+> « pourquoi avoir mis dans l'App, le bouton "Charger CarHab" dans le sous-onglet "Atlas/Carte" avec
+> les actions sous "Informations du projet" et pas tout ça dans un sous-onglet dédié ? »
+
+> « oui, écris le brief du sous-onglet Station. Cet onglet présente bien la carte avec les données
+> issues de sylvostation et typopeuplement ? »
+
+## Le problème, et pour qui
+
+Le forestier qui veut lire la station de sa forêt importe le livrable dans « Informations du
+projet », charge CarHab depuis la carte des parcelles, puis doit penser à allumer des couches masquées.
+Trois missions (313, 317, 326) ont ajouté chacune leur morceau ; personne n'a pensé l'ensemble.
+
+## Ce qui existe aujourd'hui
+
+| Source | Dans l'application | Livrables disponibles |
+|---|---|---|
+| **sylvostation** | import, recalcul, types de station en couche masquée ; gradients `hydric` et `bioclim` utilisés par l'effet de la gestion, mais jamais montrés en carte | Marsannay : 19 types, gradients, incertitude ; **non validé** (accord de clé 0,432 pour 0,7 attendu) |
+| **CarHab** (IGN) | bouton sur la carte des parcelles, couche masquée | toute emprise couverte, par téléchargement |
+| **typopeuplement** | **rien** | Marsannay et Couchey : hauteur potentielle et son incertitude, **sans carte des types de peuplement** ; Léoncel : types de peuplement, non validés |
+
+Deux obstacles pour typopeuplement :
+1. ses livrables n'ont pas le contrat `station-gradients.json` ; l'application les refuse (ADR 0007, décision 5) ;
+2. l'application ne connaît qu'**un livrable actif, le dernier importé** (`.station_producteur_actif()`,
+   `R/service_station.R`). Importer typopeuplement écarterait donc sylvostation, et l'effet de la gestion
+   perdrait ses gradients sans le dire.
+
+## Ce qu'on fait
+
+### Premier temps : le sous-onglet, avec sylvostation et CarHab (nemetonshiny)
+
+Un sous-onglet **« Station »** dans Atlas, à côté de « Sélection » et « Synthèse » :
+
+1. **À droite, les actions** : importer le livrable, recalculer, charger CarHab ; puis le choix de la
+   couche et l'opacité.
+2. **Au centre, la carte** : contour des UGF et **une couche à la fois**, visible dès l'ouverture :
+   types de station, gradient hydrique, gradient bioclimatique, incertitude, habitats CarHab. Une couche
+   absente reste dans la liste, grisée, avec sa raison.
+3. **Un clic** donne la valeur au point et l'UGF.
+4. **Sous la carte** : source, version, date, licence, « non validé », part extrapolée ; puis le tableau
+   des moyennes par UGF, déjà calculé à l'import.
+5. **Ce qui disparaît ailleurs** : le bloc de station d'« Informations du projet » (une ligne y renvoie
+   au sous-onglet) ; le bouton CarHab et les deux couches de la carte des parcelles.
+6. **Les messages qui renvoient à l'ancien emplacement** sont corrigés, dont celui de « Valeur & risque ».
+
+Même disposition que l'onglet « Événements » (mission 362), dont on reprend les leçons : carte jamais
+vide au retour sur l'onglet, libellés du fichier échappés, virgule décimale en français.
+
+### Second temps : typopeuplement
+
+1. **Dans typopeuplement** : écrire le contrat à côté des rasters, avec `avant_traitement: non`
+   (la hauteur potentielle est en partie apprise sur l'effet de la gestion).
+2. **Dans nemetonshiny** : un livrable actif **par producteur** ; l'effet de la gestion continue de lire
+   sylvostation, quel que soit l'ordre des imports ; un test le verrouille.
+3. **Dans le sous-onglet**, un second groupe de couches, « Peuplement » : hauteur potentielle et son
+   incertitude ; types de peuplement quand le livrable en contient.
+
+La station dit ce que le sol et le climat permettent ; le peuplement dit ce qui est en place. L'écran
+les montre dans deux groupes séparés et ne les mélange pas.
+
+## Ce qu'on ne fait pas
+
+- Aucun calcul lancé tout seul, aucun indicateur nouveau, aucune valeur changée.
+- typopeuplement, les types de station et CarHab ne deviennent **jamais** des covariables de l'effet de
+  la gestion. CarHab garde son seul usage actuel : compléter un type manquant dans la rotation par bloc.
+- Pas de calcul des types de peuplement de Marsannay : environ 61 dalles LiDAR HD d'après l'étude 288
+  (estimation) ; ce serait une mission à part.
+
+## Critères d'acceptation
+
+1. Un projet qui a déjà un livrable et CarHab en cache s'ouvre sans rien réimporter.
+2. Mêmes moyennes par UGF, même effet de la gestion et mêmes blocs de rotation avant et après.
+3. Projet sans livrable, sans UGF, en lecture seule, hors ligne : une phrase dit quoi faire.
+4. Changement de projet et de langue pendant que l'onglet est caché : la carte est juste au retour, vu
+   dans un vrai navigateur.
+5. Second temps : typopeuplement importé après sylvostation, l'effet de la gestion ne change pas.
+6. Captures sur Marsannay ; textes en français et en anglais ; NEWS.
+
+## Missions et coût (estimation de l'orchestrateur, plafonds proposés)
+
+| Mission | Dépôt | Dépend de | Plafond |
+|---|---|---|---|
+| 380 : sous-onglet Station (premier temps) | nemetonshiny | fusion de la 368 | 3 $ |
+| 381 : contrat de typopeuplement | typopeuplement | rien | 1,5 $ |
+| 382 : groupe « Peuplement » (second temps) | nemetonshiny | 380 et 381 | 2 $ |
+
+## À trancher par Pascal
+
+1. Faire aussi le second temps (typopeuplement), ou s'arrêter au premier ? *Proposé : les deux, dans cet ordre.*
