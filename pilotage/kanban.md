@@ -95,6 +95,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
+- [391-victor-vues-locales](missions/391-victor-vues-locales.md) · victor · les vues Atlas, plan d'actions et cartes fabriquées et ouvertes depuis le PC, sans publier · validée par Pascal le 2026-12-29 · part dès qu'une PR est fusionnée (380 ou 390) · 3 $ au plus
 - [382-nemetonshiny-station-groupe-peuplement](missions/382-nemetonshiny-station-groupe-peuplement.md) · nemetonshiny · groupe « Peuplement » dans le sous-onglet Station · hauteur potentielle et types de peuplement de typopeuplement ; à lancer dès les deux fusions (Pascal, 2026-12-29) · dépend de : 380, 381 · 2 $ au plus
 - [388-nemetonshiny-boutons-a-droite-et-itineraires](missions/388-nemetonshiny-boutons-a-droite-et-itineraires.md) · nemetonshiny · boutons de Synthèse dans un panneau à droite, sous-onglets rendement et plan P4, « Itinéraires » lisible · validée par Pascal le 2026-12-29 · dépend de : 380 · 3 $ au plus
 - [384-sylvostation-nom-et-versions](missions/384-sylvostation-nom-et-versions.md) · sylvostation · `type_station.tif`, versions comme nemeton · dépend de : 380 · 1 $ au plus
