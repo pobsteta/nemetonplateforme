@@ -3054,3 +3054,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 392 · fusionnée (preuve code 0, CI verte), 2,03 $ ; v2026.12.1 attendue seule, puis petite PR de retour en `.9000`.
 - 2026-12-29 · orchestrateur · 394 · lancée à 23 h 04, heure de Paris.
 - 2026-12-29 · orchestrateur · 379 · reprise 1 rendue (nemeton #892, bf7df53, 1,68 $ sur 4 $) : protocole écrit, 37 forêts tirées (5 par essence et par moitié) ; calcul `calcul-379` lancé à 23 h 03, fin estimée le 30/12 vers 10-11 h ; aucun résultat encore. La 373 a attend ce résultat.
+- 2026-12-29 · orchestrateur · 392 · la CI de surculus sur `main` (382f792) a échoué sur un test d'affichage, `RenduControleTest` « commande la plus longue, couché plein écran » (l. 343) ; arbre identique à celui de la PR, où il était vert (CI et preuve). Rien publié : le garde-fou a joué. Contrôle relancé une fois. Reste : rendre ce test stable (message d'échec absent du journal de CI).
