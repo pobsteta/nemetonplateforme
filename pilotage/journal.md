@@ -3028,3 +3028,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 407 · fusionnée, 0,64 $ ; version 1.7.0 à installer sur le PC de Pascal (accord donné).
 - 2026-12-29 · orchestrateur · 395 · lancée à 21 h 34, heure de Paris.
 - 2026-12-29 · orchestrateur · 407 · plugin 1.7.0 installé sur le PC de Pascal (portée utilisateur et onze projets, dépôts inchangés) ; `pilotage/outils/page-kanban.py` retiré, la page vient du plugin.
+- 2026-12-29 · relecteur · 395 · prêt, sans bloquant (nemetonsar #8, 747c1fc) : `.9000` ne publie rien, version stable taguée une fois sur le bon commit (dépôt fabriqué). À corriger : CI de main annulable (version perdue sans alerte), reprise si tag sans release, écart de numéro des tags jusqu'à v2026.12.2. Leçons portées aux fiches 396 à 403.

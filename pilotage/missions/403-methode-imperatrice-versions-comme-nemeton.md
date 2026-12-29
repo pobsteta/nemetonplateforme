@@ -35,3 +35,9 @@ Le script de décision testé (stable, 9000, tag existant, mois avec zéro, jour
 - `skills/kanban/gabarit.html` : à l'impression, lever `max-height` et `overflow` (une colonne de plus de trois cartes s'imprime coupée) ; ne plus laisser voir 1 px de la quatrième carte.
 - `tests/test_kanban.py` : attendre la fin du chargement plutôt que 700 ms.
 - Donner au dépôt un `.claude/test-command` (la suite `tests/test_*.py` et `scripts/verifier_version.py`) : sans lui, la preuve de l'orchestrateur ne teste rien.
+
+## Leçons de la 395 (relecteur, 2026-12-29)
+
+- La CI de `main` ne doit pas être annulable : `cancel-in-progress` pour les PR seulement. Sinon, fusionner le retour en `9000` pendant la CI d'une version stable la perd sans alerte.
+- Tag posé mais release manquante sur le même commit : la relance crée la release, elle ne conclut pas « déjà publiée ».
+- `9001` et un mois avec zéro sont dans les tests. Les anciens tags dont le numéro diffère du fichier sont dits dans le journal des versions.
