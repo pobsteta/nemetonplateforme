@@ -94,7 +94,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
-- [404-victor-couper-le-micro](missions/404-victor-couper-le-micro.md) · victor · bouton qui coupe le micro et laisse le son ; phrase dictée avec une pause dans une seule bulle · validée par Pascal le 2026-12-29 · part à la prochaine place libre · 1 $ au plus
 - [405-nemetonmcp-fonds-de-carte](missions/405-nemetonmcp-fonds-de-carte.md) · nemetonmcp, victor · OSM Standard, OpenTopoMap, photo aérienne IGN et Plan IGN au choix dans les vues du PC · validée par Pascal le 2026-12-29 · dépend de : 393, 404 · 2 $ au plus
 - [406-victor-pieces-jointes](missions/406-victor-pieces-jointes.md) · victor · captures d'écran et fichiers dans la conversation · validée par Pascal le 2026-12-29 · dépend de : 404 · 3 $ au plus
 - [388-nemetonshiny-boutons-a-droite-et-itineraires](missions/388-nemetonshiny-boutons-a-droite-et-itineraires.md) · nemetonshiny · boutons de Synthèse dans un panneau à droite, sous-onglets rendement et plan P4, « Itinéraires » lisible · validée par Pascal le 2026-12-29 · dépend de : 380 · 3 $ au plus
@@ -121,6 +120,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
+- [404-victor-couper-le-micro](missions/404-victor-couper-le-micro.md) · victor · bouton qui coupe le micro et laisse le son ; phrase dictée avec une pause dans une seule bulle · validée par Pascal le 2026-12-29 · lancée le 2026-12-29 · 1 $ au plus
 - [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · [un seuil ICD par essence](briefs/brief-nemeton-seuils-icd-par-essence.md), réglé sur des arbres sains · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 376 · lancée le 2026-12-29
 - [389-signature-mensuelle-second-temps](missions/389-signature-mensuelle-second-temps.md) · nemeton · [signature mensuelle](briefs/brief-alphaearthnemeton-embedding-mensuel.md), second temps : arbres morts, coupes et dépérissement · validée par Pascal le 2026-12-29, lancée le 2026-12-29, calcul en attente de la 377 · 2,83 $ au plus
 - [387-nemetonshiny-evenements-tout-calculer](missions/387-nemetonshiny-evenements-tout-calculer.md) · nemetonshiny · étape « Événements » dans « Tout calculer », fin de l'import · validée par Pascal le 2026-12-29 · dépend de : 386 publiée, 380 · 4 $ au plus · lancée le 2026-12-29

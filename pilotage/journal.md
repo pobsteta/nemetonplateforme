@@ -2995,3 +2995,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · nemetonshiny · service de Pascal redémarré à 18 h 29, heure de Paris, à sa demande ; page rendue, Station avant Synthèse.
 - 2026-12-29 · relecteur · 393 · nemetonmcp #44 (12ba5daf) prête : Marsannay 10 → 16 couches (6 FAST, Theia), Couchey inchangée (13 couches, 19 images) ; fichiers abîmés dits avec leur raison, sans chemin local ; marge métrique juste ; 7 contre-épreuves sur 7. Mineurs reportés : raison d'accessibilité aux caractères abîmés, `.raison` fragile sur un message en UTF-8 invalide.
 - 2026-12-29 · orchestrateur · 393 · fusionnée (preuve code 0 en 161 s, CI verte), 1,61 $ ; version 2026.12.4 attendue d'elle-même, demandée par Pascal.
+- 2026-12-29 · orchestrateur · 404 · lancée à 18 h 41, heure de Paris.
