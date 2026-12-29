@@ -2958,3 +2958,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · Pascal · ramulus SA1 · « oui, je confirme les deux saisons mais ajoute avril et octobre a été » : été d'avril à octobre, hiver de novembre à mars. Porté par la 394.
 - 2026-12-29 · orchestrateur · ramulus · carte « issue vers Surculus » sans objet : citation corrigée dans Surculus le 2026-10-28 (PR 120), INSERT OR REPLACE testé. À ranger par la 394.
 - 2026-12-29 · Pascal · ramulus · « le DSF a été prévenu » (quatre incohérences des fiches DEPERIS). Carte à ranger par la 394 ; réponse du DSF attendue.
+- 2026-12-29 · Pascal · 125 · « oui, on attend la vente pour le connecteur » : carte passée aux idées. 377 : calcul fini à 17 h 11 (84 forêts, 0 échec), reprise 1 lancée pour le rapport.
