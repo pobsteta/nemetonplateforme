@@ -41,3 +41,8 @@ Dernière étape de la mission. `v0.9.1` était le dernier numéro classique. Ap
 5. La CI échoue si une version stable diffère de l'entrée en tête du journal des versions (`NEWS.md` ou `CHANGELOG.md`).
 
 Modèles déjà écrits et relus, à reprendre plutôt que réinventer : sylvostation (PR 17 : `.github/scripts/version-stable.sh` et son test, construire **avant** de poser le tag, avertissement sur la branche par défaut) et typopeuplement.
+
+### Ne repars pas de zéro, et range le tableau
+
+- La PR **184** (mission 108, brouillon du 2026-11-11) écrit déjà la version calendaire : lis-la et reprends ce qui sert. Ne la ferme pas ; dis dans ta PR si elle est entièrement reprise, l'orchestrateur la fermera.
+- Kanban de surculus : quatre cartes « Pascal » anciennes (essais des versions 0.7.62, 0.7.67 et 0.7.82, terrain du bilan du 2026-10-21). L'essai en forêt du 2026-11-11, réussi (« Oui c'est fait », « Oui ça marche »), est plus récent : range au terminé celles qu'il couvre, en le citant ; laisse celles qu'il ne couvre pas et nomme ce qui manque.
