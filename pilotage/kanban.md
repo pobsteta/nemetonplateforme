@@ -116,13 +116,13 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [395-nemetonsar-versions-comme-nemeton](missions/395-nemetonsar-versions-comme-nemeton.md) · nemetonsar · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · validée par Pascal le 2026-12-29 · 1 $ au plus · lancée le 2026-12-29
 - [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377 · lancée le 2026-12-29 · réduite par Pascal le 2026-12-29 : fausses alertes de Theia contre Sen2Cor en France ; reprise 1 après le calcul de la 389
 - [389-signature-mensuelle-second-temps](missions/389-signature-mensuelle-second-temps.md) · nemeton · [signature mensuelle](briefs/brief-alphaearthnemeton-embedding-mensuel.md), second temps : arbres morts, coupes et dépérissement · validée par Pascal le 2026-12-29, lancée le 2026-12-29, calcul en attente de la 377 · 2,83 $ au plus
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [395-nemetonsar-versions-comme-nemeton](missions/395-nemetonsar-versions-comme-nemeton.md) · nemetonsar · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · fusionnée le 2026-12-29 (nemetonsar #8), 0,57 $
 - [388-nemetonshiny-boutons-a-droite-et-itineraires](missions/388-nemetonshiny-boutons-a-droite-et-itineraires.md) · nemetonshiny · boutons de Synthèse dans un panneau à droite, rendement et plan P4 séparés, « Itinéraires » lisible · fusionnée le 2026-12-29 (nemetonshiny #459), 2,36 $
 - [407-methode-imperatrice-ascenseurs-kanban](missions/407-methode-imperatrice-ascenseurs-kanban.md) · methode-imperatrice · trois cartes visibles et un ascenseur dans la page du kanban, pour tous les projets · fusionnée le 2026-12-29 (methode-imperatrice #36, version 1.7.0), 0,64 $
 - [405-nemetonmcp-fonds-de-carte](missions/405-nemetonmcp-fonds-de-carte.md) · nemetonmcp · fonds OSM, OpenTopoMap et IGN, et carte ICD par année, dans les vues du PC · fusionnée le 2026-12-29 (nemetonmcp #45, victor #8), 2,73 $
