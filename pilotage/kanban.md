@@ -48,6 +48,7 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 - écart au bord sud entre `trees` et `simulate` · sylvigenese · `simulate/src/grille.rs:145-148` exclut la borne que `R/prepare_trees.R:461-462` inclut : 8 arbres retirés au bord sud de l'extrait · journal l. 2424, 2425 (le journal cite `prepare_trees.R:461` seul)
 - script versionné de l'extrait de Couchey · sylvigenese · l'extrait n'existe que dans le worktree `~/dev/sylvigenese/.claude/worktrees/mission-279/data/couchey_20m_extrait` (verrouillé avec la raison « à garder jusqu'à son script versionné » ; copie de 485 Mo dans `~/.cache/nemetonplateforme/m279/extrait-couchey/`, avec un LISEZMOI, le 2026-12-18) ; la PR #55 ne livre que le pas à pas dans le journal du projet : « extrait non rejouable » · journal l. 2425, 2428
 - passe 2 de C20 : C20 entière par dalles · sylvigenese (mission 228) · lancée le 2026-12-22 (mission 331) · journal l. 2404, 2405
+- (2026-12-26) C20 : h0 provisoire (P95 du MNH) · typopeuplement ne calcule pas encore h_dom (il lit `H0_lidar.tif` de l'ONF, `R/donnees_lidar.R`) ; le calcul depuis le LiDAR HD (ADR 0015 de typopeuplement) est au kanban du projet depuis le cycle 0
 - sylvostation et typopeuplement sur C20 entière (plans d'abord) · sylvostation, typopeuplement · deux missions à ouvrir une fois grille et emprise fixées (passe 0 faite) ; Pascal : « Oui » le 2026-12-12 · journal l. 1935
 - source des types de végétation de C20 (cohortes réelles, voie B) · sylvigenese · reportée à la mission des cohortes réelles ; la voie A provisoire sert à la première mesure seulement · journal l. 1933, 1932
 - tampon de C20 dans `simulate` · sylvigenese · avec la mission des cohortes réelles de C20 (Pascal, 2026-12-27) : lecture des trois fichiers `buffer_*` de la 355, cohortes du tampon, BD Forêt et dalles LiDAR au-delà du contour, puis assemblage ; avenant à l'ADR 0011 « proposé » jusque-là
@@ -84,33 +85,34 @@ _Tranchées au bilan du 2026-12-18 et sorties de cette section (journal du même
 
 _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : preuve de m4 sans garde ; ordre de C20 (trees par dalles, passe 2, sylvostation et typopeuplement) ; budget de 15 $ pour le code de la 224 ; ADR 0010 et ADR 0009 de sylvigenese acceptées (statuts à passer par PR) ; desserte, lot 4, lots 2 et 3, budgets validés ; 125 rangée en attente de Pascal. Aucune question ouverte._
 
-- (2026-12-26) C20 : h0 provisoire (P95 du MNH) · typopeuplement ne calcule pas encore h_dom (il lit `H0_lidar.tif` de l'ONF, `R/donnees_lidar.R`) ; le calcul depuis le LiDAR HD (ADR 0015 de typopeuplement) est au kanban du projet depuis le cycle 0
-- (2026-12-26) opencanopy : brief à écrire avec Pascal (`/imperatrice:brief`), puis l'étude de la scène FORDEAD mixte
+- (2026-12-29) essayer la lecture des fiches à l'oreille · victor · lui demander où en est un projet jamais calculé, puis un projet aux unités de gestion modifiées
+- (2026-12-29) essayer l'âge du LiDAR à l'écran · nemetonshiny · « Tout calculer » : une UGF sans coupe, puis une UGF coupée après le vol LiDAR (mission 365)
 - (2026-12-26) surculus #180, #182, #184 : attendent les actions de Pascal dans GitHub (environnement `release`, quatre secrets)
 - (2026-12-26) ramulus 027 (modèle d'IA embarquable) : « Ma réponse d'abord » de Pascal à remplir avant le lancement ; calcul lourd
-- (2026-12-27) groma, essai de Pascal sur le S23 · OpenCV 5.1.0 (356, #143) : une capture avec les cibles ArUco C0 à C3, toutes détectées, bon numéro, bonne place ; aucun test n'exécute OpenCV
+- (2026-12-27) essayer la détection des cibles sur le téléphone · groma · OpenCV 5.1.0 (356, #143) : une capture avec les cibles ArUco C0 à C3, toutes détectées, bon numéro, bonne place ; aucun test n'exécute OpenCV
 
 
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
 - [368-nemetonshiny-desserte-indetermine](missions/368-nemetonshiny-desserte-indetermine.md) · nemetonshiny · ligne « Indéterminé » de la desserte, sortie de « Part » (Pascal, 2026-12-20 ; vague 2, 2026-12-29) · dépend de : foretaccess 2.6.4 (#178), 362
+- [380-nemetonshiny-sous-onglet-station](missions/380-nemetonshiny-sous-onglet-station.md) · nemetonshiny · tout ce qui touche à la station au même endroit · dépend de : 368 · 3 $ au plus
+- [381-typopeuplement-contrat-et-noms](missions/381-typopeuplement-contrat-et-noms.md) · typopeuplement · contrat, `type_peuplement.tif`, versions comme nemeton · dépend de : 383 · 1,5 $ au plus
+- 382 : groupe « Peuplement » dans le sous-onglet Station · nemetonshiny · hauteur potentielle et types de peuplement de typopeuplement ; fiche à écrire · dépend de : 380, 381 · 2 $ au plus
+- [384-sylvostation-nom-et-versions](missions/384-sylvostation-nom-et-versions.md) · sylvostation · `type_station.tif`, versions comme nemeton · dépend de : 380 · 1 $ au plus
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
-- [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · [un seuil ICD par essence](briefs/brief-nemeton-seuils-icd-par-essence.md), réglé sur des arbres sains · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 376
 - [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
 - [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), 15 $ accordés par Pascal le 2026-12-20 ; P1 après la passe 2 de C20, P2 à P5 après la mesure de C20 ; ADR 0010 acceptée par Pascal le 2026-12-20 · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
 
 
-- (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
+- (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · déployer le connecteur nemetonmcp chez l'hébergeur · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [378-embedding-mensuel-essai](missions/378-embedding-mensuel-essai.md) · nemeton · [embedding mensuel](briefs/brief-alphaearthnemeton-embedding-mensuel.md), premier temps : essence et hauteur · validée par Pascal le 2026-12-29, 5 $ au plus en tout · lancée le 2026-12-29
-- [383-nemeton-contrat-sans-accord-de-cle](missions/383-nemeton-contrat-sans-accord-de-cle.md) · dev, donner · accepter une couche de station sans accord de clé, avec sa raison · avant 381 et 382 · 1 $
-- [380-nemetonshiny-sous-onglet-station](missions/380-nemetonshiny-sous-onglet-station.md) · dev, donner · tout ce qui touche à la station au même endroit · dès la 368 fusionnée · 3 $
-- [381-typopeuplement-contrat-et-noms](missions/381-typopeuplement-contrat-et-noms.md) · dev, donner · contrat, `type_peuplement.tif`, versions comme nemeton · dès la 383 fusionnée · 1,5 $
-- [384-sylvostation-nom-et-versions](missions/384-sylvostation-nom-et-versions.md) · dev, donner · `type_station.tif`, versions comme nemeton · après la 380 · 1 $
+- [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · [un seuil ICD par essence](briefs/brief-nemeton-seuils-icd-par-essence.md), réglé sur des arbres sains · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 376 · lancée le 2026-12-29
+- [378-embedding-mensuel-essai](missions/378-embedding-mensuel-essai.md) · nemeton · [signature tirée des images mensuelles](briefs/brief-alphaearthnemeton-embedding-mensuel.md), premier temps : essence et hauteur · validée par Pascal le 2026-12-29, 5 $ au plus en tout · lancée le 2026-12-29
+- [383-nemeton-contrat-sans-accord-de-cle](missions/383-nemeton-contrat-sans-accord-de-cle.md) · nemeton · accepter une couche de station sans accord de clé, avec sa raison · avant 381 et 382 · 1 $ au plus · lancée le 2026-12-29
 - [362-nemetonshiny-onglet-evenements](missions/362-nemetonshiny-onglet-evenements.md) · nemetonshiny · onglet « Événements » et test de minuit · lancée le 2026-12-29
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
