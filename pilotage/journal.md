@@ -3022,3 +3022,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · relecteur · 405 · reprise 1 : nemetonmcp #45 (7dbe719) et victor #8 (dd4c9d6) prêtes ; parts ICD par année recalculées depuis les tifs (0,005 point d'écart au plus), attributions entières sur les trois vues. Restes : la fiche FORDEAD ne dit pas sa date ; « aucune unité en alerte » à écrire.
 - 2026-12-29 · orchestrateur · 405 · fusionnées (preuves code 0 en 100 s et 16 s, CI vertes), 2,73 $ ; la fusion publie nemetonmcp 2026.12.5.
 - 2026-12-29 · orchestrateur · 407 · lancée à 21 h 15, heure de Paris.
+- 2026-12-29 · dev · 388 · rendue (nemetonshiny #459, 4fa968848, suite code 0, CI verte), 2,36 $ ; relecture et preuve lancées.
+- 2026-12-29 · orchestrateur · 407 · preuve à la main (methode-imperatrice #36, 17266d8) : neuf fichiers de tests et contrôle de version au vert ; `preuve.sh` rend le code 127 sur ce dépôt, sans `.claude/test-command`.
