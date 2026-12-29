@@ -2860,3 +2860,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · nemetonshiny installé chez Pascal à 8 h 57 (a14bffd07, RStudio fermé) : chargement vérifié, autres paquets inchangés.
 - 2026-12-29 · relecteur · 369 · marculus #107 à reprendre : erreurs du modèle vocal à traduire, `reprendre()` ne doit pas bloquer un modèle intact ; reprise 1.
 - 2026-12-29 · orchestrateur · 371 · reprise 1 rendue (3594e94), diff relu, CI verte ; reste la preuve. 0,70 $.
+- 2026-12-29 · orchestrateur · 371 · victor #2 fusionnée (6881357) sur 3594e94 : CI verte, preuve code 0 ; commit de fusion au lieu du « squash » noté sur la carte, sans conséquence. Deux briefs rangés.
