@@ -3027,3 +3027,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · relecteur · 407 · methode-imperatrice #36 (17266d8) prête : trois cartes entières et ascenseur vérifiés dans Chrome sur le vrai kanban et à 0, 3, 4 et 20 cartes ; autres blocs identiques à la 1.6.0. Mineurs portés à la 403.
 - 2026-12-29 · orchestrateur · 407 · fusionnée, 0,64 $ ; version 1.7.0 à installer sur le PC de Pascal (accord donné).
 - 2026-12-29 · orchestrateur · 395 · lancée à 21 h 34, heure de Paris.
+- 2026-12-29 · orchestrateur · 407 · plugin 1.7.0 installé sur le PC de Pascal (portée utilisateur et onze projets, dépôts inchangés) ; `pilotage/outils/page-kanban.py` retiré, la page vient du plugin.
