@@ -13,7 +13,7 @@
 3. Radar par `nemetonsar_run()` (2018 à aujourd'hui, masque BD Forêt), en tâche de fond. Au second calcul, ne télécharger que les images nouvelles si le paquet le permet ; sinon le dire et mesurer. Feux et essences par la fonction unique de la 386.
 4. L'import, ses textes et ses tests disparaissent ; le téléchargement pour QGIS reste. Une carte importée reste affichée jusqu'au premier calcul **réussi** : un échec ne l'efface pas.
 5. Chaque source absente ou en échec est dite à l'écran, avec ce que cela change. Sans feux connus : « un feu peut être pris pour une coupe ».
-6. `nemetonsar` et `alphaearthnemeton` en `Suggests` et `Remotes`. **Jamais SUFOSAT** dans ce calcul.
+6. `nemetonsar` et `alphaearthnemeton` en `Suggests` et `Remotes`. `nemetonsar` **2026.12.1 au moins** (nouvelle règle de date, publiée le 2026-12-29) : l'étape dit la version manquante si elle est plus ancienne. **Jamais SUFOSAT** dans ce calcul.
 
 ## Ce qui ne change pas
 
