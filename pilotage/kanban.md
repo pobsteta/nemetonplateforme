@@ -95,6 +95,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
+- [393-nemetonmcp-cartes-en-echec](missions/393-nemetonmcp-cartes-en-echec.md) · nemetonmcp · les cartes de Marsannay rendues, et une carte en défaut ne fait plus perdre les autres · validée par Pascal le 2026-12-29 · part à la prochaine PR fusionnée · 1 $ au plus
 - [388-nemetonshiny-boutons-a-droite-et-itineraires](missions/388-nemetonshiny-boutons-a-droite-et-itineraires.md) · nemetonshiny · boutons de Synthèse dans un panneau à droite, sous-onglets rendement et plan P4, « Itinéraires » lisible · validée par Pascal le 2026-12-29 · dépend de : 380 · 3 $ au plus
 - [392-surculus-accueil-et-plants-anciens](missions/392-surculus-accueil-et-plants-anciens.md) · surculus · la liste des tournées retrouvée comme on l'a laissée, les plants des passages précédents dessinés sur le plan de la placette · validée par Pascal le 2026-12-29 · part après 382, 384, 387 et 388 · 3 $ au plus
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
