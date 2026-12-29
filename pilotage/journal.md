@@ -3069,3 +3069,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · relecteur · 398 (marculus #108) relue sur f6e6b42 : prête, aucun bloquant ; aucune publication à la fusion, `versionCode` 213 lu dans l'APK v2026.12.5 et compteur conservé, signature et secrets inchangés.
 - 2026-12-30 · orchestrateur · 398 · reprise 1 relue (72e35da) ; marculus #108 fusionnée (39883ee), preuve code 0 en 18 s, CI verte. Le mois sans zéro remplace la décision du 2026-11-27 (mois sur deux chiffres) : à redire à Pascal.
 - 2026-12-30 · orchestrateur · 399 · lancée à 0 h 32, heure de Paris.
+- 2026-12-30 · relecteur · 399 (nemetonmcp #46) relue sur a2fa993 : prête, aucun bloquant ; `poser`, `decider`, `developper` et l'étape de release éprouvés sur dépôt jetable, aucune publication à la fusion ; à savoir : le numéro fixe entre deux versions ne périme plus les cartes de victor ni le plugin installé.
+- 2026-12-30 · orchestrateur · 399 · reprise 1 relue (47f9206) ; nemetonmcp #46 fusionnée (6207d57), preuve code 0 en 73 s, CI verte.
