@@ -2882,3 +2882,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · 362 · nemetonshiny #454 fusionnée (a7332d1c) : relecture « fusionnable », preuve code 0, CI verte ; 2,28 $. Installée chez Pascal à 10 h 19 (heure de Paris), RStudio fermé, chargement vérifié. Brief CarHab minuit rangé.
 - 2026-12-29 · orchestrateur · 368 · lancée à 10 h 19 (heure de Paris), sur la demande de Pascal, depuis a7332d1c.
 - 2026-12-29 · orchestrateur · victor · service démarré à la demande de Pascal. Aucun de ses trois projets ne porte les deux cas à essayer (jamais calculé ; seules les UGF modifiées) : deux projets fictifs proposés.
+- 2026-12-29 · relecteur · 385 · methode-imperatrice #35 (077e0a1) à reprendre : compte non indépendant de la lecture, `kanban-page.json` sans `url` menant à une mise en ligne sans accord, attentes de Pascal manquées sur surculus et ramulus, adresse non versionnée. Neuf kanbans réels : aucune carte perdue.
+- 2026-12-29 · orchestrateur · 385 · reprise 1 lancée (`missions/385-reprise-1.md`), 0,98 $ dépensés sur 3. Fusionner ce dépôt publie la version (`release.yml`) : pas de fusion sans l'accord de Pascal.
