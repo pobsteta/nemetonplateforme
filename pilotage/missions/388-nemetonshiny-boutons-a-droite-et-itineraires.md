@@ -55,3 +55,12 @@ Aucun calcul, aucune valeur, aucun classement ; les plans P4 déjà enregistrés
 ## L'Homme
 
 `dev`, donner.
+
+## Ajout du 2026-12-29 : avis inutiles dans la console
+
+Pascal, à l'ouverture de Marsannay : « Pourquoi tous ces avis dans la console R ? ». À traiter en dernier, si le budget suffit ; sinon le dire.
+
+1. **`apply_zone_mask is TRUE but no UGF polygon could be resolved`** (deux fois) : `masked_rasters_r` (`R/mod_monitoring_reconfort_map.R:501`) lit la couche RECONFORT avant que l'emprise `aoi_r()` soit connue ; le cœur rend alors une image **non découpée**. Hypothèse lue dans le code, à confirmer. Remède : ne rien lire tant que l'emprise manque, et dire à l'écran si elle manque pour de bon. Vérifie que ce n'est pas la géométrie invalide corrigée par la 382. Test.
+2. **`Cannot open data source …/field_data.gpkg`** : projet sans inventaire de terrain. `sf` est appelé sans vérifier que le fichier existe (`.vr_gpkg_avec_ugf`, `R/service_valeur_risque.R`, et peut-être ailleurs). Tester `file.exists()` d'abord. Test.
+3. **`Restore safety timeout`** (`R/mod_search.R:502`) : la garde des 30 s se déclenche alors que la restauration est seulement lente et aboutit ensuite. Message d'information et non avis ; vérifier que rien n'est remis à zéro à tort.
+4. **`No method asJSON S3 class: formula`** (trois fois) : vient de `plotly` quand un graphe à formules passe par `event_register()` (reproduit : trois avis exactement). Passer des colonnes au lieu de formules dans ces graphes si c'est simple, sinon taire **ce seul** avis à cet endroit.

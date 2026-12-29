@@ -2950,3 +2950,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-29 · orchestrateur · nemetonsar · le tag v2026.12.2 porte la version 2026.12.1 : mêmes règles que nemeton à proposer à Pascal.
 - 2026-12-29 · orchestrateur · 384 · fusionnée à 16 h 58 (sylvostation #17, a612d4e ; preuve code 0 en 1014 s, CI verte), 1,10 $. Rien n'est publié (version en .9000). 393 lancée aussitôt.
 - 2026-12-29 · Pascal · 382 · « Oui Station avant Synthèse » : ajouté à la reprise 2.
+- 2026-12-29 · Pascal · 388 · « Pourquoi tous ces avis dans la console R ? » : quatre causes trouvées (emprise pas encore connue, inventaire absent, garde de 30 s, plotly), ajoutées à la fin de la 388.
