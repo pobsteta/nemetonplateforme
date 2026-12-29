@@ -1,6 +1,6 @@
 # Brief — nemetonshiny : calculer les « Événements » dans « Tout calculer »
 
-> **Écrit** le 2026-12-29 par l'orchestrateur, à la demande de Pascal. **Statut : à valider par Pascal.**
+> **Écrit** le 2026-12-29 par l'orchestrateur, à la demande de Pascal. **Statut : validé par Pascal le 2026-12-29 (« Oui, je valide les missions 386 et 387 »).**
 > Vu dans le code (`nemetonshiny`, `alphaearthnemeton`, `nemetonsar`, `origin/main` du 2026-12-29) et
 > dans les essais faits sur Couchey les 27 et 28 décembre 2026.
 
@@ -86,11 +86,11 @@ images). Les durées de la carte des essences et du croisement ne sont pas relev
 | Mission | Dépôt | Plafond proposé | Dépend de |
 |---|---|---|---|
 | 386 | `alphaearthnemeton` : modèle livré, fonction unique, version publiée | 3 $ | rien |
-| 387 | `nemetonshiny` : étape, bouton, fin de l'import | 4 $ | 386 publiée, 380 et 382 fusionnées |
+| 387 | `nemetonshiny` : étape, bouton, fin de l'import | 4 $ | 386 publiée, 380, 382 et 388 fusionnées |
 
 ## À trancher par Pascal
 
-1. Valider ce brief, ses deux temps et ses plafonds.
+1. ~~Valider ce brief, ses deux temps et ses plafonds.~~ Fait le 2026-12-29.
 2. Faire entrer `alphaearthnemeton` et `nemetonsar` parmi les projets pilotés. Le premier avait été laissé
    hors périmètre le 2026-11-16 et n'a pas la méthode installée : l'installer serait sa première
    mission. Le second l'a déjà.
