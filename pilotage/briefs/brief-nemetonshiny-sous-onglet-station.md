@@ -1,6 +1,6 @@
 # Brief — nemetonshiny : un sous-onglet « Station » dans Atlas
 
-> **Écrit** le 2026-12-29 par l'orchestrateur, à la demande de Pascal. **Statut : à valider par Pascal.**
+> **Écrit** le 2026-12-29 par l'orchestrateur, à la demande de Pascal. **Statut : validé par Pascal le 2026-12-29, avec ses deux temps (« Oui je valide les deux temps »).**
 > Vu dans le code (`nemetonshiny` et `typopeuplement`, `origin/main` du 2026-12-29) et dans les
 > archives de Marsannay, Couchey et Léoncel. Cadre : ADR 0007.
 
@@ -30,7 +30,12 @@ Deux obstacles pour typopeuplement :
 1. ses livrables n'ont pas le contrat `station-gradients.json` ; l'application les refuse (ADR 0007, décision 5) ;
 2. l'application ne connaît qu'**un livrable actif, le dernier importé** (`.station_producteur_actif()`,
    `R/service_station.R`). Importer typopeuplement écarterait donc sylvostation, et l'effet de la gestion
-   perdrait ses gradients sans le dire.
+   perdrait ses gradients sans le dire. Rien n'est effacé pour autant : chaque producteur a son dossier.
+   Le mélange des données est déjà impossible (liste blanche `hydric` et `bioclim`,
+   `.eg_ajouter_station()`) ; c'est le choix d'un seul livrable qui gêne.
+3. _(vu après la validation)_ le contrat exige un « accord de clé » chiffré (`validation.accord_cle`,
+   schéma de nemeton). La hauteur potentielle n'a pas de clé de types : le remplir serait inventer un
+   chiffre. Il faut que nemeton accepte son absence, dite en clair (mission 383, à valider).
 
 ## Ce qu'on fait
 
@@ -89,6 +94,7 @@ les montre dans deux groupes séparés et ne les mélange pas.
 |---|---|---|---|
 | 380 : sous-onglet Station (premier temps) | nemetonshiny | fusion de la 368 | 3 $ |
 | 381 : contrat de typopeuplement | typopeuplement | rien | 1,5 $ |
+| 383 : contrat sans accord de clé (à valider) | nemeton | rien ; avant la 381 | 1 $ |
 | 382 : groupe « Peuplement » (second temps) | nemetonshiny | 380 et 381 | 2 $ |
 
 ## À trancher par Pascal
