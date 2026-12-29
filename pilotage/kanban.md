@@ -39,6 +39,7 @@ qu'elle vient du bilan du 2026-12-18. Ordre retenu par Pascal au bilan du 2026-1
 chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain._
 
 **La chauffe (en premier)**
+- [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · mettre le connecteur en ligne chez un hébergeur, au moment de la vente (décision de Pascal du 2026-12-29) · le code est prêt (PR nemetonmcp #40)
 - victor : à « publie la vue… », afficher tout de suite la commande à copier et proposer la vue du PC ; aujourd'hui il annonce un aperçu, puis refuse (constaté par Pascal le 2026-12-29) · victor
 - victor : quand seules les unités de gestion ont changé, il propose parfois un nouveau calcul au lieu de refaire la fiche (3 réponses sur 7) · victor · donner la phrase toute faite dans le résultat de l'outil plutôt que dans la consigne
 - correction du hook `tests_obligatoires` du plugin `imperatrice` 1.2.0 · plugin · `hooks/tests_obligatoires.py` lance toute la suite de `.claude/test-command` en nice 0 sur tous les cœurs (R à 341 %), hors de la garde de température (qui ne vise que nice 15) ; probable source d'une partie des chauffes depuis le 2026-12-13 · journal l. 2427 (2026-12-18, 2 h 01) ; mémoire « Hook de tests sans nice » · dépôt du plugin : hors de ce dépôt
@@ -114,7 +115,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), 15 $ accordés par Pascal le 2026-12-20 ; P1 après la passe 2 de C20, P2 à P5 après la mesure de C20 ; ADR 0010 acceptée par Pascal le 2026-12-20 · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
 
 
-- (en attente de Pascal) [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · déployer le connecteur nemetonmcp chez l'hébergeur · depuis le cycle 18 (2026-11-30) · préparation du déploiement fusionnée (PR nemetonmcp #40, a24afc2, 2026-11-30 vers 23 h 05, heure de Paris) · reste à Pascal : VPS, domaine, Keycloak, `NEMETONMCP_VERSION`, ajout du connecteur dans claude.ai · **état non relu au journal depuis le 2026-11-30**
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
