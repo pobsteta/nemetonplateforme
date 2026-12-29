@@ -1,6 +1,6 @@
 # Mission 405 — nemetonmcp et victor : OSM, photo aérienne et Plan IGN dans les vues du PC
 
-> Écrite le 2026-12-29 par l'orchestrateur, à la demande de Pascal (« peut-on ajouter les fonds de carte OSM et une vue satellite google ? »). **Validée par Pascal le même jour (« oui, je valide la mission 405 »)**, fusion comprise si tout est vert. Photo IGN à la place de Google : Google demande une clé et refuse ses tuiles satellite aux nouveaux projets européens. Dépôt : **nemetonmcp** (public), puis victor seulement si nécessaire. Porte n° 3 déléguée. Plafond **2 $** pour le tout.
+> Écrite le 2026-12-29 par l'orchestrateur, à la demande de Pascal (« peut-on ajouter les fonds de carte OSM et une vue satellite google ? »). **Validée par Pascal le même jour (« oui, je valide la mission 405 »)**, fusion comprise si tout est vert. Photo IGN à la place de Google : Google demande une clé et refuse ses tuiles satellite aux nouveaux projets européens. Dépôt : **nemetonmcp** (public), puis victor seulement si nécessaire. Porte n° 3 déléguée. Plafond **3 $** pour le tout.
 
 **En une phrase :** dans l'Atlas, le plan et les cartes ouverts par victor sur le PC, Pascal choisit le fond (simple, OSM, photo aérienne IGN, Plan IGN) et règle la transparence des parcelles.
 
@@ -46,3 +46,14 @@ OpenTopoMap : lis ses conditions et son zoom maximal à la source, étire les im
 - `r/R/rasters.R`, accessibilité : lire `r <- terra::rast(f)` avant `.legende_niveaux(r, tx)`, pour un message utile sans caractères abîmés.
 - `.raison` : nettoyer le texte (`iconv(..., sub = "?")`) avant l'expression régulière ; un message en UTF-8 invalide ferait perdre tout le projet.
 - Page des cartes : afficher les raisons des couches absentes.
+
+## La carte de l'ICD (ajoutée par Pascal, 2026-12-29 : « oui, ajoute l'ICD à la mission 405 »)
+
+**Plafond de la mission porté à 3 $ en tout.** Passe avant les restes de la 393.
+
+- `vue_rasters` rend l'ICD dans le groupe sanitaire. Rien à calculer : les niveaux annuels sont déjà dans le projet, sous `cache/layers/icd/<source>/zone_<id>/annuel/<année>.tif` (rangement neuf) ou `cache/layers/icd_<source>/zone_<id>/…` (ancien), avec `app_icd.json` à côté.
+- **Lire comme l'application** (`~/dev/nemetonshiny/R/service_icd.R` et `mod_monitoring_icd.R`, lecture seule) : même dossier `annuel` ou `annuel_a_date` selon l'année, même zone, même source, mêmes couleurs et libellés des niveaux 0 à 4. Passer par les lecteurs de `nemeton` s'ils existent, et par le choix de source déjà écrit pour la 393.
+- Une année à la fois, au choix, par le mécanisme qui sert aux dates de FORDEAD ; l'année provisoire (`annee_provisoire`) est dite « provisoire ».
+- Dire la source des images, et les avertissements de l'application : poids modifiés depuis le calcul, coupes non retirées.
+- ICD absent, incomplet ou fichier abîmé : raison dans `absentes`, les autres cartes sortent.
+- Regarder les images obtenues sur des **copies** de Couchey (`20261008_212542_uywc`) et Marsannay (`20261015_194200_yzoh`), et comparer quelques pixels au fichier. Les projets réels restent en lecture seule.
