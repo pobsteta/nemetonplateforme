@@ -30,3 +30,12 @@
 ## L'Homme
 
 `dev`, donner.
+
+## Complément du 2026-12-29, après la 386 et la 390
+
+- **La fonction unique** est `alphaearthnemeton::aef_event_map()`, version **2026.12.1 au moins**. Lis `?aef_event_map` : arguments, `progress(step, i, n, state)`, sept étapes, et la colonne **`code`** de `sources`, stable : c'est elle que l'application traduit, jamais `message`. Lis le **résultat rendu**, pas le dossier (une emprise sans forêt rend `events = NULL`, code `sans_foret`).
+- **Le modèle des essences n'est pas joint à la version publiée** (licence de la BD Forêt V3 des cinq départements pilotes à confirmer par l'IGN ; Pascal, 2026-12-29). Il est sur le poste de Pascal, dans `~/.cache/R/alphaearthnemeton/modele/essences_fr.rds`, là où la fonction le cherche. **Ne le copie dans aucun dépôt.** Sans lui, l'étape est sautée avec sa raison en clair : « le modèle des essences n'est pas encore diffusé ». Teste ce cas. L'essai réel peut le lire depuis ce cache.
+- **`nemetonsar` 2026.12.2 au moins** (`bascule_s1`). Sa carte commence en **2019** : 2018 est hors périmètre, malgré le point 3.
+- Un service muet peut faire attendre plusieurs minutes : l'écran dit quelle étape est en cours et depuis quand. Mémoire de pointe : 3 à 5 Go ; ne lance pas l'étape en même temps qu'un autre gros calcul de la chaîne.
+- 382 et 388 modifient le même dépôt en parallèle : reste dans les fichiers des événements, et fusionne `origin/main` avant de pousser.
+- **Deux passages** : premier lancement à 3 $ au plus. Pousse tôt en brouillon ; s'il manque de quoi finir, rends un état propre et dis ce qui reste (cumul 4 $).
