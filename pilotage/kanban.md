@@ -87,6 +87,7 @@ _Tranchées au bilan du 2026-12-18 et sorties de cette section (journal du même
 
 _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : preuve de m4 sans garde ; ordre de C20 (trees par dalles, passe 2, sylvostation et typopeuplement) ; budget de 15 $ pour le code de la 224 ; ADR 0010 et ADR 0009 de sylvigenese acceptées (statuts à passer par PR) ; desserte, lot 4, lots 2 et 3, budgets validés ; 125 rangée en attente de Pascal. Aucune question ouverte._
 
+- (2026-12-29) choisir les seuils d'alerte de l'ICD · nemeton · étude 377 : chêne −2,45, hêtre −1,05, sapin-épicéa et Douglas −2 selon la règle ; avis : garder −2 partout
 - (2026-12-29) essayer l'âge du LiDAR à l'écran · nemetonshiny · « Tout calculer » : une UGF sans coupe, puis une UGF coupée après le vol LiDAR (mission 365)
 - (2026-12-27) essayer la détection des cibles sur le téléphone · groma · OpenCV 5.1.0 (356, #143) : une capture avec les cibles ArUco C0 à C3, toutes détectées, bon numéro, bonne place ; aucun test n'exécute OpenCV
 
@@ -121,13 +122,13 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [405-nemetonmcp-fonds-de-carte](missions/405-nemetonmcp-fonds-de-carte.md) · nemetonmcp · OSM Standard, OpenTopoMap, photo aérienne IGN et Plan IGN et carte ICD par année, au choix dans les vues du PC · validée par Pascal le 2026-12-29 · dépend de : 393, 404 · 3 $ au plus · lancée le 2026-12-29
-- [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · [un seuil ICD par essence](briefs/brief-nemeton-seuils-icd-par-essence.md), réglé sur des arbres sains · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 376 · lancée le 2026-12-29
 - [389-signature-mensuelle-second-temps](missions/389-signature-mensuelle-second-temps.md) · nemeton · [signature mensuelle](briefs/brief-alphaearthnemeton-embedding-mensuel.md), second temps : arbres morts, coupes et dépérissement · validée par Pascal le 2026-12-29, lancée le 2026-12-29, calcul en attente de la 377 · 2,83 $ au plus
 - [387-nemetonshiny-evenements-tout-calculer](missions/387-nemetonshiny-evenements-tout-calculer.md) · nemetonshiny · étape « Événements » dans « Tout calculer », fin de l'import · validée par Pascal le 2026-12-29 · dépend de : 386 publiée, 380 · 4 $ au plus · lancée le 2026-12-29
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [377-nemeton-seuils-icd-essences](missions/377-nemeton-seuils-icd-essences.md) · nemeton · un seuil ICD par essence, réglé sur des arbres sains · fusionnée le 2026-12-29 (nemeton #890), 3,03 $ ; choix des seuils à trancher par Pascal
 - [404-victor-couper-le-micro](missions/404-victor-couper-le-micro.md) · victor · bouton qui coupe le micro et laisse le son, phrase dictée dans une seule bulle, vues refaites quand nemetonmcp change · fusionnée le 2026-12-29 (victor #6), 0,77 $
 - [393-nemetonmcp-cartes-en-echec](missions/393-nemetonmcp-cartes-en-echec.md) · nemetonmcp · FAST, FORDEAD et RECONFORT lus au nouveau rangement, une carte en défaut ne fait plus perdre les autres · fusionnée le 2026-12-29 (nemetonmcp #44), 1,61 $
 - [382-nemetonshiny-station-groupe-peuplement](missions/382-nemetonshiny-station-groupe-peuplement.md) · nemetonshiny · groupe « Peuplement » dans Station, UGF au contour croisé lues, Station avant Synthèse · fusionnée le 2026-12-29 (nemetonshiny #457, d700e5df), 3,25 $
