@@ -346,7 +346,7 @@ if command -v Rscript >/dev/null && Rscript -e 'library(testthat); library(pkglo
   voit "copie de tests/ prise dans le commit, pas après la commande" 'grep -q "lents=[1-9][0-9]* installe=0$" "$T/sortie"'
   pr sources; echo '# v' >> "$D/paq/R/autre.R"; fin_pr; DEPOTS_SANS_PAQUET_INSTALLE="x paq" pv3
   voit "dépôt dont la CI teste les sources : installe sans objet" 'grep -q "code=0 .*lents=0 installe=sans objet : la CI teste les sources$" "$T/sortie"'
-  [ "$(unset DEPOTS_SANS_PAQUET_INSTALLE; . "$O/commun.sh"; echo "$DEPOTS_SANS_PAQUET_INSTALLE")" = "nemeton typopeuplement" ] && ok "commun.sh : liste par défaut sans paquet installé" || ko "commun.sh : liste sans paquet installé"
+  [ "$(unset DEPOTS_SANS_PAQUET_INSTALLE; . "$O/commun.sh"; echo "$DEPOTS_SANS_PAQUET_INSTALLE")" = "typopeuplement" ] && ok "commun.sh : liste par défaut sans paquet installé" || ko "commun.sh : liste sans paquet installé"
 else
   echo "sauté preuve.sh, paquet R : R, testthat ou pkgload absent"
 fi

@@ -490,8 +490,9 @@ ligne finale garde `code=` et `duree=` et ajoute `rapide= lents= installe=` (cod
 objet » ou « sauté : raison ») ; `code=` est non nul si un contrôle est rouge ou n'a pas pu
 tourner. Un fichier touché entièrement sauté est nommé (`0, sautés : x`), tous sautés : « sauté » ;
 `code=` reste alors 0. Les rejeux tournent avec `CI=true` (un instantané neuf non versionné est
-rouge) et, comme l'installation, sans l'autoloader renv. La copie de `tests/` vient du commit.
-`DEPOTS_SANS_PAQUET_INSTALLE` (`commun.sh`, défaut `nemeton typopeuplement`) : leur CI ne joue les
+rouge ; un test sous `skip_on_ci()` n'est pas joué, comme en CI) et, comme l'installation,
+sans l'autoloader renv. La copie de `tests/` vient du commit.
+`DEPOTS_SANS_PAQUET_INSTALLE` (`commun.sh`, défaut `typopeuplement`) : sa CI ne joue les
 tests que sur les sources, donc `installe=sans objet`. Un paquet en sous-dossier (nemetonmcp,
 `r/`) n'est pas rejoué, et la ligne le dit. Code de
 sortie 6 (`gh` en panne, commit introuvable) ou 7 (pas de `.claude/test-command`) : « RIEN
