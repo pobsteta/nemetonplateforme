@@ -3122,3 +3122,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · Pascal · 373 · « préviens-moi avant d'arrêter l'application » : écrire à Pascal avant l'arrêt du service nemetonshiny, qui peut servir à ses essais
 - 2026-12-30 · orchestrateur · 408 · ramulus #36 fusionnée en un seul commit (b638057) à 14 h 01 (heure de Paris) ; preuve code 0 sur e3eae0c, CI verte, relue une fois, reprise 2 lue par l'orchestrateur. Essai négatif : 39,0 % de classes exactes au mieux (seuil 40 %), 1 F sur 26 (seuil 10), D-E-F 70 % (seuil 60 %). Question pour Pascal : trois photos du DSF en double dans les fiches 04 et 23, deux avec des notes différentes
 - 2026-12-30 · orchestrateur · 379 · calcul fini à 14 h 12 (heure de Paris), 37 forêts sur 37 ; reprise 2 lancée pour le rapport ; Pascal prévenu
+- 2026-12-30 · Pascal · 379 · « Ok on conserve Sen2Cor pour la rapidité de lecture » ; « préviens-moi quand la 373 est lancée » (14 h 25, heure de Paris)
