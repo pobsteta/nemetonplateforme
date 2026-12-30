@@ -3079,3 +3079,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · relecteur · 401 (terrain #39) relue sur e44f707 : prête, aucun bloquant ; aucune publication à la fusion, JitPack et consommateurs inchangés, un seul chemin de création de release ; numéro sauté ou antérieur à refuser.
 - 2026-12-30 · orchestrateur · 401 · reprise 1 relue (cf5e7ec), numéro sauté ou antérieur refusé dès la PR ; terrain #39 fusionnée (16e0432), preuve code 0 en 37 s, CI verte. groma vérifié : rien de publié après la 400.
 - 2026-12-30 · orchestrateur · 402 · lancée à 1 h 36, heure de Paris.
+- 2026-12-30 · relecteur · 402 (victor #9) relue sur 721bc2e : prête, aucun bloquant ; aucune publication à la fusion, première version, numéros sautés et antérieurs, pannes et relances éprouvés sur dépôt jetable ; personne ne lit le numéro de victor, redémarrage sans réinstallation ; à ajouter avant la première publication : `uv lock --check`.
+- 2026-12-30 · orchestrateur · 402 · victor #9 fusionnée (188815a), preuve code 0 en 17 s, CI verte ; copie de travail et service du PC non touchés.
