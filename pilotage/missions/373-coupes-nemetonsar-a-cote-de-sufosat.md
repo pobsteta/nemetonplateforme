@@ -27,6 +27,11 @@
 3. **Événements** : le dépérissement y revient, avec un ICD dont les coupes sont retirées par nemetonsar. Si l'ICD affiché utilise SUFOSAT, une seconde version est calculée pour cette carte, à partir des mêmes images et sans rien retélécharger ; mesurer le temps ajouté. Le libellé « dépérissement non suivi » ne reste que là où l'ICD ne couvre vraiment pas.
 4. nemetonsar absent ou en échec : c'est dit, et l'on ne bascule **pas** en silence sur SUFOSAT.
 5. L'écran et l'export nomment la source des coupes. Attribution de SUFOSAT affichée là où il sert.
+6. **Deux sous-onglets dans « Événements »** (demande de Pascal du 2026-12-30, capture à l'appui : la carte n'a plus qu'une bande d'environ 130 px de haut, écrasée par les bandeaux et le tableau) :
+   - **« Carte »**, ouvert par défaut : la carte prend toute la hauteur disponible, légende entière visible et sans recouvrir le bouton des couches ; au-dessus, la date du calcul et l'avis utile sur une ligne ; sources et licences en petit, sous la carte ;
+   - **« Tableau »** : surfaces dans les UGF, sur toute la hauteur, avec l'avis « … ha non couverts » et les notes de lecture ;
+   - le panneau de droite (Calculer, carte affichée, opacité, téléchargement) reste visible dans les deux ; « Carte affichée » et « Opacité » seulement avec la carte. Passer d'un sous-onglet à l'autre ne recalcule rien et garde le zoom ; la carte se redessine à la bonne taille au retour.
+   - Vu dans un vrai navigateur à 1920 × 1080 et sur un écran plus petit (1366 × 768), une capture de chaque sous-onglet.
 
 ## Preuve
 
