@@ -3101,3 +3101,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · relecteur · 411 · #362 à reprendre (5ea1183) : un fichier touché tout sauté se dit vert si un autre tourne ; renv non coupé dans les rejeux, faux rouge pour foretaccess. Tranché par l'orchestrateur : pas de contrôle « paquet installé » pour nemeton et typopeuplement, dont la CI ne teste que les sources. Essais rejoués par l'orchestrateur : 144 sur 144. Reprise 1 lancée.
 - 2026-12-30 · orchestrateur · 408 · lancée à 9 h 17, heure de Paris.
 - 2026-12-30 · Pascal · bilan · question du harnais (2 sur 4) : « je le consacre à l'écriture de mes livres sur la forêt ».
+- 2026-12-30 · Pascal · bilan · ce qui a manqué (3 sur 4) : « de temps ». Rapproché par l'orchestrateur de l'effort équilibré ; réglage proposé, à trancher par Pascal : un seul rendez-vous par jour pour les questions, points de 15 minutes remplacés par les seules nouvelles demandées ou urgentes.
