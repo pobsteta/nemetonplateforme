@@ -71,3 +71,11 @@ Avant toute écriture, le script de preuve contrôle que le chemin rendu par `ge
 - `tests/testthat/test-mission388.R`, « sans inventaire de terrain » : il passe aussi sans la correction ; le rendre probant.
 - `R/mod_search.R:501` : commentaire « after 30 seconds » faux ; choisir une autre commune peut rester sans effet jusqu'à 10 min si tous les calculateurs sont pris.
 - « 3/3 fournie » au pluriel.
+
+## Restes de la 413 (relecteur, 2026-12-30), pour la 373 b, s'ils sont courts
+
+- Une UGF confirmée ou tranchée à la main garde l'origine `bdforet` : écrire « BD Forêt confirmée » (`R/mod_itineraires.R`, `ess_confirmer`, `ess_trancher_bd`).
+- Lignes « À trancher » sans repère : ajouter `trancher = "itin-manque"` à `cls`.
+- Un code venu d'un libellé dont aucun membre n'est trouvé (accents, ponctuation) reste « à confirmer », jamais « connu ».
+- « Accepter toutes les propositions » : ne pas prendre une classe à faible part.
+- À trancher par Pascal d'abord : marquer aussi « à confirmer » un itinéraire admis seulement grâce à l'espèce retenue par défaut.
