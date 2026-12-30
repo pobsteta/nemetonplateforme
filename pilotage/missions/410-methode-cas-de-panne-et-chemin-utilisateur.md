@@ -17,6 +17,8 @@ Le fait : du 20 au 30 décembre 2026, 111 défauts sur 108 missions ; pannes et 
 
 4. **Page du kanban, un défaut vu à l'œil** (409) : dans « Terminées », ouvrir le détail d'un bilan ou d'une longue carte écrase la colonne « Projet » (« nem/eton/shin/y », à 1320 px). Donne-lui une largeur minimale ou empêche la coupure au milieu d'un mot, sans débordement à 390 px. Regarde dans Chrome.
 
+5. **`skills/boucle`** (reste de la 409) : ajoute « « Bilan en retard » l'emporte toujours » : quand la ligne dit à la fois « en retard » et « ligne « bilan » non lue », on ne lance rien.
+
 Court : le gabarit ne doit pas grossir de plus d'une vingtaine de lignes. Un lien plutôt qu'une copie.
 
 ## Preuve
