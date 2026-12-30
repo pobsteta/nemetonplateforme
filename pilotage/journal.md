@@ -3131,3 +3131,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · Pascal · 414 · « oui, prépare la mission pour garder les images Sentinel-1 » : fiche écrite, non lancée ; mesuré à Marsannay : 579 images, 245 Mo, 400 s (15 h 34, heure de Paris)
 - 2026-12-30 · Pascal · 415 à 418 · « oui, écris le brief de l'étape Station. Il faut que station soit cohérent avec carhab partout en France ? » : brief écrit, à valider ; réponse : comparer, ne pas caler (mission 031 : aucune concordance dans le Haut-Rhin) (15 h 40, heure de Paris)
 - 2026-12-30 · Pascal · 415 à 418 · « oui, je valide le brief avec sylvostation dans une case à part » ; 416 (sylvostation) lancée à 15 h 44 (heure de Paris), 415 et 417 après la 373 b, 418 ensuite
+- 2026-12-30 · Pascal · 414 · « oui, je valide la mission 414 » : 414 a (nemetonsar) à lancer à la fin de la 413, 414 b (nemetonshiny) après la 373 b (15 h 45, heure de Paris)

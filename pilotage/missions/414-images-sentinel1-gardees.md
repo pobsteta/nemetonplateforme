@@ -1,6 +1,6 @@
 # Mission 414 — garder les images Sentinel-1 dans le projet
 
-> Écrite le 2026-12-30 par l'orchestrateur, à la demande de Pascal (« oui, prépare la mission pour garder les images Sentinel-1 »). **À valider par Pascal avant lancement.**
+> Écrite le 2026-12-30 par l'orchestrateur, à la demande de Pascal (« oui, prépare la mission pour garder les images Sentinel-1 »). **Validée par Pascal le 2026-12-30 (« oui, je valide la mission 414 »).**
 > Deux dépôts, deux sessions : **414 a** dans nemetonsar, puis **414 b** dans nemetonshiny. Porte n° 3 déléguée.
 
 **En une phrase :** recalculer la carte des coupes d'une forêt ne télécharge que les images radar nouvelles, et donne exactement la même carte.
