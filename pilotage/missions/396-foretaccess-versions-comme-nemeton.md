@@ -1,0 +1,37 @@
+# Mission 396 — foretaccess : les versions comme nemeton
+
+> Écrite le 2026-12-29 par l'orchestrateur. **Validée par Pascal le même jour (« oui, ajoute la règle et lance les neuf missions »)**, jusqu'à la fusion si tout est vert. Dépôt : **foretaccess** (son `CLAUDE.md` prime, sauf sur la règle de version ci-dessous, demandée par Pascal).
+
+**En une phrase :** que foretaccess porte le bon numéro et ne publie une version que lorsqu'on le décide, comme nemeton.
+
+## Dans ce dépôt
+
+Numéro classique (2.6.4), mécanisme déjà proche. `DESCRIPTION` reste `2.6.4.9000` jusqu'à la première version calendaire : dis-le dans la documentation. La release part aujourd'hui sur le push, sans attendre la CI : la faire attendre R-CMD-check. `nemetonshiny` et `nemetonmcp` demandent `foretaccess (>= 2.6.4)` : 2026.1.1 est plus grand, rien à changer chez eux ; vérifie-le.
+
+## La règle, celle de nemeton (`~/dev/nemeton/CLAUDE.md`, « Consignes de release », et son `.github/workflows/release.yml`)
+
+1. Numéro **`AAAA.M.N`** : mois sans zéro, N repart à 1 chaque mois (dernier tag du mois + 1).
+2. **Une seule source de vérité**, un fichier du dépôt. La version écrite dans le commit tagué est **la même que le tag**.
+3. Entre deux versions, ce fichier porte **`AAAA.M.N.9000`**, N étant la dernière version publiée ; jamais `.9001`. Si l'outil refuse quatre nombres (npm, manifeste de plugin), écrire `AAAA.M.N-9000` et le dire.
+4. **Une fusion ne publie rien** tant que la version porte 9000. Publier, c'est fusionner une PR qui pose la version stable et l'entrée du journal des versions ; le tag et la release partent alors seuls, **après une CI verte**, une seule fois.
+5. La CI échoue si une version stable diffère de l'entrée en tête du journal des versions (`NEWS.md` ou `CHANGELOG.md`).
+
+Modèles déjà écrits et relus, à reprendre plutôt que réinventer : sylvostation (PR 17 : `.github/scripts/version-stable.sh` et son test, construire **avant** de poser le tag, avertissement sur la branche par défaut) et typopeuplement.
+
+## Ce que tu ne fais pas
+
+Aucun tag, aucune release, aucune version stable posée : ta PR laisse le projet **en `.9000`**. Les anciens tags et versions restent. Rien d'autre que les versions. Pas de rebase, pas de push forcé, pas de `pkill -f` ni `pgrep -f`, pas de recherche de fichiers sur `/` ou `~`.
+
+## Preuve
+
+Le script de décision testé (stable, 9000, tag existant, mois avec zéro, journal en retard), vu rouge d'abord ; `.claude/test-command` code 0, `nice -n 15`, sous `flock ~/.cache/nemetonplateforme/suite.lock`. Dis dans la PR **ce que la fusion déclenchera** (attendu : aucune publication) et comment on publiera désormais, en trois lignes. Documentation du dépôt à jour (`CLAUDE.md` ou README, ADR annotée si elle dit autre chose), journal de pilotage en ajout seul. N'attends pas la CI : pousse et rends la main.
+
+## L'Homme
+
+`dev`, appuyer. Porte n° 3 déléguée : fusion si preuve, CI et relecture sont vertes. Plafond **1 $**.
+
+## Leçons de la 395 (relecteur, 2026-12-29)
+
+- La CI de `main` ne doit pas être annulable : `cancel-in-progress` pour les PR seulement. Sinon, fusionner le retour en `9000` pendant la CI d'une version stable la perd sans alerte.
+- Tag posé mais release manquante sur le même commit : la relance crée la release, elle ne conclut pas « déjà publiée ».
+- `9001` et un mois avec zéro sont dans les tests. Les anciens tags dont le numéro diffère du fichier sont dits dans le journal des versions.

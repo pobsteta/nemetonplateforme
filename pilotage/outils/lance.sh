@@ -1,8 +1,10 @@
 #!/bin/bash
 # usage : lance.sh NNN depot fiche.md  — session de mission (ADR 0001), agent dev
 # A_BLANC=1 : affiche la commande `claude -p` sans la lancer.
+# PLAFOND_LANCE=<$> : plafond de la première passe, 3 $ par défaut et au plus (fiche à plafond plus bas).
 . "$(dirname "$0")/commun.sh"
 n=$1; repo=$2; fiche=$3; M=$CACHE/m$n
+budget=$(awk -v b="${PLAFOND_LANCE:-3}" 'BEGIN{b+=0; if(b<=0||b>3)b=3; print b}')
 controle_charge || exit $?
 controle_memoire || exit $?
 # Pas de session sans sa fiche (mission 044) : fiche absente ou copie en échec = arrêt, rien n'est lancé.
@@ -33,7 +35,7 @@ if depot_a_base "$repo" && charge_renviron; then
   [ -n "$A_BLANC" ] && echo "À BLANC : base sommier_test_m$n créée si elle manque (postgis, pgcrypto)"
 fi
 groupe_memoire "mission-$n"
-CMD=("${GROUPE[@]}" timeout 7200 claude -p "$CONSIGNE" -w mission-$n --model sonnet --settings '{"enabledPlugins":{"imperatrice@pobsteta":true}}' --permission-mode auto --permission-prompts none --disallowedTools "Bash(gh pr merge *)" --max-budget-usd 3 --output-format stream-json --verbose --json-schema "$(cat "$OUTILS/schema.json")")
-if [ -n "$A_BLANC" ]; then echo "À BLANC, dans $PWD (SOMMIER_TEST_DB=${SOMMIER_TEST_DB:-}) :"; printf '%q ' "${CMD[@]}" | cut -c1-600; echo; exit 0; fi
+CMD=("${GROUPE[@]}" timeout 7200 claude -p "$CONSIGNE" -w mission-$n --model sonnet --settings '{"enabledPlugins":{"imperatrice@pobsteta":true}}' --permission-mode auto --permission-prompts none --disallowedTools "Bash(gh pr merge *)" --max-budget-usd "$budget" --output-format stream-json --verbose --json-schema "$(cat "$OUTILS/schema.json")")
+if [ -n "$A_BLANC" ]; then echo "À BLANC, dans $PWD (SOMMIER_TEST_DB=${SOMMIER_TEST_DB:-} ; plafond $budget \$) :"; printf '%q ' "${CMD[@]}" | cut -c1-600; echo; exit 0; fi
 lance_gardee "$M/flux.jsonl" "$M/err.log" "$M/fin.log" "${CMD[@]}"
 echo $! > "$M/pid"; echo "lancée $n pid $(cat "$M/pid")"

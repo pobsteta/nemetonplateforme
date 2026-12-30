@@ -24,6 +24,8 @@
 | `sommieR` | paquet R : sommier forestier unifié à valeur probante (tournée de travaux, réalisé) | plugin activé, `CLAUDE.md` de la méthode et `pilotage/` (brief et ADR dans `pilotage/`, `docs/` étant le site pkgdown) ; mission 011 |
 | `typopeuplement` | paquet R, pipeline `targets` et Python : carte du type de peuplement des forêts de France hexagonale, clé de stations SRGS | plugin activé et `pilotage/` (ajouté par Pascal le 2026-12-06) |
 | `opencanopy` | paquet R et Python : carte de hauteur des arbres à 1,5 m, depuis une image SPOT 6-7 ou l'ortho IGN | plugin activé et `pilotage/` (ajouté par Pascal le 2026-12-22) |
+| `alphaearthnemeton` | paquet R : signatures annuelles AlphaEarth, carte des essences et des événements (coupes, feux, dépérissement) | méthode installée le 2026-12-29 (ajouté par Pascal ce jour) |
+| `nemetonsar` | paquet R : coupes rases vues au radar Sentinel-1, méthode SUFOSAT recalculée | plugin activé et `pilotage/` (ajouté par Pascal le 2026-12-29) |
 
 L'état lu de chaque projet (dernier tag, commit lu sur la branche par défaut) est dans
 `pilotage/etat-cycle.yaml`, réécrit à chaque cycle.
@@ -73,6 +75,9 @@ flowchart LR
   nemeton --> typopeuplement
   opencanopy --> nemetonshiny
   opencanopy --> nemeton
+  alphaearthnemeton --> nemetonshiny
+  nemetonsar --> alphaearthnemeton
+  nemeton --> alphaearthnemeton
   sylvostation -->|fichiers GeoTIFF et contrat, ADR 0007| nemetonshiny
   sylvostation -->|contrat JSON et schéma, ADR 0007| nemeton
   sylvostation -.->|Suggests, bouton Recalculer la station| nemetonshiny
@@ -159,7 +164,7 @@ confiée depuis ce dépôt dans un autre.
 
 - La liste des projets est-elle complète ? Dépôts au nom voisin non relevés ici :
   ~~`opencanopy`~~ (ajouté par Pascal le 2026-12-22), `maestronemeton`, `treesatnemeton`, `flairhubnemeton`,
-  `alphaearthnemeton`, `forptnemeton`, `tarif-nemeton` (hors périmètre, retenu par Pascal
+  ~~`alphaearthnemeton`~~ (ajouté par Pascal le 2026-12-29), `forptnemeton`, `tarif-nemeton` (hors périmètre, retenu par Pascal
   le 2026-11-16).
 - ~~Le lien d'`aigora` avec la plateforme~~ : tranché par Pascal le 2026-11-16, il passe
   par `aigora-nemeton`, ajouté aux projets pilotés.
