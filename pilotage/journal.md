@@ -3118,3 +3118,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 2026-12-30 · Pascal · 373 · « préviens-moi quand nemeton et nemetonshiny sont installés » ; à 13 h 24 (heure de Paris) : « RStudio est fermé, tu peux installer » : l'installation attend la fusion de la 373
 2026-12-30 · orchestrateur · 379 · calcul : 36 forêts sur 37 à 12 h 50 (heure de Paris) ; la 65 a dépassé la limite de 4 h, relancée seule (calcul-379-foret65), rapport refait ensuite
 - 2026-12-30 · Pascal · 373 · « oui, arrête l'application, installe les deux et redémarre-la » : accord pour le service nemetonshiny (port 3838), une fois la 373 fusionnée ; dit à 13 h 40, heure de Paris
+- 2026-12-30 · Pascal · 373 · « lance la 373 dès que la 379 est fusionnée » ; et « préviens-moi quand la 379 est fusionnée », « préviens-moi quand la 408 est fusionnée »
+- 2026-12-30 · Pascal · 373 · « préviens-moi avant d'arrêter l'application » : écrire à Pascal avant l'arrêt du service nemetonshiny, qui peut servir à ses essais
