@@ -50,6 +50,19 @@
 - **Coût complet aujourd'hui** : inconnu. Pascal a laissé cette part de sa réponse
   entre crochets.
 
+> **Avenant du 2026-12-30 (bilan, action D validée par Pascal) : ce qui a changé depuis.**
+>
+> - **La plateforme sera vendue** (Pascal, 2026-12-28), opencanopy compris. Les
+>   utilisateurs des projets (forestiers, gestionnaires) deviennent des clients : ce qu'ils
+>   lisent à l'écran et ce qui se passe en cas de panne comptent autant que le calcul.
+>   Avant la vente, chaque donnée, modèle et code doit avoir une licence qui la permet :
+>   mission 374, au kanban. Les accords et leurs preuves se tiennent hors de ce dépôt
+>   public, chez Pascal.
+> - **Les projets pilotés** sont ceux de [`carte.yaml`](carte.yaml), seule liste qui fait
+>   foi ; les énumérations plus bas sont celles de novembre.
+> - **5 PR** ouvertes au plus par l'orchestrateur, et non 3 (`pilotage/equipe.md`).
+> - **Rien ne se publie sans une décision de Pascal** (spec, § 5, note du 2026-12-30).
+
 ## Ce que fait nemetonplateforme
 
 - **En une phrase** : il vérifie tous les projets de la plateforme Néméton, repère ceux
@@ -119,7 +132,7 @@ Pascal a ajoutés le 2026-11-16. (note du 2026-11-18 : plus `sommieR`, ajouté l
 
 - **Décision humaine** : Pascal garde le sens, le périmètre et les contrats entre
   projets ; il veut être sollicité le moins possible (réponse d'abord).
-- **Plafond humain** : au plus 3 PR ouvertes à la fois par l'orchestrateur, dans
+- **Plafond humain** (5 PR depuis le bilan de novembre : avenant du 2026-12-30) : au plus 3 PR ouvertes à la fois par l'orchestrateur, dans
   quelque dépôt que ce soit (`pilotage/equipe.md`, cap de Pascal du 2026-11-16 ; la
   réponse d'abord disait « tous projets confondus »).
 - **Ordre de fusion** : celui de la carte. Pas de mission en aval avant la release en

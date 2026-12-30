@@ -1,6 +1,6 @@
 # Ce qui reste à coder, au 28 décembre 2026
 
-> Proposé par l'orchestrateur à la demande de Pascal (« terminer tout ce qui reste à coder »). **À valider.** Le kanban reste la source de l'avancement ; cette page donne l'ordre. Une fiche est écrite au lancement de chaque mission. Coût : plafond, pas prévision.
+> Proposé par l'orchestrateur à la demande de Pascal (« terminer tout ce qui reste à coder »). **Vagues 1 et 2 validées par Pascal le 2026-12-28 et faites, sauf la 372, gardée pour les missions de C20 (note du 2026-12-30). Vague 3 : 373 validée le 2026-12-29 ; 367 et 374 restent à proposer.** Le kanban reste la source de l'avancement ; cette page donne l'ordre. Une fiche est écrite au lancement de chaque mission. Coût : plafond, pas prévision.
 
 ## Vague 1 — la hauteur des arbres, jusqu'à l'utilisateur
 

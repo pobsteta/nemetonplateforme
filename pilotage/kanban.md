@@ -10,7 +10,7 @@
 > mission propre à un projet qui a son `pilotage/` reste dans le kanban de ce projet ;
 > ici, sa carte y renvoie par un lien, sans la recopier.
 
-**Dernier cycle :** 19 _(missions 280 à 298 hors numérotation, sous délégation ; voir le bilan du 2026-12-20) (augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
+**Compte du bilan :** depuis le 2026-12-30, on ne compte plus en cycles mais en missions terminées : un bilan au plus tard toutes les 50 (`pilotage/equipe.md`). Dernier cycle numéroté : 19 _(missions 280 à 298 hors numérotation, sous délégation ; voir le bilan du 2026-12-20) (augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
 rien lancé. Une carte est immobile quand dernier cycle − N ≥ 2.)_
 
 _Note du 2026-12-18 (archiviste) : le journal ne donne aucun numéro de cycle plus récent
@@ -48,10 +48,8 @@ chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain
 - le validateur Python et la compilation Rust ne sont pas des processus R : la garde de température ne les voit pas · pilotage/outils · journal l. 2400 (2026-12-16)
 
 **Les données de Couchey et de C20**
-- (fiche 332, lancée le 2026-12-22) trees par dalles · sylvigenese · `trees` lit le MNH entier (116 M de cellules à 20 m) : mémoire insuffisante sur Couchey entière, `systemd-oomd` a tué la mission 279 et une part du bureau de Pascal le 2026-12-17 à 20 h 26 (heure de Paris) · journal l. 2419, 2420
 - écart au bord sud entre `trees` et `simulate` · sylvigenese · `simulate/src/grille.rs:145-148` exclut la borne que `R/prepare_trees.R:461-462` inclut : 8 arbres retirés au bord sud de l'extrait · journal l. 2424, 2425 (le journal cite `prepare_trees.R:461` seul)
 - script versionné de l'extrait de Couchey · sylvigenese · l'extrait n'existe que dans le worktree `~/dev/sylvigenese/.claude/worktrees/mission-279/data/couchey_20m_extrait` (verrouillé avec la raison « à garder jusqu'à son script versionné » ; copie de 485 Mo dans `~/.cache/nemetonplateforme/m279/extrait-couchey/`, avec un LISEZMOI, le 2026-12-18) ; la PR #55 ne livre que le pas à pas dans le journal du projet : « extrait non rejouable » · journal l. 2425, 2428
-- passe 2 de C20 : C20 entière par dalles · sylvigenese (mission 228) · lancée le 2026-12-22 (mission 331) · journal l. 2404, 2405
 - (2026-12-26) C20 : h0 provisoire (P95 du MNH) · typopeuplement ne calcule pas encore h_dom (il lit `H0_lidar.tif` de l'ONF, `R/donnees_lidar.R`) ; le calcul depuis le LiDAR HD (ADR 0015 de typopeuplement) est au kanban du projet depuis le cycle 0
 - sylvostation et typopeuplement sur C20 entière (plans d'abord) · sylvostation, typopeuplement · deux missions à ouvrir une fois grille et emprise fixées (passe 0 faite) ; Pascal : « Oui » le 2026-12-12 · journal l. 1935
 - source des types de végétation de C20 (cohortes réelles, voie B) · sylvigenese · reportée à la mission des cohortes réelles ; la voie A provisoire sert à la première mesure seulement · journal l. 1933, 1932
@@ -93,20 +91,21 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
+- 367, se passer de Python dans opencanopy (ONNX Runtime et tract essayés) · opencanopy · voir [reste à coder](reste-a-coder-2026-12-28.md), à proposer à Pascal après le bilan
+- 374, relevé des licences avant la vente · tous les dépôts · données, modèles et codes de chaque projet, permis ou non à la vente ; fiche à écrire, à proposer à Pascal après le bilan
+- ADR de licence de la plateforme avant la vente (GPL ou AGPL) · nemetonplateforme · à préparer pour Pascal, après la 374
 - [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus
 - [410-methode-cas-de-panne-et-chemin-utilisateur](missions/410-methode-cas-de-panne-et-chemin-utilisateur.md) · methode-imperatrice · les cas de panne et le chemin de l'utilisateur dans chaque fiche ; validée par Pascal le 2026-12-30 (bilan) · plafond 2 $ · dépend de : 409
 - [408-ramulus-modele-photos-wsl](missions/408-ramulus-modele-photos-wsl.md) · ramulus · modèle d'IA sur photo (027) : photos notées du WSL reçues le 2026-12-30 ; validée par Pascal le 2026-12-30 · plafond 4 $ · dépend de : copie des photos ; son calcul attend celui de la 379
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
-- C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR
+- sylvostation et typopeuplement sur C20 entière · sylvostation, typopeuplement · suite de « trees par dalles » (332) et de la passe 2 (331), terminées ; mesurer la place disque avant
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
 - [224-sylvigenese-catalogue-partage-par-ser](missions/224-sylvigenese-catalogue-partage-par-ser.md) · sylvigenese · graines entrantes du niveau SER vers le massif (piste b) · plan, ADR 0010 et contrat fusionnés (#46, d4c0cdb), 1,35 $ · code en 5 passes (P1 à P5), 15 $ accordés par Pascal le 2026-12-20 ; P1 après la passe 2 de C20, P2 à P5 après la mesure de C20 ; ADR 0010 acceptée par Pascal le 2026-12-20 · **sans mouvement depuis le 2026-12-11** (journal l. 1916 ; aucune ligne depuis) ; ADR 0010 toujours « proposée » sur `origin/main` de sylvigenese
 - brief [rotation du capital](briefs/brief-nemeton-rotation-capital-simulation.md) · nemeton · temps de rotation du capital (référence IFN, net du risque, simulation et graphique de la traîne) · six choix tranchés par Pascal le 2026-12-12 (§ 9 bis) · parties A et B au lot 3, C et D au lot 4 de la spec 076 ; partira avec ces lots (le lot 2 n'est pas encore spécifié)
-- **[Reste à coder au 2026-12-28](reste-a-coder-2026-12-28.md)** : trois vagues proposées, à valider par Pascal ; numéros 365 à 374 réservés, fiche écrite au lancement
 
 
 
 ## En cours
-_Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
 - [412-nemetonshiny-inventaire-des-messages](missions/412-nemetonshiny-inventaire-des-messages.md) · nemetonshiny · un test passe tous les messages en revue ; validée par Pascal le 2026-12-30 (bilan) · plafond 2 $ · lancée le 2026-12-30
 - [411-plateforme-preuve-fichiers-lents-et-paquet-installe](missions/411-plateforme-preuve-fichiers-lents-et-paquet-installe.md) · nemetonplateforme · la preuve rejoue les tests lents touchés et vérifie le paquet installé ; validée par Pascal le 2026-12-30 (bilan) · plafond 2 $ · lancée le 2026-12-30
 - [409-methode-bilan-dans-le-kanban](missions/409-methode-bilan-dans-le-kanban.md) · methode-imperatrice · le bilan visible dans le kanban : compte, carte et ligne grisée ; validée par Pascal sur maquette le 2026-12-30 · plafond 2 $ · lancée le 2026-12-30

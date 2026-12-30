@@ -478,3 +478,12 @@ journal se fusionnent sans conflit, dans tout clone (l'archiviste le croyait ré
 il ne l'était pas : `.git/info/attributes` ne le portait pas). Le pilote `union` est intégré à git (rien à installer). Il ne vaut que pour
 les fusions faites par git en local (`git merge origin/main`, règle « fusionner main, pas
 rebaser ») ; le bouton de fusion de GitHub ne lit pas ce réglage.
+
+**Note du 2026-12-30 : les verrous et les calculs longs** (pratique en place depuis décembre, écrite au
+bilan). Une seule suite lourde à la fois : toute suite passe par
+`flock ~/.cache/nemetonplateforme/suite.lock nice -n 15 …`. Un calcul de plus d'une heure se lance hors de la
+session, par `systemd-run --user --unit=calcul-NNN --working-directory="$PWD" …`, sous
+`flock ~/.cache/nemetonplateforme/calcul.lock nice -n 15 taskset -c 0-3`, avec un enregistrement par étape pour
+reprendre après une coupure ; ses fichiers vont dans `~/.cache/nemetonplateforme/mNNN/`. Une session se suit par
+`systemctl --user list-units 'mission-NNN*'`, jamais par `pgrep -f` ni `pkill -f`, qui se trouvent eux-mêmes ou
+touchent les calculs de Pascal. Dépôt sans `.claude/test-command` : `preuve.sh` ne teste rien (mission 411).

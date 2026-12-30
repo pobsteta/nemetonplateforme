@@ -56,14 +56,10 @@ Pascal le 2026-11-16, l'orchestrateur fusionne et publie quand tout est vert, au
 
 ### Les projets pilotés
 
-`nemeton`, `foretaccess`, `nemetonshiny`, `nemetonmcp`, `victor`, `aigora`, `terrain`,
-`marculus`, `surculus`, `ramulus`, `groma`, `sylvostation`, `aigora-nemeton` (les sept
-derniers ajoutés par Pascal le 2026-11-16), `sommieR` (ajouté par Pascal le 2026-11-17), `typopeuplement` (ajouté par Pascal le
-2026-12-06), `opencanopy` (ajouté par Pascal le 2026-12-22), `alphaearthnemeton` et `nemetonsar`
-(ajoutés par Pascal le 2026-12-29).
-La liste et les liens entre eux sont dans `docs/carte.yaml` (la carte en prose,
-`docs/carte-dependances.md`, en garde le schéma et l'explication) ; Pascal y ajoute ou en retire
-un projet.
+La liste et les liens entre eux sont dans [`docs/carte.yaml`](docs/carte.yaml), **seule
+liste qui fait foi** (la carte en prose, `docs/carte-dependances.md`, en garde le schéma et
+l'explication) ; Pascal y ajoute ou en retire un projet. (Note du 2026-12-30 : l'énumération
+qui était ici est retirée, un lien plutôt qu'une copie.)
 
 Deux projets, `aigora` et `aigora-nemeton`, sont **seulement observés** (Pascal,
 2026-11-17) : ni plugin ni mission, l'orchestrateur les lit et n'y écrit pas. Le champ
@@ -119,6 +115,14 @@ d'origine, lu dans le plugin 0.7.0, est dans l'ADR.)
 ## Règles techniques communes
 
 - **Le suffixe `.9000` est réservé au développement et ne bouge pas** : entre deux releases, `DESCRIPTION` porte `….9000` et y reste ; jamais `.9001`, `.9002`, etc. (règle de Pascal du 2026-12-05, commune à tous les projets). Vaut pour les projets R (`DESCRIPTION`) et pour tout projet qui suit la même convention.
+- **Une fusion ne publie rien** : versions `AAAA.M.N` (mois sans zéro) dans tous les projets,
+  et une version ne part que sur décision de Pascal (`docs/spec.md` § 5, note du 2026-12-30).
+- **Mettre une branche à jour : `git merge origin/main`**, puis un push simple. Jamais de
+  rebase ni de push forcé.
+- **La plateforme sera vendue** : toute donnée, tout modèle ou code repris d'ailleurs a une
+  licence qui le permet, lue à la source et citée. Un doute se pose à Pascal. Rien d'un accord
+  privé, d'une forêt ou d'une personne ne s'écrit dans ce dépôt, qui est public.
+- **Dire « signature », jamais « embedding »**, avec Pascal et dans les textes pour forestiers.
 - **Pas de code sans tests.** Commande de tests : celle du projet où l'on écrit
   (`.claude/test-command` de ce projet).
 - **Jamais de recherche de fichiers sur `/` ou `~`** (`find`, `bfs`, `fd`, `locate`, `du`

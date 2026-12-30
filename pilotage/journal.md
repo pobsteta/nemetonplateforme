@@ -3094,3 +3094,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · Pascal · bilan · décision (question 1 sur 4) : « oui je valide les 4 actions » : A pannes dans la fiche (410), B preuve des tests lents et du paquet installé (411), C inventaire des messages (412) et chemin de l'utilisateur (410), D textes de référence remis à jour (orchestrateur).
 - 2026-12-30 · orchestrateur · 411 · lancée à 8 h 47, heure de Paris.
 - 2026-12-30 · orchestrateur · 412 · lancée à 8 h 47, heure de Paris.
+- 2026-12-30 · orchestrateur · bilan · action D faite : avenant au brief (vente, projets, 5 PR), note à la spec § 5 (une fusion ne publie rien, relecteur), règles ajoutées à CLAUDE.md et liste des projets remplacée par la carte, ADR 0001 (verrous, calculs longs), kanban (331 et 332 retirées du bac à sable, 367, 374 et ADR de licence en cartes), `etat-cycle.yaml` relevé pour 17 projets sur 18 (aigora-nemeton n'a pas de dépôt GitHub).
