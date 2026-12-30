@@ -94,6 +94,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus
+- [409-methode-bilan-dans-le-kanban](missions/409-methode-bilan-dans-le-kanban.md) · methode-imperatrice · le bilan visible dans le kanban : compte, carte et ligne grisée ; validée par Pascal sur maquette le 2026-12-30 · plafond 2 $
 - [408-ramulus-modele-photos-wsl](missions/408-ramulus-modele-photos-wsl.md) · ramulus · modèle d'IA sur photo (027) : photos notées du WSL reçues le 2026-12-30 ; validée par Pascal le 2026-12-30 · plafond 4 $ · dépend de : copie des photos ; son calcul attend celui de la 379
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - C20, dans cet ordre (Pascal, 2026-12-20) : « trees par dalles » (sylvigenese) → passe 2 de C20 entière par dalles (228) → sylvostation et typopeuplement sur C20 entière ; mesurer la place disque avant · après la vague en cours ; ADR 0009 et 0010 de sylvigenese à passer « acceptée » par PR

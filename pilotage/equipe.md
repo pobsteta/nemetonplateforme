@@ -9,6 +9,8 @@
 
 ## Plafond humain
 
+- **Bilan au plus tard tous les :** 50 missions terminées _(Pascal, 2026-12-30 ; à la limite, plus de nouvelle mission avant le bilan, sauf s'il passe outre)_
+
 > **Ce qu'il compte** (cap de Pascal du 2026-11-16, qui remplace « toutes les PR de tous
 > les projets ») : les PR ouvertes par l'orchestrateur de `nemetonplateforme`, dans quelque dépôt que ce soit ; les PR que chaque projet ouvre dans son propre pilotage relèvent de son plafond local.
 
