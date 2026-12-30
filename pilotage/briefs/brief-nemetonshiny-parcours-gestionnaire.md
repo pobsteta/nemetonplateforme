@@ -1,7 +1,7 @@
 # Brief — nemetonshiny : un parcours pour le gestionnaire forestier
 
 > **Écrit** le 2026-12-30 par l'orchestrateur. Maquette acceptée par Pascal comme point de départ le
-> 2026-12-30 (« Oui c'est bon pour commencer »). **Statut du brief et des missions : à valider par Pascal.**
+> 2026-12-30 (« Oui c'est bon pour commencer »). **Statut : brief et missions 419 à 421 validés par Pascal le 2026-12-30 (« Oui je valide »).**
 > Maquette hors dépôt : `~/dev/briefs/maquettes/parcours/parcours-marsannay.html` (données réelles, à ne pas publier).
 
 ## Ma réponse d'abord (Pascal, 2026-12-30)
