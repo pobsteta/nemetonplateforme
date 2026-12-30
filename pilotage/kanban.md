@@ -86,7 +86,7 @@ _Tranchées au bilan du 2026-12-18 et sorties de cette section (journal du même
 
 _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : preuve de m4 sans garde ; ordre de C20 (trees par dalles, passe 2, sylvostation et typopeuplement) ; budget de 15 $ pour le code de la 224 ; ADR 0010 et ADR 0009 de sylvigenese acceptées (statuts à passer par PR) ; desserte, lot 4, lots 2 et 3, budgets validés ; 125 rangée en attente de Pascal. Aucune question ouverte._
 
-- Bilan du 2026-12-30 · nemetonplateforme · question 2 sur 4 : depuis le 20 décembre, qu'est-ce que l'IA t'a fait gagner, et à quoi as-tu consacré ce temps ?
+- Bilan du 2026-12-30 · nemetonplateforme · question 3 sur 4 : depuis le 20 décembre, de quoi as-tu manqué ?
 - (2026-12-29) essayer l'âge du LiDAR à l'écran · nemetonshiny · « Tout calculer » : une UGF sans coupe, puis une UGF coupée après le vol LiDAR (mission 365)
 - (2026-12-27) essayer la détection des cibles sur le téléphone · groma · OpenCV 5.1.0 (356, #143) : une capture avec les cibles ArUco C0 à C3, toutes détectées, bon numéro, bonne place ; aucun test n'exécute OpenCV
 
