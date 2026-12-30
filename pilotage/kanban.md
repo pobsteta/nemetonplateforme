@@ -92,7 +92,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
-- [415-418-etape-station](briefs/brief-nemetonshiny-station-tout-calculer.md) · nemetonshiny, sylvostation, typopeuplement · l'étape « Station » dans « Tout calculer » : CarHab, puis sylvostation, puis étude de typopeuplement ; comparée à CarHab, jamais calée dessus · brief écrit le 2026-12-30, à valider par Pascal · dépend de : 373 b · 12 $ au plus pour les quatre
+- [415-417-418-etape-station](briefs/brief-nemetonshiny-station-tout-calculer.md) · nemetonshiny, sylvostation, typopeuplement · l'étape « Station » dans « Tout calculer » : CarHab, puis sylvostation, puis étude de typopeuplement ; comparée à CarHab, jamais calée dessus · brief validé par Pascal le 2026-12-30, sylvostation dans une case à part · dépend de : 373 b · 415, 417 et 418 : 8 $ au plus ; 416 en cours à part
 - [414-images-sentinel1-gardees](missions/414-images-sentinel1-gardees.md) · nemetonsar puis nemetonshiny · garder les images Sentinel-1 dans `cache/layers/sentinel1/`, ne télécharger que les nouvelles · fiche écrite le 2026-12-30, à valider par Pascal · dépend de : 373 b pour la seconde partie · 3 $ + 3 $ au plus
 - 367, se passer de Python dans opencanopy (ONNX Runtime et tract essayés) · opencanopy · voir [reste à coder](reste-a-coder-2026-12-28.md), à proposer à Pascal après le bilan
 - (2026-12-30) nemetonshiny · isoler les tests de la base réelle : sur le PC de Pascal, `test-mod_monitoring.R` se connecte à sa base (`NEMETON_DB_URL`) et y lance `db_migrate()` ; vu par la preuve de la 412 ; à proposer à Pascal
@@ -107,6 +107,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## En cours
+- [416-sylvostation-depuis-un-contour](missions/416-sylvostation-depuis-un-contour.md) · sylvostation · calculer la station à partir du seul contour d'une forêt, et la comparer à CarHab par UGF · lancée le 2026-12-30 · 4 $ au plus
 - [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus · 373 a (nemeton) lancée le 2026-12-30 ; 373 b : aussi deux sous-onglets dans « Événements » (Pascal, 2026-12-30)
 - [413-nemetonshiny-essence-des-itineraires](missions/413-nemetonshiny-essence-des-itineraires.md) · nemetonshiny · l'essence des UGF arrive aux itinéraires (8 sur 12 restaient en « donnée manquante ») · validée par Pascal le 2026-12-30, 3 $ au plus · lancée le 2026-12-30
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière

@@ -1,6 +1,6 @@
 # Brief — nemetonshiny : l'étape « Station » dans « Tout calculer »
 
-> **Écrit** le 2026-12-30 par l'orchestrateur, à la demande de Pascal. **Statut : à valider par Pascal.**
+> **Écrit** le 2026-12-30 par l'orchestrateur, à la demande de Pascal. **Statut : validé par Pascal le 2026-12-30 (« oui, je valide le brief avec sylvostation dans une case à part »).**
 > Vu dans le code (`nemetonshiny` 4a527cc, `sylvostation` et `typopeuplement` à `origin/main`) et sur le
 > service de l'IGN. Suite du brief `brief-nemetonshiny-sous-onglet-station.md`, dont il change une règle :
 > « aucun calcul lancé tout seul » (ADR 0007, missions 317 et 380), à amender dans l'ADR.
@@ -99,11 +99,11 @@ qualité des types. On décide ensuite s'il entre dans « Tout calculer ».
 | 417 : sylvostation dans l'étape, contrôle avec CarHab | nemetonshiny | 415, 416 | 3 $ |
 | 418 : étude typopeuplement sur Couchey | typopeuplement | rien | 3 $ |
 
-## À trancher par Pascal
+## Tranché par Pascal (2026-12-30)
 
-1. Valider les trois temps et les quatre missions.
-2. sylvostation peut durer des heures la première fois. *Proposé : une case à part dans « Tout
-   calculer », cochée seulement si on le veut, puis reprise sans recalcul.*
+1. Les trois temps et les quatre missions.
+2. sylvostation peut durer des heures la première fois : **une case à part dans « Tout calculer »**,
+   cochée seulement si on le veut, puis reprise sans recalcul.
 
 ## Sources
 
