@@ -22,6 +22,12 @@
 - **Rythme de relecture de Pascal :** _… (pour mémoire, `nemetonshiny/pilotage/equipe.md`
   note 5 PR par jour ouvré, bilan du 2026-11-13, pour ce seul projet)_
 
+## Rythme avec Pascal
+
+- **Un rendez-vous par jour, à 18 h (heure de Paris)** _(Pascal, bilan du 2026-12-30, en réponse à ce qui lui a manqué : « de temps »)_ : ce qui est fini, ce qui attend sa décision, cinq questions au plus, une par une. Dans la journée, l'orchestrateur n'écrit que pour ce que Pascal a demandé de signaler, ou pour une urgence.
+- **Points toutes les 15 minutes : à la demande** seulement.
+- **Essais de Pascal** (téléphone, forêt, écrans) : regroupés en une séance par semaine.
+
 ## Délégation
 
 > Ce que Pascal demande à l'orchestrateur de trancher à sa place (skill `methode`,

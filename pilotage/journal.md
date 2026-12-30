@@ -3102,3 +3102,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · orchestrateur · 408 · lancée à 9 h 17, heure de Paris.
 - 2026-12-30 · Pascal · bilan · question du harnais (2 sur 4) : « je le consacre à l'écriture de mes livres sur la forêt ».
 - 2026-12-30 · Pascal · bilan · ce qui a manqué (3 sur 4) : « de temps ». Rapproché par l'orchestrateur de l'effort équilibré ; réglage proposé, à trancher par Pascal : un seul rendez-vous par jour pour les questions, points de 15 minutes remplacés par les seules nouvelles demandées ou urgentes.
+- 2026-12-30 · Pascal · bilan · réglage retenu : « oui, mets en place le rendez-vous à 18 h, par contre garde les points toutes les 15 minutes à la demande ». Inscrit dans `pilotage/equipe.md` et dans la consigne générale de Pascal.
