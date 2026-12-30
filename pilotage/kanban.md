@@ -39,6 +39,7 @@ qu'elle vient du bilan du 2026-12-18. Ordre retenu par Pascal au bilan du 2026-1
 chauffe d'abord, puis les données de Couchey, avant le feuillage et le lointain._
 
 **La chauffe (en premier)**
+- nemeton : essai de deux idées de WASP dans l'ICD · nemeton · dans la valeur mensuelle : (1) moins de poids aux pixels proches d'un nuage, (2) correction de l'angle de vue (forêts vues par deux passages) ; mesurer si les fausses alertes d'un seul mois baissent, sur les forêts de la 379 ; en R d'abord, Rust seulement si le calcul est trop lent ; méthode publiée, sans copier le code (GPL) · ajouté à la demande de Pascal le 2026-12-30
 - victor, petite suite de la 406 · victor · le serveur contrôle lui-même le « oui » avant une écriture Néméton (à proposer à Pascal) ; pièce collée pendant la connexion perdue sans le dire (`c.attente` ne retire que les pièces envoyées) ; erreur 400 au texte imprévu qui bloque le fil
 - [125-deployer-connecteur-nemetonmcp-hostinger](missions/125-deployer-connecteur-nemetonmcp-hostinger.md) · nemetonmcp · mettre le connecteur en ligne chez un hébergeur, au moment de la vente (décision de Pascal du 2026-12-29) · le code est prêt (PR nemetonmcp #40)
 - victor : à « publie la vue… », afficher tout de suite la commande à copier et proposer la vue du PC ; aujourd'hui il annonce un aperçu, puis refuse (constaté par Pascal le 2026-12-29) · victor
