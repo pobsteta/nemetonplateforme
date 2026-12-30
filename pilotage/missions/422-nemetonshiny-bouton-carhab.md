@@ -17,6 +17,10 @@
 5. Écrire la fonction de lancement pour que l'étape « Station » de « Tout calculer » (mission 415) puisse la reprendre. Ne pas coder cette étape.
 6. Textes en français et en anglais, `NEWS.md`.
 
+## Ajout du 2026-12-30 (Pascal) : CarHab sous les UGF
+
+« lorsque CarHab a été téléchargé il vient en superposition des UGFs pas en dessous ce qui devrait être le cas ». `R/service_station_carte.R`, `station_couche_sur_carte()` : les polygones de CarHab vont dans le même panneau Leaflet que les UGF et, posés après, passent au-dessus. Les mettre dans un panneau sous celui des UGF (`nemetonRaster`, zIndex 250, existe déjà pour les rasters ; un panneau voisin si besoin). Vérifier dans tous les cas : premier affichage, chargement qui vient de finir, changement de couche, changement d'opacité, retour sur l'onglet, UGF décochées puis recochées. Le clic sur la carte rend toujours la valeur. Chercher le même défaut sur les autres cartes de l'application où une couche de polygones se pose après les UGF ; corriger celles de l'onglet Station, lister les autres dans la PR sans les corriger.
+
 ## Preuve
 
 Tests vus rouges d'abord, sans réseau (téléchargement remplacé par une fonction lente et par une fonction en échec) : session libre pendant la tâche, message présent puis retiré, bouton grisé puis rendu, échec, changement de projet, lecture seule. Une capture pendant le chargement, sur un projet inventé.

@@ -3142,3 +3142,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · Pascal · 422 · demande : message en bas à droite pendant le chargement de CarHab et bouton non cliquable jusqu'à la fin. Constat de l'orchestrateur : le téléchargement fige la session, le message n'arrive qu'à la fin. Mission lancée.
 - 2026-12-30 · orchestrateur · 413 · seconde relecture (nemetonshiny #461, ed3bb8c) : prête sous réserve de la preuve et de la CI ; les deux bloquants sont levés ; à soumettre à Pascal : marquer aussi les itinéraires admis grâce à une espèce non confirmée.
 - 2026-12-30 · orchestrateur · essai-conduite · vocation « production » et gestion « irrégulière » inscrites dans le projet La Reu d'après son PSG (p. 9), à la demande de Pascal ; proposition faite pour Plombières.
+- 2026-12-30 · Pascal · 422 · signalement : CarHab s'affiche au-dessus des UGF au lieu d'être dessous. Cause : même panneau de carte, posé après. Ajouté à la mission 422.
