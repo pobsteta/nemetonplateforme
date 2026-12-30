@@ -7,6 +7,7 @@ mkdir "$T/bin"; printf '#!/bin/bash\necho "$@" >> "%s/CLAUDE_APPELE"\nexit 0\n' 
 # Idem (mission 215) : un faux systemd-run ; il réussit, sauf si $T/SYSTEMD_KO existe. Il ne lance rien.
 printf '#!/bin/bash\necho "$@" >> "%s/SYSTEMD_APPELE"\n[ -e "%s/SYSTEMD_KO" ] && exit 1\nexit 0\n' "$T" "$T" > "$T/bin/systemd-run"; chmod +x "$T/bin/systemd-run"
 export PATH="$T/bin:$PATH"
+unset PLAFOND_REPRISE  # posé par la session qui lance l'essai : les cas « plafond » veulent le défaut
 ok(){ echo "ok    $1"; }; ko(){ echo "ECHEC $1"; rc=1; }
 for s in commun lance relance preuve resultat test garde-temperature; do bash -n "$O/$s.sh" && ok "bash -n $s.sh" || ko "bash -n $s.sh"; done
 grep -v '^#' "$O/renviron.exemple" | grep -q '=' && ko "renviron.exemple ne doit lister que des noms" || ok "renviron.exemple : noms seulement"
@@ -287,7 +288,7 @@ D=$T/dev3; mkdir -p "$T/cache/m961"
 printf '#!/bin/bash\n[ -e "%s/GH_KO" ] && exit 1\n[ "$1 $2 $3" = "pr view 7" ] && cat "%s/SHA"\nexit 0\n' "$T" "$T" > "$T/bin/gh"; chmod +x "$T/bin/gh"
 G3="git -C $D/paq -c user.email=t@t -c user.name=t"
 mkdir -p "$D/paq/.claude" "$D/paq/R" "$D/paq/tests/testthat" "$D/paq/data-raw"
-printf 'Package: paq\nVersion: 0.0.0.9000\nTitle: Essai\nDescription: Essai.\nLicense: GPL-3\nAuthor: a\nMaintainer: a <a@b.fr>\n' > "$D/paq/DESCRIPTION"
+printf 'Package: paq\nVersion: 0.0.0.9000\nTitle: Essai\nDescription: Essai.\nLicense: GPL-3\nAuthor: a\nMaintainer: a <a@b.fr>\nConfig/testthat/edition: 3\n' > "$D/paq/DESCRIPTION"
 echo 'exportPattern("^[a-z]")' > "$D/paq/NAMESPACE"
 echo 'un <- function() 1' > "$D/paq/R/calcul_lent.R"; echo 'deux <- function() 2' > "$D/paq/R/autre.R"
 echo 'x' > "$D/paq/data-raw/brut.txt"; echo 'echo RAPIDE' > "$D/paq/.claude/test-command"
@@ -310,6 +311,10 @@ mkdir -p "$D/autre/.claude"; echo 'echo OK' > "$D/autre/.claude/test-command"
 git init -q -b main "$D/autre"; git -C "$D/autre" add -A; git -C "$D/autre" -c user.email=t@t -c user.name=t commit -q -m i; git -C "$D/autre" remote add origin "$D/autre"
 git -C "$D/autre" rev-parse HEAD > "$T/SHA"; pv3 autre
 voit "dépôt non R, ligne inchangée" '[ $c = 0 ] && grep -Eq "code=0 duree=[0-9]+s$" "$T/sortie"'
+mkdir -p "$D/sous/.claude" "$D/sous/r/tests/testthat"; echo 'echo OK' > "$D/sous/.claude/test-command"; echo 'Package: s' > "$D/sous/r/DESCRIPTION"; touch "$D/sous/r/tests/testthat/test-a.R"
+git init -q -b main "$D/sous"; git -C "$D/sous" add -A; git -C "$D/sous" -c user.email=t@t -c user.name=t commit -q -m i; git -C "$D/sous" remote add origin "$D/sous"
+git -C "$D/sous" rev-parse HEAD > "$T/SHA"; pv3 sous
+voit "paquet R dans un sous-dossier, dit" '[ $c = 0 ] && grep -q "code=0 .*lents=sans objet : paquet dans r/" "$T/sortie"'
 if command -v Rscript >/dev/null && Rscript -e 'library(testthat); library(pkgload)' >/dev/null 2>&1; then
   pr vert; echo '# v' >> "$D/paq/R/calcul_lent.R"; echo 'test_that("libs", expect_true(grepl("LIB_APPELANT", Sys.getenv("R_LIBS"))))' >> "$D/paq/tests/testthat/test-calcul-lent.R"; fin_pr
   R_LIBS=$T/LIB_APPELANT; mkdir "$R_LIBS"; export R_LIBS; pv3; unset R_LIBS
@@ -330,6 +335,18 @@ if command -v Rscript >/dev/null && Rscript -e 'library(testthat); library(pkglo
   voit "aucun test touché : sans objet" 'grep -q "code=0 .*rapide=0 lents=sans objet installe=sans objet$" "$T/sortie"'
   pr deja; echo '# v' >> "$D/paq/R/autre.R"; echo 'exit 4' > "$D/paq/.claude/test-command"; fin_pr; pv3
   voit "commande rouge : le reste est dit sauté" 'grep -q "code=4 .*rapide=4 lents=sauté : commande de tests rouge" "$T/sortie"'
+  pr mixte; echo 'test_that("s", skip("non"))' > "$D/paq/tests/testthat/test-saute.R"; echo 'x <- 1' > "$D/paq/tests/testthat/test-vide.R"; echo '# v' >> "$D/paq/R/autre.R"; fin_pr; pv3
+  voit "fichier entièrement sauté nommé même si un autre tourne" 'grep -q "code=0 .*lents=0, sautés : saute, vide installe=0, sautés : saute, vide$" "$T/sortie"'
+  pr renv; echo 'if (!identical(Sys.getenv("RENV_CONFIG_AUTOLOADER_ENABLED"), "FALSE")) quit(status = 9)' > "$D/paq/.Rprofile"; echo '# v' >> "$D/paq/R/autre.R"; fin_pr; pv3
+  voit ".Rprofile à la renv : pas de faux rouge" 'grep -q "code=0 .*lents=0 installe=0$" "$T/sortie"'
+  pr snap; echo 'test_that("s", expect_snapshot(un()))' > "$D/paq/tests/testthat/test-snap.R"
+  echo 'mkdir -p tests/testthat/_snaps; printf "# s\n\n    Code\n      un()\n    Output\n      [1] 1\n\n" > tests/testthat/_snaps/snap.md' > "$D/paq/.claude/test-command"; fin_pr; pv3
+  voit "instantané neuf non versionné : rouge, comme en CI" 'grep -q "code=[1-9].*rapide=0 lents=[1-9][0-9]* installe=[1-9]" "$T/sortie"'
+  pr sale; echo '# v' >> "$D/paq/R/autre.R"; echo 'echo "stop(1)" > tests/testthat/helper-sale.R' > "$D/paq/.claude/test-command"; fin_pr; pv3
+  voit "copie de tests/ prise dans le commit, pas après la commande" 'grep -q "lents=[1-9][0-9]* installe=0$" "$T/sortie"'
+  pr sources; echo '# v' >> "$D/paq/R/autre.R"; fin_pr; DEPOTS_SANS_PAQUET_INSTALLE="x paq" pv3
+  voit "dépôt dont la CI teste les sources : installe sans objet" 'grep -q "code=0 .*lents=0 installe=sans objet : la CI teste les sources$" "$T/sortie"'
+  [ "$(unset DEPOTS_SANS_PAQUET_INSTALLE; . "$O/commun.sh"; echo "$DEPOTS_SANS_PAQUET_INSTALLE")" = "nemeton typopeuplement" ] && ok "commun.sh : liste par défaut sans paquet installé" || ko "commun.sh : liste sans paquet installé"
 else
   echo "sauté preuve.sh, paquet R : R, testthat ou pkgload absent"
 fi

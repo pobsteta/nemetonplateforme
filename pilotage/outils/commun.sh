@@ -12,6 +12,8 @@
 #   PRESSURE_IO_FICHIER fichier lu (défaut /proc/pressure/io ; pour les essais)
 #   DEPOTS_AVEC_BASE    dépôts qui se servent de la base de test, séparés par des espaces
 #                       (défaut sommieR) ; les autres ne reçoivent ni SOMMIER_TEST_DB ni base
+#   DEPOTS_SANS_PAQUET_INSTALLE  dépôts R dont la CI ne joue les tests que sur les sources : la preuve
+#                       ne les rejoue pas sur le paquet installé (défaut nemeton typopeuplement ; mission 411)
 #   SEUIL_DISQUE        occupation (%) du disque le plus occupé au-delà de laquelle un départ est
 #                       refusé quand la pression dépasse son seuil (défaut 50) ; mission 044
 #   INTERVALLE_DISQUE   secondes entre les deux relevés de /proc/diskstats (défaut 2)
@@ -208,6 +210,13 @@ charge_renviron() {
 depot_a_base() {
   local d
   for d in ${DEPOTS_AVEC_BASE-sommieR}; do [ "$d" = "$1" ] && return 0; done
+  return 1
+}
+
+: "${DEPOTS_SANS_PAQUET_INSTALLE=nemeton typopeuplement}"
+depot_sans_installe() {
+  local d
+  for d in $DEPOTS_SANS_PAQUET_INSTALLE; do [ "$d" = "$1" ] && return 0; done
   return 1
 }
 

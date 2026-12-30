@@ -18,6 +18,10 @@
 #   Touchés, depuis la base de fusion avec origin/main : les test-*.R modifiés ou ajoutés, et
 #   test-X.R quand R/X.R change (même nom, « _ » et « - » confondus). *-e2e.R : laissés à la CI.
 #   « code= » est non nul si l'un des trois contrôles est rouge ou n'a pas pu tourner.
+#   Un fichier touché entièrement sauté est nommé (« 0, sautés : x ») ; s'ils le sont tous,
+#   « sauté : … ». Dans les deux cas « code= » reste 0 : lire lents= et installe=, pas code= seul.
+#   Rejeux avec CI=true, sans autoloader renv ; tests/ du paquet installé vient du commit (git archive).
+#   DEPOTS_SANS_PAQUET_INSTALLE (commun.sh) : installe=sans objet. Paquet R en sous-dossier : dit, non joué.
 # Codes de sortie : 5 préparation, 6 rien testé (gh ou commit), 7 rien testé (pas de test-command).
 . "$(dirname "$0")/commun.sh"
 n=$1; repo=$2; pr=$3; M=$CACHE/m$n; P=$M/preuve
@@ -62,9 +66,11 @@ fi
 # Rejoue les fichiers de test donnés (noms sans « test- » ni « .R ») ; code 77 : tous sautés.
 rejoue(){ # $1 source|installed, $2 dossier de travail, $3 journal, reste : noms
   local mode=$1 dir=$2 log=$3; shift 3; groupe "$mode"
-  ( cd "$dir" && NOT_CRAN=true R_LIBS="$([ "$mode" = installed ] && echo "$L:")${R_LIBS-}" "${G[@]}" nice -n 15 Rscript "$M/rejoue.R" "$mode" "$paquet" "$L" "$@" ) > "$log" 2>&1
+  ( cd "$dir" && NOT_CRAN=true R_LIBS="$([ "$mode" = installed ] && echo "$L:")${R_LIBS-}" "${G[@]}" nice -n 15 Rscript "$M/rejoue.R" "$mode" "$paquet" "$L" "$M/sautes-$mode" "$@" ) > "$log" 2>&1
 }
-verdict(){ case $1 in 0) echo 0;; 77) echo "sauté : tous les tests sautés, voir $2";; *) echo "$1";; esac; }
+verdict(){ # $1 code, $2 journal, $3 liste des fichiers entièrement sautés
+  case $1 in 0) if [ -s "$3" ]; then echo "0, sautés : $(paste -sd, "$3" | sed 's/,/, /g')"; else echo 0; fi;;
+    77) echo "sauté : tous les tests sautés, voir $2";; *) echo "$1";; esac; }
 s=$(date +%s); "${GROUPE[@]}" nice -n 15 bash .claude/test-command > "$M/preuve.log" 2>&1; c=$?
 suite=
 if [ -f DESCRIPTION ] && [ -d tests/testthat ]; then
@@ -94,29 +100,46 @@ if [ -f DESCRIPTION ] && [ -d tests/testthat ]; then
       echo "tests touchés, rejoués : ${touches[*]}"
       paquet=$(sed -n 's/^Package:[[:space:]]*\([^[:space:]]*\).*/\1/p' DESCRIPTION)
       cat > "$M/rejoue.R" <<'FIN_R'
-a <- commandArgs(TRUE); mode <- a[1]; paquet <- a[2]; lib <- a[3]; noms <- a[-(1:3)]
+a <- commandArgs(TRUE); mode <- a[1]; paquet <- a[2]; lib <- a[3]; sortie <- a[4]; noms <- a[-(1:4)]
 if (mode == "installed") {
   .libPaths(c(lib, .libPaths()))  # un .Renviron peut écraser R_LIBS
   stopifnot(normalizePath(dirname(find.package(paquet))) == normalizePath(lib))
 }
+fichiers <- noms
 noms <- gsub("([][{}()+*^$|?.\\\\])", "\\\\\\1", noms)
 r <- as.data.frame(testthat::test_dir("tests/testthat", filter = paste0("^(", paste(noms, collapse = "|"), ")$"),
   package = paquet, load_package = mode, reporter = "summary", stop_on_failure = TRUE))
-if (!any(!r$skipped)) quit(status = 77)
+# par fichier : un fichier sans aucun test joué (tout sauté, ou vide) n'est pas vert
+joues <- sub("\\.[Rr]$", "", sub("^test-", "", unique(r$file[!r$skipped])))
+sautes <- sort(setdiff(fichiers, joues), method = "radix")
+writeLines(sautes, sortie)
+if (length(sautes) == length(fichiers)) quit(status = 77)
 FIN_R
+      export CI=true RENV_CONFIG_AUTOLOADER_ENABLED=FALSE
+      rm -f "$M"/sautes-*; git clean -fdq -- tests/testthat/_snaps  # instantanés écrits par la commande de tests
       rejoue source "$P" "$M/preuve-lents.log" "${touches[@]}"; r=$?
-      lents=$(verdict $r "$M/preuve-lents.log"); [ $r = 0 ] || [ $r = 77 ] || c=$r
-      mkdir -p "$L" "$I" && cp -R tests "$I/tests"
-      groupe install; "${G[@]}" nice -n 15 R CMD INSTALL --preclean --no-docs --no-test-load -l "$L" . > "$M/installation.log" 2>&1; r=$?
-      if [ $r != 0 ]; then
-        installe="sauté : installation en échec (code $r), voir $M/installation.log"; c=$r
+      lents=$(verdict $r "$M/preuve-lents.log" "$M/sautes-source"); [ $r = 0 ] || [ $r = 77 ] || c=$r
+      if depot_sans_installe "$repo"; then
+        installe="sans objet : la CI teste les sources"
+      elif ! { mkdir -p "$L" "$I" && git archive "$sha" tests | tar -x -C "$I"; }; then
+        installe="sauté : copie de tests/ impossible"; c=1
       else
-        rejoue installed "$I" "$M/preuve-installe.log" "${touches[@]}"; r=$?
-        installe=$(verdict $r "$M/preuve-installe.log"); [ $r = 0 ] || [ $r = 77 ] || c=$r
+        groupe install; "${G[@]}" nice -n 15 R CMD INSTALL --preclean --no-docs --no-test-load -l "$L" . > "$M/installation.log" 2>&1; r=$?
+        if [ $r != 0 ]; then
+          installe="sauté : installation en échec (code $r), voir $M/installation.log"; c=$r
+        else
+          rejoue installed "$I" "$M/preuve-installe.log" "${touches[@]}"; r=$?
+          installe=$(verdict $r "$M/preuve-installe.log" "$M/sautes-installed"); [ $r = 0 ] || [ $r = 77 ] || c=$r
+        fi
       fi
     fi
   fi
   suite=" rapide=$rapide lents=$lents installe=$installe"
+else
+  for d in */DESCRIPTION; do
+    d=${d%/*}; [ -d "$d/tests/testthat" ] || continue
+    suite=" rapide=$c lents=sans objet : paquet dans $d/ installe=sans objet : paquet dans $d/"; break
+  done
 fi
 echo "$n $repo#$pr sha=$sha code=$c duree=$(( $(date +%s)-s ))s$suite"
 exit 0

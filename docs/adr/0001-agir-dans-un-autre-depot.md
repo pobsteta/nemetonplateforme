@@ -488,7 +488,14 @@ sont laissés à la CI. Une fois sur les sources (`lents=`), une fois contre le 
 dans une bibliothèque jetable, depuis une copie de `tests/` hors du dépôt (`installe=`). La
 ligne finale garde `code=` et `duree=` et ajoute `rapide= lents= installe=` (code, « sans
 objet » ou « sauté : raison ») ; `code=` est non nul si un contrôle est rouge ou n'a pas pu
-tourner. Des tests tous sautés (`skip`) sont dits « sauté », sans rendre `code=` rouge. Code de
+tourner. Un fichier touché entièrement sauté est nommé (`0, sautés : x`), tous sautés : « sauté » ;
+`code=` reste alors 0. Les rejeux tournent avec `CI=true` (un instantané neuf non versionné est
+rouge) et, comme l'installation, sans l'autoloader renv. La copie de `tests/` vient du commit.
+`DEPOTS_SANS_PAQUET_INSTALLE` (`commun.sh`, défaut `nemeton typopeuplement`) : leur CI ne joue les
+tests que sur les sources, donc `installe=sans objet`. Un paquet en sous-dossier (nemetonmcp,
+`r/`) n'est pas rejoué, et la ligne le dit. Code de
 sortie 6 (`gh` en panne, commit introuvable) ou 7 (pas de `.claude/test-command`) : « RIEN
-TESTÉ ». Limites : un changement de `helper-*.R`, de `inst/` ou d'un fichier `R/` sans test de
-même nom ne désigne aucun test ; la CI reste le juge complet.
+TESTÉ ». Limites : un changement de `helper-*.R`, `setup*.R`, `fixtures/`, `_snaps/`, `inst/`,
+`src/`, `data/`, `DESCRIPTION`, `NAMESPACE` ou d'un fichier `R/` sans test de même nom ne désigne
+aucun test ; l'installation part du dossier et non de l'archive (`.Rbuildignore` n'y joue pas
+comme en CI) ; la CI reste le juge complet.
