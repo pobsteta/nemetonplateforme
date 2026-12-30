@@ -3175,3 +3175,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · orchestrateur · nemeton · version 2026.12.28 publiée (PR #894, CI verte avant et après la fusion). Pascal prévenu. Retour en .9000 : PR #895.
 - 2026-12-30 · orchestrateur · 422 · fusion de nemetonshiny #462 (bddd986d) : relecture 2 prête, preuve locale et CI vertes, couverture comprise. Pascal prévenu.
 - 2026-12-30 · orchestrateur · 373 b · lancée dans nemetonshiny (3 $ au premier passage, 4 $ cumulés), avec nemeton 2026.12.28 dans une bibliothèque de travail. La 423 part ensuite.
+- 2026-12-30 · Pascal · 423 · demande : la lancer dès que la 373 b est fusionnée.
