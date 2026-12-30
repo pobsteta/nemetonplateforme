@@ -92,7 +92,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
-- [essai-conduite](../docs/essai-conduite/feuilles.pdf) · nemetonplateforme · essai papier de Conduite : trois fiches dans une forêt privée, puis une lecture par un proche du propriétaire ; rien ne se code avant (brief du 2026-12-28) · attend Pascal
+- [essai-conduite](../docs/essai-conduite/feuilles.pdf) · nemetonplateforme · essai papier de Conduite : trois fiches dans une forêt privée, puis une lecture par un proche du propriétaire ; rien ne se code avant (brief du 2026-12-28) · à essayer par Pascal
 - [415-417-418-etape-station](briefs/brief-nemetonshiny-station-tout-calculer.md) · nemetonshiny, sylvostation, typopeuplement · l'étape « Station » dans « Tout calculer » : CarHab, puis sylvostation, puis étude de typopeuplement ; comparée à CarHab, jamais calée dessus · brief validé par Pascal le 2026-12-30, sylvostation dans une case à part · dépend de : 373 b · 415, 417 et 418 : 8 $ au plus ; 416 en cours à part
 - [414-images-sentinel1-gardees](missions/414-images-sentinel1-gardees.md) · nemetonsar puis nemetonshiny · garder les images Sentinel-1 dans `cache/layers/sentinel1/`, ne télécharger que les nouvelles · validée par Pascal le 2026-12-30 ; 414 a (nemetonsar) part à la fin de la 413 · dépend de : 373 b pour la seconde partie · 3 $ + 3 $ au plus
 - 367, se passer de Python dans opencanopy (ONNX Runtime et tract essayés) · opencanopy · voir [reste à coder](reste-a-coder-2026-12-28.md), à proposer à Pascal après le bilan
