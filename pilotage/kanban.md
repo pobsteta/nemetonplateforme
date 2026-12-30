@@ -106,6 +106,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## En cours
+- [413-nemetonshiny-essence-des-itineraires](missions/413-nemetonshiny-essence-des-itineraires.md) · nemetonshiny · l'essence des UGF arrive aux itinéraires (8 sur 12 restaient en « donnée manquante ») · validée par Pascal le 2026-12-30, 3 $ au plus · lancée le 2026-12-30
 - [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377 · lancée le 2026-12-29 · réduite par Pascal le 2026-12-29 : fausses alertes de Theia contre Sen2Cor en France ; reprise 1 après le calcul de la 389 ; calcul fini le 2026-12-30 à 14 h 12 (37 forêts), rapport en rédaction (reprise 2)
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
