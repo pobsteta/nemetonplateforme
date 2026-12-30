@@ -108,6 +108,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## En cours
+- [422-nemetonshiny-bouton-carhab](missions/422-nemetonshiny-bouton-carhab.md) · nemetonshiny · « Charger CarHab » : message pendant le chargement, bouton grisé, application non figée · demandée par Pascal le 2026-12-30 · 2 $
 - [414-images-sentinel1-gardees](missions/414-images-sentinel1-gardees.md) · nemetonsar puis nemetonshiny · garder les images Sentinel-1 dans `cache/layers/sentinel1/`, ne télécharger que les nouvelles · 414 a (nemetonsar) en cours, 414 b (nemetonshiny) après · dépend de : 373 b pour la seconde partie · 3 $ + 3 $ au plus · lancée le 2026-12-30
 - [416-sylvostation-depuis-un-contour](missions/416-sylvostation-depuis-un-contour.md) · sylvostation · calculer la station à partir du seul contour d'une forêt, et la comparer à CarHab par UGF · lancée le 2026-12-30 · 4 $ au plus
 - [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus · 373 a (nemeton) lancée le 2026-12-30 ; 373 b : aussi deux sous-onglets dans « Événements » (Pascal, 2026-12-30)
