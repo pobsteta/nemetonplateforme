@@ -92,6 +92,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
+- [414-images-sentinel1-gardees](missions/414-images-sentinel1-gardees.md) · nemetonsar puis nemetonshiny · garder les images Sentinel-1 dans `cache/layers/sentinel1/`, ne télécharger que les nouvelles · fiche écrite le 2026-12-30, à valider par Pascal · dépend de : 373 b pour la seconde partie · 3 $ + 3 $ au plus
 - 367, se passer de Python dans opencanopy (ONNX Runtime et tract essayés) · opencanopy · voir [reste à coder](reste-a-coder-2026-12-28.md), à proposer à Pascal après le bilan
 - (2026-12-30) nemetonshiny · isoler les tests de la base réelle : sur le PC de Pascal, `test-mod_monitoring.R` se connecte à sa base (`NEMETON_DB_URL`) et y lance `db_migrate()` ; vu par la preuve de la 412 ; à proposer à Pascal
 - 374, relevé des licences avant la vente · tous les dépôts · données, modèles et codes de chaque projet, permis ou non à la vente ; fiche à écrire, à proposer à Pascal après le bilan
