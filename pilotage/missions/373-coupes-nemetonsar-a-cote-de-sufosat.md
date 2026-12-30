@@ -79,3 +79,8 @@ Avant toute écriture, le script de preuve contrôle que le chemin rendu par `ge
 - Un code venu d'un libellé dont aucun membre n'est trouvé (accents, ponctuation) reste « à confirmer », jamais « connu ».
 - « Accepter toutes les propositions » : ne pas prendre une classe à faible part.
 - À trancher par Pascal d'abord : marquer aussi « à confirmer » un itinéraire admis seulement grâce à l'espèce retenue par défaut.
+
+## Vu par Pascal le 2026-12-30, pour la 373 b
+
+- Au chargement de Couchey : « Emprise de la zone de suivi introuvable : couche RECONFORT non affichée ». `aoi_r()` (`R/mod_monitoring_reconfort_map.R`) rend `NULL` tant que la zone n'est pas encore choisie, et l'avis part à tort. Trois cas à séparer : zone pas encore choisie (aucun avis), base injoignable (le dire), emprise vraiment absente (l'avis actuel). L'avis est retiré quand l'emprise arrive ou que le projet change.
+- « Tous les calculs en cours... » reste affiché après un arrêt demandé et l'ouverture d'un autre projet (constat : arrêt à 17 h 30, chaîne encore « running » dans `pipeline_state.json` à 17 h 33). Le bouton d'arrêt du bloc de progression et ceux de l'onglet Santé doivent clore aussi la chaîne (`R/mod_pipeline.R`), retirer l'avis et l'écrire dans l'état. À reproduire avant de corriger.
