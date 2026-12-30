@@ -64,6 +64,7 @@
   quatre décisions prises sous délégation aux missions 277 à 279 (SDFGI, `wood.tint_share`
   0,7, seuils de la garde de température 90/78 °C, fenêtre et bord sud de l'extrait de
   Couchey) sont validées.
+- **Bilan du 2026-12-30 :** délégation inchangée en attendant l'avis de Pascal ; dix décisions prises à sa place depuis le 20 décembre restent à confirmer (314, 317, 324, 326, 327, 329, 331, 333, 349, assemblage de C20), posées aux rendez-vous de 18 h.
 - **Inscrite au journal le :** 2026-11-16.
 - **Élargissement du 2026-11-18 inscrit au journal le :** 2026-11-18.
 
