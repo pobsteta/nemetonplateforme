@@ -3153,3 +3153,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · Pascal · 413 · décision : règle validée (« oui, je valide cette règle pour la 413 ») : un groupe de la BD Forêt, comme « Chênes décidus », donne une essence « à confirmer » et n'écarte pas à lui seul un itinéraire. Le choix pris par délégation est confirmé.
 - 2026-12-30 · Pascal · 414 · accord : publier une nouvelle version de nemetonsar dès la fusion de la 414 a (« oui, publie la nouvelle version de nemetonsar après la 414 a »). La 414 b s'appuiera dessus.
 - 2026-12-30 · Pascal · 423 · décision : essences présentes validées ; titre validé sans « (option) » : « Essence à tester ».
+- 2026-12-30 · Pascal · Marsannay · terrain : le feu du 29 juillet 2026 a bien brûlé les UGF 2, 3, 4, 29, 30, 31 et 47 (« oui pour le feu »). Cas d'essai réel pour distinguer feu, coupe et dépérissement.
+- 2026-12-30 · Pascal · 423 · demande : le prévenir quand la 423 est fusionnée.
