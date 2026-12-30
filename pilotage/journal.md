@@ -3155,3 +3155,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · Pascal · 423 · décision : essences présentes validées ; titre validé sans « (option) » : « Essence à tester ».
 - 2026-12-30 · Pascal · Marsannay · terrain : le feu du 29 juillet 2026 a bien brûlé les UGF 2, 3, 4, 29, 30, 31 et 47 (« oui pour le feu »). Cas d'essai réel pour distinguer feu, coupe et dépérissement.
 - 2026-12-30 · Pascal · 423 · demande : le prévenir quand la 423 est fusionnée.
+- 2026-12-30 · Pascal · 373 · terrain : les deux coupes de Marsannay vues par nemetonsar entre septembre 2024 et juin 2025, UGF 6 (4,8 ha) et 39 (0,6 ha), ont bien eu lieu.
+- 2026-12-30 · orchestrateur · rendez-vous de 18 h : cinq questions posées, cinq réponses (423, règle de la 413, version de nemetonsar, feu et coupes de Marsannay).
