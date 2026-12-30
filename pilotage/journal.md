@@ -3135,3 +3135,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · Pascal · parcours · « Oui vas y » : maquette du parcours en six étapes et de la fiche UGF 29, hors dépôt (`~/dev/briefs/maquettes/parcours/`), rien n'est codé ; essai papier de Conduite ajouté au kanban, il y manquait (15 h 57, heure de Paris)
 - 2026-12-30 · Pascal · 419 à 421 · « Oui c'est bon pour commencer » : maquette du parcours acceptée ; brief écrit, à valider (16 h 02, heure de Paris)
 - 2026-12-30 · orchestrateur · 414 · lancée à 16 h 04, heure de Paris.
+- 2026-12-30 · orchestrateur · 413 · rendue (nemetonshiny #461, 10092be, 1,50 $) : relecture et preuve en cours
