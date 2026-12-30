@@ -109,13 +109,13 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## En cours
-- [422-nemetonshiny-bouton-carhab](missions/422-nemetonshiny-bouton-carhab.md) · nemetonshiny · « Charger CarHab » : message pendant le chargement, bouton grisé, application non figée · demandée par Pascal le 2026-12-30 · 2 $
 - [414-images-sentinel1-gardees](missions/414-images-sentinel1-gardees.md) · nemetonsar puis nemetonshiny · garder les images Sentinel-1 dans `cache/layers/sentinel1/`, ne télécharger que les nouvelles · 414 a fusionnée le 2026-12-30 (nemetonsar #9), version 2026.12.3 publiée ; 414 b (nemetonshiny) après · dépend de : 373 b pour la seconde partie · 3 $ + 3 $ au plus · lancée le 2026-12-30
 - [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus · 373 a fusionnée le 2026-12-30 (nemeton #893), version 2026.12.28 de nemeton publiée ; fiche de la 373 b prête, part après la 422 ; 373 b : aussi deux sous-onglets dans « Événements » (Pascal, 2026-12-30)
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [422-nemetonshiny-bouton-carhab](missions/422-nemetonshiny-bouton-carhab.md) · nemetonshiny · CarHab : message et bouton grisé pendant le chargement, habitats sous les contours des UGF · #462, 2,91 $, deux reprises · terminée le 2026-12-30
 - [416-sylvostation-depuis-un-contour](missions/416-sylvostation-depuis-un-contour.md) · sylvostation · la carte de station à partir du seul contour d'une forêt, comparée à CarHab par UGF · #18, 3,12 $, deux reprises · terminée le 2026-12-30
 - [413-nemetonshiny-essence-des-itineraires](missions/413-nemetonshiny-essence-des-itineraires.md) · nemetonshiny · l'essence des UGF arrive aux itinéraires ; un groupe de la BD Forêt donne une essence « à confirmer » · PR #461 · terminée le 2026-12-30
 - [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · Theia ou Sen2Cor pour l'ICD : autant de fausses alertes sur 37 forêts, pas aux mêmes endroits ; l'ICD garde Sen2Cor (Pascal) · terminée le 2026-12-30 : #892 (6f86e9a), 2,88 $, trois reprises
