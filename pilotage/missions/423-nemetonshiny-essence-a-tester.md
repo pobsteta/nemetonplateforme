@@ -31,7 +31,7 @@
 
 « si l'échelle est fixe, ce que je valide, il faut changer "i". L'essence choisie s'appliquent à toutes les UGFs pas besoin de coder aux seules UGF sélectionnées »
 
-3. Titre : « Essence à tester (option) » ; « Générique (défaut) » devient « Sans essence précise (défaut) ».
+3. Titre : « Essence à tester », sans « (option) » (Pascal, 2026-12-30) ; « Générique (défaut) » devient « Sans essence précise (défaut) ».
 4. Échelle de couleurs fixe, de 0 à 100, pour l'indice de priorité, carte et légende (validée). Les autres couches gardent leur échelle.
 5. Essences présentes : apporter le code de la BD Forêt aux UGF, resserrer le regroupement (aucune essence absente de la région en « présente ») ; si le défaut est dans nemeton, le dire sans le contourner.
 
