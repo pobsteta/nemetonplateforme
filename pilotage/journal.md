@@ -3157,3 +3157,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · Pascal · 423 · demande : le prévenir quand la 423 est fusionnée.
 - 2026-12-30 · Pascal · 373 · terrain : les deux coupes de Marsannay vues par nemetonsar entre septembre 2024 et juin 2025, UGF 6 (4,8 ha) et 39 (0,6 ha), ont bien eu lieu.
 - 2026-12-30 · orchestrateur · rendez-vous de 18 h : cinq questions posées, cinq réponses (423, règle de la 413, version de nemetonsar, feu et coupes de Marsannay).
+- 2026-12-30 · orchestrateur · 413 · fusion de nemetonshiny #461 (ed3bb8c) : preuve locale verte, relecture sans bloquant ; le test `test-monitoring-smoke-e2e.R:39`, rouge au premier passage sur GitHub, est vert au second sans changement de code : test instable, à surveiller.
+- 2026-12-30 · relecteur · 414 a · nemetonsar #9 à reprendre : calcul figé avec `dossier_images` quand un lot finit sur une seule image et qu'une autre bande suit (reproduit en local, 17 images, 2 bandes, flux 4) ; aucune image réutilisée à tort ; essai réel à refaire sur plusieurs bandes.
