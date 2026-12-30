@@ -3075,3 +3075,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · relecteur · 400 (groma #144) relue sur 4f17f73 : à reprendre, version antérieure acceptée et APK impossible à joindre après une release partie sans elle ; aucune publication à la fusion ; `versionCode` 20261201 lu dans l'APK v2026.12.1, suite croissante ; signature, images et artefacts conservés.
 - 2026-12-30 · orchestrateur · 400 · reprise 1 relue (39cb0e3), les deux points corrigés, arrêt si la clé de signature manque ; groma #144 fusionnée en squash (112cb2a), preuve code 0 en 178 s, CI verte.
 - 2026-12-30 · orchestrateur · 401 · lancée à 1 h 27, heure de Paris.
+- 2026-12-30 · orchestrateur · 396 · petit reste foretaccess : la CI n'y refuse pas un numéro de version sauté ou antérieur (vu par le relecteur en relisant la 401).

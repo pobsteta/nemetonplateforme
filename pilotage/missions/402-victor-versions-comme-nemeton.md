@@ -48,3 +48,10 @@ Le script de décision testé (stable, 9000, tag existant, mois avec zéro, jour
 
 - Si les notes de release viennent aujourd'hui du journal des versions (`NEWS.md`, `CHANGELOG.md`), les garder : ne pas les remplacer par `--generate-notes`, qui ne donne que des titres de PR.
 - Tag posé sur un autre commit et release absente : le dire par un avertissement, pas « déjà publiée ».
+
+## Leçons des 398 à 401 (relecteur, 2026-12-30)
+
+- Refuser, dès la PR et de nouveau avant de publier, une version stable qui n'est pas la suite : dernier tag du mois + 1, et supérieure au plus grand tag calendaire. Tests : numéro sauté, numéro antérieur, nouveau mois.
+- Une release partie sans un de ses fichiers doit pouvoir le recevoir par une relance.
+- Dire dans le README ce que change un numéro fixe entre deux versions (cache, mise à jour de plugin à numéro égal).
+- Date du journal des versions à l'heure de Paris.
