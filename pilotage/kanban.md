@@ -92,7 +92,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
-- [423-essence-a-tester](missions/423-nemetonshiny-essence-a-tester.md) · nemetonshiny · reGénération : nouvelle aide de la liste des essences (demandée par Pascal le 2026-12-30) · titre, échelle 0 à 100, essences présentes et UGF sélectionnées : à décider par Pascal · part après la 413 et la 422
+- [423-essence-a-tester](missions/423-nemetonshiny-essence-a-tester.md) · nemetonshiny · reGénération : nouvelle aide de la liste des essences, titre, échelle fixe de 0 à 100, essences présentes (validée par Pascal le 2026-12-30) · part après la 413 et la 422
 - [419-421-parcours-gestionnaire](briefs/brief-nemetonshiny-parcours-gestionnaire.md) · nemetonshiny · parcours du gestionnaire : fiche UGF, puis accueil, puis onglets rangés en six étapes · maquette et brief validés par Pascal le 2026-12-30 · dépend de : 373 b · 10 $ au plus pour les trois
 - [essai-conduite](../docs/essai-conduite/fiche-courte.pdf) · nemetonplateforme · essai papier de Conduite avec la fiche courte (quatre choses à écrire) : avis avant puis après l'application, sur deux forêts à document public (La Reu et Plombières-lès-Dijon), puis une lecture par une personne non forestière ; rien ne se code avant (brief du 2026-12-28) · à essayer par Pascal
 - [415-417-418-etape-station](briefs/brief-nemetonshiny-station-tout-calculer.md) · nemetonshiny, sylvostation, typopeuplement · l'étape « Station » dans « Tout calculer » : CarHab, puis sylvostation, puis étude de typopeuplement ; comparée à CarHab, jamais calée dessus · brief validé par Pascal le 2026-12-30, sylvostation dans une case à part · dépend de : 373 b · 415, 417 et 418 : 8 $ au plus ; 416 en cours à part

@@ -21,24 +21,27 @@
    >
    > **Avec une essence :** l'indice monte là où la chaleur ou la sécheresse de l'air, en canicule, dépasse ce qu'elle supporte. Il ne baisse jamais. Le choix s'applique à toutes les UGF du projet.
    >
-   > **Lire la carte :** de 0 à 100. Rouge : la plus menacée ; vert : la moins menacée. Les couleurs s'étalent entre la valeur la plus basse et la plus haute du projet : lisez les chiffres de la légende.
+   > **Lire la carte :** de 0 à 100. Vert : peu menacée ; rouge : très menacée. L'échelle est la même pour toutes les essences et tous les projets : les cartes se comparent.
    >
    > **Non compté dans la tolérance de l'essence :** le sol, le froid et le gibier.
 
 2. Vérifier que l'aide reste lisible (longueur, retours à la ligne, clavier, écran étroit). Si l'info-bulle ne convient pas, reprendre le patron d'aide longue déjà utilisé dans l'application, et le dire.
 
-## À faire, seulement après le « oui » de Pascal
+## À faire aussi (réponse de Pascal, 2026-12-30)
+
+« si l'échelle est fixe, ce que je valide, il faut changer "i". L'essence choisie s'appliquent à toutes les UGFs pas besoin de coder aux seules UGF sélectionnées »
 
 3. Titre : « Essence à tester (option) » ; « Générique (défaut) » devient « Sans essence précise (défaut) ».
-4. Échelle de couleurs fixe, de 0 à 100, pour l'indice de priorité ; adapter la phrase de l'aide.
+4. Échelle de couleurs fixe, de 0 à 100, pour l'indice de priorité, carte et légende (validée). Les autres couches gardent leur échelle.
 5. Essences présentes : apporter le code de la BD Forêt aux UGF, resserrer le regroupement (aucune essence absente de la région en « présente ») ; si le défaut est dans nemeton, le dire sans le contourner.
-6. Essence appliquée aux UGF sélectionnées dans la liste, à toutes si aucune ne l'est ; adapter la phrase de l'aide.
+
+Hors périmètre, tranché par Pascal : appliquer l'essence aux seules UGF sélectionnées. Elle vaut pour toutes les UGF.
 
 Le texte de l'aide décrit toujours ce que fait la version livrée.
 
 ## Preuve
 
-Tests vus rouges d'abord : textes dans les deux langues, clés présentes, et un test par point 3 à 6 retenu. Une capture de l'aide ouverte, sur un projet inventé.
+Tests vus rouges d'abord : textes dans les deux langues, clés présentes, et un test par point 3 à 5 (dont : même indice, même couleur, quels que soient l'essence et le projet). Une capture de l'aide ouverte, sur un projet inventé.
 
 ## Règles
 
@@ -54,4 +57,4 @@ La fusion de la 413 et de la 422 (même fichier de textes, `R/utils_i18n.R`).
 
 ## Budget
 
-2 $ cumulés, à revoir avec les points 3 à 6.
+3 $ cumulés.
