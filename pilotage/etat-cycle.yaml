@@ -8,36 +8,37 @@
 #                  `branche` quand ce n'est pas main
 # lu_le          : date de lecture
 # lu_sur         : github (lecture seule, sans toucher aux clones) | clone local
+# Relevé du 2026-12-30 (bilan, action D) ; le précédent datait du 2026-12-02.
 
 nemeton:
-  dernier_tag_vu: v2026.12.2
-  main_lu: 7bc9ab520fed6981d22ff35e9d47bd1654b97ff6
-  lu_le: 2026-12-02
+  dernier_tag_vu: v2026.12.27
+  main_lu: e8b1141383f154ff47f47e40b8c2976f92267738
+  lu_le: 2026-12-30
   lu_sur: github
 foretaccess:
-  dernier_tag_vu: v2.6.3
-  main_lu: 1940e9c42d870f9a456b78fca3afc8b36542f8b9
-  lu_le: 2026-12-02
+  dernier_tag_vu: v2.6.4
+  main_lu: 6a258b74bc4316ad0731df68ae945cfe8dbe81e3
+  lu_le: 2026-12-30
   lu_sur: github
 nemetonshiny:
-  dernier_tag_vu: v2026.12.1
-  main_lu: 99b439224d81cca6622a00006972b4846f4dd57c
-  lu_le: 2026-12-02
+  dernier_tag_vu: v2026.12.8
+  main_lu: 4a527cc99d0491168d76f61db0cf667eecc801a1
+  lu_le: 2026-12-30
   lu_sur: github
 nemetonmcp:
-  dernier_tag_vu: v2026.12.1
-  main_lu: f72702fa242acb9628e12ef975d268442ff0b564
-  lu_le: 2026-12-02
+  dernier_tag_vu: v2026.12.5
+  main_lu: 6207d57c614b60409f4768a4de9371460e8c0d48
+  lu_le: 2026-12-30
   lu_sur: github
 victor:
   dernier_tag_vu: null
-  main_lu: 1ac4ccec6b888801c679a977f2514a7117b68276
-  lu_le: 2026-12-02
+  main_lu: 188815a97d227c53a46ad1f57348c120ca767055
+  lu_le: 2026-12-30
   lu_sur: github
 aigora:
   dernier_tag_vu: null
   main_lu: 4a816ab13768adefe4a48fbc0d3fb787923a5fbe
-  lu_le: 2026-12-02
+  lu_le: 2026-12-30
   lu_sur: github
 aigora-nemeton:
   dernier_tag_vu: null
@@ -46,36 +47,56 @@ aigora-nemeton:
   lu_sur: clone local
 terrain:
   dernier_tag_vu: v2026.11.2
-  main_lu: 73a0d54119f2f93198a6456f1eaef59bf3023d43
-  lu_le: 2026-12-02
+  main_lu: 16e0432aa277a307a4a47d19ea471771c07b8bdb
+  lu_le: 2026-12-30
   lu_sur: github
 marculus:
-  dernier_tag_vu: v2026.11.7
-  main_lu: 64922df712550e15bfd2141fc82440f0020a0c52
-  lu_le: 2026-12-02
+  dernier_tag_vu: v2026.12.5
+  main_lu: 39883ee36ef138157445c65c14d41148bdb73335
+  lu_le: 2026-12-30
   lu_sur: github
 surculus:
-  dernier_tag_vu: v0.8.0
-  main_lu: db896c4bfe074a3f7b1915448175b16ebe33c2f3
-  lu_le: 2026-12-02
+  dernier_tag_vu: v2026.12.1
+  main_lu: 1e2b1162d44548d94327fe4b1d79b1a1f57c8fc6
+  lu_le: 2026-12-30
   lu_sur: github
 ramulus:
   dernier_tag_vu: null
-  main_lu: a54c0f47ba0b2a79a0af87ae37758f5fae6d47d7
-  lu_le: 2026-12-02
+  main_lu: 6173b6621986a347af79bece40bbf272dd905dec
+  lu_le: 2026-12-30
   lu_sur: github
 groma:
-  dernier_tag_vu: v2026.11.12
-  main_lu: f709d7dcb140813cdb5ba9c5a1771c6075b88098
-  lu_le: 2026-12-02
+  dernier_tag_vu: v2026.12.1
+  main_lu: 112cb2aaaff43d8f5869ae9499354e0349e0fb19
+  lu_le: 2026-12-30
   lu_sur: github
 sylvostation:
-  dernier_tag_vu: v2026.11.3
-  main_lu: ace4b5658b84c481ea0da1b2232ccbae7dd852fc
-  lu_le: 2026-12-02
+  dernier_tag_vu: v2026.12.8
+  main_lu: a612d4e7c8a607b2d359b91cfcdd9f1a9b57daf3
+  lu_le: 2026-12-30
   lu_sur: github
 sommieR:
-  dernier_tag_vu: v2026.11.2
-  main_lu: dfac77e20ea2715766fc107dfea3c2f670172557
-  lu_le: 2026-12-02
+  dernier_tag_vu: v2026.12.3
+  main_lu: 7191df0310f2d4445928dff0fd7589bd2b03a171
+  lu_le: 2026-12-30
+  lu_sur: github
+typopeuplement:
+  dernier_tag_vu: v2026.12.8
+  main_lu: b8777687e3278a1f148398a179e749129a843964
+  lu_le: 2026-12-30
+  lu_sur: github
+opencanopy:
+  dernier_tag_vu: v1.1.0
+  main_lu: b76088b803b986bcd4927c8b6526a7918145b110
+  lu_le: 2026-12-30
+  lu_sur: github
+alphaearthnemeton:
+  dernier_tag_vu: v2026.12.1
+  main_lu: 0e4c61cf5e3a14500051e1a713d31a5243e7c91c
+  lu_le: 2026-12-30
+  lu_sur: github
+nemetonsar:
+  dernier_tag_vu: v2026.12.2
+  main_lu: 3947a875a1ffddd63872520adc4a97c80b3ca300
+  lu_le: 2026-12-30
   lu_sur: github

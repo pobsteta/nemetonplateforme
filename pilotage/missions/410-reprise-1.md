@@ -1,0 +1,3 @@
+# Mission 410, reprise 1 : la carte du bilan en préparation
+
+Vu sur le vrai kanban le 2026-12-30 : une carte « Bilan du AAAA-MM-JJ » en préparation, dans la rubrique qui attend l'Homme, s'affiche comme une carte ordinaire (projet, « À décider par… », titre). Pascal a validé la maquette `~/dev/briefs/maquettes/kanban-bilan-1-a-faire.png` : cadre rouge, grand mot « Bilan » en rouge, date en titre, la question dessous. Applique le même style que « Bilan à faire », en tête de sa colonne, dans « Attend » ; dans « En cours », le grand mot « Bilan » sans cadre. Test et regard dans Chrome. Mêmes règles que la fiche.

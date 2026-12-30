@@ -479,6 +479,15 @@ il ne l'était pas : `.git/info/attributes` ne le portait pas). Le pilote `union
 les fusions faites par git en local (`git merge origin/main`, règle « fusionner main, pas
 rebaser ») ; le bouton de fusion de GitHub ne lit pas ce réglage.
 
+**Note du 2026-12-30 : les verrous et les calculs longs** (pratique en place depuis décembre, écrite au
+bilan). Une seule suite lourde à la fois : toute suite passe par
+`flock ~/.cache/nemetonplateforme/suite.lock nice -n 15 …`. Un calcul de plus d'une heure se lance hors de la
+session, par `systemd-run --user --unit=calcul-NNN --working-directory="$PWD" …`, sous
+`flock ~/.cache/nemetonplateforme/calcul.lock nice -n 15 taskset -c 0-3`, avec un enregistrement par étape pour
+reprendre après une coupure ; ses fichiers vont dans `~/.cache/nemetonplateforme/mNNN/`. Une session se suit par
+`systemctl --user list-units 'mission-NNN*'`, jamais par `pgrep -f` ni `pkill -f`, qui se trouvent eux-mêmes ou
+touchent les calculs de Pascal. Dépôt sans `.claude/test-command` : `preuve.sh` ne teste rien (mission 411).
+
 **Note du 2026-12-30 : la preuve voit les tests lents et le paquet installé** (mission 411 ;
 remplace la relance à la main de la note du 2026-12-20). Pour un paquet R (`DESCRIPTION` et
 `tests/testthat/`), après une commande de tests verte, `preuve.sh` rejoue **tous** les tests

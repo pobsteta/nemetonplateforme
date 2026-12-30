@@ -9,6 +9,8 @@
 
 ## Plafond humain
 
+- **Bilan au plus tard tous les :** 50 missions terminées _(Pascal, 2026-12-30 ; à la limite, plus de nouvelle mission avant le bilan, sauf s'il passe outre)_
+
 > **Ce qu'il compte** (cap de Pascal du 2026-11-16, qui remplace « toutes les PR de tous
 > les projets ») : les PR ouvertes par l'orchestrateur de `nemetonplateforme`, dans quelque dépôt que ce soit ; les PR que chaque projet ouvre dans son propre pilotage relèvent de son plafond local.
 
@@ -19,6 +21,12 @@
   compte que les PR ouvertes par l'orchestrateur)_
 - **Rythme de relecture de Pascal :** _… (pour mémoire, `nemetonshiny/pilotage/equipe.md`
   note 5 PR par jour ouvré, bilan du 2026-11-13, pour ce seul projet)_
+
+## Rythme avec Pascal
+
+- **Un rendez-vous par jour, à 18 h (heure de Paris)** _(Pascal, bilan du 2026-12-30, en réponse à ce qui lui a manqué : « de temps »)_ : ce qui est fini, ce qui attend sa décision, cinq questions au plus, une par une. Dans la journée, l'orchestrateur n'écrit que pour ce que Pascal a demandé de signaler, ou pour une urgence.
+- **Points toutes les 15 minutes : à la demande** seulement.
+- **Essais de Pascal** (téléphone, forêt, écrans) : regroupés en une séance par semaine.
 
 ## Délégation
 
@@ -56,6 +64,7 @@
   quatre décisions prises sous délégation aux missions 277 à 279 (SDFGI, `wood.tint_share`
   0,7, seuils de la garde de température 90/78 °C, fenêtre et bord sud de l'extrait de
   Couchey) sont validées.
+- **Bilan du 2026-12-30 :** délégation inchangée en attendant l'avis de Pascal ; dix décisions prises à sa place depuis le 20 décembre restent à confirmer (314, 317, 324, 326, 327, 329, 331, 333, 349, assemblage de C20), posées aux rendez-vous de 18 h.
 - **Inscrite au journal le :** 2026-11-16.
 - **Élargissement du 2026-11-18 inscrit au journal le :** 2026-11-18.
 

@@ -110,6 +110,15 @@ briefs traités à ce jour).
 **L'orchestrateur publie une release** aux mêmes conditions, sur `main` à jour, avec le
 schéma de version du projet ; la CI du projet publie là où elle publie déjà.
 
+> **Note du 2026-12-30 (règle de Pascal du 2026-12-29, missions 394 à 403) : une fusion ne
+> publie rien.** Tous les projets suivent les versions de `nemeton` : `AAAA.M.N`, mois sans
+> zéro, et `.9000` entre deux versions. **Une version (tag, release, mise en ligne) part
+> seulement quand Pascal la demande**, sauf si la fiche qu'il a validée la prévoit. Ceci
+> remplace le paragraphe précédent.
+>
+> Au contrôle 5, la relecture de la PR est faite par le `relecteur` ; le `contradicteur`
+> critique les briefs, les specs et les ADR.
+
 **Revient à Pascal**, même tout vert, parce que le brief validé lui garde le sens, le
 périmètre et les contrats entre projets :
 
@@ -261,7 +270,7 @@ La spec est tenue quand :
 3. un changement de `nemeton` produit un brief dans `~/dev/briefs/vers-<projet>/` pour
    chaque projet en aval d'après la carte, et pour eux seuls ;
 4. une rupture vue est dite en quatre temps dans la session et au journal ;
-5. jamais plus de 3 PR (ou relectures de branche locale) ouvertes par l'orchestrateur à
+5. (note du 2026-12-30 : 5 et non 3, `pilotage/equipe.md`) jamais plus de 3 PR (ou relectures de branche locale) ouvertes par l'orchestrateur à
    la fois ;
 6. aucune fusion ni aucune release n'est faite par l'orchestrateur sans les six contrôles
    verts du § 5, et aucune qui déclare une rupture (voir aussi la note du 2026-11-24 du § 5 :
