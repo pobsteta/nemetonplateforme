@@ -94,7 +94,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus
-- [411-plateforme-preuve-fichiers-lents-et-paquet-installe](missions/411-plateforme-preuve-fichiers-lents-et-paquet-installe.md) · nemetonplateforme · la preuve rejoue les tests lents touchés et vérifie le paquet installé ; validée par Pascal le 2026-12-30 (bilan) · plafond 2 $
 - [412-nemetonshiny-inventaire-des-messages](missions/412-nemetonshiny-inventaire-des-messages.md) · nemetonshiny · un test passe tous les messages en revue ; validée par Pascal le 2026-12-30 (bilan) · plafond 2 $
 - [410-methode-cas-de-panne-et-chemin-utilisateur](missions/410-methode-cas-de-panne-et-chemin-utilisateur.md) · methode-imperatrice · les cas de panne et le chemin de l'utilisateur dans chaque fiche ; validée par Pascal le 2026-12-30 (bilan) · plafond 2 $ · dépend de : 409
 - [408-ramulus-modele-photos-wsl](missions/408-ramulus-modele-photos-wsl.md) · ramulus · modèle d'IA sur photo (027) : photos notées du WSL reçues le 2026-12-30 ; validée par Pascal le 2026-12-30 · plafond 4 $ · dépend de : copie des photos ; son calcul attend celui de la 379
@@ -109,6 +108,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
+- [411-plateforme-preuve-fichiers-lents-et-paquet-installe](missions/411-plateforme-preuve-fichiers-lents-et-paquet-installe.md) · nemetonplateforme · la preuve rejoue les tests lents touchés et vérifie le paquet installé ; validée par Pascal le 2026-12-30 (bilan) · plafond 2 $ · lancée le 2026-12-30
 - [409-methode-bilan-dans-le-kanban](missions/409-methode-bilan-dans-le-kanban.md) · methode-imperatrice · le bilan visible dans le kanban : compte, carte et ligne grisée ; validée par Pascal sur maquette le 2026-12-30 · plafond 2 $ · lancée le 2026-12-30
 - [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377 · lancée le 2026-12-29 · réduite par Pascal le 2026-12-29 : fausses alertes de Theia contre Sen2Cor en France ; reprise 1 après le calcul de la 389
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
