@@ -478,3 +478,25 @@ journal se fusionnent sans conflit, dans tout clone (l'archiviste le croyait ré
 il ne l'était pas : `.git/info/attributes` ne le portait pas). Le pilote `union` est intégré à git (rien à installer). Il ne vaut que pour
 les fusions faites par git en local (`git merge origin/main`, règle « fusionner main, pas
 rebaser ») ; le bouton de fusion de GitHub ne lit pas ce réglage.
+
+**Note du 2026-12-30 : la preuve voit les tests lents et le paquet installé** (mission 411 ;
+remplace la relance à la main de la note du 2026-12-20). Pour un paquet R (`DESCRIPTION` et
+`tests/testthat/`), après une commande de tests verte, `preuve.sh` rejoue **tous** les tests
+touchés par la PR (sans chercher lesquels la commande a sautés) : les `test-*.R` modifiés ou
+ajoutés, et `test-X.R` quand `R/X.R` change (même nom, `_` et `-` confondus) ; les `*-e2e.R`
+sont laissés à la CI. Une fois sur les sources (`lents=`), une fois contre le paquet installé
+dans une bibliothèque jetable, depuis une copie de `tests/` hors du dépôt (`installe=`). La
+ligne finale garde `code=` et `duree=` et ajoute `rapide= lents= installe=` (code, « sans
+objet » ou « sauté : raison ») ; `code=` est non nul si un contrôle est rouge ou n'a pas pu
+tourner. Un fichier touché entièrement sauté est nommé (`0, sautés : x`), tous sautés : « sauté » ;
+`code=` reste alors 0. Les rejeux tournent avec `CI=true` (un instantané neuf non versionné est
+rouge ; un test sous `skip_on_ci()` n'est pas joué, comme en CI) et, comme l'installation,
+sans l'autoloader renv. La copie de `tests/` vient du commit.
+`DEPOTS_SANS_PAQUET_INSTALLE` (`commun.sh`, défaut `typopeuplement`) : sa CI ne joue les
+tests que sur les sources, donc `installe=sans objet`. Un paquet en sous-dossier (nemetonmcp,
+`r/`) n'est pas rejoué, et la ligne le dit. Code de
+sortie 6 (`gh` en panne, commit introuvable) ou 7 (pas de `.claude/test-command`) : « RIEN
+TESTÉ ». Limites : un changement de `helper-*.R`, `setup*.R`, `fixtures/`, `_snaps/`, `inst/`,
+`src/`, `data/`, `DESCRIPTION`, `NAMESPACE` ou d'un fichier `R/` sans test de même nom ne désigne
+aucun test ; l'installation part du dossier et non de l'archive (`.Rbuildignore` n'y joue pas
+comme en CI) ; la CI reste le juge complet.
