@@ -15,6 +15,8 @@ Le fait : du 20 au 30 décembre 2026, 111 défauts sur 108 missions ; pannes et 
 2. **`skills/mission`** : l'orchestrateur remplit les deux rubriques avant de confier. **`agents/dev`** et **`agents/testeur`** : un test par cas, vu rouge. **`agents/relecteur`** : il vérifie les deux rubriques et cherche un cas oublié ; il lit chaque texte montré à l'utilisateur (ni code brut, ni anglais, ni renvoi vers un bouton qui n'existe pas).
 3. **`skills/bilan`** : les actions du bilan précédent sont relues une par une, faites ou non, avec la preuve ; une action qui demande une mission devient une carte du kanban **le jour même**. (Deux actions du 20 décembre n'ont jamais eu de fiche.)
 
+4. **Page du kanban, un défaut vu à l'œil** (409) : dans « Terminées », ouvrir le détail d'un bilan ou d'une longue carte écrase la colonne « Projet » (« nem/eton/shin/y », à 1320 px). Donne-lui une largeur minimale ou empêche la coupure au milieu d'un mot, sans débordement à 390 px. Regarde dans Chrome.
+
 Court : le gabarit ne doit pas grossir de plus d'une vingtaine de lignes. Un lien plutôt qu'une copie.
 
 ## Preuve
