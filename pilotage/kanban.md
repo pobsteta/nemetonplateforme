@@ -96,7 +96,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 - (2026-12-30) nemetonshiny · isoler les tests de la base réelle : sur le PC de Pascal, `test-mod_monitoring.R` se connecte à sa base (`NEMETON_DB_URL`) et y lance `db_migrate()` ; vu par la preuve de la 412 ; à proposer à Pascal
 - 374, relevé des licences avant la vente · tous les dépôts · données, modèles et codes de chaque projet, permis ou non à la vente ; fiche à écrire, à proposer à Pascal après le bilan
 - ADR de licence de la plateforme avant la vente (GPL ou AGPL) · nemetonplateforme · à préparer pour Pascal, après la 374
-- [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus
 - valeurs indicatrices de Tichý et al. 2023 dans sylvigenese (Couchey, `trophic` des placettes IFN) · sylvigenese · données gardées, source et licence CC BY 4.0 citées (Pascal, 2026-12-20, Q9 levée) · avec les missions de C20
 - sylvostation et typopeuplement sur C20 entière · sylvostation, typopeuplement · suite de « trees par dalles » (332) et de la passe 2 (331), terminées ; mesurer la place disque avant
 - **ADR 0007 (acceptée le 2026-12-20) : missions qui en découlent, fiche écrite au lancement, dans cet ordre** (`docs/adr/0007-lien-sylvostation-nemeton-par-geotiff.md`, « Missions qui en découlent ») :
@@ -106,12 +105,13 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## En cours
+- [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus · 373 a (nemeton) lancée le 2026-12-30 ; 373 b : aussi deux sous-onglets dans « Événements » (Pascal, 2026-12-30)
 - [413-nemetonshiny-essence-des-itineraires](missions/413-nemetonshiny-essence-des-itineraires.md) · nemetonshiny · l'essence des UGF arrive aux itinéraires (8 sur 12 restaient en « donnée manquante ») · validée par Pascal le 2026-12-30, 3 $ au plus · lancée le 2026-12-30
-- [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377 · lancée le 2026-12-29 · réduite par Pascal le 2026-12-29 : fausses alertes de Theia contre Sen2Cor en France ; reprise 1 après le calcul de la 389 ; calcul fini le 2026-12-30 à 14 h 12 (37 forêts), rapport en rédaction (reprise 2)
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · Theia ou Sen2Cor pour l'ICD : autant de fausses alertes sur 37 forêts, pas aux mêmes endroits ; l'ICD garde Sen2Cor (Pascal) · terminée le 2026-12-30 : #892 (6f86e9a), 2,88 $, trois reprises
 - [408-ramulus-modele-photos-wsl](missions/408-ramulus-modele-photos-wsl.md) · ramulus · modèle d'IA sur les photos du WSL (027) : essai négatif, rien dans l'application · terminée le 2026-12-30 : #36 (b638057), 2,56 $, deux reprises
 - [412-nemetonshiny-inventaire-des-messages](missions/412-nemetonshiny-inventaire-des-messages.md) · nemetonshiny · un test passe tous les textes en revue ; boutons inexistants, « tenement » et « embedding » corrigés · terminée le 2026-12-30 : #460 (d509ece), CI verte, une reprise · 1,79 $
 - [410-methode-cas-de-panne-et-chemin-utilisateur](missions/410-methode-cas-de-panne-et-chemin-utilisateur.md) · methode-imperatrice · les cas de panne et le chemin de l'utilisateur dans chaque fiche ; carte du bilan en rouge, compte corrigé · terminée le 2026-12-30 : #39 (14a9759), preuve code 0, CI verte, deux reprises · 1,25 $
