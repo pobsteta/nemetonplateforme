@@ -3174,3 +3174,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · orchestrateur · 422 · nemetonshiny #462 (bddd986d, 2,91 $) : seconde reprise rendue, tous les tests verts sur GitHub ; la couverture a été coupée à 60 min pendant l'installation des paquets système (serveurs Ubuntu lents), avant tout test : rejouée. Relecture de l'écart et preuve locale en cours.
 - 2026-12-30 · orchestrateur · nemeton · version 2026.12.28 publiée (PR #894, CI verte avant et après la fusion). Pascal prévenu. Retour en .9000 : PR #895.
 - 2026-12-30 · orchestrateur · 422 · fusion de nemetonshiny #462 (bddd986d) : relecture 2 prête, preuve locale et CI vertes, couverture comprise. Pascal prévenu.
+- 2026-12-30 · orchestrateur · 373 b · lancée dans nemetonshiny (3 $ au premier passage, 4 $ cumulés), avec nemeton 2026.12.28 dans une bibliothèque de travail. La 423 part ensuite.
