@@ -3076,3 +3076,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-30 · orchestrateur · 400 · reprise 1 relue (39cb0e3), les deux points corrigés, arrêt si la clé de signature manque ; groma #144 fusionnée en squash (112cb2a), preuve code 0 en 178 s, CI verte.
 - 2026-12-30 · orchestrateur · 401 · lancée à 1 h 27, heure de Paris.
 - 2026-12-30 · orchestrateur · 396 · petit reste foretaccess : la CI n'y refuse pas un numéro de version sauté ou antérieur (vu par le relecteur en relisant la 401).
+- 2026-12-30 · relecteur · 401 (terrain #39) relue sur e44f707 : prête, aucun bloquant ; aucune publication à la fusion, JitPack et consommateurs inchangés, un seul chemin de création de release ; numéro sauté ou antérieur à refuser.
+- 2026-12-30 · orchestrateur · 401 · reprise 1 relue (cf5e7ec), numéro sauté ou antérieur refusé dès la PR ; terrain #39 fusionnée (16e0432), preuve code 0 en 37 s, CI verte. groma vérifié : rien de publié après la 400.

@@ -108,12 +108,12 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## En cours
 _Vague 300 à 309 (2026-12-20), mise au kanban le 2026-12-20 au soir ; ordre de reprise : release, 303c, puis 303b, 301, 308b, puis 310 à 319._
-- [401-terrain-versions-comme-nemeton](missions/401-terrain-versions-comme-nemeton.md) · terrain · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · validée par Pascal le 2026-12-29 · 1 $ au plus · lancée le 2026-12-30
 - [379-nemeton-icd-source-sentinel2](missions/379-nemeton-icd-source-sentinel2.md) · nemeton · [source Sentinel-2 de l'ICD](briefs/brief-nemeton-icd-source-sentinel2.md) · validée par Pascal le 2026-12-29, 4 $ au plus · dépend de : 377 · lancée le 2026-12-29 · réduite par Pascal le 2026-12-29 : fausses alertes de Theia contre Sen2Cor en France ; reprise 1 après le calcul de la 389
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [401-terrain-versions-comme-nemeton](missions/401-terrain-versions-comme-nemeton.md) · terrain · versions comme nemeton : fichier `VERSION`, `.9000` entre deux, publication sur décision, consommateurs inchangés · terminée le 2026-12-30 : #39 (16e0432), preuve code 0 en 37 s, CI verte · 0,60 $
 - [400-groma-versions-comme-nemeton](missions/400-groma-versions-comme-nemeton.md) · groma · versions comme nemeton, release-please remplacé par un script, publication sur décision, jamais d'APK de debug dans une version · terminée le 2026-12-30 : #144 (squash 112cb2a), preuve code 0 en 178 s, CI verte · 0,74 $
 - [399-nemetonmcp-versions-comme-nemeton](missions/399-nemetonmcp-versions-comme-nemeton.md) · nemetonmcp · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision · terminée le 2026-12-30 : #46 (6207d57), preuve code 0 en 73 s, CI verte · 0,70 $ · reste : supprimer les étiquettes GitHub `version:*`, devenues sans effet
 - [398-marculus-versions-comme-nemeton](missions/398-marculus-versions-comme-nemeton.md) · marculus · versions comme nemeton : bon numéro, `.9000` entre deux, publication sur décision, arrêt si la clé de signature manque · terminée le 2026-12-30 : #108 (39883ee), preuve code 0 en 18 s, CI verte · 0,70 $ · à éprouver à la première publication : installation par-dessus sur le téléphone
