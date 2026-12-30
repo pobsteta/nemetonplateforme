@@ -282,6 +282,57 @@ rm -rf "$T/cg"; for _ in $(seq 20); do kill -0 "$pg" 2>/dev/null || break; sleep
 kill -CONT "$pb" "$ph" 2>/dev/null; kill "$pb" "$ph" 2>/dev/null; wait "$pb" "$ph" 2>/dev/null; unset GARDE_NICE
 GARDE_ARRET=70 GARDE_REPRISE=80 bash "$G" "$T" "$T/g3.log" 2>/dev/null; [ $? = 2 ] && ok "garde : reprise au-dessus de l'arrêt refusée (code 2)" || ko "garde : seuils incohérents acceptés"
 rm -f "$T/CLAUDE_APPELE"
+# preuve.sh, paquet R (mission 411) : petit paquet fabriqué, faux gh, vrai R (sauté et dit sans R).
+D=$T/dev3; mkdir -p "$T/cache/m961"
+printf '#!/bin/bash\n[ -e "%s/GH_KO" ] && exit 1\n[ "$1 $2 $3" = "pr view 7" ] && cat "%s/SHA"\nexit 0\n' "$T" "$T" > "$T/bin/gh"; chmod +x "$T/bin/gh"
+G3="git -C $D/paq -c user.email=t@t -c user.name=t"
+mkdir -p "$D/paq/.claude" "$D/paq/R" "$D/paq/tests/testthat" "$D/paq/data-raw"
+printf 'Package: paq\nVersion: 0.0.0.9000\nTitle: Essai\nDescription: Essai.\nLicense: GPL-3\nAuthor: a\nMaintainer: a <a@b.fr>\n' > "$D/paq/DESCRIPTION"
+echo 'exportPattern("^[a-z]")' > "$D/paq/NAMESPACE"
+echo 'un <- function() 1' > "$D/paq/R/calcul_lent.R"; echo 'deux <- function() 2' > "$D/paq/R/autre.R"
+echo 'x' > "$D/paq/data-raw/brut.txt"; echo 'echo RAPIDE' > "$D/paq/.claude/test-command"
+echo 'test_that("un", expect_equal(un(), 1))' > "$D/paq/tests/testthat/test-calcul-lent.R"
+echo 'test_that("deux", expect_equal(deux(), 2))' > "$D/paq/tests/testthat/test-autre.R"
+git init -q -b main "$D/paq"; $G3 add -A; $G3 commit -q -m init; $G3 remote add origin "$D/paq"
+# pr NOM : part de main ; après les modifications, fin_pr enregistre et donne le SHA au faux gh
+pr(){ $G3 checkout -q -f -B "$1" main; }
+fin_pr(){ $G3 add -A; $G3 commit -q -m pr; $G3 rev-parse HEAD > "$T/SHA"; $G3 checkout -q main; }
+pv3(){ env -u A_BLANC MEMOIRE_MISSION=0 NEMETON_DEV="$D" bash "$O/preuve.sh" 961 "${1:-paq}" 7 >"$T/sortie" 2>&1; c=$?; }
+jetables(){ [ ! -e "$T/cache/m961/preuve" ] && [ ! -e "$T/cache/m961/lib-preuve" ] && [ ! -e "$T/cache/m961/installe" ]; }
+voit(){ { eval "$2" && jetables; } && ok "preuve.sh : $1" || { ko "preuve.sh : $1 (code $c)"; cat "$T/sortie" "$T"/cache/m961/*.log; }; }
+pr sanscmd; rm "$D/paq/.claude/test-command"; fin_pr; pv3
+voit "sans test-command, « rien testé », code 7" '[ $c = 7 ] && grep -q "RIEN TESTÉ" "$T/sortie" && ! grep -q "code=" "$T/sortie"'
+touch "$T/GH_KO"; pv3; rm "$T/GH_KO"
+voit "gh en panne, « rien testé », code 6" '[ $c = 6 ] && grep -q "RIEN TESTÉ" "$T/sortie" && ! grep -q "code=" "$T/sortie"'
+pr coupe; echo 'kill -TERM $PPID' > "$D/paq/.claude/test-command"; fin_pr; pv3
+voit "interrompue, rien de jetable ne reste" '[ $c = 143 ] && ! grep -q "code=" "$T/sortie"'
+mkdir -p "$D/autre/.claude"; echo 'echo OK' > "$D/autre/.claude/test-command"
+git init -q -b main "$D/autre"; git -C "$D/autre" add -A; git -C "$D/autre" -c user.email=t@t -c user.name=t commit -q -m i; git -C "$D/autre" remote add origin "$D/autre"
+git -C "$D/autre" rev-parse HEAD > "$T/SHA"; pv3 autre
+voit "dépôt non R, ligne inchangée" '[ $c = 0 ] && grep -Eq "code=0 duree=[0-9]+s$" "$T/sortie"'
+if command -v Rscript >/dev/null && Rscript -e 'library(testthat); library(pkgload)' >/dev/null 2>&1; then
+  pr vert; echo '# v' >> "$D/paq/R/calcul_lent.R"; echo 'test_that("libs", expect_true(grepl("LIB_APPELANT", Sys.getenv("R_LIBS"))))' >> "$D/paq/tests/testthat/test-calcul-lent.R"; fin_pr
+  R_LIBS=$T/LIB_APPELANT; mkdir "$R_LIBS"; export R_LIBS; pv3; unset R_LIBS
+  voit "paquet R tout vert (R/x_y.R ↔ test-x-y.R, R_LIBS respecté)" 'grep -q "code=0 .*rapide=0 lents=0 installe=0$" "$T/sortie" && grep -q "rejoués : calcul-lent$" "$T/sortie"'
+  git -C "$D/paq" rev-parse vert > "$T/SHA"; : > "$T/SYSTEMD_APPELE"; env -u A_BLANC NEMETON_DEV="$D" bash "$O/preuve.sh" 961 paq 7 >"$T/sortie" 2>&1; c=$?
+  u=$(grep -o 'unit=preuve-961-[^ ]*' "$T/SYSTEMD_APPELE"); voit "un nom d'unité systemd par lancement" '[ $(wc -l <<<"$u") = 4 ] && [ -z "$(sort <<<"$u" | uniq -d)" ]'
+  pr rouge; echo 'un <- function() 3' > "$D/paq/R/calcul_lent.R"; fin_pr; pv3
+  voit "test lent touché et rouge" 'grep -q "code=[1-9].*rapide=0 lents=[1-9][0-9]* installe=[1-9]" "$T/sortie"'
+  pr brut; echo 'test_that("brut", expect_true(file.exists("../../data-raw/brut.txt")))' > "$D/paq/tests/testthat/test-brut.R"; fin_pr; pv3
+  voit "test qui lit data-raw/ : rouge sur le paquet installé" 'grep -q "code=[1-9].*rapide=0 lents=0 installe=[1-9]" "$T/sortie"'
+  pr casse; echo 'un <- function( {' > "$D/paq/R/calcul_lent.R"; fin_pr; pv3
+  voit "installation en échec, dite, jamais verte" 'grep -q "code=[1-9].*installe=sauté : installation en échec" "$T/sortie" && ! grep -q "installe=0" "$T/sortie"'
+  pr e2e; echo 'stop("non")' > "$D/paq/tests/testthat/test-app-e2e.R"; fin_pr; pv3
+  voit "e2e laissés à la CI" 'grep -q "laissés à la CI" "$T/sortie" && grep -q "code=0 .*lents=sauté : seuls des e2e" "$T/sortie"'
+  pr sautes; echo 'test_that("s", skip("non"))' > "$D/paq/tests/testthat/test-saute.R"; fin_pr; pv3
+  voit "tests tous sautés, jamais dits verts" 'grep -q "lents=sauté : tous les tests sautés.*installe=sauté : tous" "$T/sortie"'
+  pr doc; echo 'a' > "$D/paq/NOTE"; fin_pr; pv3
+  voit "aucun test touché : sans objet" 'grep -q "code=0 .*rapide=0 lents=sans objet installe=sans objet$" "$T/sortie"'
+  pr deja; echo '# v' >> "$D/paq/R/autre.R"; echo 'exit 4' > "$D/paq/.claude/test-command"; fin_pr; pv3
+  voit "commande rouge : le reste est dit sauté" 'grep -q "code=4 .*rapide=4 lents=sauté : commande de tests rouge" "$T/sortie"'
+else
+  echo "sauté preuve.sh, paquet R : R, testthat ou pkgload absent"
+fi
 # Garde : aucun cas ci-dessus n'a attendu un lancement réel ; le faux claude ne doit jamais avoir été appelé.
 [ "$(command -v claude)" = "$T/bin/claude" ] && ok "garde : claude est le faux du PATH" || ko "garde : claude n'est pas le faux"
 [ ! -e "$T/CLAUDE_APPELE" ] && ok "garde : claude jamais appelé (aucun cas ne lance réellement)" || { ko "garde : claude a été appelé"; cat "$T/CLAUDE_APPELE"; }
