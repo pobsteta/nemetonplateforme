@@ -62,6 +62,8 @@ SUFOSAT reste en place et par défaut : mêmes chiffres qu'avant tant qu'on ne c
 - Suites par `flock ~/.cache/nemetonplateforme/suite.lock nice -n 15` ; long calcul par `systemd-run --user`. Paquets dans une bibliothèque temporaire.
 - Interdits : `pkill -f` / `pgrep -f`, recherche de fichiers sur `/` ou `~`, ouvrir un `.Renviron`, afficher une clé ou une adresse signée, écrire dans `~/.local/share/nemeton` ou dans un autre dépôt, rebase, push forcé.
 - FR et EN, « signature » et non « embedding », NEWS sous `.9000`. PR ouverte, CI non attendue. Aucune publication.
+- `R_LIBS=~/.cache/nemetonplateforme/m373/lib` (nemeton 2026.12.28 et foretaccess) pour les tests et les preuves : la bibliothèque de Pascal porte encore l'ancien nemeton. Minimum dans `DESCRIPTION` : `nemeton (>= 2026.12.28)`.
+- Un calcul long de sylvostation tourne (unité `sylvo-couchey`) et tient `calcul.lock` : ne pas l'arrêter. Mémoire et disque comptés (environ 10 Go et 40 Go libres).
 - L'application de Pascal (port 3838) tourne : ne pas l'arrêter, prendre un autre port.
 
 ## L'Homme
