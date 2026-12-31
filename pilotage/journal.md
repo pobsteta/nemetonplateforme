@@ -3213,3 +3213,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-31 · Pascal · 428 · « oui, écris la fiche pour le sapin-épicéa » : fiche écrite, à valider, rien de lancé.
 - 2026-12-31 · Pascal · 428 · « je valide 428 » : étape 1 seule, 4 $ au plus, après les cinq étapes de livraison.
 - 2026-12-31 · Pascal · 429, 430 · « oui lance-la » : relais Météo-France quand GéoSAS (INRAE) est en panne, et statut honnête des étapes vides ; 4 $ au plus à elles deux, avant la livraison. Origine : gel de Plombières-lès-Dijon, 63 min d'attente, aucun résultat, étape marquée « ok ». 429 lancée ; 430 après la 426.
+- 2026-12-31 · Pascal · application · « arrête l'application une fois PAI finit et installe la nouvelle version » : arrêtée à 15 h 18 (heure de Paris), PAI de Plombières enregistré et vérifié ; nemetonshiny 51eefdf (423) installé, redémarrée. 426, 427, 429 et 430 à installer plus tard.
