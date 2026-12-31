@@ -1,6 +1,6 @@
 # Mission 428 — nemeton : caler les poids de l'ICD sur les ventes sanitaires de l'ONF, sapin-épicéa
 
-> **À valider par Pascal.** Écrite le 2026-12-31 à sa demande (« oui, écris la fiche pour le sapin-épicéa »). Rien n'est lancé. Suite de la 375, qui n'avait pas pu conclure faute de cas (12 coupes sur 30). Place proposée : après les cinq étapes de livraison.
+> **Validée par Pascal le 2026-12-31 (« je valide 428 ») : étape 1 seule, 4 $ au plus, après les cinq étapes de livraison.** Écrite le même jour à sa demande. Suite de la 375, qui n'avait pas pu conclure faute de cas (12 coupes sur 30).
 > Dépôt : **nemeton** (son `CLAUDE.md` prime). Étude : `data-raw/etude_poids_icd_ventes/` ; **rien ne change dans `R/`**.
 
 ## Mission
