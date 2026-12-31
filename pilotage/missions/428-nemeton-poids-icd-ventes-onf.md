@@ -22,6 +22,8 @@ Près de la moitié des 341 viennent de l'Ain (108) et du Jura (51) ; une centai
 
 **Relecture du 2026-12-31 au soir :** Pascal a ajouté des catalogues (1 025 fichiers, 76 496 lots, 2019 à 2026, aucun illisible). Partir de `~/.cache/nemetonplateforme/m428/comptage-2026-12-31-17h/`, pas des chiffres du tableau, à refaire. Les ventes de 2019 à 2021 ne donnent pas de cas (la normale va de 2017 à 2021) : elles servent à écarter des témoins vendus pour raison sanitaire ou déjà coupés.
 
+**Lecteur à corriger d'abord** (dans la copie de travail, pas chez Pascal) : les codes d'état `SCO`, `MAL` et `MND` des fiches de 2019 ne sont pas comptés comme atteints (environ 111 500 tiges, presque toutes d'épicéa) ; sens probable scolyté, malade, malade non déclassé, à faire confirmer.
+
 ## Étape 1 : la base et le protocole, puis arrêt (4 $ au plus)
 
 1. **Cas** : les 341 lots, un par parcelle. Une parcelle remise en vente garde la date de sa **première** vente (le lecteur ne garde que la dernière). Incendies et chablis écartés.
@@ -30,6 +32,8 @@ Près de la moitié des 341 viennent de l'Ain (108) et du Jura (51) ; une centai
 4. **Deux sortes de témoins**, même peuplement pur, mêmes années :
    - parcelles voisines (2,5 km au plus) absentes de toutes les ventes, *présumées* saines ;
    - parcelles d'une **vente ordinaire**, moins de 5 % de tiges atteintes. Sans elles, on pourrait mesurer la récolte et non la maladie.
+   - **Le code de coupe ne suffit jamais** (Pascal, 2026-12-31) : la part de tiges atteintes se mesure pour chaque lot, cas ou témoin. Mesuré le même jour sur les lots sur pied de sapin-épicéa d'au moins 10 tiges : parmi 15 617 lots à code ordinaire, 2 271 (15 %) ont au moins 5 % de tiges atteintes et 842 (5 %) au moins 20 % ; parmi 3 800 lots à code sanitaire ou accidentel, 1 634 (43 %) n'ont **aucune** tige marquée atteinte. « Sans mention » ne prouve donc pas que l'arbre est sain.
+   - En conséquence : témoins ordinaires pris **de préférence chez les agences et dans les ventes où l'état des tiges est noté ailleurs** (au moins un lot sanitaire avec des tiges marquées, même département, même année) ; résultat donné aussi par classe de part atteinte (0 ; 0 à 5 ; 5 à 20 ; 20 à 50 ; plus de 50 %) sans regarder le code.
 5. **Normale fixe** pour tous, cas et témoins : 2017 à 2021 ; on juge donc 2022 et après. La 375 avait été faussée par des normales différentes. Parcelles déjà coupées ou brûlées pendant ces années : écartées.
 6. **Séparation** : on apprend sur l'Ain, le Jura, le Doubs et leurs voisins ; on contrôle sur le **Grand Est entier**, jamais regardé avant.
 7. **Essai de bout en bout sur 10 cas d'apprentissage** : temps, volume, coût du reste.
