@@ -92,6 +92,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
+- [426-coupes-nemetonsar-par-defaut](missions/426-nemetonshiny-coupes-nemetonsar-par-defaut.md) · nemetonshiny · nemetonsar par défaut pour T3 et l'ICD, feux d'EFFIS retirés comme SUFOSAT, réglages des coupes dans un seul bloc avec « Enregistrer » · demandée par Pascal le 2026-12-31 · 4 $ au plus · part dès la fusion de la 423
 - [424-valeur-risque-sans-inventaire](missions/424-nemetonshiny-valeur-risque-sans-inventaire.md) · nemetonshiny · « Valeur & risque » sans inventaire : capital et risque estimés, marqués comme tels · fiche à trancher par Pascal, 3 $ · part après la 373 b et la 423
 - [419-421-parcours-gestionnaire](briefs/brief-nemetonshiny-parcours-gestionnaire.md) · nemetonshiny · parcours du gestionnaire : fiche UGF, puis accueil, puis onglets rangés en six étapes · maquette et brief validés par Pascal le 2026-12-30 · dépend de : 373 b · 10 $ au plus pour les trois
 - [essai-conduite](../docs/essai-conduite/fiche-courte.pdf) · nemetonplateforme · essai papier de Conduite avec la fiche courte (quatre choses à écrire) : avis avant puis après l'application, sur deux forêts à document public (La Reu et Plombières-lès-Dijon), puis une lecture par une personne non forestière ; rien ne se code avant (brief du 2026-12-28) · à essayer par Pascal
