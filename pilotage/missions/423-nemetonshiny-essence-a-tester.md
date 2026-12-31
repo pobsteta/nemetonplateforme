@@ -35,6 +35,8 @@
 4. Échelle de couleurs fixe, de 0 à 100, pour l'indice de priorité, carte et légende (validée). Les autres couches gardent leur échelle.
 5. Essences présentes : apporter le code de la BD Forêt aux UGF, resserrer le regroupement (aucune essence absente de la région en « présente ») ; si le défaut est dans nemeton, le dire sans le contourner.
 
+6. Ajout du 2026-12-31, relecture de la 373 b : sous la carte de T3, « Coupes retirées d'après : … » (`R/service_coupes.R:113`) est faux, T3 compte les coupes ; écrire « Source des coupes : … » par une clé à part, l'onglet ICD gardant la sienne.
+
 Hors périmètre, tranché par Pascal : appliquer l'essence aux seules UGF sélectionnées. Elle vaut pour toutes les UGF.
 
 Le texte de l'aide décrit toujours ce que fait la version livrée.
@@ -47,13 +49,15 @@ Tests vus rouges d'abord : textes dans les deux langues, clés présentes, et un
 
 Celles de la fiche 422 (suites sous verrou, projets réels en lecture seule, application du port 3838 à ne pas arrêter, version en `.9000`, ni tag ni release). `NEWS.md`. Rendre une PR.
 
+Machine, 2026-12-31 : `R_LIBS=~/.cache/nemetonplateforme/m373/lib` (nemeton 2026.12.28) et `R_ENVIRON_USER=~/.cache/nemetonplateforme/m373b/Renviron.vide` pour tous les tests (sinon ils joignent la base réelle de Pascal) ; suites par `flock ~/.cache/nemetonplateforme/suite.lock nice -n 15` ; un calcul long (`sylvo-couchey`) tourne, ne pas l'arrêter ; ni `pkill -f`, ni `pgrep -f`. PR ouverte, CI non attendue. Aucun constat sur une forêt réelle dans le dépôt public. Un test par branchement, pas seulement par fonction : casser l'appel doit faire rougir.
+
 ## L'Homme
 
 `dev`, donner la main ; relecture par le `relecteur`.
 
 ## Dépend de
 
-La fusion de la 413 et de la 422 (même fichier de textes, `R/utils_i18n.R`).
+La fusion de la 413, de la 422 et de la 373 b (même fichier de textes, `R/utils_i18n.R`).
 
 ## Budget
 
