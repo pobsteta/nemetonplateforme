@@ -92,6 +92,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
+- [425-acidite-et-controle-sols](missions/425-sylvostation-acidite-et-controle-sols.md) · sylvostation · pH et azote séparés sur la carte, contrôle par la carte des sols d'INRAE à chaque calcul · fiche écrite le 2026-12-31, à valider par Pascal · 4 $ · avant la 417
 - [424-valeur-risque-sans-inventaire](missions/424-nemetonshiny-valeur-risque-sans-inventaire.md) · nemetonshiny · « Valeur & risque » sans inventaire : capital et risque estimés, marqués comme tels · fiche à trancher par Pascal, 3 $ · part après la 373 b et la 423
 - [423-essence-a-tester](missions/423-nemetonshiny-essence-a-tester.md) · nemetonshiny · reGénération : nouvelle aide de la liste des essences, titre, échelle fixe de 0 à 100, essences présentes (validée par Pascal le 2026-12-30) · part après la 413 et la 422
 - [419-421-parcours-gestionnaire](briefs/brief-nemetonshiny-parcours-gestionnaire.md) · nemetonshiny · parcours du gestionnaire : fiche UGF, puis accueil, puis onglets rangés en six étapes · maquette et brief validés par Pascal le 2026-12-30 · dépend de : 373 b · 10 $ au plus pour les trois
