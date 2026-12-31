@@ -118,7 +118,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Terminé
-- [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · source des coupes au choix (SUFOSAT par défaut, nemetonsar), deux sous-onglets dans « Événements » · 373 a fusionnée le 2026-12-30 (nemeton #893), 373 b fusionnée le 2026-12-31 (nemetonshiny #463, a51a022) · 6,22 $ · suites en carte
+- [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · source des coupes au choix (SUFOSAT par défaut, nemetonsar), deux sous-onglets dans « Événements » · 373 a fusionnée le 2026-12-30 (nemeton #893), 373 b fusionnée le 2026-12-31 (nemetonshiny #463, a51a022) · 6,22 $ · suites en carte · terminée le 2026-12-31
 - [422-nemetonshiny-bouton-carhab](missions/422-nemetonshiny-bouton-carhab.md) · nemetonshiny · CarHab : message et bouton grisé pendant le chargement, habitats sous les contours des UGF · #462, 2,91 $, deux reprises · terminée le 2026-12-30
 - [416-sylvostation-depuis-un-contour](missions/416-sylvostation-depuis-un-contour.md) · sylvostation · la carte de station à partir du seul contour d'une forêt, comparée à CarHab par UGF · #18, 3,12 $, deux reprises · terminée le 2026-12-30
 - [413-nemetonshiny-essence-des-itineraires](missions/413-nemetonshiny-essence-des-itineraires.md) · nemetonshiny · l'essence des UGF arrive aux itinéraires ; un groupe de la BD Forêt donne une essence « à confirmer » · PR #461 · terminée le 2026-12-30
