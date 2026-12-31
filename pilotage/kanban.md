@@ -94,6 +94,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - sylvostation : ne plus arrêter la chaîne quand le flux CIGAL (zones humides) rend une réponse vide · sylvostation · trouvé par la 425 · à proposer avec le correctif des téléchargements, avant la 417
+- [430-nemetonshiny-etape-vide-pas-ok](missions/430-nemetonshiny-etape-vide-pas-ok.md) · nemetonshiny · une étape de « Tout calculer » qui n'a rien produit n'est plus « ok » · validée par Pascal le 2026-12-31 · part après la fusion de la 426
 - [424-valeur-risque-sans-inventaire](missions/424-nemetonshiny-valeur-risque-sans-inventaire.md) · nemetonshiny · « Valeur & risque » sans inventaire : capital et risque estimés, marqués comme tels · fiche à trancher par Pascal, 3 $ · part après la 373 b et la 423
 - [428-nemeton-poids-icd-ventes-onf](missions/428-nemeton-poids-icd-ventes-onf.md) · nemeton · caler les poids de l'ICD sur les ventes sanitaires de l'ONF, sapin-épicéa : 341 lots candidats · validée par Pascal le 2026-12-31 : étape 1 (base et protocole), 4 $ au plus, puis arrêt · part après les cinq étapes de livraison
 - [419-421-parcours-gestionnaire](briefs/brief-nemetonshiny-parcours-gestionnaire.md) · nemetonshiny · parcours du gestionnaire : fiche UGF, puis accueil, puis onglets rangés en six étapes · maquette et brief validés par Pascal le 2026-12-30 · dépend de : 373 b · 10 $ au plus pour les trois
@@ -114,6 +115,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## En cours
+- [429-nemeton-safran-relais-meteo-france](missions/429-nemeton-safran-relais-meteo-france.md) · nemeton · données SAFRAN lues chez Météo-France quand GéoSAS est en panne ; cache commun aux forêts · validée par Pascal le 2026-12-31 · lancée le 2026-12-31, 4 $ au plus avec la 430
 - [427-nemetonsar-dates-sures](missions/427-nemetonsar-dates-sures.md) · nemetonsar · dates de coupe sûres sur plusieurs années, date peu sûre signalée, règle du feu corrigée · accord de Pascal le 2026-12-31 · 4 $ au plus · avant la relance du suivi de Couchey et Marsannay · lancée le 2026-12-31
 - [426-coupes-nemetonsar-par-defaut](missions/426-nemetonshiny-coupes-nemetonsar-par-defaut.md) · nemetonshiny · nemetonsar par défaut pour T3 et l'ICD, feux d'EFFIS retirés comme SUFOSAT, réglages des coupes dans un seul bloc avec « Enregistrer » · demandée par Pascal le 2026-12-31 · 4 $ au plus · lancée le 2026-12-31
 - [414-images-sentinel1-gardees](missions/414-images-sentinel1-gardees.md) · nemetonsar puis nemetonshiny · garder les images Sentinel-1 dans `cache/layers/sentinel1/`, ne télécharger que les nouvelles · 414 a fusionnée le 2026-12-30 (nemetonsar #9), version 2026.12.3 publiée ; 414 b (nemetonshiny) après · dépend de : 373 b pour la seconde partie · 3 $ + 3 $ au plus · lancée le 2026-12-30
