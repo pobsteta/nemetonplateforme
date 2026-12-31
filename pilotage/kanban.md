@@ -92,7 +92,6 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
-- [425-acidite-et-controle-sols](missions/425-sylvostation-acidite-et-controle-sols.md) · sylvostation · pH et azote séparés sur la carte, contrôle par la carte des sols d'INRAE à chaque calcul · fiche écrite le 2026-12-31, à valider par Pascal · 4 $ · avant la 417
 - [424-valeur-risque-sans-inventaire](missions/424-nemetonshiny-valeur-risque-sans-inventaire.md) · nemetonshiny · « Valeur & risque » sans inventaire : capital et risque estimés, marqués comme tels · fiche à trancher par Pascal, 3 $ · part après la 373 b et la 423
 - [423-essence-a-tester](missions/423-nemetonshiny-essence-a-tester.md) · nemetonshiny · reGénération : nouvelle aide de la liste des essences, titre, échelle fixe de 0 à 100, essences présentes (validée par Pascal le 2026-12-30) · part après la 413 et la 422
 - [419-421-parcours-gestionnaire](briefs/brief-nemetonshiny-parcours-gestionnaire.md) · nemetonshiny · parcours du gestionnaire : fiche UGF, puis accueil, puis onglets rangés en six étapes · maquette et brief validés par Pascal le 2026-12-30 · dépend de : 373 b · 10 $ au plus pour les trois
@@ -113,6 +112,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## En cours
+- [425-acidite-et-controle-sols](missions/425-sylvostation-acidite-et-controle-sols.md) · sylvostation · pH et azote séparés sur la carte, contrôle par la carte des sols d'INRAE à chaque calcul · validée par Pascal et lancée le 2026-12-31 · 4 $ au plus · avant la 417
 - [414-images-sentinel1-gardees](missions/414-images-sentinel1-gardees.md) · nemetonsar puis nemetonshiny · garder les images Sentinel-1 dans `cache/layers/sentinel1/`, ne télécharger que les nouvelles · 414 a fusionnée le 2026-12-30 (nemetonsar #9), version 2026.12.3 publiée ; 414 b (nemetonshiny) après · dépend de : 373 b pour la seconde partie · 3 $ + 3 $ au plus · lancée le 2026-12-30
 - [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · validée par Pascal le 2026-12-29 ; SUFOSAT reste en place et par défaut · dépend de : 377, 389, 379, puis 387 et 388 · 3 $ + 4 $ au plus · 373 a fusionnée le 2026-12-30 (nemeton #893), version 2026.12.28 de nemeton publiée ; 373 b (nemetonshiny) lancée le 2026-12-30 ; 373 b : aussi deux sous-onglets dans « Événements » (Pascal, 2026-12-30)
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière

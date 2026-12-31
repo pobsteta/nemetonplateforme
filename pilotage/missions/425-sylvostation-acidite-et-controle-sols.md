@@ -1,6 +1,6 @@
 # Mission 425 — sylvostation : l'acidité à part de l'azote, et un contrôle par la carte des sols
 
-> Demandée par Pascal le 2026-12-31. **Fiche à valider par Pascal avant tout lancement.**
+> Demandée par Pascal le 2026-12-31. Validée par Pascal le 2026-12-31. Porte n° 3 déléguée.
 
 **En une phrase :** la carte dit séparément si le sol est acide ou calcaire et s'il est pauvre ou riche en azote, et chaque calcul se compare à la carte des sols d'INRAE.
 
