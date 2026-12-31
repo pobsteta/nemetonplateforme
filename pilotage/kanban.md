@@ -92,7 +92,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## Planifié
-- [426-coupes-nemetonsar-par-defaut](missions/426-nemetonshiny-coupes-nemetonsar-par-defaut.md) · nemetonshiny · nemetonsar par défaut pour T3 et l'ICD, feux d'EFFIS retirés comme SUFOSAT, réglages des coupes dans un seul bloc avec « Enregistrer » · demandée par Pascal le 2026-12-31 · 4 $ au plus · part dès la fusion de la 423
+- sylvostation : ne plus arrêter la chaîne quand le flux CIGAL (zones humides) rend une réponse vide · sylvostation · trouvé par la 425 · à proposer avec le correctif des téléchargements, avant la 417
 - [424-valeur-risque-sans-inventaire](missions/424-nemetonshiny-valeur-risque-sans-inventaire.md) · nemetonshiny · « Valeur & risque » sans inventaire : capital et risque estimés, marqués comme tels · fiche à trancher par Pascal, 3 $ · part après la 373 b et la 423
 - [419-421-parcours-gestionnaire](briefs/brief-nemetonshiny-parcours-gestionnaire.md) · nemetonshiny · parcours du gestionnaire : fiche UGF, puis accueil, puis onglets rangés en six étapes · maquette et brief validés par Pascal le 2026-12-30 · dépend de : 373 b · 10 $ au plus pour les trois
 - [essai-conduite](../docs/essai-conduite/fiche-courte.pdf) · nemetonplateforme · essai papier de Conduite avec la fiche courte (quatre choses à écrire) : avis avant puis après l'application, sur deux forêts à document public (La Reu et Plombières-lès-Dijon), puis une lecture par une personne non forestière ; rien ne se code avant (brief du 2026-12-28) · à essayer par Pascal
@@ -112,13 +112,14 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## En cours
-- [423-essence-a-tester](missions/423-nemetonshiny-essence-a-tester.md) · nemetonshiny · reGénération : nouvelle aide de la liste des essences, titre, échelle fixe de 0 à 100, essences présentes (validée par Pascal le 2026-12-30) · part après la 413 et la 422 · lancée le 2026-12-31
+- [426-coupes-nemetonsar-par-defaut](missions/426-nemetonshiny-coupes-nemetonsar-par-defaut.md) · nemetonshiny · nemetonsar par défaut pour T3 et l'ICD, feux d'EFFIS retirés comme SUFOSAT, réglages des coupes dans un seul bloc avec « Enregistrer » · demandée par Pascal le 2026-12-31 · 4 $ au plus · lancée le 2026-12-31
 - [425-acidite-et-controle-sols](missions/425-sylvostation-acidite-et-controle-sols.md) · sylvostation · pH et azote séparés sur la carte, contrôle par la carte des sols d'INRAE à chaque calcul · validée par Pascal et lancée le 2026-12-31 · 4 $ au plus · avant la 417
 - [414-images-sentinel1-gardees](missions/414-images-sentinel1-gardees.md) · nemetonsar puis nemetonshiny · garder les images Sentinel-1 dans `cache/layers/sentinel1/`, ne télécharger que les nouvelles · 414 a fusionnée le 2026-12-30 (nemetonsar #9), version 2026.12.3 publiée ; 414 b (nemetonshiny) après · dépend de : 373 b pour la seconde partie · 3 $ + 3 $ au plus · lancée le 2026-12-30
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [423-essence-a-tester](missions/423-nemetonshiny-essence-a-tester.md) · nemetonshiny · reGénération : nouvelle aide de la liste des essences, titre, échelle fixe de 0 à 100, essences présentes (validée par Pascal le 2026-12-30) · #464 (51eefdf), 1,56 $, une reprise · terminée le 2026-12-31
 - [373-coupes-nemetonsar-a-cote-de-sufosat](missions/373-coupes-nemetonsar-a-cote-de-sufosat.md) · nemeton puis nemetonshiny · source des coupes au choix (SUFOSAT par défaut, nemetonsar), deux sous-onglets dans « Événements » · 373 a fusionnée le 2026-12-30 (nemeton #893), 373 b fusionnée le 2026-12-31 (nemetonshiny #463, a51a022) · 6,22 $ · suites en carte · terminée le 2026-12-31
 - [422-nemetonshiny-bouton-carhab](missions/422-nemetonshiny-bouton-carhab.md) · nemetonshiny · CarHab : message et bouton grisé pendant le chargement, habitats sous les contours des UGF · #462, 2,91 $, deux reprises · terminée le 2026-12-30
 - [416-sylvostation-depuis-un-contour](missions/416-sylvostation-depuis-un-contour.md) · sylvostation · la carte de station à partir du seul contour d'une forêt, comparée à CarHab par UGF · #18, 3,12 $, deux reprises · terminée le 2026-12-30
