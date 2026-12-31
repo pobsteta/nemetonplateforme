@@ -20,6 +20,8 @@ Catalogues de Pascal, `~/Documents/ventes_onf/` (**lecture seule**), avec un kit
 
 Près de la moitié des 341 viennent de l'Ain (108) et du Jura (51) ; une centaine du Grand Est. Il reste à perdre ceux dont la parcelle est introuvable ou n'est pas un peuplement pur : **nombre final inconnu**.
 
+**Relecture du 2026-12-31 au soir :** Pascal a ajouté des catalogues (1 025 fichiers, 76 496 lots, 2019 à 2026, aucun illisible). Partir de `~/.cache/nemetonplateforme/m428/comptage-2026-12-31-17h/`, pas des chiffres du tableau, à refaire. Les ventes de 2019 à 2021 ne donnent pas de cas (la normale va de 2017 à 2021) : elles servent à écarter des témoins vendus pour raison sanitaire ou déjà coupés.
+
 ## Étape 1 : la base et le protocole, puis arrêt (4 $ au plus)
 
 1. **Cas** : les 341 lots, un par parcelle. Une parcelle remise en vente garde la date de sa **première** vente (le lecteur ne garde que la dernière). Incendies et chablis écartés.
@@ -39,6 +41,7 @@ Rendu : `PROTOCOLE.md` figé et poussé avant tout résultat, nombre de cas et d
 - Les cinq indices par les fonctions de nemeton, sans les réécrire. Une parcelle = la médiane de ses pixels ; variante : le quart le plus bas, car les arbres atteints sont épars.
 - Poids jamais négatifs, somme ramenée à 1 ; un lot = une voix. `calculs.R` de la 375 sert de base. CRre calé à part, pour information : la note l'interdit aux résineux.
 - IRECI donné à part, pour le sapin.
+- **ICD sans aucune donnée de coupe** (ni nemetonsar, ni SUFOSAT) : sinon la coupe sanitaire ferait elle-même monter l'alerte, et la comparaison tournerait en rond.
 
 ## Ce qui décide, fixé d'avance
 
