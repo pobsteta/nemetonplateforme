@@ -22,7 +22,7 @@ Près de la moitié des 341 viennent de l'Ain (108) et du Jura (51) ; une centai
 
 **Relecture du 2026-12-31 au soir :** Pascal a ajouté des catalogues (1 025 fichiers, 76 496 lots, 2019 à 2026, aucun illisible). Partir de `~/.cache/nemetonplateforme/m428/comptage-2026-12-31-17h/`, pas des chiffres du tableau, à refaire. Les ventes de 2019 à 2021 ne donnent pas de cas (la normale va de 2017 à 2021) : elles servent à écarter des témoins vendus pour raison sanitaire ou déjà coupés.
 
-**Lecteur à corriger d'abord** (dans la copie de travail, pas chez Pascal) : les codes d'état `SCO`, `MAL` et `MND` des fiches de 2019 ne sont pas comptés comme atteints (environ 111 500 tiges, presque toutes d'épicéa) ; sens probable scolyté, malade, malade non déclassé, à faire confirmer.
+**Lecteur à corriger d'abord** (dans la copie de travail, pas chez Pascal) : les codes d'état `SCO`, `MAL` et `MND` des fiches de 2019 ne sont pas comptés comme atteints (environ 111 500 tiges, presque toutes d'épicéa) ; sens confirmé par Pascal le 2026-12-31 : scolyté, malade, malade non déclassé.
 
 ## Étape 1 : la base et le protocole, puis arrêt (4 $ au plus)
 
