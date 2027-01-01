@@ -97,7 +97,7 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 ## Planifié
 - sylvostation : ne plus arrêter la chaîne quand le flux CIGAL (zones humides) rend une réponse vide · sylvostation · trouvé par la 425 · à proposer avec le correctif des téléchargements, avant la 417
-- [424-valeur-risque-sans-inventaire](missions/424-nemetonshiny-valeur-risque-sans-inventaire.md) · nemetonshiny · « Valeur & risque » sans inventaire : capital et risque estimés, marqués comme tels · fiche à trancher par Pascal, 3 $ · part après la 373 b et la 423
+- [424-valeur-risque-sans-inventaire](missions/424-nemetonshiny-valeur-risque-sans-inventaire.md) · nemetonshiny · « Valeur & risque » sans inventaire : capital et risque estimés, marqués comme tels · validée par Pascal le 2027-01-01, 3 $ au plus · part après la livraison du 6 janvier
 - [428-nemeton-poids-icd-ventes-onf](missions/428-nemeton-poids-icd-ventes-onf.md) · nemeton · caler les poids de l'ICD sur les ventes sanitaires de l'ONF, sapin-épicéa : 341 lots candidats · validée par Pascal le 2026-12-31 : étape 1 (base et protocole), 4 $ au plus, puis arrêt · part après les cinq étapes de livraison
 - [432-sommier-coupes-nemetonsar](missions/432-sommier-coupes-nemetonsar.md) · sommieR · coupes de nemetonsar inscrites au sommier, vraie date confirmée, second passage ajouté sans remplacer le premier · 3 $ au plus proposés, après la livraison · en attente de l'accord de Pascal
 - [419-421-parcours-gestionnaire](briefs/brief-nemetonshiny-parcours-gestionnaire.md) · nemetonshiny · parcours du gestionnaire : fiche UGF, puis accueil, puis onglets rangés en six étapes · maquette et brief validés par Pascal le 2026-12-30 · dépend de : 373 b · 10 $ au plus pour les trois

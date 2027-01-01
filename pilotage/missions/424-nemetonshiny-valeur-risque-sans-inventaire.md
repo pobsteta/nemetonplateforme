@@ -1,6 +1,6 @@
 # Mission 424 — nemetonshiny : « Valeur & risque » sans inventaire
 
-> Écrite le 2026-12-30 à la demande de Pascal (« oui, écris la fiche Valeur & risque sans inventaire »), après sa question : « Est-ce que Valeur & risques se remplissent sans avoir d'inventaires ? ». **À valider par Pascal.** Porte n° 3 déléguée.
+> Écrite le 2026-12-30 à la demande de Pascal (« oui, écris la fiche Valeur & risque sans inventaire »), après sa question : « Est-ce que Valeur & risques se remplissent sans avoir d'inventaires ? ». **Validée par Pascal le 2027-01-01** (« Oui »), 3 $ au plus, à lancer après la livraison du 6 janvier. Porte n° 3 déléguée.
 
 **En une phrase :** sans inventaire de terrain, l'onglet montre le capital et le risque estimés, marqués comme tels, et dit ce qu'un inventaire apporterait.
 
