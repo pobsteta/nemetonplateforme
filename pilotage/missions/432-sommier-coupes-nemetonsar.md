@@ -1,6 +1,6 @@
 # Mission 432 — sommieR : inscrire les coupes de nemetonsar, garder chaque passage
 
-> **À valider par Pascal.** Écrite le 2026-12-31 à sa demande (« oui »). Proposé : **3 $ au plus, après la livraison du 6 janvier 2027.** Dépôt : **sommieR** (public ; son `CLAUDE.md` prime).
+> **Validée par Pascal le 2027-01-01** (« Oui ») : **3 $ au plus, après la livraison du 6 janvier 2027.** Écrite le 2026-12-31 à sa demande. Dépôt : **sommieR** (public ; son `CLAUDE.md` prime).
 
 ## Mission
 
