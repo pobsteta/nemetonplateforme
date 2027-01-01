@@ -3240,3 +3240,4 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2027-01-01 · Pascal · 432 · validée (« Oui ») : 3 $ au plus, lancement après la livraison du 6 janvier.
 - 2027-01-01 · Pascal · 425 · carte des sols de l'INRAE : « Non on peut l'utiliser », en réponse à la proposition d'écrire à l'INRAE pour la licence. Pas de courrier ; l'usage est décidé par Pascal. La fiche officielle ne porte toujours aucune licence : ne pas en écrire une dans la documentation.
 - 2027-01-01 · orchestrateur · 433 · lancée (sylvostation) : contrôle des sols allumé par défaut, suite de la décision de Pascal ; 0,80 $ au plus.
+- 2027-01-01 · orchestrateur · 433 · sylvostation #20 fusionnée à 9 h 30 (heure de Paris), d612dd8 : preuve locale code 0 sur 2bfa572 (1 049 s ; rapide, lents, installe à 0), CI verte, relue par l'orchestrateur, 0,54 $. Pas installée sur la machine : avec la livraison.

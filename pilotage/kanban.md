@@ -118,12 +118,12 @@ _Toutes tranchées par Pascal le 2026-12-20 au soir (journal du même jour) : pr
 
 
 ## En cours
-- [433-sylvostation-controle-sols-allume](missions/433-sylvostation-controle-sols-allume.md) · sylvostation · contrôle par la carte des sols d'INRAE allumé par défaut, usage décidé par Pascal le 2027-01-01 · 0,80 $ au plus · lancée le 2027-01-01
 - [414-images-sentinel1-gardees](missions/414-images-sentinel1-gardees.md) · nemetonsar puis nemetonshiny · garder les images Sentinel-1 dans `cache/layers/sentinel1/`, ne télécharger que les nouvelles · 414 a fusionnée le 2026-12-30 (nemetonsar #9), version 2026.12.3 publiée ; 414 b (nemetonshiny) après · dépend de : 373 b pour la seconde partie · 3 $ + 3 $ au plus · lancée le 2026-12-30
 - [228-sylvigenese-preparer-donnees-c20](missions/228-sylvigenese-preparer-donnees-c20.md) · sylvigenese · préparer les données d'entrée de C20 (budget de 30 $ accordé par Pascal le 2026-12-12) · passe 0 fusionnée (#50, 62bd621, 1,74 $) : rectangle de 326,4 M de cellules à 20 m ; passe 1 faite sous la 276 (#52, 3,83 $, ADR 0011 acceptée) ; **passe 2 lancée le 2026-12-22 (mission 331)**, « Lance aussi le calcul sur C20 » (Pascal) · restent les deux missions sylvostation et typopeuplement sur C20 entière
 
 
 ## Terminé
+- [433-sylvostation-controle-sols-allume](missions/433-sylvostation-controle-sols-allume.md) · sylvostation · contrôle par la carte des sols d'INRAE allumé par défaut · fusionnée le 2027-01-01 (sylvostation #20, d612dd8), 0,54 $ ; à installer avec la livraison
 - [431-nemetonshiny-dates-nemetonsar-a-refaire](missions/431-nemetonshiny-dates-nemetonsar-a-refaire.md) · nemetonshiny · T3 et ICD signalés « à refaire » quand nemetonsar change de version · fusionnée le 2026-12-31 (nemetonshiny #467), 0,70 $ ; installée
 - [429-nemeton-safran-relais-meteo-france](missions/429-nemeton-safran-relais-meteo-france.md) · nemeton · relais Météo-France pour SAFRAN quand GéoSAS est en panne, cache commun aux forêts · fusionnée le 2026-12-31 (nemeton #896), 2,19 $ ; installée
 - [430-nemetonshiny-etape-vide-pas-ok](missions/430-nemetonshiny-etape-vide-pas-ok.md) · nemetonshiny · une étape de « Tout calculer » sans résultat est en échec, avec sa raison · fusionnée le 2026-12-31 (nemetonshiny #466), 0,83 $ ; installée
