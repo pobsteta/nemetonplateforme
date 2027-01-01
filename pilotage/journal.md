@@ -3238,3 +3238,5 @@ forêt disparaît ? » ; vu aussi sur la capture : réponse de l'IA non conforme
 - 2026-12-31 · orchestrateur · Couchey et Marsannay · réglage Sentinel-2 remis au défaut (Sen2Cor) à 19 h 27 (heure de Paris), accord de Pascal du jour ; seul `source_s2` retiré de `metadata.json`, copies dans `~/.cache/nemetonplateforme/reglage-sen2cor-2026-12-31/`. Relance du suivi sanitaire pas encore faite : après Plombières.
 - 2027-01-01 · Pascal · 424 · validée (« Oui ») : 3 $ au plus, lancement après la livraison du 6 janvier.
 - 2027-01-01 · Pascal · 432 · validée (« Oui ») : 3 $ au plus, lancement après la livraison du 6 janvier.
+- 2027-01-01 · Pascal · 425 · carte des sols de l'INRAE : « Non on peut l'utiliser », en réponse à la proposition d'écrire à l'INRAE pour la licence. Pas de courrier ; l'usage est décidé par Pascal. La fiche officielle ne porte toujours aucune licence : ne pas en écrire une dans la documentation.
+- 2027-01-01 · orchestrateur · 433 · lancée (sylvostation) : contrôle des sols allumé par défaut, suite de la décision de Pascal ; 0,80 $ au plus.
